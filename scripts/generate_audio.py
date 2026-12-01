@@ -141,8 +141,10 @@ async def generate_stages_audio():
 
     # Find S(...) invocations: S('en', 'ja', 'jaSay', 'roma', 'es', 'cn')
     # e.g. S('I am here.', '...', '...', '...', 'Yo estoy aquí.', '...')
-    pattern = r"S\(\s*'(.*?)',\s*'(.*?)',\s*'(.*?)',\s*'(.*?)',\s*'(.*?)',\s*'(.*?)'\s*\)"
-    matches = re.findall(pattern, content)
+    # 字符串里可能有转义的撇号（如 o\'clock），用能跨过 \' 的写法匹配，再把 \' 还原成 '
+    q = r"'((?:[^'\\]|\\.)*)'"
+    pattern = r"S\(\s*" + r",\s*".join([q] * 6) + r"\s*\)"
+    matches = [tuple(x.replace("\\'", "'") for x in m) for m in re.findall(pattern, content)]
     print(f"Found {len(matches)} scenes in pictures.jsx")
 
     tasks = []

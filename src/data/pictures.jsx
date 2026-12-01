@@ -656,7 +656,7 @@ export const PICTURE_STAGES = [
       { art: 'thisWoman', ...S('This is a woman.', 'これは おんなのひと です。', 'これは女の人です。', 'kore wa onna no hito desu', 'Esta es una mujer.', '这是一位女人。') },
       { art: 'thisHat', ...S('This is a hat.', 'これは ぼうし です。', 'これは帽子です。', 'kore wa boushi desu', 'Este es un sombrero.', '这是一顶帽子。') },
       { art: 'thatHat', ...S('That is a hat.', 'あれは ぼうし です。', 'あれは帽子です。', 'are wa boushi desu', 'Ese es un sombrero.', '那是顶帽子。') },
-      { art: 'thisBook', ...S('This is a book.', 'これは ほん です。', '这是书。', 'kore wa hon desu', 'Este es un libro.', '这是一本书。') },
+      { art: 'thisBook', ...S('This is a book.', 'これは ほん です。', 'これは本です。', 'kore wa hon desu', 'Este es un libro.', '这是一本书。') },
       { art: 'thatDoor', ...S('That is a door.', 'あれは ドア です。', 'あれはドアです。', 'are wa doa desu', 'Esa es una puerta.', '那是一扇门。') }
     ]
   },
