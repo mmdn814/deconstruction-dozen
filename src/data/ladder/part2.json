@@ -1,0 +1,402 @@
+[
+  {
+    "id": "l21",
+    "title": { "zh": "喜欢与不喜欢", "en": "Likes and dislikes" },
+    "note": {
+      "zh": "西语 gustar 的结构是“某物令我喜欢”：Me gusta la música / Me gustan los gatos。",
+      "en": "Spanish gustar means 'pleases me': Me gusta la música / Me gustan los gatos."
+    },
+    "s": [
+      ["I like music.", "我喜欢音乐。", "音楽が好きです。", "おんがくがすきです。", "Me gusta la música."],
+      ["I don't like cold weather.", "我不喜欢冷天。", "寒い天気は好きではありません。", "さむいてんきはすきではありません。", "No me gusta el frío."],
+      ["Do you like cats?", "你喜欢猫吗？", "猫は好きですか？", "ねこはすきですか？", "¿Te gustan los gatos?"],
+      ["I love dogs.", "我特别喜欢狗。", "犬が大好きです。", "いぬがだいすきです。", "Me encantan los perros."],
+      ["What sports do you like?", "你喜欢什么运动？", "どんなスポーツが好きですか？", "どんなスポーツがすきですか？", "¿Qué deportes te gustan?"],
+      ["I like playing tennis.", "我喜欢打网球。", "テニスをするのが好きです。", "テニスをするのがすきです。", "Me gusta jugar al tenis."],
+      ["She likes to read.", "她喜欢读书。", "彼女は読書が好きです。", "かのじょはどくしょがすきです。", "A ella le gusta leer."],
+      ["My favorite color is green.", "我最喜欢的颜色是绿色。", "一番好きな色は緑です。", "いちばんすきないろはみどりです。", "Mi color favorito es el verde."],
+      ["I hate getting up early.", "我讨厌早起。", "早起きは大嫌いです。", "はやおきはだいきらいです。", "Odio levantarme temprano."],
+      ["Which do you like better?", "你更喜欢哪个？", "どちらが好きですか？", "どちらがすきですか？", "¿Cuál te gusta más?"]
+    ]
+  },
+  {
+    "id": "l22",
+    "title": { "zh": "会、能、可以", "en": "Can and can't" },
+    "note": {
+      "zh": "西语“会（技能）”用 saber：Sé nadar；“能、可以”用 poder。",
+      "en": "Spanish uses saber for skills (Sé nadar) and poder for ability or permission."
+    },
+    "s": [
+      ["I can swim.", "我会游泳。", "私は泳げます。", "わたしはおよげます。", "Sé nadar."],
+      ["I can't drive.", "我不会开车。", "運転できません。", "うんてんできません。", "No sé manejar."],
+      ["Can you speak English?", "你会说英语吗？", "英語を話せますか？", "えいごをはなせますか？", "¿Hablas inglés?"],
+      ["I can speak a little Japanese.", "我会说一点日语。", "日本語が少し話せます。", "にほんごがすこしはなせます。", "Hablo un poco de japonés."],
+      ["Can you help me?", "你能帮我吗？", "手伝ってもらえますか？", "てつだってもらえますか？", "¿Me puedes ayudar?"],
+      ["Can I sit here?", "我可以坐这里吗？", "ここに座ってもいいですか？", "ここにすわってもいいですか？", "¿Me puedo sentar aquí?"],
+      ["You can't smoke here.", "这里不能吸烟。", "ここでたばこを吸ってはいけません。", "ここでたばこをすってはいけません。", "No se puede fumar aquí."],
+      ["I can't hear you.", "我听不见你说话。", "聞こえません。", "きこえません。", "No te oigo."],
+      ["Can you see that bird?", "你能看见那只鸟吗？", "あの鳥が見えますか？", "あのとりがみえますか？", "¿Ves ese pájaro?"],
+      ["I can do it.", "我能做到。", "私にはできます。", "わたしにはできます。", "Puedo hacerlo."]
+    ]
+  },
+  {
+    "id": "l23",
+    "title": { "zh": "大小长短与比较", "en": "Describing and comparing" },
+    "note": {
+      "zh": "比较：英语 -er than；日语「AはBより〜」；西语 más … que。",
+      "en": "Comparing: English -er than; Japanese AはBより〜; Spanish más … que."
+    },
+    "s": [
+      ["This box is big.", "这个箱子很大。", "この箱は大きいです。", "このはこはおおきいです。", "Esta caja es grande."],
+      ["That one is small.", "那个很小。", "あれは小さいです。", "あれはちいさいです。", "Esa es pequeña."],
+      ["This river is long.", "这条河很长。", "この川は長いです。", "このかわはながいです。", "Este río es largo."],
+      ["My hair is short.", "我的头发很短。", "私の髪は短いです。", "わたしのかみはみじかいです。", "Tengo el pelo corto."],
+      ["He is taller than me.", "他比我高。", "彼は私より背が高いです。", "かれはわたしよりせがたかいです。", "Él es más alto que yo."],
+      ["This is cheaper than that.", "这个比那个便宜。", "これはあれより安いです。", "これはあれよりやすいです。", "Esto es más barato que eso."],
+      ["Tokyo is bigger than Osaka.", "东京比大阪大。", "東京は大阪より大きいです。", "とうきょうはおおさかよりおおきいです。", "Tokio es más grande que Osaka."],
+      ["She is the youngest in her family.", "她是家里最小的。", "彼女は家族の中で一番若いです。", "かのじょはかぞくのなかでいちばんわかいです。", "Ella es la menor de su familia."],
+      ["This bag is too heavy.", "这个包太重了。", "このかばんは重すぎます。", "このかばんはおもすぎます。", "Esta bolsa es demasiado pesada."],
+      ["Which is faster, the bus or the train?", "公交车和火车哪个快？", "バスと電車とどちらが速いですか？", "バスとでんしゃとどちらがはやいですか？", "¿Qué es más rápido, el autobús o el tren?"]
+    ]
+  },
+  {
+    "id": "l24",
+    "title": { "zh": "天气与冷热", "en": "Weather, hot and cold" },
+    "note": {
+      "zh": "西语说天气用 hacer：Hace calor（天热）、Hace frío（天冷）。",
+      "en": "Spanish uses hacer for weather: Hace calor, Hace frío."
+    },
+    "s": [
+      ["It's hot today.", "今天很热。", "今日は暑いです。", "きょうはあついです。", "Hoy hace calor."],
+      ["It's cold outside.", "外面很冷。", "外は寒いです。", "そとはさむいです。", "Hace frío afuera."],
+      ["It's raining.", "下雨了。", "雨が降っています。", "あめがふっています。", "Está lloviendo."],
+      ["It's snowing.", "下雪了。", "雪が降っています。", "ゆきがふっています。", "Está nevando."],
+      ["The weather is nice today.", "今天天气很好。", "今日はいい天気です。", "きょうはいいてんきです。", "Hoy hace buen tiempo."],
+      ["It's windy.", "风很大。", "風が強いです。", "かぜがつよいです。", "Hace mucho viento."],
+      ["Take an umbrella.", "带把伞吧。", "傘を持って行ってください。", "かさをもっていってください。", "Lleva un paraguas."],
+      ["Will it rain tomorrow?", "明天会下雨吗？", "明日は雨が降りますか？", "あしたはあめがふりますか？", "¿Va a llover mañana?"],
+      ["The water is warm.", "水是温的。", "水は温かいです。", "みずはあたたかいです。", "El agua está tibia."],
+      ["Summer is hot and winter is cold.", "夏天热，冬天冷。", "夏は暑くて、冬は寒いです。", "なつはあつくて、ふゆはさむいです。", "El verano es caluroso y el invierno es frío."]
+    ]
+  },
+  {
+    "id": "l25",
+    "title": { "zh": "家里", "en": "At home" },
+    "note": {
+      "zh": "日语“一楼”是「一階」，楼上常说「二階」。",
+      "en": "In Japanese the ground floor is 一階; upstairs is usually 二階."
+    },
+    "s": [
+      ["This is my house.", "这是我的家。", "これは私の家です。", "これはわたしのいえです。", "Esta es mi casa.", "これは私のいえです。"],
+      ["The kitchen is on the first floor.", "厨房在一楼。", "台所は一階にあります。", "だいどころはいっかいにあります。", "La cocina está en la planta baja."],
+      ["My bedroom is upstairs.", "我的卧室在楼上。", "寝室は二階にあります。", "しんしつはにかいにあります。", "Mi dormitorio está arriba."],
+      ["Where is the bathroom?", "洗手间在哪里？", "トイレはどこですか？", "トイレはどこですか？", "¿Dónde está el baño?"],
+      ["We eat in the dining room.", "我们在餐厅吃饭。", "私たちはダイニングで食べます。", "わたしたちはダイニングでたべます。", "Comemos en el comedor."],
+      ["There is a sofa in the living room.", "客厅里有一张沙发。", "リビングにソファがあります。", "リビングにソファがあります。", "Hay un sofá en la sala."],
+      ["I'm cleaning my room.", "我在打扫房间。", "部屋を掃除しています。", "へやをそうじしています。", "Estoy limpiando mi cuarto."],
+      ["The house has a red roof.", "这栋房子的屋顶是红色的。", "その家の屋根は赤いです。", "そのいえのやねはあかいです。", "La casa tiene el techo rojo.", "そのいえの屋根は赤いです。"],
+      ["I live in an apartment.", "我住在公寓里。", "アパートに住んでいます。", "アパートにすんでいます。", "Vivo en un apartamento."],
+      ["Make yourself at home.", "别客气，就当自己家。", "どうぞくつろいでください。", "どうぞくつろいでください。", "Estás en tu casa."]
+    ]
+  },
+  {
+    "id": "l26",
+    "title": { "zh": "买东西与钱", "en": "Shopping and money" },
+    "note": {
+      "zh": "西语对店员一般用尊称 usted：¿Tiene…?（您有…吗？）",
+      "en": "In shops Spanish speakers usually use formal usted: ¿Tiene…?"
+    },
+    "s": [
+      ["How much is this?", "这个多少钱？", "これはいくらですか？", "これはいくらですか？", "¿Cuánto cuesta esto?"],
+      ["It's five hundred yen.", "五百日元。", "五百円です。", "ごひゃくえんです。", "Son quinientos yenes."],
+      ["That's too expensive.", "太贵了。", "高すぎます。", "たかすぎます。", "Es demasiado caro."],
+      ["Do you have a smaller one?", "有小一点的吗？", "もう少し小さいのはありますか？", "もうすこしちいさいのはありますか？", "¿Tiene uno más pequeño?"],
+      ["I'll take this.", "我要这个。", "これにします。", "これにします。", "Me llevo este."],
+      ["Can I pay by card?", "可以刷卡吗？", "カードで払えますか？", "カードではらえますか？", "¿Puedo pagar con tarjeta?"],
+      ["I'm just looking.", "我只是看看。", "見ているだけです。", "みているだけです。", "Solo estoy mirando."],
+      ["Where can I buy a ticket?", "在哪里能买票？", "切符はどこで買えますか？", "きっぷはどこでかえますか？", "¿Dónde puedo comprar un boleto?"],
+      ["I bought a new shirt.", "我买了一件新衬衫。", "新しいシャツを買いました。", "あたらしいシャツをかいました。", "Compré una camisa nueva."],
+      ["Here is your change.", "这是找您的零钱。", "おつりです。", "おつりです。", "Aquí tiene su cambio."]
+    ]
+  },
+  {
+    "id": "l27",
+    "title": { "zh": "出行：车站与火车", "en": "Travel: stations and trains" },
+    "note": {
+      "zh": "日语交通方式用「で」：タクシーで行きます（坐出租车去）。",
+      "en": "Japanese marks the means of transport with で: タクシーで行きます."
+    },
+    "s": [
+      ["Where is the station?", "车站在哪里？", "駅はどこですか？", "えきはどこですか？", "¿Dónde está la estación?"],
+      ["This train goes to Kyoto.", "这列火车开往京都。", "この電車は京都に行きます。", "このでんしゃはきょうとにいきます。", "Este tren va a Kioto."],
+      ["What time does the bus leave?", "公交车几点出发？", "バスは何時に出ますか？", "バスはなんじにでますか？", "¿A qué hora sale el autobús?"],
+      ["I'm going by taxi.", "我坐出租车去。", "タクシーで行きます。", "タクシーでいきます。", "Voy en taxi."],
+      ["One ticket to Osaka, please.", "请给我一张去大阪的票。", "大阪まで一枚お願いします。", "おおさかまでいちまいおねがいします。", "Un boleto a Osaka, por favor."],
+      ["How long does it take?", "要多长时间？", "どのくらいかかりますか？", "どのくらいかかりますか？", "¿Cuánto tiempo se tarda?"],
+      ["It takes about an hour.", "大约要一个小时。", "一時間ぐらいかかります。", "いちじかんぐらいかかります。", "Se tarda como una hora."],
+      ["I missed the train.", "我没赶上火车。", "電車に乗り遅れました。", "でんしゃにのりおくれました。", "Perdí el tren."],
+      ["I'm traveling with my friend.", "我和朋友一起旅行。", "友達と旅行しています。", "ともだちとりょこうしています。", "Estoy viajando con mi amigo."],
+      ["Have a nice trip!", "旅途愉快！", "よい旅を！", "よいたびを！", "¡Buen viaje!"]
+    ]
+  },
+  {
+    "id": "l28",
+    "title": { "zh": "问路", "en": "Asking the way" },
+    "note": {
+      "zh": "问路先说「すみません / Disculpe / Excuse me」，再问地点。",
+      "en": "Start with すみません / Disculpe / Excuse me, then ask for the place."
+    },
+    "s": [
+      ["Excuse me, where is the post office?", "打扰一下，邮局在哪里？", "すみません、郵便局はどこですか？", "すみません、ゆうびんきょくはどこですか？", "Disculpe, ¿dónde está la oficina de correos?"],
+      ["Go straight.", "一直走。", "まっすぐ行ってください。", "まっすぐいってください。", "Siga derecho."],
+      ["Turn right at the corner.", "在拐角处右转。", "角を右に曲がってください。", "かどをみぎにまがってください。", "Doble a la derecha en la esquina.", "かどを右に曲がってください。"],
+      ["Turn left at the second light.", "在第二个红绿灯左转。", "二つ目の信号を左に曲がってください。", "ふたつめのしんごうをひだりにまがってください。", "Doble a la izquierda en el segundo semáforo."],
+      ["It's on your left.", "在你的左边。", "左側にあります。", "ひだりがわにあります。", "Está a su izquierda."],
+      ["Is it far from here?", "离这里远吗？", "ここから遠いですか？", "ここからとおいですか？", "¿Está lejos de aquí?"],
+      ["It's near the station.", "在车站附近。", "駅の近くです。", "えきのちかくです。", "Está cerca de la estación."],
+      ["I'm lost.", "我迷路了。", "道に迷いました。", "みちにまよいました。", "Estoy perdido."],
+      ["Can you show me on the map?", "能在地图上指给我看吗？", "地図で教えてもらえますか？", "ちずでおしえてもらえますか？", "¿Me lo puede mostrar en el mapa?"],
+      ["It's across the street.", "在马路对面。", "道の向こう側です。", "みちのむこうがわです。", "Está al otro lado de la calle."]
+    ]
+  },
+  {
+    "id": "l29",
+    "title": { "zh": "工作与学习", "en": "Work and school" },
+    "note": {
+      "zh": "日语在某处做事用「で」：銀行で働いています（在银行工作）。",
+      "en": "Japanese marks where an action happens with で: 銀行で働いています."
+    },
+    "s": [
+      ["I work at a bank.", "我在银行工作。", "銀行で働いています。", "ぎんこうではたらいています。", "Trabajo en un banco."],
+      ["What do you do?", "你是做什么工作的？", "お仕事は何ですか？", "おしごとはなんですか？", "¿A qué te dedicas?"],
+      ["I'm an engineer.", "我是工程师。", "エンジニアです。", "エンジニアです。", "Soy ingeniero."],
+      ["I study English at school.", "我在学校学英语。", "学校で英語を勉強しています。", "がっこうでえいごをべんきょうしています。", "Estudio inglés en la escuela."],
+      ["I have a meeting at two.", "我两点有个会。", "二時に会議があります。", "にじにかいぎがあります。", "Tengo una reunión a las dos."],
+      ["The class starts at nine.", "课九点开始。", "授業は九時に始まります。", "じゅぎょうはくじにはじまります。", "La clase empieza a las nueve."],
+      ["I finished my homework.", "我做完作业了。", "宿題が終わりました。", "しゅくだいがおわりました。", "Terminé mi tarea."],
+      ["He is a good teacher.", "他是一位好老师。", "彼はいい先生です。", "かれはいいせんせいです。", "Él es un buen profesor."],
+      ["I'm tired after work.", "下班后我很累。", "仕事の後は疲れています。", "しごとのあとはつかれています。", "Estoy cansado después del trabajo."],
+      ["Let's take a break.", "我们休息一下吧。", "少し休みましょう。", "すこしやすみましょう。", "Tomemos un descanso."]
+    ]
+  },
+  {
+    "id": "l30",
+    "title": { "zh": "一天的生活", "en": "A day in my life" },
+    "note": {
+      "zh": "西语很多日常动作是反身动词：me levanto、me ducho、me acuesto。",
+      "en": "Many Spanish daily-routine verbs are reflexive: me levanto, me ducho, me acuesto."
+    },
+    "s": [
+      ["I wake up at seven.", "我七点醒来。", "七時に目が覚めます。", "しちじにめがさめます。", "Me despierto a las siete."],
+      ["I take a shower in the morning.", "我早上洗澡。", "朝シャワーを浴びます。", "あさシャワーをあびます。", "Me ducho por la mañana."],
+      ["I brush my teeth.", "我刷牙。", "歯を磨きます。", "はをみがきます。", "Me cepillo los dientes."],
+      ["I have breakfast at eight.", "我八点吃早饭。", "八時に朝ご飯を食べます。", "はちじにあさごはんをたべます。", "Desayuno a las ocho."],
+      ["I go to work by bus.", "我坐公交车上班。", "バスで会社に行きます。", "バスでかいしゃにいきます。", "Voy al trabajo en autobús."],
+      ["I come home at six.", "我六点回家。", "六時に家に帰ります。", "ろくじにいえにかえります。", "Llego a casa a las seis.", "六時にいえに帰ります。"],
+      ["I cook dinner.", "我做晚饭。", "晩ご飯を作ります。", "ばんごはんをつくります。", "Preparo la cena."],
+      ["I watch TV after dinner.", "晚饭后我看电视。", "夕食の後でテレビを見ます。", "ゆうしょくのあとでテレビをみます。", "Veo la tele después de cenar."],
+      ["I go to bed at eleven.", "我十一点睡觉。", "十一時に寝ます。", "じゅういちじにねます。", "Me acuesto a las once."],
+      ["Good night.", "晚安。", "おやすみなさい。", "おやすみなさい。", "Buenas noches."]
+    ]
+  },
+  {
+    "id": "l31",
+    "title": { "zh": "心情", "en": "Feelings" },
+    "note": {
+      "zh": "西语形容词要跟说话人的性别一致：cansado（男）/ cansada（女）。",
+      "en": "Spanish adjectives match the speaker's gender: cansado (m) / cansada (f)."
+    },
+    "s": [
+      ["I'm happy.", "我很开心。", "うれしいです。", "うれしいです。", "Estoy feliz."],
+      ["I'm sad.", "我很难过。", "悲しいです。", "かなしいです。", "Estoy triste."],
+      ["I'm tired.", "我累了。", "疲れました。", "つかれました。", "Estoy cansado."],
+      ["Are you OK?", "你还好吗？", "大丈夫ですか？", "だいじょうぶですか？", "¿Estás bien?"],
+      ["I'm fine, thank you.", "我很好，谢谢。", "元気です、ありがとう。", "げんきです、ありがとう。", "Estoy bien, gracias."],
+      ["I'm worried about him.", "我担心他。", "彼のことが心配です。", "かれのことがしんぱいです。", "Estoy preocupado por él."],
+      ["She looks angry.", "她看起来很生气。", "彼女は怒っているようです。", "かのじょはおこっているようです。", "Ella parece enojada."],
+      ["I'm bored.", "我好无聊。", "退屈です。", "たいくつです。", "Estoy aburrido."],
+      ["I'm scared.", "我害怕。", "怖いです。", "こわいです。", "Tengo miedo."],
+      ["I'm glad to see you.", "很高兴见到你。", "会えてうれしいです。", "あえてうれしいです。", "Me alegra verte."]
+    ]
+  },
+  {
+    "id": "l32",
+    "title": { "zh": "必须、应该", "en": "Must and should" },
+    "note": {
+      "zh": "日语“必须”是双重否定：「〜なければなりません」=“不做不行”。",
+      "en": "Japanese 'must' is a double negative: 〜なければなりません = 'not doing it won't do'."
+    },
+    "s": [
+      ["I have to go now.", "我现在得走了。", "もう行かなければなりません。", "もういかなければなりません。", "Me tengo que ir ya."],
+      ["You must be careful.", "你必须小心。", "気をつけなければいけません。", "きをつけなければいけません。", "Tienes que tener cuidado."],
+      ["I have to work tomorrow.", "我明天得上班。", "明日は仕事に行かなければなりません。", "あしたはしごとにいかなければなりません。", "Mañana tengo que trabajar."],
+      ["You don't have to come.", "你不必来。", "来なくてもいいです。", "こなくてもいいです。", "No tienes que venir."],
+      ["We have to hurry.", "我们得快点。", "急がなければなりません。", "いそがなければなりません。", "Tenemos que darnos prisa."],
+      ["You should see a doctor.", "你应该去看医生。", "医者に行ったほうがいいです。", "いしゃにいったほうがいいです。", "Deberías ir al médico."],
+      ["You shouldn't eat too much.", "你不应该吃太多。", "食べすぎないほうがいいです。", "たべすぎないほうがいいです。", "No deberías comer demasiado."],
+      ["Do I have to pay now?", "我现在必须付钱吗？", "今払わなければなりませんか？", "いまはらわなければなりませんか？", "¿Tengo que pagar ahora?"],
+      ["I need more time.", "我需要更多时间。", "もっと時間が必要です。", "もっとじかんがひつようです。", "Necesito más tiempo."],
+      ["Don't forget your passport.", "别忘了你的护照。", "パスポートを忘れないでください。", "パスポートをわすれないでください。", "No olvides tu pasaporte."]
+    ]
+  },
+  {
+    "id": "l33",
+    "title": { "zh": "过去发生的事", "en": "What happened" },
+    "note": {
+      "zh": "日语过去式：〜ます → 〜ました；否定 〜ませんでした。",
+      "en": "Japanese past: 〜ます → 〜ました; negative 〜ませんでした."
+    },
+    "s": [
+      ["I went to the park yesterday.", "我昨天去了公园。", "昨日公園に行きました。", "きのうこうえんにいきました。", "Ayer fui al parque."],
+      ["I saw a movie last night.", "我昨晚看了一场电影。", "昨日の夜、映画を見ました。", "きのうのよる、えいがをみました。", "Anoche vi una película."],
+      ["She called me this morning.", "她今天早上给我打了电话。", "彼女は今朝電話をくれました。", "かのじょはけさでんわをくれました。", "Ella me llamó esta mañana."],
+      ["We played soccer after school.", "放学后我们踢了足球。", "放課後サッカーをしました。", "ほうかごサッカーをしました。", "Jugamos fútbol después de la escuela."],
+      ["I lived in Paris for two years.", "我在巴黎住过两年。", "二年間パリに住んでいました。", "にねんかんパリにすんでいました。", "Viví en París dos años."],
+      ["He didn't come to the party.", "他没来参加聚会。", "彼はパーティーに来ませんでした。", "かれはパーティーにきませんでした。", "Él no vino a la fiesta."],
+      ["Where did you go?", "你去哪儿了？", "どこに行きましたか？", "どこにいきましたか？", "¿Adónde fuiste?"],
+      ["What did you buy?", "你买了什么？", "何を買いましたか？", "なにをかいましたか？", "¿Qué compraste?"],
+      ["I forgot his name.", "我忘了他的名字。", "彼の名前を忘れました。", "かれのなまえをわすれました。", "Olvidé su nombre."],
+      ["It was a good day.", "那是美好的一天。", "いい一日でした。", "いいいちにちでした。", "Fue un buen día.", "いいいちにちでした。"]
+    ]
+  },
+  {
+    "id": "l34",
+    "title": { "zh": "礼貌用语与求助", "en": "Polite phrases and asking for help" },
+    "note": {
+      "zh": "这一课的句子最常用，建议整句背下来。",
+      "en": "These are the most useful sentences of all; learn them as whole phrases."
+    },
+    "s": [
+      ["Excuse me.", "打扰一下。", "すみません。", "すみません。", "Disculpe."],
+      ["Thank you very much.", "非常感谢。", "どうもありがとうございます。", "どうもありがとうございます。", "Muchas gracias."],
+      ["You're welcome.", "不客气。", "どういたしまして。", "どういたしまして。", "De nada."],
+      ["I'm sorry.", "对不起。", "ごめんなさい。", "ごめんなさい。", "Lo siento."],
+      ["Could you say that again?", "你能再说一遍吗？", "もう一度言ってもらえますか？", "もういちどいってもらえますか？", "¿Puede repetirlo?"],
+      ["Please speak more slowly.", "请说慢一点。", "もう少しゆっくり話してください。", "もうすこしゆっくりはなしてください。", "Hable más despacio, por favor."],
+      ["I don't understand.", "我不明白。", "わかりません。", "わかりません。", "No entiendo."],
+      ["Help!", "救命！", "助けて！", "たすけて！", "¡Ayuda!"],
+      ["Please call an ambulance.", "请叫救护车。", "救急車を呼んでください。", "きゅうきゅうしゃをよんでください。", "Llame a una ambulancia, por favor."],
+      ["May I use the bathroom?", "我可以用一下洗手间吗？", "トイレをお借りしてもいいですか？", "トイレをおかりしてもいいですか？", "¿Puedo usar el baño?"]
+    ]
+  },
+  {
+    "id": "l35",
+    "title": { "zh": "谁、什么、为什么、怎么", "en": "Who, what, why, how" },
+    "note": {
+      "zh": "西语疑问词都带重音符号：qué、quién、cuándo、dónde、cómo。",
+      "en": "Spanish question words carry accents: qué, quién, cuándo, dónde, cómo."
+    },
+    "s": [
+      ["Who is that man?", "那个男人是谁？", "あの男の人は誰ですか？", "あのおとこのひとはだれですか？", "¿Quién es ese hombre?"],
+      ["What are you eating?", "你在吃什么？", "何を食べていますか？", "なにをたべていますか？", "¿Qué estás comiendo?"],
+      ["Why are you laughing?", "你为什么笑？", "どうして笑っているんですか？", "どうしてわらっているんですか？", "¿Por qué te ríes?"],
+      ["How do you say this in English?", "这个用英语怎么说？", "これは英語で何と言いますか？", "これはえいごでなんといいますか？", "¿Cómo se dice esto en inglés?", "これは英語でなんと言いますか？"],
+      ["When is your birthday?", "你的生日是什么时候？", "誕生日はいつですか？", "たんじょうびはいつですか？", "¿Cuándo es tu cumpleaños?"],
+      ["Which one is yours?", "哪个是你的？", "どれがあなたのですか？", "どれがあなたのですか？", "¿Cuál es el tuyo?"],
+      ["How are you?", "你好吗？", "お元気ですか？", "おげんきですか？", "¿Cómo estás?"],
+      ["Where do you live?", "你住在哪里？", "どこに住んでいますか？", "どこにすんでいますか？", "¿Dónde vives?"],
+      ["What does this word mean?", "这个词是什么意思？", "この言葉はどういう意味ですか？", "このことばはどういういみですか？", "¿Qué significa esta palabra?"],
+      ["How far is the airport?", "机场有多远？", "空港までどのくらいですか？", "くうこうまでどのくらいですか？", "¿Qué tan lejos está el aeropuerto?"]
+    ]
+  },
+  {
+    "id": "l36",
+    "title": { "zh": "有……：there is / hay", "en": "There is / there are" },
+    "note": {
+      "zh": "西语 hay 单复数通用；日语还是分「いる（人、动物）/ ある（物）」。",
+      "en": "Spanish hay works for singular and plural; Japanese still splits いる (living) / ある (things)."
+    },
+    "s": [
+      ["There is a cat on the roof.", "屋顶上有一只猫。", "屋根の上に猫がいます。", "やねのうえにねこがいます。", "Hay un gato en el techo."],
+      ["There are many people in the park.", "公园里有很多人。", "公園にたくさんの人がいます。", "こうえんにたくさんのひとがいます。", "Hay mucha gente en el parque."],
+      ["Is there a bank near here?", "这附近有银行吗？", "この近くに銀行はありますか？", "このちかくにぎんこうはありますか？", "¿Hay un banco cerca de aquí?"],
+      ["There is no milk.", "没有牛奶了。", "牛乳がありません。", "ぎゅうにゅうがありません。", "No hay leche."],
+      ["There is a problem.", "有个问题。", "問題があります。", "もんだいがあります。", "Hay un problema."],
+      ["There are two bedrooms.", "有两间卧室。", "寝室が二つあります。", "しんしつがふたつあります。", "Hay dos dormitorios."],
+      ["Is there anyone here?", "这里有人吗？", "誰かいますか？", "だれかいますか？", "¿Hay alguien aquí?"],
+      ["There's nothing in the box.", "箱子里什么都没有。", "箱の中には何もありません。", "はこのなかにはなにもありません。", "No hay nada en la caja."],
+      ["There is a river near my house.", "我家附近有一条河。", "家の近くに川があります。", "いえのちかくにかわがあります。", "Hay un río cerca de mi casa.", "いえの近くに川があります。"],
+      ["There are no buses on Sunday.", "星期天没有公交车。", "日曜日はバスがありません。", "にちようびはバスがありません。", "Los domingos no hay autobuses."]
+    ]
+  },
+  {
+    "id": "l37",
+    "title": { "zh": "穿衣服", "en": "Clothes" },
+    "note": {
+      "zh": "日语“穿”分得很细：上衣「着る」、帽子「かぶる」、眼镜「かける」、鞋「履く」。",
+      "en": "Japanese has different 'wear' verbs: 着る (tops), かぶる (hats), かける (glasses), 履く (shoes)."
+    },
+    "s": [
+      ["I'm wearing a white shirt.", "我穿着一件白衬衫。", "白いシャツを着ています。", "しろいシャツをきています。", "Llevo una camisa blanca."],
+      ["Put on your coat.", "穿上外套。", "コートを着てください。", "コートをきてください。", "Ponte el abrigo."],
+      ["Take off your shoes.", "脱掉鞋子。", "靴を脱いでください。", "くつをぬいでください。", "Quítate los zapatos."],
+      ["She is wearing a hat.", "她戴着一顶帽子。", "彼女は帽子をかぶっています。", "かのじょはぼうしをかぶっています。", "Ella lleva un sombrero."],
+      ["These shoes are too small.", "这双鞋太小了。", "この靴は小さすぎます。", "このくつはちいさすぎます。", "Estos zapatos son demasiado pequeños."],
+      ["This dress looks good on you.", "这条裙子很适合你。", "このワンピースはよく似合っています。", "このワンピースはよくにあっています。", "Este vestido te queda bien."],
+      ["I need a new jacket.", "我需要一件新夹克。", "新しいジャケットが必要です。", "あたらしいジャケットがひつようです。", "Necesito una chaqueta nueva."],
+      ["He wears glasses.", "他戴眼镜。", "彼は眼鏡をかけています。", "かれはめがねをかけています。", "Él usa lentes."],
+      ["What size are you?", "你穿多大号？", "サイズはいくつですか？", "サイズはいくつですか？", "¿Qué talla usas?"],
+      ["My socks are wet.", "我的袜子湿了。", "靴下が濡れています。", "くつしたがぬれています。", "Tengo los calcetines mojados."]
+    ]
+  },
+  {
+    "id": "l38",
+    "title": { "zh": "总是、有时、从不", "en": "Always, sometimes, never" },
+    "note": {
+      "zh": "日语「全然」「めったに」后面要接否定。",
+      "en": "Japanese 全然 and めったに are followed by a negative verb."
+    },
+    "s": [
+      ["I always get up early.", "我总是早起。", "いつも早く起きます。", "いつもはやくおきます。", "Siempre me levanto temprano."],
+      ["I usually walk to work.", "我通常走路上班。", "普段は歩いて会社に行きます。", "ふだんはあるいてかいしゃにいきます。", "Normalmente voy caminando al trabajo."],
+      ["I sometimes cook.", "我有时做饭。", "時々料理をします。", "ときどきりょうりをします。", "A veces cocino."],
+      ["He never eats breakfast.", "他从不吃早饭。", "彼は朝ご飯を全然食べません。", "かれはあさごはんをぜんぜんたべません。", "Él nunca desayuna."],
+      ["How often do you exercise?", "你多久锻炼一次？", "どのくらい運動しますか？", "どのくらいうんどうしますか？", "¿Con qué frecuencia haces ejercicio?"],
+      ["I run twice a week.", "我一周跑两次步。", "週に二回走ります。", "しゅうににかいはしります。", "Corro dos veces por semana."],
+      ["She often visits her grandmother.", "她经常去看奶奶。", "彼女はよくおばあさんに会いに行きます。", "かのじょはよくおばあさんにあいにいきます。", "Ella visita a su abuela a menudo."],
+      ["We rarely go out.", "我们很少出门。", "私たちはめったに出かけません。", "わたしたちはめったにでかけません。", "Casi nunca salimos."],
+      ["I read every night.", "我每晚都看书。", "毎晩本を読みます。", "まいばんほんをよみます。", "Leo todas las noches."],
+      ["Do you often come here?", "你常来这里吗？", "ここにはよく来ますか？", "ここにはよくきますか？", "¿Vienes aquí a menudo?"]
+    ]
+  },
+  {
+    "id": "l39",
+    "title": { "zh": "打招呼与自我介绍", "en": "Greetings and introductions" },
+    "note": {
+      "zh": "日语初次见面说「はじめまして」，西语说 Mucho gusto。",
+      "en": "Meeting someone for the first time: はじめまして in Japanese, Mucho gusto in Spanish."
+    },
+    "s": [
+      ["Hello.", "你好。", "こんにちは。", "こんにちは。", "Hola."],
+      ["Good morning.", "早上好。", "おはようございます。", "おはようございます。", "Buenos días."],
+      ["Nice to meet you.", "很高兴认识你。", "はじめまして。", "はじめまして。", "Mucho gusto."],
+      ["I'm Li Ming.", "我是李明。", "リー・ミンです。", "リー・ミンです。", "Soy Li Ming."],
+      ["I'm from Shanghai.", "我来自上海。", "上海から来ました。", "シャンハイからきました。", "Soy de Shanghái."],
+      ["I work in Tokyo.", "我在东京工作。", "東京で働いています。", "とうきょうではたらいています。", "Trabajo en Tokio."],
+      ["This is my friend Ken.", "这是我的朋友健。", "こちらは友達のケンです。", "こちらはともだちのケンです。", "Este es mi amigo Ken."],
+      ["Where do you work?", "你在哪里工作？", "どこで働いていますか？", "どこではたらいていますか？", "¿Dónde trabajas?"],
+      ["See you later.", "回头见。", "また後で。", "またあとで。", "Hasta luego."],
+      ["Goodbye.", "再见。", "さようなら。", "さようなら。", "Adiós."]
+    ]
+  },
+  {
+    "id": "l40",
+    "title": { "zh": "约人与计划", "en": "Plans and invitations" },
+    "note": {
+      "zh": "日语邀请常用否定疑问「〜ませんか」，比「〜ましょう」更委婉。",
+      "en": "Japanese invitations often use 〜ませんか, softer than 〜ましょう."
+    },
+    "s": [
+      ["What are you doing tomorrow?", "你明天做什么？", "明日は何をしますか？", "あしたはなにをしますか？", "¿Qué vas a hacer mañana?"],
+      ["I'm going to visit my parents.", "我打算去看望父母。", "両親に会いに行くつもりです。", "りょうしんにあいにいくつもりです。", "Voy a visitar a mis padres."],
+      ["Shall we have lunch together?", "我们一起吃午饭好吗？", "一緒に昼ご飯を食べませんか？", "いっしょにひるごはんをたべませんか？", "¿Comemos juntos?"],
+      ["That sounds good.", "听起来不错。", "いいですね。", "いいですね。", "Suena bien."],
+      ["Let's meet at the station.", "我们在车站见面吧。", "駅で会いましょう。", "えきであいましょう。", "Nos vemos en la estación."],
+      ["I'm sorry, I can't.", "抱歉，我去不了。", "すみません、行けません。", "すみません、いけません。", "Lo siento, no puedo."],
+      ["Maybe next time.", "下次吧。", "また今度。", "またこんど。", "Quizás la próxima vez."],
+      ["What time shall we meet?", "我们几点见面？", "何時に会いましょうか？", "なんじにあいましょうか？", "¿A qué hora nos vemos?"],
+      ["I will call you tonight.", "我今晚给你打电话。", "今夜電話します。", "こんやでんわします。", "Te llamo esta noche."],
+      ["I'm looking forward to it.", "我很期待。", "楽しみにしています。", "たのしみにしています。", "Tengo muchas ganas."]
+    ]
+  }
+]

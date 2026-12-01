@@ -13,7 +13,8 @@ VOICES = {
     'es': 'es-MX-DaliaNeural'
 }
 
-PROXY = 'http://127.0.0.1:7890'
+# 代理从环境变量读取（例如 export HTTPS_PROXY=http://127.0.0.1:7890），不设置则直连
+PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 
 semaphore = asyncio.Semaphore(6)
 
@@ -153,37 +154,6 @@ async def generate_stages_audio():
     await asyncio.gather(*tasks)
     print(f"Stages Audio Done! Total: {len(tasks)}")
 
-async def generate_richards(start_page=1, end_page=119):
-    print(f"Generating Richards Book 1 Audio (Pages {start_page} to {end_page})...")
-    with open('src/data/richardsBook1Data.js', 'r', encoding='utf-8') as f:
-        text = f.read()
-
-    start = text.find('[')
-    end = text.rfind(']') + 1
-    pages = json.loads(text[start:end])
-
-    tasks = []
-    for page in pages:
-        p_num = page['page']
-        if p_num < start_page or p_num > end_page:
-            continue
-        for panel in page['panels']:
-            pid = panel['id']
-            for lang in ['en', 'ja', 'es']:
-                sentence = panel.get(lang, '')
-                voice = VOICES[lang]
-                out_path = f"public/audio/richards/{lang}/{pid}.mp3"
-                tasks.append(synthesize_one(sentence, voice, out_path, lang))
-
-    print(f"Queued {len(tasks)} panels for synthesis...")
-    batch_size = 60
-    for i in range(0, len(tasks), batch_size):
-        chunk = tasks[i:i+batch_size]
-        await asyncio.gather(*chunk)
-        print(f"Progress: {min(i+batch_size, len(tasks))}/{len(tasks)} files processed")
-
-    print(f"Richards Audio Pages {start_page}..{end_page} Completed!")
-
 async def generate_phonemes_audio():
     print("Generating Japanese Kana & Spanish Phonics Audio...")
     p = subprocess.run(['node', '-e', """
@@ -222,9 +192,6 @@ async def main():
     parser.add_argument('--zerotoone', action='store_true')
     parser.add_argument('--phonemes', action='store_true')
     parser.add_argument('--stages', action='store_true')
-    parser.add_argument('--richards', action='store_true')
-    parser.add_argument('--start-page', type=int, default=1)
-    parser.add_argument('--end-page', type=int, default=119)
     parser.add_argument('--all', action='store_true')
     args = parser.parse_args()
 
@@ -238,8 +205,6 @@ async def main():
         await generate_phonemes_audio()
     if args.stages or args.all:
         await generate_stages_audio()
-    if args.richards or args.all:
-        await generate_richards(args.start_page, args.end_page)
 
 if __name__ == '__main__':
     asyncio.run(main())

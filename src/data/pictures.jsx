@@ -1,8 +1,7 @@
 import React from 'react';
 
-// 看图小人短句：根据 I. A. Richards & Christine M. Gibson 经典著作《English Through Pictures - Book 1 & Book 2》
-// 的分级直接教学法深度扩充构建（由代词指认、空间介词，到核心动词、时态三连图、时间、大小对比与日常场景）。
-// 所有图景均为自绘轻量 SVG，三语（英、日、西、中）严格对齐。
+// 看图小人短句：用“看图直接懂”的分级方式组织（由代词指认、空间介词，到核心动词、时态三连图、时间、大小对比与日常场景）。
+// 所有图景均为本项目自绘的轻量 SVG，句子为原创，三语（英、日、西）与中文对齐。
 
 const INK = '#1e293b';
 const ACCENT = '#2563eb';
@@ -191,7 +190,7 @@ const FaceBase = ({ focus = null }) => (
   </g>
 );
 
-// --- 完整的 13 阶 Richards 图景库 ---
+// --- 13 阶图景库 ---
 const art = {
   i: () => (
     <Frame>
@@ -625,7 +624,7 @@ export const PICTURE_STAGES = [
   {
     id: 'who',
     title: '① 人称代词',
-    hint: 'Richards 第一步：先认人（我、你、他、她、我们、他们），蓝色光圈即当前所指对象。',
+    hint: '第一步：先认人（我、你、他、她、我们、他们），蓝色光圈即当前所指对象。',
     scenes: [
       { art: 'i', ...S('I.', 'わたし。', '私。', 'watashi', 'Yo.', '我。') },
       { art: 'you', ...S('You.', 'あなた。', 'あなた。', 'anata', 'Tú.', '你。') },
@@ -697,7 +696,7 @@ export const PICTURE_STAGES = [
   {
     id: 'tenses',
     title: '⑦ 时态三连图 (将要/正在/已完成)',
-    hint: 'Richards 核心发明：不用讲抽象语法，看三连图秒懂「将要(Going to) ➔ 正在(Doing) ➔ 完成(Done)」。',
+    hint: '不用讲抽象语法，看三连图就懂「将要(Going to) ➔ 正在(Doing) ➔ 完成(Done)」。',
     scenes: [
       { art: 'takeWill', phase: '将要', ...S('He is going to take the hat.', 'かれは ぼうしを とるつもりです。', '彼は帽子を取るつもりです。', 'kare wa boushi o toru tsumori desu', 'Él va a tomar el sombrero.', '他打算拿起帽子。') },
       { art: 'takeNow', phase: '正在', ...S('He is taking the hat.', 'かれは ぼうしを とっています。', '彼は帽子を取っています。', 'kare wa boushi o totte imasu', 'Él está tomando el sombrero.', '他正在拿帽子。') },
@@ -741,7 +740,7 @@ export const PICTURE_STAGES = [
   {
     id: 'body_parts',
     title: '⑪ 身体与五官',
-    hint: 'Richards 原书核心：从五官、头部到四肢（Face, Eyes, Nose, Mouth, Arms, Legs, Feet）。',
+    hint: '从五官、头部到四肢（Face, Eyes, Nose, Mouth, Arms, Legs, Feet）。',
     scenes: [
       { art: 'faceAll', ...S('This is his face.', 'これは かれの かお です。', 'これは彼の顔です。', 'kore wa kare no kao desu', 'Esta es su cara.', '这是他的脸。') },
       { art: 'eyes', ...S('These are his eyes.', 'これらは かれの め です。', 'これらは彼の目です。', 'korera wa kare no me desu', 'Estos son sus ojos.', '这些是他的眼睛。') },

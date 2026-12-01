@@ -1,0 +1,402 @@
+[
+  {
+    "id": "l01",
+    "title": { "zh": "我是…：人称与“是”", "en": "I am…: people and \"to be\"" },
+    "note": {
+      "zh": "英语必须有 am/is/are；日语用「は…です」；西语的 ser 常省略主语。",
+      "en": "English needs am/is/are; Japanese uses は…です; Spanish often drops the subject with ser."
+    },
+    "s": [
+      ["I am a student.", "我是学生。", "私は学生です。", "わたしはがくせいです。", "Soy estudiante."],
+      ["You are a teacher.", "你是老师。", "あなたは先生です。", "あなたはせんせいです。", "Eres profesor."],
+      ["He is a doctor.", "他是医生。", "彼は医者です。", "かれはいしゃです。", "Él es médico."],
+      ["She is a nurse.", "她是护士。", "彼女は看護師です。", "かのじょはかんごしです。", "Ella es enfermera."],
+      ["We are friends.", "我们是朋友。", "私たちは友達です。", "わたしたちはともだちです。", "Somos amigos."],
+      ["They are students.", "他们是学生。", "彼らは学生です。", "かれらはがくせいです。", "Ellos son estudiantes."],
+      ["I am Chinese.", "我是中国人。", "私は中国人です。", "わたしはちゅうごくじんです。", "Soy chino."],
+      ["Are you Japanese?", "你是日本人吗？", "あなたは日本人ですか？", "あなたはにほんじんですか？", "¿Eres japonés?"],
+      ["Yes, I am.", "是的，我是。", "はい、そうです。", "はい、そうです。", "Sí, lo soy."],
+      ["No, I'm not.", "不，我不是。", "いいえ、違います。", "いいえ、ちがいます。", "No, no lo soy."]
+    ]
+  },
+  {
+    "id": "l02",
+    "title": { "zh": "这里与那里", "en": "Here and there" },
+    "note": {
+      "zh": "日语：人和动物用「います」，物品用「あります」；西语表示位置用 estar。",
+      "en": "Japanese: います for people and animals, あります for things; Spanish uses estar for location."
+    },
+    "s": [
+      ["I am here.", "我在这里。", "私はここにいます。", "わたしはここにいます。", "Estoy aquí."],
+      ["He is there.", "他在那里。", "彼はあそこにいます。", "かれはあそこにいます。", "Él está allí."],
+      ["She is here too.", "她也在这里。", "彼女もここにいます。", "かのじょもここにいます。", "Ella también está aquí."],
+      ["The book is here.", "书在这里。", "本はここにあります。", "ほんはここにあります。", "El libro está aquí."],
+      ["The bag is there.", "包在那里。", "かばんはあそこにあります。", "かばんはあそこにあります。", "La bolsa está allí."],
+      ["Where are you?", "你在哪里？", "どこにいますか？", "どこにいますか？", "¿Dónde estás?"],
+      ["I'm over here.", "我在这边。", "こっちにいます。", "こっちにいます。", "Estoy por aquí."],
+      ["Come here.", "过来。", "ここに来て。", "ここにきて。", "Ven aquí."],
+      ["Wait there.", "在那里等着。", "そこで待って。", "そこでまって。", "Espera allí."],
+      ["Is Tom here?", "汤姆在这里吗？", "トムはここにいますか？", "トムはここにいますか？", "¿Está Tom aquí?"]
+    ]
+  },
+  {
+    "id": "l03",
+    "title": { "zh": "这个与那个", "en": "This and that" },
+    "note": {
+      "zh": "日语有三层距离：これ（近我）、それ（近你）、あれ（都远）。",
+      "en": "Japanese has three distances: これ (near me), それ (near you), あれ (far from both)."
+    },
+    "s": [
+      ["This is a pen.", "这是一支笔。", "これはペンです。", "これはペンです。", "Esto es un bolígrafo."],
+      ["That is a book.", "那是一本书。", "あれは本です。", "あれはほんです。", "Eso es un libro."],
+      ["This is my hat.", "这是我的帽子。", "これは私の帽子です。", "これはわたしのぼうしです。", "Este es mi sombrero."],
+      ["That is your bag.", "那是你的包。", "それはあなたのかばんです。", "それはあなたのかばんです。", "Esa es tu bolsa."],
+      ["What is this?", "这是什么？", "これは何ですか？", "これはなんですか？", "¿Qué es esto?"],
+      ["What is that?", "那是什么？", "あれは何ですか？", "あれはなんですか？", "¿Qué es eso?"],
+      ["This is a table.", "这是一张桌子。", "これはテーブルです。", "これはテーブルです。", "Esta es una mesa."],
+      ["That is a chair.", "那是一把椅子。", "あれは椅子です。", "あれはいすです。", "Esa es una silla."],
+      ["Is this your book?", "这是你的书吗？", "これはあなたの本ですか？", "これはあなたのほんですか？", "¿Es este tu libro?"],
+      ["No, it's his.", "不，是他的。", "いいえ、彼のです。", "いいえ、かれのです。", "No, es suyo."]
+    ]
+  },
+  {
+    "id": "l04",
+    "title": { "zh": "这些与那些：复数", "en": "These and those: plurals" },
+    "note": {
+      "zh": "英语、西语名词有复数变化；日语和中文一样，名词一般不变。",
+      "en": "English and Spanish nouns change in the plural; Japanese nouns usually don't."
+    },
+    "s": [
+      ["These are apples.", "这些是苹果。", "これはりんごです。", "これはりんごです。", "Estas son manzanas."],
+      ["Those are oranges.", "那些是橙子。", "あれはオレンジです。", "あれはオレンジです。", "Esas son naranjas."],
+      ["These books are mine.", "这些书是我的。", "この本は私のです。", "このほんはわたしのです。", "Estos libros son míos."],
+      ["Those shoes are new.", "那些鞋是新的。", "あの靴は新しいです。", "あのくつはあたらしいです。", "Esos zapatos son nuevos."],
+      ["I have two cats.", "我有两只猫。", "猫が二匹います。", "ねこがにひきいます。", "Tengo dos gatos."],
+      ["There are three boxes.", "有三个箱子。", "箱が三つあります。", "はこがみっつあります。", "Hay tres cajas."],
+      ["These are my hands.", "这是我的双手。", "これは私の手です。", "これはわたしのてです。", "Estas son mis manos."],
+      ["Those are his friends.", "那些是他的朋友。", "あの人たちは彼の友達です。", "あのひとたちはかれのともだちです。", "Esos son sus amigos."],
+      ["Are these yours?", "这些是你的吗？", "これはあなたのですか？", "これはあなたのですか？", "¿Son tuyos estos?"],
+      ["Yes, they are.", "是的，是我的。", "はい、私のです。", "はい、わたしのです。", "Sí, son míos."]
+    ]
+  },
+  {
+    "id": "l05",
+    "title": { "zh": "我的、你的、他的", "en": "My, your, his" },
+    "note": {
+      "zh": "日语用「の」表示“的”；西语 su 可以指“他的/她的/他们的/您的”。",
+      "en": "Japanese uses の for possession; Spanish su can mean his, her, their or your (formal)."
+    },
+    "s": [
+      ["This is my room.", "这是我的房间。", "ここは私の部屋です。", "ここはわたしのへやです。", "Este es mi cuarto."],
+      ["That is her car.", "那是她的车。", "あれは彼女の車です。", "あれはかのじょのくるまです。", "Ese es su coche."],
+      ["His name is Tom.", "他的名字叫汤姆。", "彼の名前はトムです。", "かれのなまえはトムです。", "Su nombre es Tom."],
+      ["What is your name?", "你叫什么名字？", "お名前は何ですか？", "おなまえはなんですか？", "¿Cómo te llamas?"],
+      ["My name is Mary.", "我叫玛丽。", "私の名前はメアリーです。", "わたしのなまえはメアリーです。", "Me llamo Mary."],
+      ["Our house is small.", "我们的房子很小。", "私たちの家は小さいです。", "わたしたちのいえはちいさいです。", "Nuestra casa es pequeña.", "私たちのいえは小さいです。"],
+      ["Their dog is big.", "他们的狗很大。", "彼らの犬は大きいです。", "かれらのいぬはおおきいです。", "Su perro es grande."],
+      ["Whose bag is this?", "这是谁的包？", "これは誰のかばんですか？", "これはだれのかばんですか？", "¿De quién es esta bolsa?"],
+      ["It's mine.", "是我的。", "私のです。", "わたしのです。", "Es mía."],
+      ["This pen is yours.", "这支笔是你的。", "このペンはあなたのです。", "このペンはあなたのです。", "Este bolígrafo es tuyo."]
+    ]
+  },
+  {
+    "id": "l06",
+    "title": { "zh": "是不是？问答与否定", "en": "Yes/no questions and negatives" },
+    "note": {
+      "zh": "日语句尾加「か」就是疑问；否定用「ではありません / ません」。",
+      "en": "Add か at the end to ask in Japanese; negate with ではありません / ません."
+    },
+    "s": [
+      ["Is it red?", "它是红色的吗？", "それは赤いですか？", "それはあかいですか？", "¿Es rojo?"],
+      ["Yes, it's red.", "是的，是红色的。", "はい、赤いです。", "はい、あかいです。", "Sí, es rojo."],
+      ["No, it's blue.", "不，是蓝色的。", "いいえ、青いです。", "いいえ、あおいです。", "No, es azul."],
+      ["I am not tired.", "我不累。", "私は疲れていません。", "わたしはつかれていません。", "No estoy cansado."],
+      ["He isn't at home.", "他不在家。", "彼は家にいません。", "かれはいえにいません。", "Él no está en casa.", "彼はいえにいません。"],
+      ["This isn't my umbrella.", "这不是我的伞。", "これは私の傘ではありません。", "これはわたしのかさではありません。", "Este no es mi paraguas."],
+      ["Are you busy?", "你忙吗？", "忙しいですか？", "いそがしいですか？", "¿Estás ocupado?"],
+      ["I'm not busy.", "我不忙。", "忙しくないです。", "いそがしくないです。", "No estoy ocupado."],
+      ["Is she your sister?", "她是你姐姐吗？", "彼女はあなたのお姉さんですか？", "かのじょはあなたのおねえさんですか？", "¿Es ella tu hermana?"],
+      ["Is the door open?", "门开着吗？", "ドアは開いていますか？", "ドアはあいていますか？", "¿Está abierta la puerta?"]
+    ]
+  },
+  {
+    "id": "l07",
+    "title": { "zh": "颜色与冠词", "en": "Colors and articles" },
+    "note": {
+      "zh": "英语有 a/the；西语冠词和形容词要跟名词的阴阳性一致（rojo/roja）。",
+      "en": "English has a/the; in Spanish, articles and adjectives agree with the noun's gender (rojo/roja)."
+    },
+    "s": [
+      ["The apple is red.", "苹果是红色的。", "りんごは赤いです。", "りんごはあかいです。", "La manzana es roja."],
+      ["The sky is blue.", "天空是蓝色的。", "空は青いです。", "そらはあおいです。", "El cielo es azul."],
+      ["The grass is green.", "草是绿色的。", "草は緑色です。", "くさはみどりいろです。", "El pasto es verde."],
+      ["Snow is white.", "雪是白色的。", "雪は白いです。", "ゆきはしろいです。", "La nieve es blanca."],
+      ["I have a black cat.", "我养了一只黑猫。", "黒い猫を飼っています。", "くろいねこをかっています。", "Tengo un gato negro."],
+      ["She has a yellow dress.", "她有一条黄色的裙子。", "彼女は黄色いワンピースを持っています。", "かのじょはきいろいワンピースをもっています。", "Ella tiene un vestido amarillo."],
+      ["What color is your car?", "你的车是什么颜色？", "あなたの車は何色ですか？", "あなたのくるまはなにいろですか？", "¿De qué color es tu coche?"],
+      ["It's white.", "是白色的。", "白です。", "しろです。", "Es blanco."],
+      ["I like the blue one.", "我喜欢蓝色的那个。", "青いのが好きです。", "あおいのがすきです。", "Me gusta el azul."],
+      ["A dog is an animal.", "狗是一种动物。", "犬は動物です。", "いぬはどうぶつです。", "El perro es un animal."]
+    ]
+  },
+  {
+    "id": "l08",
+    "title": { "zh": "在哪里：上、里、下", "en": "Where: on, in, under" },
+    "note": {
+      "zh": "日语方位放在名词后面：「テーブルの上」= 桌子的上面。",
+      "en": "Japanese puts the position after the noun: テーブルの上 = the table's top."
+    },
+    "s": [
+      ["The book is on the table.", "书在桌子上。", "本はテーブルの上にあります。", "ほんはテーブルのうえにあります。", "El libro está sobre la mesa."],
+      ["The cat is under the table.", "猫在桌子下面。", "猫はテーブルの下にいます。", "ねこはテーブルのしたにいます。", "El gato está debajo de la mesa."],
+      ["The pen is in the box.", "笔在盒子里。", "ペンは箱の中にあります。", "ペンははこのなかにあります。", "El bolígrafo está en la caja."],
+      ["Where is my key?", "我的钥匙在哪里？", "私の鍵はどこですか？", "わたしのかぎはどこですか？", "¿Dónde está mi llave?"],
+      ["It's in your pocket.", "在你的口袋里。", "ポケットの中です。", "ポケットのなかです。", "Está en tu bolsillo."],
+      ["The picture is on the wall.", "画挂在墙上。", "絵は壁に掛かっています。", "えはかべにかかっています。", "El cuadro está en la pared."],
+      ["The dog is in front of the door.", "狗在门前。", "犬はドアの前にいます。", "いぬはドアのまえにいます。", "El perro está frente a la puerta."],
+      ["The station is behind the bank.", "车站在银行后面。", "駅は銀行の後ろにあります。", "えきはぎんこうのうしろにあります。", "La estación está detrás del banco."],
+      ["The cup is next to the plate.", "杯子在盘子旁边。", "カップは皿の隣にあります。", "カップはさらのとなりにあります。", "La taza está al lado del plato."],
+      ["The ball is between the boxes.", "球在两个箱子中间。", "ボールは箱と箱の間にあります。", "ボールははことはこのあいだにあります。", "La pelota está entre las cajas.", "ボールは箱と箱のあいだにあります。"]
+    ]
+  },
+  {
+    "id": "l09",
+    "title": { "zh": "数字与“多少”", "en": "Numbers and \"how many\"" },
+    "note": {
+      "zh": "日语数东西要加量词（〜匹、〜人、〜つ），和中文的“只、个”类似。",
+      "en": "Japanese uses counters (〜匹, 〜人, 〜つ) when counting things."
+    },
+    "s": [
+      ["One, two, three.", "一、二、三。", "一、二、三。", "いち、に、さん。", "Uno, dos, tres."],
+      ["I have one brother.", "我有一个兄弟。", "兄弟が一人います。", "きょうだいがひとりいます。", "Tengo un hermano."],
+      ["How many people are there?", "有多少人？", "何人いますか？", "なんにんいますか？", "¿Cuántas personas hay?"],
+      ["There are five people.", "有五个人。", "五人います。", "ごにんいます。", "Hay cinco personas."],
+      ["How old are you?", "你多大了？", "何歳ですか？", "なんさいですか？", "¿Cuántos años tienes?"],
+      ["I'm twenty years old.", "我二十岁。", "二十歳です。", "はたちです。", "Tengo veinte años."],
+      ["I have ten dollars.", "我有十美元。", "十ドル持っています。", "じゅうドルもっています。", "Tengo diez dólares."],
+      ["A week has seven days.", "一周有七天。", "一週間は七日です。", "いっしゅうかんはなのかです。", "Una semana tiene siete días."],
+      ["How many apples do you want?", "你要几个苹果？", "りんごはいくつ欲しいですか？", "りんごはいくつほしいですか？", "¿Cuántas manzanas quieres?"],
+      ["Three, please.", "请给我三个。", "三つください。", "みっつください。", "Tres, por favor."]
+    ]
+  },
+  {
+    "id": "l10",
+    "title": { "zh": "有：have", "en": "To have" },
+    "note": {
+      "zh": "日语“有”要分情况：物品「持っています / あります」，家人「います」。",
+      "en": "Japanese 'have' depends on the thing: 持っています / あります for objects, います for family."
+    },
+    "s": [
+      ["I have a car.", "我有一辆车。", "車を持っています。", "くるまをもっています。", "Tengo un coche."],
+      ["She has long hair.", "她留着长头发。", "彼女は髪が長いです。", "かのじょはかみがながいです。", "Ella tiene el pelo largo."],
+      ["Do you have a pen?", "你有笔吗？", "ペンを持っていますか？", "ペンをもっていますか？", "¿Tienes un bolígrafo?"],
+      ["Yes, I have one.", "有，我有一支。", "はい、持っています。", "はい、もっています。", "Sí, tengo uno."],
+      ["I don't have time.", "我没有时间。", "時間がありません。", "じかんがありません。", "No tengo tiempo."],
+      ["He has a lot of books.", "他有很多书。", "彼は本をたくさん持っています。", "かれはほんをたくさんもっています。", "Él tiene muchos libros."],
+      ["We have a big garden.", "我们有一个大花园。", "うちには大きな庭があります。", "うちにはおおきなにわがあります。", "Tenemos un jardín grande."],
+      ["Do you have any questions?", "你有什么问题吗？", "何か質問はありますか？", "なにかしつもんはありますか？", "¿Tienes alguna pregunta?"],
+      ["I have a cold.", "我感冒了。", "風邪をひいています。", "かぜをひいています。", "Tengo un resfriado."],
+      ["They have two children.", "他们有两个孩子。", "彼らには子供が二人います。", "かれらにはこどもがふたりいます。", "Ellos tienen dos hijos."]
+    ]
+  },
+  {
+    "id": "l11",
+    "title": { "zh": "身体", "en": "The body" },
+    "note": {
+      "zh": "西语说身体部位常用定冠词而不是“我的”：Me duele la cabeza（我头疼）。",
+      "en": "Spanish usually uses 'the' instead of 'my' for body parts: Me duele la cabeza."
+    },
+    "s": [
+      ["This is my head.", "这是我的头。", "これは私の頭です。", "これはわたしのあたまです。", "Esta es mi cabeza."],
+      ["These are my eyes.", "这是我的眼睛。", "これは私の目です。", "これはわたしのめです。", "Estos son mis ojos."],
+      ["I have two hands.", "我有两只手。", "手は二つあります。", "てはふたつあります。", "Tengo dos manos."],
+      ["My right hand is up.", "我举起了右手。", "右手を上げています。", "みぎてをあげています。", "Tengo la mano derecha levantada."],
+      ["Open your mouth.", "张开嘴。", "口を開けてください。", "くちをあけてください。", "Abre la boca."],
+      ["Close your eyes.", "闭上眼睛。", "目を閉じてください。", "めをとじてください。", "Cierra los ojos."],
+      ["My head hurts.", "我头疼。", "頭が痛いです。", "あたまがいたいです。", "Me duele la cabeza."],
+      ["Wash your hands.", "去洗手。", "手を洗ってください。", "てをあらってください。", "Lávate las manos."],
+      ["He has big feet.", "他的脚很大。", "彼は足が大きいです。", "かれはあしがおおきいです。", "Él tiene los pies grandes."],
+      ["She has blue eyes.", "她有一双蓝眼睛。", "彼女は目が青いです。", "かのじょはめがあおいです。", "Ella tiene los ojos azules."]
+    ]
+  },
+  {
+    "id": "l12",
+    "title": { "zh": "家人", "en": "Family" },
+    "note": {
+      "zh": "日语说自己家人用「父、母、兄、姉」，说别人家人用「お父さん、お母さん」。",
+      "en": "Japanese uses 父, 母, 兄, 姉 for your own family and お父さん, お母さん for others'."
+    },
+    "s": [
+      ["This is my father.", "这是我爸爸。", "こちらは父です。", "こちらはちちです。", "Este es mi padre."],
+      ["This is my mother.", "这是我妈妈。", "こちらは母です。", "こちらはははです。", "Esta es mi madre."],
+      ["I have an older sister.", "我有一个姐姐。", "姉が一人います。", "あねがひとりいます。", "Tengo una hermana mayor."],
+      ["My older brother is a student.", "我哥哥是学生。", "兄は学生です。", "あにはがくせいです。", "Mi hermano mayor es estudiante."],
+      ["How many people are in your family?", "你家有几口人？", "何人家族ですか？", "なんにんかぞくですか？", "¿Cuántas personas hay en tu familia?"],
+      ["There are four people in my family.", "我家有四口人。", "四人家族です。", "よにんかぞくです。", "En mi familia somos cuatro."],
+      ["My parents live in Tokyo.", "我父母住在东京。", "両親は東京に住んでいます。", "りょうしんはとうきょうにすんでいます。", "Mis padres viven en Tokio."],
+      ["Do you have any brothers or sisters?", "你有兄弟姐妹吗？", "兄弟はいますか？", "きょうだいはいますか？", "¿Tienes hermanos?"],
+      ["My grandmother is eighty.", "我奶奶八十岁了。", "祖母は八十歳です。", "そぼははちじゅっさいです。", "Mi abuela tiene ochenta años."],
+      ["I love my family.", "我爱我的家人。", "家族が大好きです。", "かぞくがだいすきです。", "Quiero mucho a mi familia."]
+    ]
+  },
+  {
+    "id": "l13",
+    "title": { "zh": "拿、放、给：正在做", "en": "Take, put, give: doing now" },
+    "note": {
+      "zh": "正在进行：英语 be + -ing；日语「〜ています」；西语 estar + -ando/-iendo。",
+      "en": "Happening now: English be + -ing; Japanese 〜ています; Spanish estar + -ando/-iendo."
+    },
+    "s": [
+      ["I am taking the book.", "我正在拿书。", "本を取っています。", "ほんをとっています。", "Estoy tomando el libro."],
+      ["I am putting it on the table.", "我正把它放到桌子上。", "それをテーブルの上に置いています。", "それをテーブルのうえにおいています。", "Lo estoy poniendo sobre la mesa."],
+      ["He is giving her a flower.", "他正在送她一朵花。", "彼は彼女に花をあげています。", "かれはかのじょにはなをあげています。", "Él le está dando una flor."],
+      ["She is opening the window.", "她正在开窗。", "彼女は窓を開けています。", "かのじょはまどをあけています。", "Ella está abriendo la ventana."],
+      ["Give me the cup, please.", "请把杯子递给我。", "カップを取ってください。", "カップをとってください。", "Dame la taza, por favor."],
+      ["Put your bag here.", "把你的包放在这里。", "かばんはここに置いてください。", "かばんはここにおいてください。", "Pon tu bolsa aquí."],
+      ["Take this.", "拿着这个。", "これを持って。", "これをもって。", "Toma esto."],
+      ["What are you doing?", "你在做什么？", "何をしていますか？", "なにをしていますか？", "¿Qué estás haciendo?"],
+      ["I'm reading a book.", "我在看书。", "本を読んでいます。", "ほんをよんでいます。", "Estoy leyendo un libro."],
+      ["He is writing a letter.", "他在写信。", "彼は手紙を書いています。", "かれはてがみをかいています。", "Él está escribiendo una carta."]
+    ]
+  },
+  {
+    "id": "l14",
+    "title": { "zh": "将要 → 正在 → 已经", "en": "Going to → doing → done" },
+    "note": {
+      "zh": "同一个动作的三个时间点，三句一组对照着读。",
+      "en": "One action at three moments; read each group of three together."
+    },
+    "s": [
+      ["I am going to open the door.", "我要去开门了。", "これからドアを開けます。", "これからドアをあけます。", "Voy a abrir la puerta."],
+      ["I am opening the door.", "我正在开门。", "今ドアを開けています。", "いまドアをあけています。", "Estoy abriendo la puerta."],
+      ["I opened the door.", "我把门打开了。", "ドアを開けました。", "ドアをあけました。", "Abrí la puerta."],
+      ["She is going to sit down.", "她要坐下了。", "彼女はこれから座ります。", "かのじょはこれからすわります。", "Ella se va a sentar."],
+      ["She is sitting.", "她坐着。", "彼女は座っています。", "かのじょはすわっています。", "Ella está sentada."],
+      ["She sat down.", "她坐下了。", "彼女は座りました。", "かのじょはすわりました。", "Ella se sentó."],
+      ["He is going to eat an apple.", "他要吃苹果了。", "彼はこれからりんごを食べます。", "かれはこれからりんごをたべます。", "Él va a comer una manzana."],
+      ["He is eating an apple.", "他正在吃苹果。", "彼はりんごを食べています。", "かれはりんごをたべています。", "Él está comiendo una manzana."],
+      ["He ate the apple.", "他把苹果吃了。", "彼はりんごを食べました。", "かれはりんごをたべました。", "Él se comió la manzana."],
+      ["Did you eat?", "你吃了吗？", "食べましたか？", "たべましたか？", "¿Ya comiste?"]
+    ]
+  },
+  {
+    "id": "l15",
+    "title": { "zh": "来去：从…到…", "en": "Come and go: from… to…" },
+    "note": {
+      "zh": "日语「から」= 从，「まで」= 到，「に」= 去往的地方。",
+      "en": "Japanese から = from, まで = until/to, に = destination."
+    },
+    "s": [
+      ["I go to school every day.", "我每天去上学。", "毎日学校に行きます。", "まいにちがっこうにいきます。", "Voy a la escuela todos los días."],
+      ["He comes from Spain.", "他来自西班牙。", "彼はスペインから来ました。", "かれはスペインからきました。", "Él es de España."],
+      ["Where are you from?", "你是哪里人？", "どこから来ましたか？", "どこからきましたか？", "¿De dónde eres?"],
+      ["I'm from China.", "我来自中国。", "中国から来ました。", "ちゅうごくからきました。", "Soy de China."],
+      ["She is going to the station.", "她正在去车站。", "彼女は駅に向かっています。", "かのじょはえきにむかっています。", "Ella va a la estación."],
+      ["Come with me.", "跟我来。", "一緒に来てください。", "いっしょにきてください。", "Ven conmigo."],
+      ["I walked from the park to the station.", "我从公园走到了车站。", "公園から駅まで歩きました。", "こうえんからえきまであるきました。", "Caminé del parque a la estación."],
+      ["When will you come back?", "你什么时候回来？", "いつ帰ってきますか？", "いつかえってきますか？", "¿Cuándo vas a volver?"],
+      ["I'll come back tomorrow.", "我明天回来。", "明日帰ってきます。", "あしたかえってきます。", "Volveré mañana."],
+      ["Let's go home.", "我们回家吧。", "家に帰りましょう。", "いえにかえりましょう。", "Vamos a casa.", "いえに帰りましょう。"]
+    ]
+  },
+  {
+    "id": "l16",
+    "title": { "zh": "房间：开与关", "en": "In the room: open and close" },
+    "note": {
+      "zh": "日语自动词和他动词成对：開ける（把…打开）/ 開いている（开着）。",
+      "en": "Japanese pairs transitive and intransitive verbs: 開ける (open it) / 開いている (is open)."
+    },
+    "s": [
+      ["Please open the window.", "请打开窗户。", "窓を開けてください。", "まどをあけてください。", "Abre la ventana, por favor."],
+      ["Please close the door.", "请关上门。", "ドアを閉めてください。", "ドアをしめてください。", "Cierra la puerta, por favor."],
+      ["The room is clean.", "房间很干净。", "部屋はきれいです。", "へやはきれいです。", "El cuarto está limpio."],
+      ["There is a bed in my room.", "我的房间里有一张床。", "私の部屋にはベッドがあります。", "わたしのへやにはベッドがあります。", "Hay una cama en mi cuarto."],
+      ["Turn on the light.", "开灯。", "電気をつけてください。", "でんきをつけてください。", "Enciende la luz."],
+      ["Turn off the TV.", "关掉电视。", "テレビを消してください。", "テレビをけしてください。", "Apaga la tele."],
+      ["The window is open.", "窗户开着。", "窓が開いています。", "まどがあいています。", "La ventana está abierta."],
+      ["The door is closed.", "门关着。", "ドアが閉まっています。", "ドアがしまっています。", "La puerta está cerrada."],
+      ["Someone is at the door.", "有人在门口。", "誰かが玄関にいます。", "だれかがげんかんにいます。", "Hay alguien en la puerta."],
+      ["Please come in.", "请进。", "どうぞ入ってください。", "どうぞはいってください。", "Pasa, por favor."]
+    ]
+  },
+  {
+    "id": "l17",
+    "title": { "zh": "几点了", "en": "What time is it?" },
+    "note": {
+      "zh": "日语“几点”的读法要注意：四時（よじ）、七時（しちじ）、九時（くじ）。",
+      "en": "Watch the Japanese hours: 四時 (よじ), 七時 (しちじ), 九時 (くじ)."
+    },
+    "s": [
+      ["What time is it?", "现在几点？", "今何時ですか？", "いまなんじですか？", "¿Qué hora es?"],
+      ["It's three o'clock.", "三点了。", "三時です。", "さんじです。", "Son las tres."],
+      ["It's half past seven.", "七点半。", "七時半です。", "しちじはんです。", "Son las siete y media."],
+      ["It's ten past nine.", "九点十分。", "九時十分です。", "くじじゅっぷんです。", "Son las nueve y diez."],
+      ["I get up at six.", "我六点起床。", "六時に起きます。", "ろくじにおきます。", "Me levanto a las seis."],
+      ["The store opens at ten.", "商店十点开门。", "店は十時に開きます。", "みせはじゅうじにあきます。", "La tienda abre a las diez."],
+      ["The movie starts at eight.", "电影八点开始。", "映画は八時に始まります。", "えいがははちじにはじまります。", "La película empieza a las ocho."],
+      ["I'm sorry I'm late.", "对不起，我迟到了。", "遅れてすみません。", "おくれてすみません。", "Perdón por llegar tarde."],
+      ["We have plenty of time.", "我们时间很充裕。", "時間は十分あります。", "じかんはじゅうぶんあります。", "Tenemos mucho tiempo."],
+      ["It's time to go.", "该走了。", "もう行く時間です。", "もういくじかんです。", "Es hora de irnos."]
+    ]
+  },
+  {
+    "id": "l18",
+    "title": { "zh": "星期与日期", "en": "Days and dates" },
+    "note": {
+      "zh": "西语星期和月份首字母小写：lunes、mayo。",
+      "en": "Spanish days and months are lowercase: lunes, mayo."
+    },
+    "s": [
+      ["Today is Monday.", "今天是星期一。", "今日は月曜日です。", "きょうはげつようびです。", "Hoy es lunes."],
+      ["Tomorrow is Saturday.", "明天是星期六。", "明日は土曜日です。", "あしたはどようびです。", "Mañana es sábado."],
+      ["Yesterday was Sunday.", "昨天是星期天。", "昨日は日曜日でした。", "きのうはにちようびでした。", "Ayer fue domingo."],
+      ["What day is it today?", "今天星期几？", "今日は何曜日ですか？", "きょうはなんようびですか？", "¿Qué día es hoy?"],
+      ["I work from Monday to Friday.", "我周一到周五上班。", "月曜日から金曜日まで働きます。", "げつようびからきんようびまではたらきます。", "Trabajo de lunes a viernes."],
+      ["My birthday is in May.", "我的生日在五月。", "私の誕生日は五月です。", "わたしのたんじょうびはごがつです。", "Mi cumpleaños es en mayo."],
+      ["See you next week.", "下周见。", "また来週。", "またらいしゅう。", "Nos vemos la próxima semana."],
+      ["I was busy last week.", "我上周很忙。", "先週は忙しかったです。", "せんしゅうはいそがしかったです。", "La semana pasada estuve ocupado."],
+      ["What's the date today?", "今天几号？", "今日は何日ですか？", "きょうはなんにちですか？", "¿Qué fecha es hoy?"],
+      ["I'm free this weekend.", "我这个周末有空。", "今週末は暇です。", "こんしゅうまつはひまです。", "Este fin de semana estoy libre."]
+    ]
+  },
+  {
+    "id": "l19",
+    "title": { "zh": "吃和喝", "en": "Eating and drinking" },
+    "note": {
+      "zh": "“我饿了”西语说「我有饿」：Tengo hambre；“渴”也是 Tengo sed。",
+      "en": "Spanish 'has' hunger and thirst: Tengo hambre, Tengo sed."
+    },
+    "s": [
+      ["I'm hungry.", "我饿了。", "お腹が空きました。", "おなかがすきました。", "Tengo hambre."],
+      ["I'm thirsty.", "我渴了。", "喉が渇きました。", "のどがかわきました。", "Tengo sed."],
+      ["Let's eat.", "我们吃饭吧。", "食べましょう。", "たべましょう。", "Vamos a comer."],
+      ["I drink coffee every morning.", "我每天早上喝咖啡。", "毎朝コーヒーを飲みます。", "まいあさコーヒーをのみます。", "Tomo café todas las mañanas."],
+      ["This is delicious.", "这个很好吃。", "これはおいしいです。", "これはおいしいです。", "Esto está delicioso."],
+      ["Would you like some tea?", "要喝点茶吗？", "お茶はいかがですか？", "おちゃはいかがですか？", "¿Quieres un poco de té?"],
+      ["A glass of water, please.", "请给我一杯水。", "水を一杯ください。", "みずをいっぱいください。", "Un vaso de agua, por favor."],
+      ["I don't eat meat.", "我不吃肉。", "肉は食べません。", "にくはたべません。", "No como carne."],
+      ["What do you want to eat?", "你想吃什么？", "何が食べたいですか？", "なにがたべたいですか？", "¿Qué quieres comer?"],
+      ["I'm full.", "我吃饱了。", "お腹がいっぱいです。", "おなかがいっぱいです。", "Estoy lleno."]
+    ]
+  },
+  {
+    "id": "l20",
+    "title": { "zh": "想要", "en": "Wanting" },
+    "note": {
+      "zh": "日语：想要东西「〜が欲しい」，想做事「动词 + たい」。",
+      "en": "Japanese: 〜が欲しい to want a thing, verb + たい to want to do something."
+    },
+    "s": [
+      ["I want a new phone.", "我想要一部新手机。", "新しい携帯が欲しいです。", "あたらしいけいたいがほしいです。", "Quiero un teléfono nuevo."],
+      ["I want to go to Japan.", "我想去日本。", "日本に行きたいです。", "にほんにいきたいです。", "Quiero ir a Japón."],
+      ["What do you want?", "你想要什么？", "何が欲しいですか？", "なにがほしいですか？", "¿Qué quieres?"],
+      ["I'd like a coffee.", "我想要一杯咖啡。", "コーヒーをお願いします。", "コーヒーをおねがいします。", "Quisiera un café."],
+      ["I want to sleep.", "我想睡觉。", "寝たいです。", "ねたいです。", "Quiero dormir."],
+      ["She wants to be a doctor.", "她想当医生。", "彼女は医者になりたがっています。", "かのじょはいしゃになりたがっています。", "Ella quiere ser médica."],
+      ["I don't want to go.", "我不想去。", "行きたくないです。", "いきたくないです。", "No quiero ir."],
+      ["Do you want to come?", "你想来吗？", "来たいですか？", "きたいですか？", "¿Quieres venir?"],
+      ["I'd like to try this on.", "我想试穿这件。", "これを試着したいです。", "これをしちゃくしたいです。", "Me gustaría probarme esto."],
+      ["We want to help you.", "我们想帮你。", "私たちはあなたを手伝いたいです。", "わたしたちはあなたをてつだいたいです。", "Queremos ayudarte."]
+    ]
+  }
+]
