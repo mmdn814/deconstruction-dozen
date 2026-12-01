@@ -5,6 +5,92 @@ import { LADDER_LESSONS, LADDER_TOTAL, getLadderAudio } from '../data/ladder/ind
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
+import { ReadingText } from './ReadingText.jsx';
+import { PICTURE_STAGES, SceneArt } from '../data/pictures.jsx';
+
+// 13 阶小人图放进对应的课，作为“看图热身”
+const STAGE_TO_LESSON = {
+  who: 'l01',
+  here_there: 'l02',
+  this_that: 'l03',
+  these_those: 'l04',
+  prepositions: 'l08',
+  body_parts: 'l11',
+  actions: 'l13',
+  tenses: 'l14',
+  motion_from_to: 'l15',
+  in_into_out: 'l16',
+  time: 'l17',
+  sizes: 'l23',
+  routines: 'l30'
+};
+
+const STAGE_SCENES = (() => {
+  const byLesson = {};
+  let globalIdx = 0;
+  PICTURE_STAGES.forEach((stg) => {
+    stg.scenes.forEach((scene) => {
+      const lessonId = STAGE_TO_LESSON[stg.id];
+      if (lessonId) (byLesson[lessonId] = byLesson[lessonId] || []).push({ ...scene, globalIdx, stageTitle: stg.title });
+      globalIdx += 1;
+    });
+  });
+  return byLesson;
+})();
+
+const PHASE_STYLE = {
+  将要: 'bg-sky-100 text-sky-700 border-sky-200',
+  正在: 'bg-amber-100 text-amber-700 border-amber-200',
+  完成: 'bg-emerald-100 text-emerald-700 border-emerald-200'
+};
+
+const PictureWarmup = ({ scenes, targetLang, speechLang }) => {
+  const [showZh, setShowZh] = useState(false);
+  return (
+    <div className="bg-amber-50/50 border border-amber-200 rounded-xl p-2.5 space-y-2">
+      <div className="flex items-center justify-between">
+        <span className="text-xs font-black text-amber-800">🖼️ 看图热身：先看图猜意思，再听</span>
+        <button
+          type="button"
+          onClick={() => setShowZh((v) => !v)}
+          className="text-[11px] font-bold text-slate-500 hover:text-slate-800"
+        >
+          {showZh ? '藏中文' : '看中文'}
+        </button>
+      </div>
+      <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-2">
+        {scenes.map((scene) => {
+          const line = scene[targetLang] || scene.en;
+          const audioUrl = `/audio/stages/${targetLang}/scene_${scene.globalIdx}.mp3`;
+          const say = () => speakText(line.say, 0.9, 1.0, null, speechLang, audioUrl);
+          return (
+            <button
+              key={scene.globalIdx}
+              type="button"
+              onClick={say}
+              className="bg-white border border-slate-200 hover:border-amber-400 rounded-lg p-1.5 text-left space-y-1"
+            >
+              <div className="relative">
+                <SceneArt name={scene.art} />
+                {scene.phase && (
+                  <span className={`absolute top-1 left-1 px-1 py-0.5 rounded border text-[9.5px] font-bold ${PHASE_STYLE[scene.phase]}`}>
+                    {scene.phase}
+                  </span>
+                )}
+              </div>
+              {targetLang === 'ja' ? (
+                <ReadingText text={line.say} lang="ja" kana={line.text.replace(/\s/g, '')} size="sm" />
+              ) : (
+                <ReadingText text={line.text} lang={targetLang} size="sm" />
+              )}
+              {showZh && <div className="text-[10.5px] text-slate-500">{scene.cn}</div>}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
 
 // 句子阶梯：40 课原创分级短句，纯文字 + 音频。
 // 音频优先用 Tatoeba 真人录音，没有的再用合成音；两者都没有时用浏览器朗读。
@@ -160,6 +246,10 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
         <p className="text-[11px] text-slate-600">💡 {lesson.note.zh}</p>
       </div>
 
+      {STAGE_SCENES[lesson.id] && (
+        <PictureWarmup scenes={STAGE_SCENES[lesson.id]} targetLang={targetLang} speechLang={langConfig.speechLang} />
+      )}
+
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
         {lesson.sentences.map((s, i) => {
           const text = s[targetLang] || s.en;
@@ -178,14 +268,9 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
               }`}
             >
               <div className="flex items-start justify-between gap-2">
-                <button type="button" onClick={() => speak(0.95)} className="text-left group min-w-0">
-                  <span className="text-[10.5px] font-bold text-slate-400 mr-1.5">{i + 1}.</span>
-                  <span className="text-base font-black text-slate-900 leading-snug group-hover:text-amber-700">
-                    {text}
-                  </span>
-                  {targetLang === 'ja' && s.kana !== s.ja && (
-                    <div className="text-[11.5px] text-slate-500 mt-0.5">{s.kana}</div>
-                  )}
+                <button type="button" onClick={() => speak(0.95)} className="text-left min-w-0 flex items-start gap-1.5">
+                  <span className="text-[10.5px] font-bold text-slate-400 mt-1.5">{i + 1}.</span>
+                  <ReadingText text={text} lang={targetLang} kana={targetLang === 'ja' ? s.kana : undefined} size="md" />
                 </button>
                 <AudioBadge audio={audio} />
               </div>

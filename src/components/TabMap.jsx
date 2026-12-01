@@ -371,7 +371,7 @@ const ParticlePoster = () => (
   </Poster>
 );
 
-export const TabMap = ({ targetLang }) => {
+export const TabMap = ({ targetLang, onNavigate }) => {
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const player = useContinuousPlayer();
 
@@ -573,6 +573,33 @@ export const TabMap = ({ targetLang }) => {
       )}
 
       {/* Floating Bottom Mini Player */}
+      {onNavigate && (
+        <div className="bg-gradient-to-r from-blue-50 to-indigo-50 border border-blue-200 rounded-2xl p-3 space-y-2">
+          <div className="text-sm font-black text-slate-900">看完地图，按顺序开始学 👇</div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            {[
+              ['zero', '1. 🗣️ 发音', '发音表、易混音、词组串读'],
+              ['words', '2. 🧱 单词', '3000 个常用词，带拼读'],
+              ['sentences', '3. 🔑 句子', '12 金句：拆解、变时态、扩句、造句'],
+              ['reading', '4. 📝 短文', '贴一篇短文，跟读、纠音、问答']
+            ].map(([id, title, desc]) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => {
+                  onNavigate(id);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className="bg-white hover:bg-blue-50 border border-blue-200 rounded-xl p-2.5 text-left"
+              >
+                <div className="text-xs font-black text-blue-700">{title} →</div>
+                <div className="text-[10.5px] text-slate-500 mt-0.5">{desc}</div>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
       <ContinuousPlayerBar
         player={player}
         title={`语言地图 · ${langConfig.name}全景体系`}

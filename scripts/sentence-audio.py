@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""句子阶梯音频：优先使用 Tatoeba 真人录音，找不到再用 edge-tts 合成。
+"""句子音频（常用句子 400 句 + 12 金句的变时态/扩句练习）：优先使用 Tatoeba 真人录音，找不到再用 edge-tts 合成。
 
 用法（在项目根目录运行，需要能访问 tatoeba.org 和微软语音服务）：
 
     pip install edge-tts            # 合成补位
     pip install faster-whisper      # 可选：--verify 自动校验合成音
     export HTTPS_PROXY=http://127.0.0.1:7890   # 需要代理时设置
-    python3 scripts/ladder-audio.py                # 真人录音 + 合成补位
-    python3 scripts/ladder-audio.py --no-tts       # 只取真人录音
-    python3 scripts/ladder-audio.py --verify       # 生成后用语音识别校验合成音
+    python3 scripts/sentence-audio.py                # 真人录音 + 合成补位
+    python3 scripts/sentence-audio.py --no-tts       # 只取真人录音
+    python3 scripts/sentence-audio.py --verify       # 生成后用语音识别校验合成音
+    python3 scripts/sentence-audio.py --set drills   # 只处理一组（ladder 或 drills）
 
 规则：
-- 只写 public/audio/ladder/ 和 src/data/ladder/audio.json，不碰项目里其他音频。
+- 只写 public/audio/ladder/、public/audio/drills/ 和对应的 audio.json，不碰项目里其他音频。
 - 真人录音永远优先：之前是合成的句子，一旦 Tatoeba 有了录音，重跑会自动替换。
 - 只用带开放授权（CC 系列）的录音；Tatoeba 上没有授权的录音不会使用。
   加 --no-nc 可排除“禁止商用”（NC）的录音。
@@ -26,6 +27,7 @@ import io
 import json
 import os
 import re
+import subprocess
 import sys
 import tarfile
 import unicodedata
@@ -33,10 +35,14 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_FILES = [os.path.join(ROOT, 'src/data/ladder/part1.json'), os.path.join(ROOT, 'src/data/ladder/part2.json')]
-MANIFEST = os.path.join(ROOT, 'src/data/ladder/audio.json')
-AUDIO_DIR = os.path.join(ROOT, 'public/audio/ladder')
+# 每组：音频目录、清单文件、清单是否按语言分层（ladder：key → {lang: …}；drills：key → …）
+SETS = {
+    'ladder': {'dir': 'public/audio/ladder', 'manifest': 'src/data/ladder/audio.json', 'nested': True},
+    'drills': {'dir': 'public/audio/drills', 'manifest': 'src/data/drills-audio.json', 'nested': False},
+}
+AUDIO_ROOT = os.path.join(ROOT, 'public/audio')
 CACHE = os.path.join(ROOT, 'scripts/.tatoeba-cache')
-REPORT = os.path.join(ROOT, 'scripts/ladder-audio-report.csv')
+REPORT = os.path.join(ROOT, 'scripts/audio-check-report.csv')
 
 LANGS = {'en': 'eng', 'ja': 'jpn', 'es': 'spa'}
 FIELD = {'en': 0, 'ja': 2, 'es': 4}
@@ -88,15 +94,33 @@ def norm(text, lang):
     return re.sub(r'\s+', ' ', t).strip()
 
 
-def load_lessons():
+def load_items():
+    """返回 [{set, key, lang, text, tts, kana}]"""
+    items = []
     lessons = []
     for p in DATA_FILES:
         with open(p, encoding='utf-8') as f:
             lessons += json.load(f)
-    items = []
     for lesson in lessons:
         for idx, s in enumerate(lesson['s']):
-            items.append({'key': f"{lesson['id']}_{idx}", 's': s})
+            key = f"{lesson['id']}_{idx}"
+            for lang in LANGS:
+                text = s[FIELD[lang]]
+                tts = s[5] if lang == 'ja' and len(s) > 5 else text
+                items.append({'set': 'ladder', 'key': key, 'lang': lang, 'text': text, 'tts': tts, 'kana': s[3] if lang == 'ja' else ''})
+    dump = subprocess.run(
+        ['node', '--input-type=module', '-e', """
+const m = await import('./src/data/drills.js');
+const out = [];
+for (const lang of ['en', 'ja', 'es']) for (const id of Object.keys(m.DRILLS[lang])) {
+  const d = m.flattenDrills(lang, Number(id));
+  [...d.tenses.flatMap((g) => g.rows), ...d.expand].forEach((r) => out.push({ key: r.key, lang, text: r.text, kana: r.kana || '' }));
+}
+console.log(JSON.stringify(out));
+"""],
+        cwd=ROOT, capture_output=True, text=True, check=True)
+    for r in json.loads(dump.stdout):
+        items.append({'set': 'drills', 'key': r['key'], 'lang': r['lang'], 'text': r['text'], 'tts': r['text'], 'kana': r['kana']})
     return items
 
 
@@ -173,39 +197,55 @@ async def synthesize(text, lang, out_path):
     return False
 
 
-def verify(manifest, items):
+def verify(items, manifests):
     from faster_whisper import WhisperModel
     model = WhisperModel('small', device='cpu', compute_type='int8')
     rows, flagged = [], 0
     for it in items:
-        for lang in LANGS:
-            entry = manifest.get(it['key'], {}).get(lang)
-            if not entry or entry['src'] != 'tts':
-                continue
-            path = os.path.join(AUDIO_DIR, lang, f"{it['key']}.mp3")
-            segs, _ = model.transcribe(path, language=lang, beam_size=5)
-            heard = ''.join(s.text for s in segs).strip()
-            targets = [it['s'][FIELD[lang]]] + ([it['s'][3]] if lang == 'ja' else [])
-            score = max(difflib.SequenceMatcher(None, norm(t, lang), norm(heard, lang)).ratio() for t in targets)
-            ok = score >= 0.85
-            flagged += 0 if ok else 1
-            rows.append([it['key'], lang, it['s'][FIELD[lang]], heard, f'{score:.2f}', 'OK' if ok else '需人工听'])
+        entry = get_entry(manifests, it)
+        if not entry or entry['src'] != 'tts':
+            continue
+        path = out_path(it)
+        segs, _ = model.transcribe(path, language=it['lang'], beam_size=5)
+        heard = ''.join(s.text for s in segs).strip()
+        targets = [it['text']] + ([it['kana']] if it['kana'] else [])
+        score = max(difflib.SequenceMatcher(None, norm(t, it['lang']), norm(heard, it['lang'])).ratio() for t in targets)
+        ok = score >= 0.85
+        flagged += 0 if ok else 1
+        rows.append([it['set'], it['key'], it['lang'], it['text'], heard, f'{score:.2f}', 'OK' if ok else '需人工听'])
     with open(REPORT, 'w', encoding='utf-8', newline='') as f:
         w = csv.writer(f)
-        w.writerow(['key', 'lang', 'text', 'heard', 'score', 'status'])
+        w.writerow(['set', 'key', 'lang', 'text', 'heard', 'score', 'status'])
         w.writerows(rows)
     print(f'校验完成：{len(rows)} 条合成音，{flagged} 条需要人工听一下 → {REPORT}')
 
 
-def write_credits(manifest):
-    lines = ['句子阶梯真人录音来源（Tatoeba, https://tatoeba.org）', '每行：句子编号 / 语言 / 录音者 / 授权 / 链接', '']
-    for key in sorted(manifest):
-        for lang, e in sorted(manifest[key].items()):
-            if e['src'] == 'tatoeba':
-                link = e.get('attribution') or f"https://tatoeba.org/sentences/show/{e['id']}"
-                lines.append(f"{key}\t{lang}\t{e['user']}\t{e['license']}\t{link}")
-    os.makedirs(AUDIO_DIR, exist_ok=True)
-    with open(os.path.join(AUDIO_DIR, 'CREDITS.txt'), 'w', encoding='utf-8') as f:
+def out_path(it):
+    return os.path.join(ROOT, SETS[it['set']]['dir'], it['lang'], f"{it['key']}.mp3")
+
+
+def get_entry(manifests, it):
+    m = manifests[it['set']]
+    return m.get(it['key'], {}).get(it['lang']) if SETS[it['set']]['nested'] else m.get(it['key'])
+
+
+def put_entry(manifests, it, entry):
+    m = manifests[it['set']]
+    if SETS[it['set']]['nested']:
+        m.setdefault(it['key'], {})[it['lang']] = entry
+    else:
+        m[it['key']] = entry
+
+
+def write_credits(items, manifests):
+    lines = ['句子真人录音来源（Tatoeba, https://tatoeba.org）', '每行：分组 / 句子编号 / 语言 / 录音者 / 授权 / 链接', '']
+    for it in items:
+        e = get_entry(manifests, it)
+        if e and e['src'] == 'tatoeba':
+            link = e.get('attribution') or f"https://tatoeba.org/sentences/show/{e['id']}"
+            lines.append(f"{it['set']}\t{it['key']}\t{it['lang']}\t{e['user']}\t{e['license']}\t{link}")
+    os.makedirs(AUDIO_ROOT, exist_ok=True)
+    with open(os.path.join(AUDIO_ROOT, 'CREDITS-real-voices.txt'), 'w', encoding='utf-8') as f:
         f.write('\n'.join(lines) + '\n')
 
 
@@ -215,57 +255,63 @@ async def main():
     ap.add_argument('--no-nc', action='store_true', help='排除禁止商用（NC）授权的录音')
     ap.add_argument('--verify', action='store_true', help='用语音识别校验合成音')
     ap.add_argument('--lang', choices=list(LANGS), help='只处理一种语言')
+    ap.add_argument('--set', choices=list(SETS), help='只处理一组')
     args = ap.parse_args()
 
-    items = load_lessons()
-    langs = [args.lang] if args.lang else list(LANGS)
-    manifest = json.load(open(MANIFEST, encoding='utf-8')) if os.path.exists(MANIFEST) else {}
+    items = load_items()
+    if args.lang:
+        items = [it for it in items if it['lang'] == args.lang]
+    if args.set:
+        items = [it for it in items if it['set'] == args.set]
 
-    wanted = {lang: {norm(it['s'][FIELD[lang]], lang) for it in items} for lang in LANGS}
+    manifests = {}
+    for name, cfg in SETS.items():
+        path = os.path.join(ROOT, cfg['manifest'])
+        manifests[name] = json.load(open(path, encoding='utf-8')) if os.path.exists(path) else {}
+
+    wanted = {lang: {norm(it['text'], lang) for it in items if it['lang'] == lang} for lang in LANGS}
     found = load_tatoeba(wanted, allow_nc=not args.no_nc)
 
     stats = {'real': 0, 'tts': 0, 'missing': 0}
     for it in items:
-        for lang in langs:
-            text = it['s'][FIELD[lang]]
-            out_dir = os.path.join(AUDIO_DIR, lang)
-            os.makedirs(out_dir, exist_ok=True)
-            out_path = os.path.join(out_dir, f"{it['key']}.mp3")
-            current = manifest.get(it['key'], {}).get(lang)
-            cand = found.get((lang, norm(text, lang)))
+        lang, text = it['lang'], it['text']
+        path = out_path(it)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        current = get_entry(manifests, it)
+        cand = found.get((lang, norm(text, lang)))
 
-            if cand:
-                if current and current['src'] == 'tatoeba' and current['id'] == cand['id'] and os.path.exists(out_path):
-                    stats['real'] += 1
-                    continue
-                if download_recording(cand, lang, out_path):
-                    manifest.setdefault(it['key'], {})[lang] = {k: cand[k] for k in ('src', 'id', 'user', 'license', 'attribution')}
-                    stats['real'] += 1
-                    print(f"🎙️ 真人 {it['key']} [{lang}] {text} — {cand['user']} ({cand['license']})")
-                    continue
-
-            if current and os.path.exists(out_path):
-                stats[current['src'] == 'tatoeba' and 'real' or 'tts'] += 1
+        if cand:
+            if current and current['src'] == 'tatoeba' and current['id'] == cand['id'] and os.path.exists(path):
+                stats['real'] += 1
                 continue
-            if args.no_tts:
-                stats['missing'] += 1
+            if download_recording(cand, lang, path):
+                put_entry(manifests, it, {k: cand[k] for k in ('src', 'id', 'user', 'license', 'attribution')})
+                stats['real'] += 1
+                print(f"🎙️ 真人 {it['set']} {it['key']} [{lang}] {text} — {cand['user']} ({cand['license']})")
                 continue
-            tts_text = it['s'][5] if lang == 'ja' and len(it['s']) > 5 else text
-            if await synthesize(tts_text, lang, out_path):
-                manifest.setdefault(it['key'], {})[lang] = {'src': 'tts', 'voice': VOICES[lang]}
-                stats['tts'] += 1
-                print(f"🔈 合成 {it['key']} [{lang}] {text}")
-            else:
-                stats['missing'] += 1
 
-    with open(MANIFEST, 'w', encoding='utf-8') as f:
-        json.dump(manifest, f, ensure_ascii=False, indent=1, sort_keys=True)
-        f.write('\n')
-    write_credits(manifest)
+        if current and os.path.exists(path):
+            stats['real' if current['src'] == 'tatoeba' else 'tts'] += 1
+            continue
+        if args.no_tts:
+            stats['missing'] += 1
+            continue
+        if await synthesize(it['tts'], lang, path):
+            put_entry(manifests, it, {'src': 'tts', 'voice': VOICES[lang]})
+            stats['tts'] += 1
+            print(f"🔈 合成 {it['set']} {it['key']} [{lang}] {text}")
+        else:
+            stats['missing'] += 1
+
+    for name, cfg in SETS.items():
+        with open(os.path.join(ROOT, cfg['manifest']), 'w', encoding='utf-8') as f:
+            json.dump(manifests[name], f, ensure_ascii=False, indent=1, sort_keys=True)
+            f.write('\n')
+    write_credits(load_items(), manifests)
     print(f"完成：真人 {stats['real']} 条，合成 {stats['tts']} 条，缺失 {stats['missing']} 条")
 
     if args.verify:
-        verify(manifest, items)
+        verify(items, manifests)
 
 
 if __name__ == '__main__':

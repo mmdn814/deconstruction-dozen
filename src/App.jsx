@@ -1,15 +1,13 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import {
-  BookOpen,
-  RefreshCw,
-  MessageSquare,
   Volume2,
   Layers,
   Map as MapIcon,
-  PersonStanding,
-  Bookmark,
+  BookOpen as SentenceIcon,
+  FileText,
   Settings,
-  KeyRound
+  KeyRound,
+  Headphones
 } from 'lucide-react';
 
 import {
@@ -23,11 +21,16 @@ import {
 import { TabMap } from './components/TabMap.jsx';
 import { TabZeroToOne } from './components/TabZeroToOne.jsx';
 import { TabWords } from './components/TabWords.jsx';
-import { TabPictures } from './components/TabPictures.jsx';
-import { TabDeconstruction } from './components/TabDeconstruction.jsx';
-import { TabSubstitution } from './components/TabSubstitution.jsx';
-import { TabScenario } from './components/TabScenario.jsx';
+import { TabSentences } from './components/TabSentences.jsx';
+import { TabReading } from './components/TabReading.jsx';
 import { ApiSettingsModal } from './components/ApiSettingsModal.jsx';
+import { EarTrainer } from './components/EarTrainer.jsx';
+import { ReadingAidToggle } from './components/ReadingText.jsx';
+import { ReadingAidContext } from './lib/readingAid.js';
+import { sentencesByLang } from './data/sentences.js';
+import { MASTERY_TARGET, coreText } from './components/TabDeconstruction.jsx';
+
+const READING_AID_KEY = 'dd_reading_aid_v1';
 
 // --- Main App Component ---
 export default function App() {
@@ -38,6 +41,13 @@ export default function App() {
 
   const [showApiModal, setShowApiModal] = useState(false);
   const [customApiKey, setCustomApiKey] = useState(() => loadFromStorage(STORAGE_KEYS.API_KEY, ''));
+  const [showAid, setShowAid] = useState(() => loadFromStorage(READING_AID_KEY, true));
+  const [earOpen, setEarOpen] = useState(false);
+  const aidValue = useMemo(() => ({ show: showAid, setShow: setShowAid }), [showAid]);
+
+  useEffect(() => {
+    saveToStorage(READING_AID_KEY, showAid);
+  }, [showAid]);
 
   useEffect(() => {
     setSpeechLang((LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en).speechLang);
@@ -59,19 +69,19 @@ export default function App() {
   };
 
   const tabs = [
-    { id: 'map', label: '0. 🗺️ 语言地图', icon: MapIcon },
-    { id: 'zero', label: '1. 🗣️ 发音与辨音', icon: Volume2 },
-    { id: 'words', label: '2. 🧱 3000词拼读', icon: Layers },
-    { id: 'pictures', label: '3. 🚶 看图小人短句', icon: PersonStanding },
-    { id: 'deconstruction', label: '4. 📖 12句拆解', icon: BookOpen },
-    { id: 'substitution', label: '5. 🧩 句型替换与拼句', icon: RefreshCw },
-    { id: 'scenario', label: '6. 💬 场景实战', icon: MessageSquare }
+    { id: 'map', label: '0. 🗺️ 概览', icon: MapIcon },
+    { id: 'zero', label: '1. 🗣️ 发音', icon: Volume2 },
+    { id: 'words', label: '2. 🧱 单词', icon: Layers },
+    { id: 'sentences', label: '3. 🔑 句子', icon: SentenceIcon },
+    { id: 'reading', label: '4. 📝 短文', icon: FileText }
   ];
 
-  const totalMastered = Object.values(readCounts).filter((c) => c >= 20).length;
+  const coreList = sentencesByLang[targetLang] || sentencesByLang.en;
+  const totalMastered = coreList.filter((item) => (readCounts[coreText(item, targetLang)] || 0) >= MASTERY_TARGET).length;
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
 
   return (
+    <ReadingAidContext.Provider value={aidValue}>
     <div className="min-h-screen bg-[#F9F9FB] text-stone-800 font-sans p-2 md:p-3 pb-24">
       <div className="max-w-7xl mx-auto space-y-2.5">
         {/* Compact Header */}
@@ -102,9 +112,20 @@ export default function App() {
                 </div>
               </div>
               <p className="text-[11px] text-slate-500 mt-0.5">
-                Tim Ferriss 12句解构法 · {langConfig.name}从零破冰与肌肉记忆引擎 (已通关20遍句子:{' '}
-                <strong className="text-emerald-600">{totalMastered}</strong>)
+                Tim Ferriss 12句解构法 · {langConfig.name}从零破冰与肌肉记忆引擎（12 金句已掌握{' '}
+                <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length}，每句跟读满 {MASTERY_TARGET} 遍算掌握）
               </p>
+              <div className="flex items-center gap-1.5 mt-1.5">
+                <ReadingAidToggle />
+                <button
+                  type="button"
+                  onClick={() => setEarOpen(true)}
+                  className="px-2.5 py-1 rounded-lg text-xs font-bold border bg-blue-50 text-blue-700 border-blue-200 flex items-center gap-1"
+                >
+                  <Headphones className="w-3.5 h-3.5" />
+                  <span>磨耳朵电台</span>
+                </button>
+              </div>
             </div>
 
             <button
@@ -155,6 +176,7 @@ export default function App() {
 
         {/* Main Content Container */}
         <main className="bg-white rounded-2xl shadow-xs border border-stone-200/90 p-2.5 md:p-4">
+          {activeTab === 'map' && <TabMap targetLang={targetLang} onNavigate={setActiveTab} />}
           {activeTab === 'zero' && (
             <TabZeroToOne
               targetLang={targetLang}
@@ -162,30 +184,19 @@ export default function App() {
               onIncrementReadCount={handleIncrementReadCount}
             />
           )}
-          {activeTab === 'map' && <TabMap targetLang={targetLang} />}
           {activeTab === 'words' && <TabWords targetLang={targetLang} />}
-          {activeTab === 'pictures' && (
-            <TabPictures
+          {activeTab === 'sentences' && (
+            <TabSentences
               targetLang={targetLang}
               getReadCount={getReadCount}
               onIncrementReadCount={handleIncrementReadCount}
             />
           )}
-          {activeTab === 'deconstruction' && (
-            <TabDeconstruction
-              targetLang={targetLang}
-            />
-          )}
-          {activeTab === 'substitution' && (
-            <TabSubstitution
+          {activeTab === 'reading' && (
+            <TabReading
               targetLang={targetLang}
               getReadCount={getReadCount}
               onIncrementReadCount={handleIncrementReadCount}
-            />
-          )}
-          {activeTab === 'scenario' && (
-            <TabScenario
-              targetLang={targetLang}
             />
           )}
         </main>
@@ -198,6 +209,9 @@ export default function App() {
         customApiKey={customApiKey}
         setCustomApiKey={setCustomApiKey}
       />
+
+      <EarTrainer targetLang={targetLang} open={earOpen} onClose={() => setEarOpen(false)} />
     </div>
+    </ReadingAidContext.Provider>
   );
 }

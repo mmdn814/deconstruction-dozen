@@ -27,4 +27,4 @@ ouside/
 
 # Tatoeba 下载缓存与校验报告
 scripts/.tatoeba-cache/
-scripts/ladder-audio-report.csv
+scripts/audio-check-report.csv

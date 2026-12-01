@@ -59,7 +59,7 @@ const esUnits = (word) => {
   return units;
 };
 
-const syllabifyEsWord = (word) => {
+export const syllabifyEsWord = (word) => {
   const units = esUnits(word);
   // 1) 把元音归成一个个音节核：两个强元音之间断开，其余连成双元音
   const groups = []; // { c: 辅音[], v: 元音[] }
