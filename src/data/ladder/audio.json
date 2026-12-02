@@ -1,1 +1,6750 @@
-{}
+{
+ "l01_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 252287,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 574254,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 69155,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2074818,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 293611,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1451324,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 313056,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2004178,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 335138,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 791807,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 515572,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1214252,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l01_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2778806,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2005522,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1369202,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1369814,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2168,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2998,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2248205,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 39944,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 4947965,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l02_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2244603,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 55842,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2865527,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 6601689,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 392210,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 449942,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 464592,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 55975,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l03_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 55084,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 345141,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2412739,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2421408,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 55038,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l04_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1273375,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 853158,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2261899,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 70623,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 449153,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 12322846,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 55520,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2123592,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2127371,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l05_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6887119,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 5769257,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1908642,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1842272,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1323071,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3819016,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 68948,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 707994,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 261730,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1020402,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 310274,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l06_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2780788,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1660412,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2223075,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 18275,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 539388,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5858141,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3377175,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 42189,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1402291,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l07_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2163151,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 801731,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2647653,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l08_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 256071,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 508421,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5066387,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 436243,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2851,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 653114,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 655268,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 70217,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l09_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 252272,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 549321,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 315861,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 618638,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 33771,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 458023,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3175538,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 8486800,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 25098,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1490470,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 321954,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l10_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 6797771,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 240551,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 567260,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 434446,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "attribution": "",
+   "id": 79930,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "huizi99"
+  }
+ },
+ "l11_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 456425,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 339837,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 464330,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1051757,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l11_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 472087,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 473543,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 668099,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 413771,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 9186798,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 756870,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 250572,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 953192,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1562917,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l12_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2184219,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2111479,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 4506034,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 16492,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2483,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3314386,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l13_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2389573,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l14_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 9606050,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1273986,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1233508,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1237223,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 370703,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 3071,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 434458,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 795830,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 871722,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2741693,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2546092,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l15_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 773455,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 274213,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 963150,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "attribution": "",
+   "id": 140360,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "huizi99"
+  }
+ },
+ "l16_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 495838,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 9888753,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "attribution": "",
+   "id": 2858288,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "huizi99"
+  }
+ },
+ "l16_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 39148,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 462988,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1398319,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 9997538,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 40433,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1209530,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l16_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 435705,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 428402,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2830,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2714672,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2717724,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 321577,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1089689,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 277376,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 554035,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 248793,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2142990,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l17_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 266757,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 516321,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 346619,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 435641,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 476431,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 937547,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 7586065,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 32557,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 408906,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1496827,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l18_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 404096,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1814,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1830543,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 347510,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6352530,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 463302,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1173730,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3123338,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 270854,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 726562,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1550941,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1550982,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 372015,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l19_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 433863,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 520784,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 8040693,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 9725497,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 961277,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1622,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2802,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5166559,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 5132751,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 321870,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1841684,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2631913,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2011464,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1827352,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 263549,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l20_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2011524,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2169529,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2318277,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 4890075,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2733074,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2006612,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2676217,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 36776,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 39427,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 924124,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 10117444,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1436667,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1245235,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l21_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 11038895,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 3739697,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 256178,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1248530,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1951547,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 26170,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 434410,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1666854,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1537275,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 7916831,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "attribution": "",
+   "id": 3495546,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "Mizu"
+  }
+ },
+ "l22_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5183308,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 320093,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l22_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 254742,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1686297,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 7538293,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 4328913,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l23_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 242881,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 345513,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2713743,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2154748,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 456237,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1808371,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 448963,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 330091,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3688260,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 724395,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 10687211,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 475766,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1507148,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1984000,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l24_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 955157,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2136,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 338917,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "attribution": "",
+   "id": 201726,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "yomi"
+  }
+ },
+ "l25_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5587198,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 252968,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 431921,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l25_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2378,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 925040,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 42448,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2885,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6358457,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 8758473,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 499998,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "attribution": "",
+   "id": 2413217,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "Mizu"
+  }
+ },
+ "l26_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 24537,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l26_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2421,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 544611,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 730471,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 35334,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 36829,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 8656219,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 506844,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1329589,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l27_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 339238,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 339237,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6619660,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 9145953,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1651,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2826,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 455833,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2931606,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 434430,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l28_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 278384,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1329233,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5858167,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 5026844,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 17125,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 512390,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 397588,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 506042,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l29_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 27533,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1828454,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2096533,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 73354,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l30_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 426950,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 528431,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1872056,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1707836,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 317741,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 476109,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1705,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 953106,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 580839,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 65115,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 493008,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 431539,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1111871,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2075085,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l31_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 22588,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1227570,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 321700,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2547992,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2755332,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2185169,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2283650,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2409153,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1893814,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2224899,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 405716,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1011501,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 436863,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l32_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 3821582,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 257771,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 795925,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1140034,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1322430,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 24674,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 490881,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 853480,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l33_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 4234245,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 4861635,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 433504,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1839560,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2755,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 403068,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_3": {
+  "en": {
+   "attribution": "",
+   "id": 4555644,
+   "license": "CC BY 4.0",
+   "src": "tatoeba",
+   "user": "Them"
+  },
+  "es": {
+   "attribution": "",
+   "id": 942156,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1060025,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 456627,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2873,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 376611,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2874,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 435084,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 927374,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 4571886,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l34_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 64409,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1392574,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 67951,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 562144,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1097919,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1178591,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1495862,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1496992,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 16997,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 373320,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 370708,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 6144,
+   "license": "CC BY-NC 4.0",
+   "src": "tatoeba",
+   "user": "marcelostockle"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 48085,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 343699,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l35_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 12119173,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1192271,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 240421,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 483336,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 57186,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1074147,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 4495003,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1900349,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2092619,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1061016,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6335567,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l36_9": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_0": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_1": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 62287,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 937860,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 18096,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 545219,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1476783,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 413050,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 759928,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1676658,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5961606,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 12679964,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 809656,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 1023335,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l37_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 7114496,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 253148,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6024948,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_5": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 6008251,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2454141,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l38_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 4666841,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 373330,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 431975,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_1": {
+  "en": {
+   "attribution": "",
+   "id": 329713,
+   "license": "CC BY 4.0",
+   "src": "tatoeba",
+   "user": "rul"
+  },
+  "es": {
+   "attribution": "",
+   "id": 403913,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_2": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 499617,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 600457,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_3": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_4": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_6": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_7": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 38153,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_8": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1841588,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 427036,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l39_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 516745,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 850006,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_0": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1012692,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "attribution": "",
+   "id": 2676388,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_1": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_2": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "attribution": "",
+   "id": 9542367,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "arh"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_3": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 2250915,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_4": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 5178590,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_5": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_6": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 1516119,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_7": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_8": {
+  "en": {
+   "src": "tts",
+   "voice": "en-US-JennyNeural"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ },
+ "l40_9": {
+  "en": {
+   "attribution": "http://www.manythings.org/tatoeba",
+   "id": 21276,
+   "license": "CC BY-NC-ND 3.0",
+   "src": "tatoeba",
+   "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-MX-DaliaNeural"
+  },
+  "ja": {
+   "src": "tts",
+   "voice": "ja-JP-NanamiNeural"
+  }
+ }
+}
