@@ -1,42 +1,43 @@
 import React, { useState, useEffect } from 'react';
 import { KeyRound, X, Check, Loader2, Server, Sparkles, HelpCircle } from 'lucide-react';
 import { STORAGE_KEYS, loadFromStorage, saveToStorage, testApiConnection } from '../lib/core.js';
+import { useI18n } from '../i18n/index.js';
 
 const PRESETS = [
   {
-    name: 'DeepSeek 官方',
+    name: 'api.preset.deepseek',
     provider: 'openai',
     endpoint: 'https://api.deepseek.com/v1',
     model: 'deepseek-chat',
-    tip: '性价比极高，推荐中文纠音与场景对话'
+    tip: 'api.preset.deepseekTip'
   },
   {
-    name: 'OpenAI 官方',
+    name: 'api.preset.openai',
     provider: 'openai',
     endpoint: 'https://api.openai.com/v1',
     model: 'gpt-4o-mini',
-    tip: '响应迅速，适合标准英语教学'
+    tip: 'api.preset.openaiTip'
   },
   {
     name: 'Google Gemini',
     provider: 'gemini',
     endpoint: 'https://generativelanguage.googleapis.com',
     model: 'gemini-2.0-flash',
-    tip: 'Google 原生免费/低成本模型'
+    tip: 'api.preset.geminiTip'
   },
   {
-    name: 'SiliconFlow 硅基流动',
+    name: 'api.preset.silicon',
     provider: 'openai',
     endpoint: 'https://api.siliconflow.cn/v1',
     model: 'deepseek-ai/DeepSeek-V3',
-    tip: '国内直连极速稳定'
+    tip: 'api.preset.siliconTip'
   },
   {
-    name: 'Ollama (本地离线)',
+    name: 'api.preset.ollama',
     provider: 'openai',
     endpoint: 'http://localhost:11434/v1',
     model: 'llama3:8b',
-    tip: '本地部署，无需网络'
+    tip: 'api.preset.ollamaTip'
   }
 ];
 
@@ -46,6 +47,7 @@ export const ApiSettingsModal = ({
   customApiKey,
   setCustomApiKey
 }) => {
+  const { t } = useI18n();
   const [provider, setProvider] = useState(() => loadFromStorage(STORAGE_KEYS.API_PROVIDER, 'openai'));
   const [endpoint, setEndpoint] = useState(() => loadFromStorage(STORAGE_KEYS.API_ENDPOINT, 'https://api.openai.com/v1'));
   const [model, setModel] = useState(() => loadFromStorage(STORAGE_KEYS.API_MODEL, 'gpt-4o-mini'));
@@ -102,10 +104,10 @@ export const ApiSettingsModal = ({
             </div>
             <div>
               <h3 className="text-sm font-black text-slate-900">
-                AI 大模型设置 (支持通用 OpenAI 协议 & Gemini)
+                {t('api.title')}
               </h3>
               <p className="text-[11px] text-slate-500">
-                Key 仅存储于当前浏览器本地，直接与大模型服务商通信
+                {t('api.subtitle')}
               </p>
             </div>
           </div>
@@ -122,7 +124,7 @@ export const ApiSettingsModal = ({
         <div className="space-y-1.5">
           <label className="text-[11px] font-bold text-slate-700 flex items-center gap-1">
             <Sparkles className="w-3 h-3 text-amber-500" />
-            <span>一键切换常用服务商配置：</span>
+            <span>{t('api.presets')}</span>
           </label>
           <div className="flex flex-wrap gap-1.5">
             {PRESETS.map((p) => {
@@ -137,9 +139,9 @@ export const ApiSettingsModal = ({
                       ? 'bg-blue-600 text-white border-blue-600 shadow-2xs'
                       : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
                   }`}
-                  title={p.tip}
+                  title={t(p.tip)}
                 >
-                  {p.name}
+                  {t(p.name)}
                 </button>
               );
             })}
@@ -160,7 +162,7 @@ export const ApiSettingsModal = ({
               }`}
             >
               <Server className="w-3.5 h-3.5" />
-              <span>OpenAI 兼容协议</span>
+              <span>{t('api.openaiProtocol')}</span>
             </button>
             <button
               type="button"
@@ -172,7 +174,7 @@ export const ApiSettingsModal = ({
               }`}
             >
               <Sparkles className="w-3.5 h-3.5" />
-              <span>Google Gemini 官方</span>
+              <span>{t('api.gemini')}</span>
             </button>
           </div>
 
@@ -180,8 +182,8 @@ export const ApiSettingsModal = ({
           {provider === 'openai' && (
             <div className="space-y-1">
               <div className="flex items-center justify-between text-[11px] font-bold text-slate-700">
-                <span>API 接口地址 (Base URL)</span>
-                <span className="text-[10px] text-slate-400 font-normal">需以 /v1 结尾</span>
+                <span>{t('api.baseUrl')}</span>
+                <span className="text-[10px] text-slate-400 font-normal">{t('api.baseUrlHint')}</span>
               </div>
               <input
                 type="text"
@@ -196,8 +198,8 @@ export const ApiSettingsModal = ({
           {/* Model Name */}
           <div className="space-y-1">
             <div className="flex items-center justify-between text-[11px] font-bold text-slate-700">
-              <span>模型名称 (Model)</span>
-              <span className="text-[10px] text-slate-400 font-normal">支持直接手动输入任意模型</span>
+              <span>{t('api.model')}</span>
+              <span className="text-[10px] text-slate-400 font-normal">{t('api.modelHint')}</span>
             </div>
             <input
               type="text"
@@ -213,7 +215,7 @@ export const ApiSettingsModal = ({
             <div className="flex items-center justify-between text-[11px] font-bold text-slate-700">
               <span>API Key</span>
               <span className="text-[10px] text-emerald-600 font-normal flex items-center gap-0.5">
-                <Check className="w-3 h-3" /> 本地安全存储
+                <Check className="w-3 h-3" /> {t('api.localOnly')}
               </span>
             </div>
             <input
@@ -238,12 +240,12 @@ export const ApiSettingsModal = ({
             {testResult.ok ? (
               <>
                 <Check className="w-3.5 h-3.5 text-emerald-600 shrink-0" />
-                <span>连接成功！大模型接口通信正常，已可开始对话。</span>
+                <span>{t('api.ok')}</span>
               </>
             ) : (
               <>
                 <X className="w-3.5 h-3.5 text-rose-600 shrink-0" />
-                <span className="truncate">连接失败: {testResult.error}</span>
+                <span className="truncate">{t('api.fail', { error: testResult.error })}</span>
               </>
             )}
           </div>
@@ -258,7 +260,7 @@ export const ApiSettingsModal = ({
             className="px-3 py-1.5 rounded-lg border border-slate-300 hover:bg-slate-100 text-slate-700 text-xs font-bold flex items-center gap-1.5 disabled:opacity-50 transition-colors"
           >
             {testing ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Server className="w-3.5 h-3.5 text-slate-500" />}
-            <span>测试连接</span>
+            <span>{t('api.test')}</span>
           </button>
 
           <div className="flex items-center gap-2">
@@ -267,14 +269,14 @@ export const ApiSettingsModal = ({
               onClick={onClose}
               className="px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 text-xs font-bold transition-colors"
             >
-              取消
+              {t('common.cancel')}
             </button>
             <button
               type="button"
               onClick={handleSave}
               className="px-4 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold shadow-2xs transition-colors"
             >
-              保存并生效
+              {t('api.save')}
             </button>
           </div>
         </div>

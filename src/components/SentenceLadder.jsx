@@ -6,6 +6,7 @@ import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { ReadingText } from './ReadingText.jsx';
+import { useI18n, localized } from '../i18n/index.js';
 import { PICTURE_STAGES, SceneArt } from '../data/pictures.jsx';
 
 // 13 阶小人图放进对应的课，作为“看图热身”
@@ -45,17 +46,18 @@ const PHASE_STYLE = {
 };
 
 const PictureWarmup = ({ scenes, targetLang, speechLang }) => {
+  const { t } = useI18n();
   const [showZh, setShowZh] = useState(false);
   return (
     <div className="bg-amber-50/50 border border-amber-200 rounded-xl p-2.5 space-y-2">
       <div className="flex items-center justify-between">
-        <span className="text-xs font-black text-amber-800">🖼️ 看图热身：先看图猜意思，再听</span>
+        <span className="text-xs font-black text-amber-800">{t('ladder.warmup')}</span>
         <button
           type="button"
           onClick={() => setShowZh((v) => !v)}
           className="text-[11px] font-bold text-slate-500 hover:text-slate-800"
         >
-          {showZh ? '藏中文' : '看中文'}
+          {showZh ? t('common.glossHide') : t('common.glossShow')}
         </button>
       </div>
       <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-2">
@@ -95,6 +97,7 @@ const PictureWarmup = ({ scenes, targetLang, speechLang }) => {
 // 句子阶梯：40 课原创分级短句，纯文字 + 音频。
 // 音频优先用 Tatoeba 真人录音，没有的再用合成音；两者都没有时用浏览器朗读。
 const AudioBadge = ({ audio }) => {
+  const { t } = useI18n();
   if (!audio) return null;
   if (audio.src === 'tatoeba') {
     return (
@@ -103,23 +106,26 @@ const AudioBadge = ({ audio }) => {
         target="_blank"
         rel="noreferrer"
         className="px-1.5 py-0.5 rounded-md bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold hover:bg-emerald-100"
-        title={`真人录音 · 录音者 ${audio.user} · ${audio.license} · 来自 Tatoeba`}
+        title={t('ladder.realTitle', { user: audio.user, license: audio.license })}
       >
-        🎙️ 真人 · {audio.user}
+        {t('ladder.real', { user: audio.user })}
       </a>
     );
   }
   return (
     <span
       className="px-1.5 py-0.5 rounded-md bg-slate-100 text-slate-500 border border-slate-200 text-[10px] font-bold"
-      title="暂无真人录音，使用合成语音"
+      title={t('ladder.ttsTitle')}
     >
-      合成
+      {t('ladder.tts')}
     </span>
   );
 };
 
 export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount }) => {
+  const { t, native } = useI18n();
+  // 释义用学习者的母语：常用句子本身就有英、中、日、西四种语言
+  const glossOf = (s) => s[native] ?? s.zh;
   const [lessonIdx, setLessonIdx] = useState(0);
   const [shownZh, setShownZh] = useState({});
   const [practiceKey, setPracticeKey] = useState(null);
@@ -145,17 +151,17 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
         list.push({
           id: s.key,
           lessonIdx: lIdx,
-          lessonTitle: l.title.zh,
+          lessonTitle: localized(l.title, native),
           type: 'sentence',
           text: s[targetLang] || s.en,
-          cn: s.zh,
+          cn: glossOf(s),
           audioUrl: audio?.url,
           speechLang: langConfig.speechLang
         });
       });
     });
     return list;
-  }, [targetLang, langConfig.speechLang]);
+  }, [targetLang, langConfig.speechLang, native]);
 
   // 连读时自动翻课并跟随滚动
   useEffect(() => {
@@ -187,7 +193,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
         }`}
       >
         <Icon className="w-3.5 h-3.5" />
-        <span>{active ? (player.isPaused ? '▶ 继续' : '⏸ 暂停') : idle}</span>
+        <span>{active ? (player.isPaused ? t('common.resume') : t('common.pause')) : idle}</span>
       </button>
     );
   };
@@ -202,7 +208,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
             disabled={lessonIdx <= 0}
             onClick={() => goLesson(lessonIdx - 1)}
             className="p-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 disabled:opacity-40 text-amber-900 border border-amber-200"
-            title="上一课"
+            title={t('common.prevLesson')}
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
@@ -213,7 +219,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
           >
             {LADDER_LESSONS.map((l, i) => (
               <option key={l.id} value={i}>
-                第 {i + 1} 课 · {l.title.zh}
+                {t('ladder.lessonOption', { n: i + 1, title: localized(l.title, native) })}
               </option>
             ))}
           </select>
@@ -222,17 +228,17 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
             disabled={lessonIdx >= LADDER_LESSONS.length - 1}
             onClick={() => goLesson(lessonIdx + 1)}
             className="p-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 disabled:opacity-40 text-amber-900 border border-amber-200"
-            title="下一课"
+            title={t('common.nextLesson')}
           >
             <ChevronRight className="w-4 h-4" />
           </button>
         </div>
         <div className="flex items-center gap-1.5">
-          {playButton('listen', Headphones, '🎧 磨耳朵连读', {
+          {playButton('listen', Headphones, t('common.listen'), {
             active: 'bg-blue-600 text-white',
             idle: 'bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200'
           })}
-          {playButton('shadow', Mic, '🗣️ 跟读留白连读', {
+          {playButton('shadow', Mic, t('common.shadowPlay'), {
             active: 'bg-purple-600 text-white',
             idle: 'bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200'
           })}
@@ -241,9 +247,9 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
 
       <div className="px-1 space-y-0.5">
         <div className="text-xs font-black text-slate-800">
-          第 {lessonIdx + 1} / {LADDER_LESSONS.length} 课 · {lesson.title.zh}
+          {t('ladder.lessonHead', { n: lessonIdx + 1, total: LADDER_LESSONS.length, title: localized(lesson.title, native) })}
         </div>
-        <p className="text-[11px] text-slate-600">💡 {lesson.note.zh}</p>
+        <p className="text-[11px] text-slate-600">💡 {localized(lesson.note, native)}</p>
       </div>
 
       {STAGE_SCENES[lesson.id] && (
@@ -277,7 +283,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
 
               {zhShown && (
                 <div className="text-xs text-slate-700 bg-amber-50/60 px-2 py-1 rounded-lg border border-amber-100">
-                  {s.zh}
+                  {glossOf(s)}
                 </div>
               )}
 
@@ -288,14 +294,14 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
                   className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-xs font-bold"
                 >
                   <Volume2 className="w-3.5 h-3.5" />
-                  <span>常速</span>
+                  <span>{t('common.normal')}</span>
                 </button>
                 <button
                   type="button"
                   onClick={() => speak(0.6)}
                   className="px-2.5 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 text-xs font-bold"
                 >
-                  🐢 慢速
+                  {t('common.slow')}
                 </button>
                 <button
                   type="button"
@@ -305,7 +311,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
                   }`}
                 >
                   <Mic className="w-3.5 h-3.5" />
-                  <span>跟读</span>
+                  <span>{t('common.shadow')}</span>
                 </button>
                 <button
                   type="button"
@@ -313,7 +319,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
                   className="ml-auto flex items-center gap-1 px-2 py-1.5 rounded-lg text-slate-500 hover:bg-slate-100 text-xs font-bold"
                 >
                   {zhShown ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-                  <span>{zhShown ? '藏中文' : '看中文'}</span>
+                  <span>{zhShown ? t('common.glossHide') : t('common.glossShow')}</span>
                 </button>
               </div>
 
@@ -343,9 +349,9 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
           className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white hover:bg-slate-50 disabled:opacity-40 text-slate-600 border border-slate-200 text-xs font-bold"
         >
           <ChevronLeft className="w-4 h-4" />
-          <span>上一课</span>
+          <span>{t('common.prevLesson')}</span>
         </button>
-        <span className="text-[11px] font-bold text-slate-400">共 {LADDER_TOTAL} 句</span>
+        <span className="text-[11px] font-bold text-slate-400">{t('ladder.total', { n: LADDER_TOTAL })}</span>
         <button
           type="button"
           disabled={lessonIdx >= LADDER_LESSONS.length - 1}
@@ -355,7 +361,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
           }}
           className="flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white hover:bg-slate-50 disabled:opacity-40 text-slate-600 border border-slate-200 text-xs font-bold"
         >
-          <span>下一课</span>
+          <span>{t('common.nextLesson')}</span>
           <ChevronRight className="w-4 h-4" />
         </button>
       </div>
@@ -365,8 +371,8 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
         isPaused={player.isPaused}
         mode={player.mode}
         onToggleMode={player.toggleMode}
-        title={`句子阶梯 · ${player.currentItem?.lessonTitle || lesson.title.zh}`}
-        progressText={`${player.currentIndex + 1} / ${playlist.length} 句`}
+        title={t('ladder.barTitle', { title: player.currentItem?.lessonTitle || localized(lesson.title, native) })}
+        progressText={t('ladder.progress', { n: player.currentIndex + 1, total: playlist.length })}
         currentText={player.currentItem?.text}
         currentCn={player.currentItem?.cn}
         onPrev={player.prev}

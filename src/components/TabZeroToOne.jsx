@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { Volume2, Mic, Play, Headphones, Pause } from 'lucide-react';
+import { Volume2, Mic, Play, Headphones, X } from 'lucide-react';
 import { LANGUAGE_CONFIG, playPurePhoneme, speakText, getWordAudioUrl, IPA_AUDIO_MAP, getIpaAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';

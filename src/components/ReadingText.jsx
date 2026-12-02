@@ -1,5 +1,6 @@
 import React, { useMemo } from 'react';
 import { tokenizeForReading, useReadingAid } from '../lib/readingAid.js';
+import { useI18n } from '../i18n/index.js';
 
 const SIZES = {
   lg: { word: 'text-lg font-black', aid: 'text-[11px]', ruby: 'text-[10px]' },
@@ -58,6 +59,7 @@ export const ReadingText = ({ text, lang, kana, size = 'md', className = '', for
 // 页面顶部的「注音」开关
 export const ReadingAidToggle = () => {
   const { show, setShow } = useReadingAid();
+  const { t } = useI18n();
   return (
     <button
       type="button"
@@ -65,9 +67,9 @@ export const ReadingAidToggle = () => {
       className={`px-2.5 py-1 rounded-lg text-xs font-bold border transition-colors ${
         show ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-white text-slate-500 border-slate-200'
       }`}
-      title="在句子下方显示罗马音 / 音标 / 音节"
+      title={t('aid.title')}
     >
-      {show ? '🔤 注音：开' : '🔤 注音：关'}
+      {show ? t('aid.on') : t('aid.off')}
     </button>
   );
 };

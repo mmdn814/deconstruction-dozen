@@ -4,19 +4,15 @@ import { LANGUAGE_CONFIG, speakText, scrollIntoViewComfortably } from '../lib/co
 import { sentencesByLang } from '../data/sentences.js';
 import { flattenDrills, EXPAND_NOTE, CORE_KANA_JA } from '../data/drills.js';
 import { getDrillAudio } from '../data/drillAudio.js';
-import { DeconstructionCard, MASTERY_TARGET, coreText } from './TabDeconstruction.jsx';
+import { DeconstructionCard, MASTERY_TARGET, coreText, coreView } from './TabDeconstruction.jsx';
 import { TabSubstitution } from './TabSubstitution.jsx';
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { ReadingText } from './ReadingText.jsx';
+import { useI18n, localized } from '../i18n/index.js';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 
-const TABS = [
-  ['break', '🔍 拆解与跟读'],
-  ['tense', '⏱ 变时态'],
-  ['expand', '📈 扩句'],
-  ['build', '🧩 造句']
-];
+const TABS = ['break', 'tense', 'expand', 'build'];
 
 const FORM_STYLE = [
   'bg-emerald-50 text-emerald-700 border-emerald-200',
@@ -26,6 +22,7 @@ const FORM_STYLE = [
 
 // 一行练习句：注音 + 常速 / 慢速 + 中文
 const DrillLine = ({ row, lang, speechLang, showZh, active, badge }) => {
+  const { t, native } = useI18n();
   const audio = getDrillAudio(row.key);
   const speak = (rate) => speakText(row.text, rate, 1.0, null, speechLang, audio?.url);
   return (
@@ -40,14 +37,14 @@ const DrillLine = ({ row, lang, speechLang, showZh, active, badge }) => {
         <button type="button" onClick={() => speak(0.95)} className="text-left block">
           <ReadingText text={row.text} lang={lang} kana={row.kana} size="md" />
         </button>
-        {showZh && <div className="text-[11.5px] text-slate-600">{row.zh}</div>}
+        {showZh && <div className="text-[11.5px] text-slate-600">{localized(row.zh, native)}</div>}
       </div>
       <div className="flex items-center gap-1 shrink-0">
         <button
           type="button"
           onClick={() => speak(0.95)}
           className="p-1.5 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-600"
-          title="常速"
+          title={t('common.normal')}
         >
           <Volume2 className="w-3.5 h-3.5" />
         </button>
@@ -55,7 +52,7 @@ const DrillLine = ({ row, lang, speechLang, showZh, active, badge }) => {
           type="button"
           onClick={() => speak(0.6)}
           className="px-1.5 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-700 border border-amber-200 text-[10.5px] font-bold"
-          title="慢速"
+          title={t('common.slow')}
         >
           🐢
         </button>
@@ -73,8 +70,9 @@ export const CoreSentenceDetail = ({
   getReadCount,
   onIncrementReadCount
 }) => {
+  const { t, native } = useI18n();
   const sentences = sentencesByLang[targetLang] || sentencesByLang.en;
-  const item = sentences.find((s) => s.id === sentenceId) || sentences[0];
+  const item = coreView(sentences.find((s) => s.id === sentenceId) || sentences[0], native);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const [tab, setTab] = useState(initialTab === 'shadow' ? 'break' : initialTab);
   const [showZh, setShowZh] = useState(true);
@@ -93,18 +91,18 @@ export const CoreSentenceDetail = ({
   const playlist = useMemo(() => {
     const rows =
       tab === 'tense'
-        ? drills.tenses.flatMap((g) => g.rows.map((r) => ({ ...r, group: g.label })))
-        : drills.expand.map((r) => ({ ...r, group: r.label }));
+        ? drills.tenses.flatMap((g) => g.rows.map((r) => ({ ...r, group: localized(g.label, native) })))
+        : drills.expand.map((r) => ({ ...r, group: localized(r.label, native) }));
     return rows.map((r) => ({
       id: r.key,
       type: 'sentence',
       text: r.text,
-      cn: r.zh,
+      cn: localized(r.zh, native),
       title: r.group,
       audioUrl: getDrillAudio(r.key)?.url,
       speechLang: langConfig.speechLang
     }));
-  }, [tab, drills, langConfig.speechLang]);
+  }, [tab, drills, langConfig.speechLang, native]);
 
   useEffect(() => {
     if (!player.isPlaying || !player.currentItem) return;
@@ -119,8 +117,8 @@ export const CoreSentenceDetail = ({
   const playButtons = (
     <div className="flex items-center gap-1.5">
       {[
-        ['listen', Headphones, '🎧 磨耳朵连读', 'bg-blue-600 text-white', 'bg-blue-50 text-blue-700 border border-blue-200'],
-        ['shadow', Mic, '🗣️ 跟读留白连读', 'bg-purple-600 text-white', 'bg-purple-50 text-purple-700 border border-purple-200']
+        ['listen', Headphones, t('common.listen'), 'bg-blue-600 text-white', 'bg-blue-50 text-blue-700 border border-blue-200'],
+        ['shadow', Mic, t('common.shadowPlay'), 'bg-purple-600 text-white', 'bg-purple-50 text-purple-700 border border-purple-200']
       ].map(([mode, Icon, label, on, off]) => {
         const active = player.isPlaying && player.mode === mode;
         return (
@@ -131,7 +129,7 @@ export const CoreSentenceDetail = ({
             className={`flex items-center gap-1 px-2.5 py-1.5 rounded-lg text-xs font-black ${active ? on : off}`}
           >
             <Icon className="w-3.5 h-3.5" />
-            <span>{active ? (player.isPaused ? '▶ 继续' : '⏸ 暂停') : label}</span>
+            <span>{active ? (player.isPaused ? t('common.resume') : t('common.pause')) : label}</span>
           </button>
         );
       })}
@@ -141,7 +139,7 @@ export const CoreSentenceDetail = ({
         className="flex items-center gap-1 px-2 py-1.5 rounded-lg text-slate-500 hover:bg-slate-100 text-xs font-bold"
       >
         {showZh ? <EyeOff className="w-3.5 h-3.5" /> : <Eye className="w-3.5 h-3.5" />}
-        <span>{showZh ? '藏中文' : '看中文'}</span>
+        <span>{showZh ? t('common.glossHide') : t('common.glossShow')}</span>
       </button>
     </div>
   );
@@ -156,7 +154,7 @@ export const CoreSentenceDetail = ({
           className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 text-xs font-bold"
         >
           <ArrowLeft className="w-3.5 h-3.5" />
-          <span>返回 12 金句</span>
+          <span>{t('detail.back')}</span>
         </button>
         <div className="flex items-center gap-1 overflow-x-auto scrollbar-none">
           {sentences.map((s) => (
@@ -177,7 +175,7 @@ export const CoreSentenceDetail = ({
       {/* 本句 */}
       <div className="bg-white border border-blue-200 rounded-xl p-3 flex flex-wrap items-center justify-between gap-2">
         <div className="space-y-1 min-w-0">
-          <div className="text-[10.5px] font-bold text-blue-600">金句 #{item.id}</div>
+          <div className="text-[10.5px] font-bold text-blue-600">{t('detail.label', { id: item.id })}</div>
           <ReadingText text={text} lang={targetLang} kana={targetLang === 'ja' ? CORE_KANA_JA[item.id] : undefined} size="lg" />
           <div className="text-xs text-slate-600">{item.nat.join('')}</div>
         </div>
@@ -194,14 +192,14 @@ export const CoreSentenceDetail = ({
               readCount >= MASTERY_TARGET ? 'bg-emerald-50 text-emerald-700 border-emerald-200' : 'bg-slate-50 text-slate-500 border-slate-200'
             }`}
           >
-            跟读 {Math.min(readCount, MASTERY_TARGET)}/{MASTERY_TARGET}
+            {t('detail.count', { n: Math.min(readCount, MASTERY_TARGET), target: MASTERY_TARGET })}
           </span>
         </div>
       </div>
 
       {/* 分页 */}
       <div className="flex items-center gap-1 bg-stone-100 p-1 rounded-xl border border-stone-200/80 overflow-x-auto scrollbar-none">
-        {TABS.map(([id, label]) => (
+        {TABS.map((id) => (
           <button
             key={id}
             type="button"
@@ -210,7 +208,7 @@ export const CoreSentenceDetail = ({
               tab === id ? 'bg-white text-blue-700 shadow-2xs' : 'text-stone-600 hover:text-stone-900'
             }`}
           >
-            {label}
+            {t(`detail.tab.${id}`)}
           </button>
         ))}
       </div>
@@ -224,7 +222,7 @@ export const CoreSentenceDetail = ({
             onToggle={() => setExpanded((v) => !v)}
           />
           <div className="bg-white border border-rose-200 rounded-xl p-3 space-y-2">
-            <div className="text-xs font-black text-rose-700">🎤 跟读这一句：读满 {MASTERY_TARGET} 遍算掌握</div>
+            <div className="text-xs font-black text-rose-700">{t('detail.shadowHead', { n: MASTERY_TARGET })}</div>
             <PronunciationEvaluator
               targetSentence={text}
               targetLang={targetLang}
@@ -239,14 +237,14 @@ export const CoreSentenceDetail = ({
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-[11.5px] text-slate-600 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5 flex-1 min-w-[240px]">
-              💡 {drills.note}
+              💡 {localized(drills.note, native)}
             </p>
             {playButtons}
           </div>
           {drills.tenses.map((g) => (
             <div key={g.tense} className="space-y-1.5">
               <div className="text-xs font-black text-slate-800 flex items-center gap-2">
-                <span>{g.label}</span>
+                <span>{localized(g.label, native)}</span>
                 <span className="flex-1 border-t border-dashed border-slate-300" />
               </div>
               {g.rows.map((row, i) => (
@@ -259,7 +257,7 @@ export const CoreSentenceDetail = ({
                   active={activeKey === row.key}
                   badge={
                     <span className={`px-1.5 py-0.5 rounded border text-[10px] font-bold shrink-0 mt-1 ${FORM_STYLE[i] || FORM_STYLE[0]}`}>
-                      {row.form}
+                      {localized(row.form, native)}
                     </span>
                   }
                 />
@@ -273,7 +271,7 @@ export const CoreSentenceDetail = ({
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-[11.5px] text-slate-600 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5 flex-1 min-w-[240px]">
-              💡 {EXPAND_NOTE[targetLang]}
+              💡 {localized(EXPAND_NOTE[targetLang], native)}
             </p>
             {playButtons}
           </div>
@@ -291,7 +289,7 @@ export const CoreSentenceDetail = ({
                     <span className="w-5 h-5 rounded-full bg-indigo-600 text-white text-[10px] font-black flex items-center justify-center">
                       {i + 1}
                     </span>
-                    <span className="text-[9.5px] font-bold text-indigo-700 text-center leading-tight mt-0.5">{row.label}</span>
+                    <span className="text-[9.5px] font-bold text-indigo-700 text-center leading-tight mt-0.5">{localized(row.label, native)}</span>
                   </div>
                 }
               />
@@ -316,7 +314,7 @@ export const CoreSentenceDetail = ({
           isPaused={player.isPaused}
           mode={player.mode}
           onToggleMode={player.toggleMode}
-          title={`金句 #${item.id} · ${player.currentItem?.title || ''}`}
+          title={t('detail.barTitle', { id: item.id, group: player.currentItem?.title || '' })}
           progressText={`${player.currentIndex + 1} / ${playlist.length}`}
           currentText={player.currentItem?.text}
           currentCn={player.currentItem?.cn}

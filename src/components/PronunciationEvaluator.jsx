@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Mic, Play, Square, Award, Loader2 } from 'lucide-react';
 import { LANGUAGE_CONFIG, callGemini } from '../lib/core.js';
+import { useI18n, getNative } from '../i18n/index.js';
 
 // --- Pronunciation Evaluator with Real Audio Recording & Playback + 20x Muscle Memory Counter ---
 export const PronunciationEvaluator = ({
@@ -9,6 +10,7 @@ export const PronunciationEvaluator = ({
   readCount = 0,
   onIncrementCount
 }) => {
+  const { t, native } = useI18n();
   const [isRecording, setIsRecording] = useState(false);
   const [recognizedText, setRecognizedText] = useState('');
   const [aiFeedback, setAiFeedback] = useState('');
@@ -84,7 +86,7 @@ export const PronunciationEvaluator = ({
     if (!SpeechRec) {
       setTimeout(() => {
         stopRecording();
-        setAiFeedback('当前浏览器不支持语音识别文字，但您仍可点击右侧【听我的录音】对比原声并打卡！');
+        setAiFeedback(t('eval.noRecognition'));
       }, 2800);
       return;
     }
@@ -105,22 +107,21 @@ export const PronunciationEvaluator = ({
       }
 
       setLoadingFeedback(true);
+      const nativeAi = getNative(native).aiName;
       const prompt = `
-        用户正在跟读当前目标句（请严格且仅以此句作为唯一对比标准，绝不要虚构该句中没有的单词）：
-        目标句: "${targetSentence}"
-        语音识别出用户读的是: "${transcript}"
-        请用中文给出 45 字以内的简短、温和纠音建议（指出哪个词漏读或发音偏差，以及连读/重音小贴士）。
+        The learner is shadowing this target sentence. Compare only against it and never invent words that are not in it.
+        Target sentence: "${targetSentence}"
+        Speech recognition heard: "${transcript}"
+        In ${nativeAi}, give short, gentle pronunciation feedback (at most two short sentences): which words were missed or mispronounced, plus one tip on linking or stress.
       `;
-      const feedback = await callGemini(prompt, '你是温和专业的口语纠音教练。');
-      setAiFeedback(
-        feedback || '发音很清晰！建议继续保持节奏，多对比自己的录音与标准范读。'
-      );
+      const feedback = await callGemini(prompt, `You are a gentle, professional pronunciation coach. Reply in ${nativeAi}.`);
+      setAiFeedback(feedback || t('eval.goodDefault'));
       setLoadingFeedback(false);
     };
 
     recognition.onerror = () => {
       stopRecording();
-      setAiFeedback('未检测到清晰语音，请靠近麦克风再试一次，或直接点击 +1 打卡。');
+      setAiFeedback(t('eval.noSpeech'));
     };
 
     recognition.onend = () => {
@@ -163,7 +164,7 @@ export const PronunciationEvaluator = ({
           }`}
         >
           <Mic className={`w-3.5 h-3.5 ${isRecording ? 'text-white' : 'text-rose-500'}`} />
-          <span>{isRecording ? '正在录音 (点击停止)...' : '🎤 录音测评'}</span>
+          <span>{isRecording ? t('eval.recording') : t('eval.record')}</span>
         </button>
 
         {audioUrl && (
@@ -175,12 +176,12 @@ export const PronunciationEvaluator = ({
             {isPlayingUserAudio ? (
               <>
                 <Square className="w-3 h-3 fill-current" />
-                <span>停止回放</span>
+                <span>{t('eval.stopPlayback')}</span>
               </>
             ) : (
               <>
                 <Play className="w-3 h-3 fill-current" />
-                <span>▶️ 听我的录音</span>
+                <span>{t('eval.playMine')}</span>
               </>
             )}
           </button>
@@ -188,7 +189,7 @@ export const PronunciationEvaluator = ({
 
         <div className="flex items-center gap-1.5 bg-slate-50 border border-slate-200/80 px-2.5 py-1 rounded-lg text-xs">
           <Award className={`w-3.5 h-3.5 ${readCount >= 20 ? 'text-amber-500' : 'text-slate-400'}`} />
-          <span className="text-slate-600 font-medium">肌肉记忆跟读:</span>
+          <span className="text-slate-600 font-medium">{t('eval.counter')}</span>
           <span className={`font-extrabold ${readCount >= 20 ? 'text-emerald-600' : 'text-blue-600'}`}>
             {readCount}/20
           </span>
@@ -197,7 +198,7 @@ export const PronunciationEvaluator = ({
             onClick={() => onIncrementCount && onIncrementCount(targetSentence)}
             className="ml-1 px-1.5 py-0.5 rounded bg-blue-600 hover:bg-blue-700 text-white text-[10.5px] font-bold transition-colors"
           >
-            +1 打卡
+            {t('eval.plusOne')}
           </button>
         </div>
       </div>
@@ -206,7 +207,7 @@ export const PronunciationEvaluator = ({
         <div className="bg-slate-50/90 border border-slate-200/80 rounded-lg p-2 text-xs space-y-1">
           {recognizedText && (
             <div className="text-slate-600">
-              <span>识别结果: </span>
+              <span>{t('eval.recognized')}</span>
               <span className="font-mono font-semibold text-slate-800 bg-white px-1.5 py-0.5 rounded border border-slate-200">
                 {recognizedText}
               </span>
@@ -215,12 +216,12 @@ export const PronunciationEvaluator = ({
           {loadingFeedback ? (
             <div className="flex items-center gap-1.5 text-blue-600">
               <Loader2 className="w-3.5 h-3.5 animate-spin" />
-              <span>AI 正在分析您的发音细节...</span>
+              <span>{t('eval.analyzing')}</span>
             </div>
           ) : (
             aiFeedback && (
               <div className="text-slate-700 leading-relaxed">
-                <strong className="text-blue-600">AI 纠音: </strong>
+                <strong className="text-blue-600">{t('eval.aiLabel')}</strong>
                 {aiFeedback}
               </div>
             )

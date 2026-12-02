@@ -7,7 +7,8 @@ import {
   FileText,
   Settings,
   KeyRound,
-  Headphones
+  Headphones,
+  Info
 } from 'lucide-react';
 
 import {
@@ -29,8 +30,11 @@ import { ReadingAidToggle } from './components/ReadingText.jsx';
 import { ReadingAidContext } from './lib/readingAid.js';
 import { sentencesByLang } from './data/sentences.js';
 import { MASTERY_TARGET, coreText } from './components/TabDeconstruction.jsx';
+import { AboutModal } from './components/AboutModal.jsx';
+import { I18nContext, NATIVE_LANGS, translate } from './i18n/index.js';
 
 const READING_AID_KEY = 'dd_reading_aid_v1';
+const NATIVE_KEY = 'dd_native_v1';
 
 // --- Main App Component ---
 export default function App() {
@@ -43,7 +47,28 @@ export default function App() {
   const [customApiKey, setCustomApiKey] = useState(() => loadFromStorage(STORAGE_KEYS.API_KEY, ''));
   const [showAid, setShowAid] = useState(() => loadFromStorage(READING_AID_KEY, true));
   const [earOpen, setEarOpen] = useState(false);
+  const [aboutOpen, setAboutOpen] = useState(false);
   const aidValue = useMemo(() => ({ show: showAid, setShow: setShowAid }), [showAid]);
+
+  // 学习者的母语：决定界面文字和释义用哪种语言；要学的语言不能和母语相同
+  const [native, setNativeState] = useState(() => {
+    const saved = loadFromStorage(NATIVE_KEY, 'zh');
+    return NATIVE_LANGS.some((n) => n.code === saved && n.ready) ? saved : 'zh';
+  });
+  const setNative = (code) => {
+    setNativeState(code);
+    if (code === targetLang) {
+      const other = Object.keys(LANGUAGE_CONFIG).find((c) => c !== code);
+      if (other) setTargetLang(other);
+    }
+  };
+  const i18nValue = useMemo(() => ({ native, setNative, t: (key, vars) => translate(native, key, vars) }), [native, targetLang]);
+  const { t } = i18nValue;
+
+  useEffect(() => {
+    saveToStorage(NATIVE_KEY, native);
+    document.documentElement.lang = native === 'zh' ? 'zh-CN' : native;
+  }, [native]);
 
   useEffect(() => {
     saveToStorage(READING_AID_KEY, showAid);
@@ -69,18 +94,20 @@ export default function App() {
   };
 
   const tabs = [
-    { id: 'map', label: '0. 🗺️ 概览', icon: MapIcon },
-    { id: 'zero', label: '1. 🗣️ 发音', icon: Volume2 },
-    { id: 'words', label: '2. 🧱 单词', icon: Layers },
-    { id: 'sentences', label: '3. 🔑 句子', icon: SentenceIcon },
-    { id: 'reading', label: '4. 📝 短文', icon: FileText }
+    { id: 'map', label: t('nav.map'), icon: MapIcon },
+    { id: 'zero', label: t('nav.zero'), icon: Volume2 },
+    { id: 'words', label: t('nav.words'), icon: Layers },
+    { id: 'sentences', label: t('nav.sentences'), icon: SentenceIcon },
+    { id: 'reading', label: t('nav.reading'), icon: FileText }
   ];
+  const targetLangs = Object.values(LANGUAGE_CONFIG).filter((l) => l.code !== native);
 
   const coreList = sentencesByLang[targetLang] || sentencesByLang.en;
   const totalMastered = coreList.filter((item) => (readCounts[coreText(item, targetLang)] || 0) >= MASTERY_TARGET).length;
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
 
   return (
+    <I18nContext.Provider value={i18nValue}>
     <ReadingAidContext.Provider value={aidValue}>
     <div className="min-h-screen bg-[#F9F9FB] text-stone-800 font-sans p-2 md:p-3 pb-24">
       <div className="max-w-7xl mx-auto space-y-2.5">
@@ -95,7 +122,7 @@ export default function App() {
                 </h1>
                 {/* Language Switcher */}
                 <div className="flex items-center gap-1 bg-slate-100 p-0.5 rounded-lg border border-slate-200">
-                  {Object.values(LANGUAGE_CONFIG).map((l) => (
+                  {targetLangs.map((l) => (
                     <button
                       key={l.code}
                       type="button"
@@ -106,16 +133,31 @@ export default function App() {
                           : 'text-slate-600 hover:text-slate-900'
                       }`}
                     >
-                      {l.flag} {l.name}
+                      {l.flag} {t(`lang.${l.code}`)}
                     </button>
                   ))}
                 </div>
               </div>
               <p className="text-[11px] text-slate-500 mt-0.5">
-                Tim Ferriss 12句解构法 · {langConfig.name}从零破冰与肌肉记忆引擎（12 金句已掌握{' '}
-                <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length}，每句跟读满 {MASTERY_TARGET} 遍算掌握）
+                {t('app.tagline', { lang: t(`lang.${targetLang}`) })}（{t('app.mastery')}{' '}
+                <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length}，{t('app.masteryRule', { n: MASTERY_TARGET })}）
               </p>
-              <div className="flex items-center gap-1.5 mt-1.5">
+              <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
+                <label className="flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold border bg-white text-slate-600 border-slate-200">
+                  <span>{t('app.native')}</span>
+                  <select
+                    value={native}
+                    onChange={(e) => setNative(e.target.value)}
+                    className="bg-transparent font-bold text-slate-800 outline-none"
+                  >
+                    {NATIVE_LANGS.map((n) => (
+                      <option key={n.code} value={n.code} disabled={!n.ready}>
+                        {n.name}
+                        {n.ready ? '' : ` (${t('app.comingSoon')})`}
+                      </option>
+                    ))}
+                  </select>
+                </label>
                 <ReadingAidToggle />
                 <button
                   type="button"
@@ -123,7 +165,15 @@ export default function App() {
                   className="px-2.5 py-1 rounded-lg text-xs font-bold border bg-blue-50 text-blue-700 border-blue-200 flex items-center gap-1"
                 >
                   <Headphones className="w-3.5 h-3.5" />
-                  <span>磨耳朵电台</span>
+                  <span>{t('app.ear')}</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setAboutOpen(true)}
+                  className="px-2.5 py-1 rounded-lg text-xs font-bold border bg-white text-slate-600 border-slate-200 flex items-center gap-1"
+                >
+                  <Info className="w-3.5 h-3.5" />
+                  <span>{t('app.about')}</span>
                 </button>
               </div>
             </div>
@@ -134,21 +184,21 @@ export default function App() {
               className="lg:hidden px-2.5 py-1 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold flex items-center gap-1"
             >
               <Settings className="w-3.5 h-3.5" />
-              <span>API</span>
+              <span>{t('app.apiShort')}</span>
             </button>
           </div>
 
           {/* Navigation Tabs + Settings */}
           <div className="flex items-center gap-1.5 w-full lg:w-auto overflow-hidden">
             <nav className="flex items-center gap-1 bg-stone-100 p-1 rounded-xl border border-stone-200/80 overflow-x-auto max-w-full scrollbar-none">
-              {tabs.map((t) => {
-                const Icon = t.icon;
-                const active = activeTab === t.id;
+              {tabs.map((tab) => {
+                const Icon = tab.icon;
+                const active = activeTab === tab.id;
                 return (
                   <button
-                    key={t.id}
+                    key={tab.id}
                     type="button"
-                    onClick={() => setActiveTab(t.id)}
+                    onClick={() => setActiveTab(tab.id)}
                     className={`flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-bold transition-all shrink-0 whitespace-nowrap ${
                       active
                         ? 'bg-blue-600 text-white shadow-2xs'
@@ -156,7 +206,7 @@ export default function App() {
                     }`}
                   >
                     <Icon className="w-3.5 h-3.5 shrink-0" />
-                    <span>{t.label}</span>
+                    <span>{tab.label}</span>
                   </button>
                 );
               })}
@@ -166,10 +216,10 @@ export default function App() {
               type="button"
               onClick={() => setShowApiModal(true)}
               className="hidden lg:flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-700 text-xs font-bold border border-stone-200/80"
-              title="配置自定义 API Key (BYOK)"
+              title={t('app.apiTitle')}
             >
               <KeyRound className="w-3.5 h-3.5 text-blue-600" />
-              <span>API设置</span>
+              <span>{t('app.api')}</span>
             </button>
           </div>
         </header>
@@ -211,7 +261,9 @@ export default function App() {
       />
 
       <EarTrainer targetLang={targetLang} open={earOpen} onClose={() => setEarOpen(false)} />
+      <AboutModal open={aboutOpen} onClose={() => setAboutOpen(false)} />
     </div>
     </ReadingAidContext.Provider>
+    </I18nContext.Provider>
   );
 }

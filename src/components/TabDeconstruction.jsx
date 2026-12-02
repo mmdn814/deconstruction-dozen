@@ -6,18 +6,26 @@ import { MiniSentenceVisualizer, WordWithTooltip } from './SentenceVisualizer.js
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { CoreSentenceDetail } from './CoreSentenceDetail.jsx';
+import { useI18n } from '../i18n/index.js';
 
 export const MASTERY_TARGET = 20;
 export const coreText = (item, lang) => (lang === 'ja' ? item.en.join('') : item.en.join(' '));
 
+// 按学习者母语取这一句的讲解：数据里可以加 byNative.<母语> = { lit, nat, mapping, trap, workplaceCn, cn }，
+// 没有时用原来的中文版本
+export const coreView = (item, native) =>
+  native !== 'zh' && item.byNative?.[native] ? { ...item, ...item.byNative[native] } : item;
+
 // 卡片底部的练习入口：变时态 / 扩句 / 造句 / 跟读进度
-const PracticeRow = ({ readCount, onOpen }) => (
+const PracticeRow = ({ readCount, onOpen }) => {
+  const { t } = useI18n();
+  return (
   <div className="flex flex-wrap items-center gap-1.5 pt-2 border-t border-stone-100">
     {[
-      ['tense', '⏱ 变时态'],
-      ['expand', '📈 扩句'],
-      ['build', '🧩 造句'],
-      ['shadow', `🎤 跟读 ${Math.min(readCount, MASTERY_TARGET)}/${MASTERY_TARGET}`]
+      ['tense', t('practice.tense')],
+      ['expand', t('practice.expand')],
+      ['build', t('practice.build')],
+      ['shadow', t('practice.shadow', { n: Math.min(readCount, MASTERY_TARGET), target: MASTERY_TARGET })]
     ].map(([tab, label]) => (
       <button
         key={tab}
@@ -33,10 +41,13 @@ const PracticeRow = ({ readCount, onOpen }) => (
       </button>
     ))}
   </div>
-);
+  );
+};
 
 // 一张 12 金句拆解卡片（彩色连线、悬停释义、常速/慢速、避坑与职场演进）
-export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isCurrentActive = false, footer = null }) => {
+export const DeconstructionCard = ({ item: rawItem, targetLang, isExpanded, onToggle, isCurrentActive = false, footer = null }) => {
+  const { t, native } = useI18n();
+  const item = coreView(rawItem, native);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const fullCoreSentence = targetLang === 'ja' ? item.en.join('') : item.en.join(' ');
   const workplaceWords = item.workplace.split(' ');
@@ -62,14 +73,14 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
         <div className="flex-1 min-w-0">
           <div className="flex items-center justify-between gap-2 mb-1">
             <span className="text-[10.5px] font-semibold text-stone-400 truncate">
-              悬停单词看释义 · 点击发音
+              {t('dec.hover')}
             </span>
             <div className="flex items-center gap-1 shrink-0">
               <button
                 type="button"
                 onClick={() => speakText(fullCoreSentence, 0.95, 1.0, null, langConfig.speechLang, coreAudioUrl)}
                 className="p-1 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-600 transition-colors"
-                title="常速整句朗读"
+                title={t('dec.normalTitle')}
               >
                 <Volume2 className="w-3.5 h-3.5" />
               </button>
@@ -77,9 +88,9 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
                 type="button"
                 onClick={() => speakText(fullCoreSentence, 0.62, 1.0, null, langConfig.speechLang, coreAudioUrl)}
                 className="px-1.5 py-0.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10.5px] font-bold transition-colors"
-                title="0.65x 慢速朗读"
+                title={t('dec.slowTitle')}
               >
-                🐢 慢速
+                {t('common.slow')}
               </button>
             </div>
           </div>
@@ -102,7 +113,7 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
             onClick={() => toggleExpand(item.id)}
             className="text-[11px] font-bold text-stone-500 hover:text-stone-800 flex items-center gap-1 transition-colors"
           >
-            <span>{isExpanded ? '收起避坑与职场演进' : '查看避坑雷区与职场演进'}</span>
+            <span>{isExpanded ? t('dec.collapse') : t('dec.expand')}</span>
             {isExpanded ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
           </button>
         </div>
@@ -111,7 +122,7 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
           <div className="space-y-1.5 pt-1 animate-in fade-in duration-150">
             <div className="flex items-start gap-2">
               <span className="px-1.5 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200/70 font-bold text-[10.5px] shrink-0 mt-0.5">
-                陷阱
+                {t('dec.trap')}
               </span>
               <p className="text-stone-600 leading-relaxed text-[11.5px]">{item.trap}</p>
             </div>
@@ -120,13 +131,13 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center flex-wrap gap-1 min-w-0">
                   <span className="px-1.5 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200/70 font-bold text-[10.5px] shrink-0 mr-1">
-                    职场
+                    {t('dec.work')}
                   </span>
                   <button
                     type="button"
                     onClick={() => speakText(item.workplace, 0.95, 1.0, null, langConfig.speechLang, workplaceAudioUrl)}
                     className="text-emerald-600 hover:text-emerald-700 p-0.5 shrink-0"
-                    title="朗读职场例句"
+                    title={t('dec.workTitle')}
                   >
                     <Volume2 className="w-3.5 h-3.5" />
                   </button>
@@ -138,7 +149,7 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
                     onClick={() => speakText(item.workplace, 0.62, 1.0, null, langConfig.speechLang, workplaceAudioUrl)}
                     className="px-1.5 py-0.5 rounded-full bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold ml-1 shrink-0"
                   >
-                    🐢 慢速
+                    {t('common.slow')}
                   </button>
                 </div>
               </div>
@@ -146,7 +157,7 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
               {item.workplaceCn && (
                 <div className="text-xs text-stone-600 flex items-center gap-2 border-t border-stone-200/60 pt-1.5 mt-1">
                   <span className="text-[10px] font-bold text-emerald-700 bg-emerald-100/70 px-1.5 py-0.5 rounded shrink-0">
-                    释义
+                    {t('dec.gloss')}
                   </span>
                   <span className="text-stone-700 font-medium">{item.workplaceCn}</span>
                 </div>
@@ -162,6 +173,7 @@ export const DeconstructionCard = ({ item, targetLang, isExpanded, onToggle, isC
 
 // --- TAB 2: 12 Sentences Deconstruction (2-Column Grid with Expandable Trap & Workplace) ---
 export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCount }) => {
+  const { t, native } = useI18n();
   const sentences = sentencesByLang[targetLang] || sentencesByLang.en;
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const [expandedMap, setExpandedMap] = useState({});
@@ -178,10 +190,10 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
         cn: s.cn,
         audioUrl: `/audio/core/${targetLang}/core_${s.id}.mp3`,
         speechLang: langConfig.speechLang,
-        title: `核心句 #${s.id} · ${s.cn}`
+        title: t('dec.itemTitle', { id: s.id, gloss: coreView(s, native).cn })
       };
     });
-  }, [sentences, targetLang, langConfig.speechLang]);
+  }, [sentences, targetLang, langConfig.speechLang, native, t]);
 
   useEffect(() => {
     if (player.isPlaying && player.currentItem) {
@@ -222,7 +234,7 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
       {/* Top Controller Bar */}
       <div className="bg-stone-50/80 border border-stone-200/90 rounded-xl p-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 shadow-2xs">
         <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5">
-          <span className="text-[11px] font-bold text-stone-500 shrink-0 mr-1">快速跳转:</span>
+          <span className="text-[11px] font-bold text-stone-500 shrink-0 mr-1">{t('dec.jump')}</span>
           {sentences.map((s) => (
             <a
               key={s.id}
@@ -244,13 +256,13 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
                 ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-200'
                 : 'bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200'
             }`}
-            title="自动顺序朗读 12 句：单句停顿 1.2 秒"
+            title={t('dec.listenTitle')}
           >
             <Headphones className="w-3.5 h-3.5" />
             <span>
               {player.isPlaying && player.mode === 'listen'
-                ? (player.isPaused ? '▶ 继续磨耳朵' : '⏸ 暂停磨耳朵')
-                : '🎧 磨耳朵连读'}
+                ? (player.isPaused ? t('common.resume') : t('common.pause'))
+                : t('common.listen')}
             </span>
           </button>
 
@@ -262,13 +274,13 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
                 ? 'bg-purple-600 hover:bg-purple-700 text-white shadow-purple-200'
                 : 'bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200'
             }`}
-            title="自动顺序朗读 12 句：单句停顿 3.0 秒留足跟读时间"
+            title={t('dec.shadowTitle')}
           >
             <Mic className="w-3.5 h-3.5" />
             <span>
               {player.isPlaying && player.mode === 'shadow'
-                ? (player.isPaused ? '▶ 继续跟读' : '⏸ 暂停跟读')
-                : '🗣️ 跟读留白连读'}
+                ? (player.isPaused ? t('common.resume') : t('common.pause'))
+                : t('common.shadowPlay')}
             </span>
           </button>
         </div>
@@ -300,7 +312,7 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
         isPaused={player.isPaused}
         mode={player.mode}
         onToggleMode={player.toggleMode}
-        title={player.currentItem?.title || '12 句核心拆解'}
+        title={player.currentItem?.title || t('dec.barTitle')}
         progressText={`${player.currentIndex + 1} / ${playlist.length}`}
         currentText={player.currentItem?.text}
         currentCn={player.currentItem?.cn}
