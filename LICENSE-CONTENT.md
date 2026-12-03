@@ -1,7 +1,7 @@
 # 内容与音频授权 · Content and audio licenses
 
-本仓库的**代码**使用 MIT 授权（见 `LICENSE`）。**学习内容和音频**不在 MIT 授权范围内，按下表分别授权。
-The **code** in this repository is MIT-licensed (see `LICENSE`). **Learning content and audio** are not covered by the MIT license; they are licensed as listed below.
+本仓库的**代码**使用 GNU AGPL-3.0（或更高版本）授权（见 `LICENSE`）。**学习内容和音频**不在代码授权范围内，按下表分别授权。
+The **code** in this repository is licensed under the GNU AGPL-3.0 or later (see `LICENSE`). **Learning content and audio** are not covered by the code license; they are licensed as listed below.
 
 ## 1. 本项目原创内容 · Original content — CC BY-SA 4.0
 
@@ -32,7 +32,13 @@ The remaining `.mp3` files under `public/audio/` (`core/`, `map/`, `phonemes/`, 
 
 `public/audio/ipa/*_isolation.mp3` were downloaded from a third-party repository (see `scripts/fetch-oxford-ipa.sh`). Their original license is unconfirmed; they are not licensed by this repository and are planned to be replaced.
 
-## 5. 外部服务 · External services
+## 5. 参考的书籍 · Books referenced
+
+本项目参考了 I. A. Richards 与 Christine M. Gibson 的《English Through Pictures》的分级看图教学思路，但**仓库中不包含这本书的任何内容**（扫描图、句子、音频都已从全部历史记录中删除）。本项目的句子和插图均为原创。
+
+The graded picture-based approach of *English Through Pictures* by I. A. Richards and Christine M. Gibson inspired this project, but **no content from the book is included in this repository** (scans, sentences and audio have been removed from the entire history). All sentences and illustrations here are original.
+
+## 6. 外部服务 · External services
 
 单词发音目前直接播放有道词典的在线音频，这些音频不在本仓库中，也不在本仓库授权范围内。
 Word pronunciation currently streams audio from Youdao Dictionary online; that audio is not part of, or licensed by, this repository.

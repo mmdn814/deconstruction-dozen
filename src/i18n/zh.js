@@ -227,7 +227,7 @@ export default {
   'about.how.body':
     '按顶部 0 → 4 的顺序：先在「概览」看清语言的全貌，再练发音、单词、句子，最后用短文练习。打开「注音」可以看到罗马音、音标或音节；「磨耳朵电台」适合通勤时连续听。',
   'about.open.title': '开源',
-  'about.open.body': '代码使用 MIT 授权；本项目原创的句子、讲解、词表和插图使用 CC BY-SA 4.0 授权。欢迎在 GitHub 上提问题或参与改进。',
+  'about.open.body': '代码使用 AGPL-3.0 授权，本项目原创的句子、讲解、词表和插图使用 CC BY-SA 4.0 授权：任何人都可以拿去改造成自己想要的样子，唯一的要求是署名，并且用同样的方式开源。欢迎在 GitHub 上提问题或参与改进。',
   'about.open.link': '在 GitHub 上查看源码',
   'about.audio.title': '声音从哪里来',
   'about.audio.body':
@@ -238,5 +238,5 @@ export default {
     '本网站是托管在 GitHub Pages 上的静态页面，没有自己的后台，也不做任何统计；单词发音会从有道词典在线加载。学习进度、你贴的短文和 API Key 只保存在你这台设备的浏览器里。录音跟读时，浏览器自带的语音识别会把录音发给浏览器厂商（如 Google、Apple）转成文字；使用 AI 功能时，文字会从你的浏览器直接发给你在「API 设置」里选择的 AI 服务。',
   'about.thanks.title': '方法来源',
   'about.thanks.body':
-    'Tim Ferriss 的 12 句解构法；Gabriel Wyner《Fluent Forever》的发音先行与最小对立体；分级看图直接教学法；Michel Thomas 的积木式拼句。'
+    'Tim Ferriss 的 12 句解构法；I. A. Richards 与 Christine M. Gibson《English Through Pictures》的分级看图教学（本项目没有使用书中内容，句子和插图均为原创）；Gabriel Wyner《Fluent Forever》的发音先行与最小对立体；Michel Thomas 的积木式拼句。'
 };
