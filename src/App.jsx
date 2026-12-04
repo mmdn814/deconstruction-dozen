@@ -137,7 +137,7 @@ export default function App() {
                       key={l.code}
                       type="button"
                       onClick={() => setTargetLang(l.code)}
-                      className={`px-2 py-0.5 rounded-md text-xs font-bold capitalize transition-all ${
+                      className={`px-2 py-0.5 rounded-md text-xs font-bold capitalize whitespace-nowrap transition-all ${
                         targetLang === l.code
                           ? 'bg-white text-blue-600 shadow-2xs'
                           : 'text-slate-600 hover:text-slate-900'
