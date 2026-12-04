@@ -5,8 +5,22 @@
 import part1 from './part1.json';
 import part2 from './part2.json';
 import audioManifest from './audio.json';
+import { LOCALES } from '../../i18n/index.js';
 
-export const LADDER_LESSONS = [...part1, ...part2].map((lesson) => ({
+// 课名和提示：JSON 里有中文和英语；其他母语写在 src/locales/<母语>/content/ladder.js（[课名, 提示]）
+const withLocales = (lesson) => {
+  const title = { ...lesson.title };
+  const note = { ...lesson.note };
+  Object.values(LOCALES).forEach(({ meta, content }) => {
+    const own = content?.ladder?.[lesson.id];
+    if (!own) return;
+    if (own[0]) title[meta.code] = own[0];
+    if (own[1]) note[meta.code] = own[1];
+  });
+  return { ...lesson, title, note };
+};
+
+export const LADDER_LESSONS = [...part1, ...part2].map(withLocales).map((lesson) => ({
   ...lesson,
   sentences: lesson.s.map(([en, zh, ja, kana, es], idx) => ({
     key: `${lesson.id}_${idx}`,

@@ -86,13 +86,14 @@ export const TabWords = ({ targetLang }) => {
     }));
   }, [targetLang, native]);
 
-  // 词表自带中文释义；其他母语从 src/data/glosses/<母语>/ 取
+  // 词表自带中文释义；其他母语从 src/locales/<母语>/glosses/ 取，缺的留空（不显示中文）
   const getThemeWords = useCallback((tid) => {
     if (tid === CORE_THEME_ID) return coreWords;
     const raw = wordFiles[`../data/words/${targetLang}/${tid}.txt`];
     const list = raw ? parseWordFile(raw) : [];
+    if (native === 'zh') return list;
     const gloss = wordGlossesFor(native, targetLang, tid);
-    return gloss ? list.map((x, i) => ({ ...x, cn: gloss(x.w, i) || x.cn })) : list;
+    return list.map((x, i) => ({ ...x, cn: gloss ? gloss(x.w, i) : '' }));
   }, [targetLang, coreWords, native]);
 
   // AI 加的词按「母语 + 语言」分开存，释义语言才对得上

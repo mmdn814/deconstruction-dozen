@@ -2,6 +2,6 @@
 import ui from './ui.js';
 
 export default {
-  meta: { code: 'zh', name: '中文', speechLang: 'zh-CN', aiName: '简体中文', htmlLang: 'zh-CN', order: 1 },
+  meta: { code: 'zh', name: '中文', speechLang: 'zh-CN', aiName: '简体中文', htmlLang: 'zh-CN', paren: ['（', '，', '）'], order: 1 },
   ui
 };

@@ -2,7 +2,7 @@
 import { LANGUAGE_CONFIG, IPA_AUDIO_MAP, getIpaAudioUrl, getWordAudioUrl } from './core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { sentencesByLang } from '../data/sentences.js';
-import { drillsFor, coreFor, localizeData } from '../i18n/content.js';
+import { drillsFor, coreFor, localizeData, wordGlossesFor } from '../i18n/content.js';
 import { getDrillAudio } from '../data/drillAudio.js';
 import { LADDER_LESSONS, getLadderAudio } from '../data/ladder/index.js';
 import { WORD_THEMES } from '../data/wordThemes.js';
@@ -48,6 +48,7 @@ const wordItems = (lang, themeId, native) => {
   const speechLang = LANGUAGE_CONFIG[lang].speechLang;
   return ids.flatMap((tid) => {
     const raw = wordFiles[`../data/words/${lang}/${tid}.txt`] || '';
+    const gloss = wordGlossesFor(native, lang, tid);
     return String(raw)
       .split('\n')
       .filter(Boolean)
@@ -59,7 +60,7 @@ const wordItems = (lang, themeId, native) => {
           type: 'word',
           text: lang === 'ja' && reading ? reading : clean,
           displayText: word,
-          cn: native === 'zh' ? zh || '' : '',
+          cn: gloss ? gloss(word, i) : native === 'zh' ? zh || '' : '',
           audioUrl: getWordAudioUrl(clean, lang),
           speechLang
         };

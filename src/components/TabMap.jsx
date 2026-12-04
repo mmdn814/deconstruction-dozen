@@ -384,6 +384,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
   const { t, native } = useI18n();
   const J = useMemo(() => applyOverlay({ ...JA_RAW }, getPack(native, 'langMap')?.ja), [native]);
   const esSpec = useMemo(() => applyOverlay(MAP_ES, getPack(native, 'langMap')?.es), [native]);
+  const enSpec = useMemo(() => applyOverlay(MAP_EN, getPack(native, 'langMap')?.en), [native]);
   const zData = useMemo(() => localizeData(zeroToOneDataByLang, 'zeroToOne', native), [native]);
   const mapCtx = useMemo(() => ({ J, t }), [J, t]);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
@@ -475,7 +476,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     });
 
     // 2.2 一分钟看懂句子 (5 阶)
-    const spec = targetLang === 'es' ? esSpec : MAP_EN;
+    const spec = targetLang === 'es' ? esSpec : enSpec;
     const ladderBlock = spec.posters.flatMap((p) => p.blocks).find((b) => b.t === 'ladder');
     if (ladderBlock) {
       ladderBlock.lines.forEach((line, li) => {
@@ -492,7 +493,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     }
 
     return list;
-  }, [targetLang, langConfig.speechLang, J, esSpec, zData, t]);
+  }, [targetLang, langConfig.speechLang, J, esSpec, enSpec, zData, t]);
 
   useEffect(() => {
     if (player.isPlaying && player.currentItem) {
@@ -572,7 +573,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
       </div>
 
       {/* Main Map Posters Grid */}
-      {targetLang === 'en' && <DataMap spec={MAP_EN} activeId={player.currentItem?.id} />}
+      {targetLang === 'en' && <DataMap spec={enSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'es' && <DataMap spec={esSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'ja' && (
         <MapCtx.Provider value={mapCtx}>

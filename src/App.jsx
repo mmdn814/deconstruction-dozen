@@ -64,6 +64,8 @@ export default function App() {
   };
   const i18nValue = useMemo(() => ({ native, setNative, t: (key, vars) => translate(native, key, vars) }), [native, targetLang]);
   const { t } = i18nValue;
+  // 页面顶部括号里的标点按母语习惯（中文：（，）；日语：（、）；其他：( , )）
+  const paren = getNative(native).paren || [' (', ', ', ')'];
 
   // 打开时如果保存的目标语言和母语相同（例如母语是英语、上次学的也是英语），换成另一门语言
   useEffect(() => {
@@ -135,7 +137,7 @@ export default function App() {
                       key={l.code}
                       type="button"
                       onClick={() => setTargetLang(l.code)}
-                      className={`px-2 py-0.5 rounded-md text-xs font-bold transition-all ${
+                      className={`px-2 py-0.5 rounded-md text-xs font-bold capitalize transition-all ${
                         targetLang === l.code
                           ? 'bg-white text-blue-600 shadow-2xs'
                           : 'text-slate-600 hover:text-slate-900'
@@ -147,11 +149,11 @@ export default function App() {
                 </div>
               </div>
               <p className="text-[11px] text-slate-500 mt-0.5">
-                {t('app.tagline', { lang: t(`lang.${targetLang}`) })}{native === 'zh' ? '（' : ' ('}
+                {t('app.tagline', { lang: t(`lang.${targetLang}`) })}{paren[0]}
                 <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length} {t('app.mastery')}
-                {native === 'zh' ? '，' : ', '}
+                {paren[1]}
                 {t('app.masteryRule', { n: MASTERY_TARGET })}
-                {native === 'zh' ? '）' : ')'}
+                {paren[2]}
               </p>
               <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
                 <label className="flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold border bg-white text-slate-600 border-slate-200">
