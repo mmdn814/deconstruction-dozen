@@ -1,0 +1,163 @@
+いい|good
+良い|good (written)
+悪い|bad
+大きい|big
+小さい|small
+高い|tall; high / expensive
+安い|cheap
+低い|low
+長い|long
+短い|short
+広い|spacious; wide
+狭い|narrow; cramped
+太い|thick (round)
+細い|thin; slender
+厚い|thick (flat)
+薄い|thin / weak (taste)
+重い|heavy
+軽い|light
+新しい|new
+古い|old (things)
+速い|fast
+近い|near
+遠い|far
+暑い|hot (weather)
+寒い|cold (weather)
+熱い|hot (to the touch)
+冷たい|cold (to the touch)
+暖かい|warm
+涼しい|cool
+明るい|bright / cheerful
+暗い|dark
+うるさい|noisy
+静か|quiet
+賑やか|lively
+綺麗|pretty / clean
+汚い|dirty
+美しい|beautiful
+可愛い|cute
+かっこいい|cool; good-looking
+素敵|lovely
+おいしい|delicious
+まずい|tastes bad / awkward
+甘い|sweet
+辛い|spicy
+苦い|bitter
+酸っぱい|sour
+しょっぱい|salty
+濃い|strong; thick (flavor, color)
+硬い|hard
+柔らかい|soft
+丸い|round
+四角い|square
+深い|deep
+浅い|shallow
+難しい|difficult
+易しい|easy
+優しい|kind; gentle
+簡単|simple; easy
+複雑|complicated
+便利|convenient
+不便|inconvenient
+忙しい|busy
+暇|free (not busy)
+大変|tough / terrible
+楽|easy; comfortable
+大切|important; precious
+大事|important
+重要|important (formal)
+必要|necessary
+危ない|dangerous
+危険|dangerous (formal)
+安全|safe
+丈夫|sturdy
+大丈夫|all right; OK
+正しい|correct
+変|strange
+おかしい|strange / funny
+普通|normal; ordinary
+特別|special
+有名|famous
+人気|popular
+親切|kind; helpful
+丁寧|polite / careful
+真面目|serious; diligent
+正直|honest
+上手|good at
+下手|bad at
+得意|good at; one's strong point
+苦手|weak at / dislike
+立派|splendid
+偉い|great; admirable
+賢い|smart
+厳しい|strict
+詳しい|detailed / knowledgeable
+珍しい|rare
+素晴らしい|wonderful
+ひどい|terrible; awful
+すごい|amazing
+すばやい|quick
+眩しい|dazzling
+懐かしい|nostalgic
+羨ましい|envious
+うまい|tasty / skillful
+欲しい|to want (a thing)
+足りない|not enough
+少しずつ|little by little
+無理|impossible / unreasonable
+駄目|no good; not allowed
+色々|various
+様々|various (formal)
+自由|free; freedom
+十分|enough
+完全|complete
+確か|certain / if I remember right
+本当に|really
+同様|similar; likewise
+逆|opposite
+反対|opposite / opposition
+最高|the best
+最低|the worst
+最新|the newest
+最大|the biggest
+新鮮|fresh
+清潔|clean; hygienic
+快適|comfortable
+豊か|rich; abundant
+貧しい|poor
+幸運|lucky
+不思議|mysterious
+失礼|rude
+迷惑|annoying; trouble
+面倒|troublesome
+邪魔|in the way
+素直|honest; obedient
+熱心|eager
+穏やか|calm; gentle
+派手|flashy
+地味|plain
+おしゃれ|stylish
+盛ん|thriving
+急|urgent / sudden
+単純|simple
+具体的|concrete; specific
+基本的|basic
+一般的|general
+積極的|active; proactive
+国際的|international
+伝統的|traditional
+可能|possible
+不可能|impossible
+適当|suitable / careless
+正確|accurate
+明らか|obvious
+主な|main
+大型|large-sized
+小型|small-sized
+空っぽ|empty
+いっぱい|full / a lot
+ぴったり|exactly right
+そっくり|look exactly alike
+ばらばら|scattered
+まっすぐ|straight
+ゆっくり|slowly

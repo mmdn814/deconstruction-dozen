@@ -1,0 +1,147 @@
+yo|I
+tú|you
+él|he
+ella|she
+ello|it
+nosotros|we
+ellos|they
+ustedes|you all
+me|me
+lo|him
+la|her
+nos|us
+los|them
+mi|my
+tu|your
+su|his
+nuestro|our
+suyo|their
+mío|mine
+tuyo|yours
+mí mismo|myself
+todos|everyone
+alguien|someone
+nadie|nobody
+algo|something
+nada|nothing
+todo|everything
+cualquier cosa|anything
+esto|this
+eso|that
+estos|these
+esos|those
+aquí|here
+allí|there
+allá|over there
+en algún lugar|somewhere
+en todas partes|everywhere
+en ninguna parte|nowhere
+qué|what
+quién|who
+dónde|where
+cuándo|when
+por qué|why
+cómo|how
+cuál|which
+de quién|whose
+cuánto|how much
+cuántos|how many
+el|the
+un|a
+algunos|some
+alguno|any
+cada|each
+cada uno|every
+ambos|both
+todo el|all
+otro|other
+otro más|another
+mismo|same
+tal|such
+y|and
+o|or
+pero|but
+porque|because
+así que|so
+si|if
+cuando|when (conj.)
+mientras|while
+aunque|although
+que|than
+como|as
+que (conj.)|that (conj.)
+entonces|then
+también|also
+además|too
+tampoco|either
+no (adv.)|not
+nunca|never
+solo|only
+justo|just
+incluso|even
+todavía|still
+ya|already
+aún|yet
+de nuevo|again
+en|in
+sobre|on
+a|at
+hacia|to
+desde|from
+de|of
+con|with
+sin|without
+para|for
+por|by
+acerca de|about
+entre|between
+en medio de|among
+antes de|before
+después de|after
+durante|during
+hasta|until
+desde que|since
+contra|against
+a través de|through
+al otro lado de|across
+dentro de|into
+fuera de|out of
+arriba|up
+abajo|down
+encima de|over
+debajo de|under
+cerca de|near
+lejos de|far from
+al lado de|next to
+delante de|in front of
+detrás de|behind
+dentro|inside
+fuera|outside
+alrededor de|around
+a lo largo de|along
+en dirección a|toward
+según|according to
+en lugar de|instead of
+a causa de|because of
+ser|be
+estar|be (state)
+tener|have
+hacer|do
+poder|can
+deber|must
+querer|want
+necesitar|need
+hay|there is
+la cosa|thing
+la manera|way
+el lugar|place
+la parte|part
+el tipo|kind
+el lado|side
+la cima|top
+el fondo|bottom
+el medio|middle
+el frente|front
+la parte de atrás|back
+la izquierda|left
+la derecha|right

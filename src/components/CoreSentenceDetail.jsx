@@ -2,7 +2,8 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { ArrowLeft, Volume2, Headphones, Mic, Eye, EyeOff } from 'lucide-react';
 import { LANGUAGE_CONFIG, speakText, scrollIntoViewComfortably } from '../lib/core.js';
 import { sentencesByLang } from '../data/sentences.js';
-import { flattenDrills, EXPAND_NOTE, CORE_KANA_JA } from '../data/drills.js';
+import { CORE_KANA_JA } from '../data/drills.js';
+import { drillsFor } from '../content/index.js';
 import { getDrillAudio } from '../data/drillAudio.js';
 import { DeconstructionCard, MASTERY_TARGET, coreText, coreView } from './TabDeconstruction.jsx';
 import { TabSubstitution } from './TabSubstitution.jsx';
@@ -72,7 +73,7 @@ export const CoreSentenceDetail = ({
 }) => {
   const { t, native } = useI18n();
   const sentences = sentencesByLang[targetLang] || sentencesByLang.en;
-  const item = coreView(sentences.find((s) => s.id === sentenceId) || sentences[0], native);
+  const item = coreView(sentences.find((s) => s.id === sentenceId) || sentences[0], native, targetLang);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const [tab, setTab] = useState(initialTab === 'shadow' ? 'break' : initialTab);
   const [showZh, setShowZh] = useState(true);
@@ -81,7 +82,7 @@ export const CoreSentenceDetail = ({
 
   const text = coreText(item, targetLang);
   const readCount = getReadCount ? getReadCount(text) : 0;
-  const drills = useMemo(() => flattenDrills(targetLang, item.id), [targetLang, item.id]);
+  const drills = useMemo(() => drillsFor(targetLang, item.id, native), [targetLang, item.id, native]);
 
   useEffect(() => {
     player.stop();
@@ -177,7 +178,7 @@ export const CoreSentenceDetail = ({
         <div className="space-y-1 min-w-0">
           <div className="text-[10.5px] font-bold text-blue-600">{t('detail.label', { id: item.id })}</div>
           <ReadingText text={text} lang={targetLang} kana={targetLang === 'ja' ? CORE_KANA_JA[item.id] : undefined} size="lg" />
-          <div className="text-xs text-slate-600">{item.nat.join('')}</div>
+          <div className="text-xs text-slate-600">{item.cn}</div>
         </div>
         <div className="flex items-center gap-1.5">
           <button
@@ -271,7 +272,7 @@ export const CoreSentenceDetail = ({
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-[11.5px] text-slate-600 bg-amber-50 border border-amber-200 rounded-lg px-2.5 py-1.5 flex-1 min-w-[240px]">
-              💡 {localized(EXPAND_NOTE[targetLang], native)}
+              💡 {drills.expandNote}
             </p>
             {playButtons}
           </div>

@@ -1,0 +1,100 @@
+las compras|shopping
+la tienda|shop
+los grandes almacenes|department store
+el centro comercial|mall
+el mercado|market
+la farmacia|pharmacy
+la librería|bookstore
+la floristería|florist
+la carnicería|butcher shop
+la pescadería|fish shop
+la frutería|greengrocer
+la tienda de ropa|clothing store
+la zapatería|shoe store
+la joyería|jewelry store
+la ferretería|hardware store
+la máquina expendedora|vending machine
+el coste|cost
+la tarifa|fee
+el impuesto|tax
+el descuento|discount
+las rebajas|sale
+la oferta|offer
+el cupón|coupon
+la ganga|bargain
+a mitad de precio|half price
+el dinero|money
+la cartera|wallet
+la tarjeta de crédito|credit card
+el pago|payment
+el plazo|installment
+el reembolso|refund
+el intercambio|exchange
+el tipo de cambio|exchange rate
+el banco|bank
+la cuenta bancaria|account
+los ahorros|savings
+el sueldo|salary
+los ingresos|income
+el gasto|expense
+la deuda|debt
+el préstamo|loan
+el presupuesto|budget
+el producto|product
+la mercancía|goods
+el artículo|item
+la marca|brand
+la calidad|quality
+la cantidad (de producto)|quantity
+las existencias|stock
+agotado|sold out
+la novedad|new arrival
+de segunda mano|second-hand
+la muestra|sample
+el modelo|model
+el color|color
+la forma|shape
+el material|material
+el probador|fitting room
+probarse|try on
+la garantía|warranty
+el regalo|gift
+el recuerdo|souvenir
+el envoltorio|wrapping
+la cesta|basket
+el carrito|cart
+la escalera mecánica|escalator
+el ascensor|elevator
+la entrada|entrance
+la salida|exit
+el cajero|cashier
+el vendedor|seller
+el comprador|buyer
+la cola|queue
+las compras en línea|online shopping
+el envío|shipping
+los gastos de envío|shipping fee
+el paquete (envío)|package
+el bulto|parcel
+el equipaje|luggage
+el lujo|luxury
+la atención al cliente|customer service
+la queja|complaint
+la etiqueta|label
+el código de barras|barcode
+la factura|invoice
+el beneficio|profit
+al por mayor|wholesale
+al por menor|retail
+la baratija|cheap goods
+en oferta|on sale
+de regalo|for free
+valer|worth
+permitirse|afford
+regatear|bargain
+comparar precios|compare prices
+pagar en efectivo|pay in cash
+pagar con tarjeta|pay by card
+sacar dinero|withdraw money
+ingresar dinero|deposit
+cambiar dinero|change money

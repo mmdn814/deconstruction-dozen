@@ -1,4 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import { useI18n, getNative } from '../i18n/index.js';
+import { localizeData, wordGlossesFor, themeNameFor } from '../content/index.js';
 import {
   Check,
   ChevronLeft,
@@ -49,6 +51,7 @@ const wordId = (item) => (item.r && item.r !== item.w ? `${item.w}|${item.r}` : 
 const cleanWord = (w) => String(w || '').split('(')[0].split('（')[0].trim();
 
 export const TabWords = ({ targetLang }) => {
+  const { t: tr, native } = useI18n();
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const counts = wordIndex[targetLang] || {};
   const builtInTotal = Object.values(counts).reduce((a, b) => a + b, 0);
@@ -74,22 +77,29 @@ export const TabWords = ({ targetLang }) => {
   }, [targetLang, themeId]);
 
   const coreWords = useMemo(() => {
-    const lego = (zeroToOneDataByLang[targetLang] || zeroToOneDataByLang.en).legoWords || {};
+    const z = localizeData(zeroToOneDataByLang, 'zeroToOne', native);
+    const lego = (z[targetLang] || z.en).legoWords || {};
     return [...(lego.verbs || []), ...(lego.nouns || []), ...(lego.modifiers || [])].map((x) => ({
       w: x.w,
       r: x.pron,
       cn: x.cn
     }));
-  }, [targetLang]);
+  }, [targetLang, native]);
 
+  // 词表自带中文释义；其他母语从 src/data/glosses/<母语>/ 取
   const getThemeWords = useCallback((tid) => {
     if (tid === CORE_THEME_ID) return coreWords;
     const raw = wordFiles[`../data/words/${targetLang}/${tid}.txt`];
-    return raw ? parseWordFile(raw) : [];
-  }, [targetLang, coreWords]);
+    const list = raw ? parseWordFile(raw) : [];
+    const gloss = wordGlossesFor(native, targetLang, tid);
+    return gloss ? list.map((x, i) => ({ ...x, cn: gloss(x.w, i) || x.cn })) : list;
+  }, [targetLang, coreWords, native]);
+
+  // AI 加的词按「母语 + 语言」分开存，释义语言才对得上
+  const extraKey = native === 'zh' ? targetLang : `${native}-${targetLang}`;
 
   const readOfLang = readMap[targetLang] || {};
-  const extras = (extraMap[targetLang] || {})[themeId] || [];
+  const extras = (extraMap[extraKey] || {})[themeId] || [];
   const isCore = themeId === CORE_THEME_ID;
   const builtIn = getThemeWords(themeId);
   const words = [...builtIn, ...extras];
@@ -100,7 +110,7 @@ export const TabWords = ({ targetLang }) => {
   const themeRead = words.filter((x) => readOfLang[wordId(x)]).length;
   const theme = WORD_THEMES.find((t) => t.id === themeId);
 
-  const themeName = (t) => (!t ? '' : (targetLang !== 'ja' && t.alt) || t.name || '');
+  const themeName = (t) => themeNameFor(t, targetLang, native);
 
   const markRead = (item) => {
     if (!readOfLang[wordId(item)]) {
@@ -119,7 +129,7 @@ export const TabWords = ({ targetLang }) => {
       list.push({
         id: wordId(w),
         themeId: CORE_THEME_ID,
-        themeTitle: '⭐ 核心词砖',
+        themeTitle: tr('words.coreShort'),
         pageIndex: Math.floor(idx / PAGE_SIZE),
         text: clean,
         displayText: w.w,
@@ -134,7 +144,7 @@ export const TabWords = ({ targetLang }) => {
     // 2. 依次加入各个主题舱全部词汇
     WORD_THEMES.forEach((t) => {
       const themeWordList = getThemeWords(t.id);
-      const extraList = (extraMap[targetLang] || {})[t.id] || [];
+      const extraList = (extraMap[extraKey] || {})[t.id] || [];
       const combined = [...themeWordList, ...extraList];
       combined.forEach((w, idx) => {
         const clean = cleanWord(w.w);
@@ -155,7 +165,7 @@ export const TabWords = ({ targetLang }) => {
     });
 
     return list;
-  }, [coreWords, targetLang, langConfig.speechLang, getThemeWords, extraMap]);
+  }, [coreWords, targetLang, langConfig.speechLang, getThemeWords, extraMap, extraKey, tr]);
 
   useEffect(() => {
     if (player.isPlaying && player.currentItem) {
@@ -203,7 +213,7 @@ export const TabWords = ({ targetLang }) => {
       let si = 0;
       return mora.map((m) => {
         const step = m.note === '拉长' ? null : steps[si++] || null;
-        return { k: m.k, r: m.note || m.r, note: m.note, step };
+        return { k: m.k, r: m.note ? tr(`mora.${m.note}`) : m.r, note: m.note, step };
       });
     }
     if (targetLang === 'en') {
@@ -282,15 +292,17 @@ export const TabWords = ({ targetLang }) => {
 
   const unlockMore = async () => {
     if (!loadFromStorage(STORAGE_KEYS.API_KEY, '')) {
-      setAiState({ loading: false, error: '需要先在右上角「API 设置」里填入 Gemini Key，才能用 AI 解锁更多词。' });
+      setAiState({ loading: false, error: tr('words.needKey') });
       return;
     }
     setAiState({ loading: true, error: '' });
-    const known = words.map((x) => x.w).join('、');
-    const topic = isCore ? '最核心的日常高频词' : themeName(theme);
+    const known = words.map((x) => x.w).join(', ');
+    const targetAi = { en: 'English', ja: 'Japanese', es: 'Spanish' }[targetLang];
+    const nativeAi = getNative(native).aiName;
+    const topic = isCore ? 'the most common everyday words' : themeName(theme);
     const readingHint =
-      targetLang === 'ja' ? '平假名读音' : targetLang === 'en' ? '国际音标（带斜杠）' : '按音节划分并标出重音的读法';
-    const prompt = `请给零基础中文学习者再列出 12 个${langConfig.name}高频实用词，主题是「${topic}」。不要与这些已有的词重复：${known}。每个词给出 w（${langConfig.name}原词）、r（${readingHint}）、cn（简短中文意思）。`;
+      targetLang === 'ja' ? 'the hiragana reading' : targetLang === 'en' ? 'IPA with slashes' : 'the word split into syllables, with the stressed syllable marked';
+    const prompt = `List 12 more common, practical ${targetAi} words for complete beginners on the topic "${topic}". Do not repeat any of these: ${known}. For each word give w (the ${targetAi} word), r (${readingHint}) and cn (a short meaning in ${nativeAi}).`;
     const schema = {
       type: 'ARRAY',
       items: {
@@ -299,7 +311,7 @@ export const TabWords = ({ targetLang }) => {
         required: ['w', 'r', 'cn']
       }
     };
-    const res = await callGemini(prompt, `你是精通${langConfig.name}的词汇教学设计师。`, schema);
+    const res = await callGemini(prompt, `You design ${targetAi} vocabulary lessons for complete beginners whose native language is ${nativeAi}.`, schema);
     let list = [];
     try {
       list = JSON.parse(res || '[]');
@@ -309,12 +321,12 @@ export const TabWords = ({ targetLang }) => {
     const have = new Set(words.map((x) => x.w));
     const fresh = (Array.isArray(list) ? list : []).filter((x) => x && x.w && !have.has(x.w)).slice(0, 12);
     if (!fresh.length) {
-      setAiState({ loading: false, error: 'AI 没有返回新词，请检查 API Key 或稍后再试。' });
+      setAiState({ loading: false, error: tr('words.aiEmpty') });
       return;
     }
     setExtraMap((prev) => {
-      const ofLang = prev[targetLang] || {};
-      return { ...prev, [targetLang]: { ...ofLang, [themeId]: [...(ofLang[themeId] || []), ...fresh] } };
+      const ofLang = prev[extraKey] || {};
+      return { ...prev, [extraKey]: { ...ofLang, [themeId]: [...(ofLang[themeId] || []), ...fresh] } };
     });
     setAiState({ loading: false, error: '' });
     setPage(Math.floor(words.length / PAGE_SIZE));
@@ -346,22 +358,22 @@ export const TabWords = ({ targetLang }) => {
       <div className="bg-stone-50/80 border border-stone-200/90 rounded-xl p-3 space-y-2 shadow-2xs">
         <div className="flex flex-wrap items-center gap-1.5">
           <span className="px-2 py-0.5 rounded-md bg-emerald-600 text-white text-[10.5px] font-extrabold shadow-2xs">
-            STEP 2 · 3000词拼读靶场
+            {tr('words.badge')}
           </span>
           <h2 className="text-sm font-black text-stone-900">
-            {langConfig.flag} {langConfig.name} · 只求读出声，不用背
+            {langConfig.flag} {tr(`lang.${targetLang}`)} · {tr('words.heading')}
           </h2>
           <span className="ml-auto text-xs font-bold text-stone-600">
-            已拼读 <strong className="text-emerald-600">{totalRead}</strong>
+            {tr('words.readCount')} <strong className="text-emerald-600">{totalRead}</strong>
             {builtInTotal > 0 && <> / {builtInTotal + coreWords.length}</>}
           </span>
         </div>
         <p className="text-[11px] text-stone-500">
-          点卡片听整个词；下面一排小格是拼读过程，红色是重读，点「▶ 拼读」会一格一格读完再连起来。先过第 0 关的 36 个核心词砖，再按生活主题一舱一舱扫过去。
+          {tr('words.intro')}
         </p>
         {builtInTotal === 0 && (
           <p className="text-[11px] font-bold text-amber-700 bg-amber-50 border border-amber-200 rounded-lg px-2 py-1">
-            {langConfig.name}的 3000 词库还在制作中，目前可以练第 0 关，其余主题可用 AI 解锁。
+            {tr('words.inProgress', { lang: tr(`lang.${targetLang}`) })}
           </p>
         )}
       </div>
@@ -372,10 +384,10 @@ export const TabWords = ({ targetLang }) => {
           <div className="flex items-center gap-1.5">
             <span className="text-xs font-black text-slate-900 flex items-center gap-1">
               <Layers className="w-3.5 h-3.5 text-emerald-600" />
-              <span>当前主题舱:</span>
+              <span>{tr('words.currentTheme')}</span>
             </span>
             <span className="px-2 py-0.5 rounded-lg bg-emerald-50 text-emerald-700 font-bold text-xs border border-emerald-200">
-              {isCore ? '⭐ 第0关 核心词砖' : (theme ? `${theme.emoji} ${themeName(theme)}` : '')} ({words.length}词)
+              {isCore ? tr('words.core') : (theme ? `${theme.emoji} ${themeName(theme)}` : '')} {tr('words.countWords', { n: words.length })}
             </span>
           </div>
 
@@ -384,14 +396,14 @@ export const TabWords = ({ targetLang }) => {
             onClick={() => setShowAllThemes((prev) => !prev)}
             className="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold flex items-center gap-1 transition-colors"
           >
-            <span>{showAllThemes ? '收起主题舱列表' : `切换主题舱 (${WORD_THEMES.length + 1}个)`}</span>
+            <span>{showAllThemes ? tr('words.hideThemes') : tr('words.showThemes', { n: WORD_THEMES.length + 1 })}</span>
             {showAllThemes ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
           </button>
         </div>
 
         {showAllThemes && (
           <div className="pt-2 border-t border-slate-100 flex flex-wrap gap-1.5 animate-in fade-in duration-150">
-            {themeChip(CORE_THEME_ID, '⭐ 第0关 核心词砖', coreWords.length)}
+            {themeChip(CORE_THEME_ID, tr('words.core'), coreWords.length)}
             {WORD_THEMES.filter((t) => builtInTotal === 0 || counts[t.id]).map((t) =>
               themeChip(t.id, `${t.emoji} ${themeName(t)}`, counts[t.id] || 0)
             )}
@@ -402,9 +414,9 @@ export const TabWords = ({ targetLang }) => {
       <div className="flex flex-wrap items-center justify-between gap-2 px-1">
         <div className="flex items-center gap-2 flex-wrap">
           <div className="text-sm font-black text-slate-900">
-            {isCore ? '⭐ 第0关 核心词砖' : (theme ? `${theme.emoji} ${themeName(theme)}` : '')}
+            {isCore ? tr('words.core') : (theme ? `${theme.emoji} ${themeName(theme)}` : '')}
             <span className="ml-2 text-xs font-bold text-slate-500">
-              本舱已拼读 {themeRead}/{words.length}
+              {tr('words.themeRead', { n: themeRead, total: words.length })}
             </span>
           </div>
 
@@ -418,13 +430,13 @@ export const TabWords = ({ targetLang }) => {
                     ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-200'
                     : 'bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200'
                 }`}
-                title="自动连读：自动翻页与自动翻舱读完3000词，单词停顿 1.2 秒"
+                title={tr('words.listenTitle')}
               >
                 <Headphones className="w-3.5 h-3.5" />
                 <span>
                   {player.isPlaying && player.mode === 'listen'
-                    ? (player.isPaused ? '▶ 继续磨耳朵' : '⏸ 暂停磨耳朵')
-                    : '🎧 磨耳朵连读 (3000词全本)'}
+                    ? (player.isPaused ? tr('common.resume') : tr('common.pause'))
+                    : tr('words.listenAll')}
                 </span>
               </button>
 
@@ -436,13 +448,13 @@ export const TabWords = ({ targetLang }) => {
                     ? 'bg-purple-600 hover:bg-purple-700 text-white shadow-purple-200'
                     : 'bg-purple-50 hover:bg-purple-100 text-purple-700 border border-purple-200'
                 }`}
-                title="自动连读：自动翻页与自动翻舱读完3000词，单词停顿 3.0 秒留足跟读时间"
+                title={tr('words.shadowTitle')}
               >
                 <Mic className="w-3.5 h-3.5" />
                 <span>
                   {player.isPlaying && player.mode === 'shadow'
-                    ? (player.isPaused ? '▶ 继续跟读' : '⏸ 暂停跟读')
-                    : '🗣️ 跟读留白连读 (3000词全本)'}
+                    ? (player.isPaused ? tr('common.resume') : tr('common.pause'))
+                    : tr('words.shadowAll')}
                 </span>
               </button>
             </div>
@@ -455,19 +467,19 @@ export const TabWords = ({ targetLang }) => {
               disabled={safePage === 0}
               onClick={() => setPage(safePage - 1)}
               className="p-1.5 rounded-lg border border-slate-200 disabled:opacity-40"
-              aria-label="上一关"
+              aria-label={tr('words.prevPage')}
             >
               <ChevronLeft className="w-4 h-4" />
             </button>
             <span>
-              第 {safePage + 1} / {pageCount} 小关
+              {tr('words.page', { n: safePage + 1, total: pageCount })}
             </span>
             <button
               type="button"
               disabled={safePage >= pageCount - 1}
               onClick={() => setPage(safePage + 1)}
               className="p-1.5 rounded-lg border border-slate-200 disabled:opacity-40"
-              aria-label="下一关"
+              aria-label={tr('words.nextPage')}
             >
               <ChevronRight className="w-4 h-4" />
             </button>
@@ -477,7 +489,7 @@ export const TabWords = ({ targetLang }) => {
 
       {words.length === 0 ? (
         <div className="text-sm text-slate-500 text-center p-6 border border-dashed border-slate-300 rounded-xl">
-          这个主题舱还没有内置词，可以用下面的按钮让 AI 先生成一批。
+          {tr('words.empty')}
         </div>
       ) : (
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2">
@@ -501,12 +513,12 @@ export const TabWords = ({ targetLang }) => {
                   {isCurrentActive ? (
                     <span className="absolute top-1.5 right-1.5 flex items-center gap-1 text-[10px] font-extrabold text-emerald-700 bg-white/90 px-1.5 py-0.5 rounded shadow-xs animate-pulse">
                       <Volume2 className="w-3 h-3" />
-                      连读中
+                      {tr('zero.playing')}
                     </span>
                   ) : done ? (
                     <span className="absolute top-1.5 right-1.5 flex items-center gap-0.5 text-[10px] font-extrabold text-emerald-600">
                       <Check className="w-3 h-3" />
-                      已拼读
+                      {tr('words.read')}
                     </span>
                   ) : null}
                   <div className="text-lg font-black text-slate-900 leading-tight pr-12 break-words">{item.w}</div>
@@ -542,7 +554,7 @@ export const TabWords = ({ targetLang }) => {
                       onClick={() => spellOut(item, mora)}
                       className="ml-auto self-center px-1.5 py-1 rounded-md bg-blue-600 text-white text-[10.5px] font-extrabold active:bg-blue-800"
                     >
-                      ▶ 拼读
+                      {tr('words.spell')}
                     </button>
                   </div>
                 )}
@@ -560,9 +572,9 @@ export const TabWords = ({ targetLang }) => {
           className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-violet-600 hover:bg-violet-700 disabled:opacity-60 text-white text-xs font-extrabold"
         >
           {aiState.loading ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Sparkles className="w-3.5 h-3.5" />}
-          <span>AI 解锁本主题更多词 (+12)</span>
+          <span>{tr('words.aiMore')}</span>
         </button>
-        {extras.length > 0 && <span className="text-[11px] text-slate-500">本舱已用 AI 加了 {extras.length} 个词，保存在本机</span>}
+        {extras.length > 0 && <span className="text-[11px] text-slate-500">{tr('words.aiAdded', { n: extras.length })}</span>}
         {aiState.error && <span className="text-[11px] font-bold text-rose-600 text-center">{aiState.error}</span>}
       </div>
 
@@ -572,8 +584,8 @@ export const TabWords = ({ targetLang }) => {
         isPaused={player.isPaused}
         mode={player.mode}
         onToggleMode={player.toggleMode}
-        title={`3000词 · ${player.currentItem?.themeTitle || (isCore ? '核心词砖' : (theme ? themeName(theme) : ''))}`}
-        progressText={`第 ${player.currentIndex + 1} / ${full3000Playlist.length} 词`}
+        title={tr('words.barTitle', { title: player.currentItem?.themeTitle || (isCore ? tr('words.coreShort') : (theme ? themeName(theme) : '')) })}
+        progressText={tr('words.barProgress', { n: player.currentIndex + 1, total: full3000Playlist.length })}
         currentText={`${player.currentItem?.displayText || ''} ${player.currentItem?.subText ? `(${player.currentItem.subText})` : ''}`}
         currentCn={player.currentItem?.cn}
         onPrev={player.prev}

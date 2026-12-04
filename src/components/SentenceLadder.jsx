@@ -46,7 +46,9 @@ const PHASE_STYLE = {
 };
 
 const PictureWarmup = ({ scenes, targetLang, speechLang }) => {
-  const { t } = useI18n();
+  const { t, native } = useI18n();
+  // 小人图的释义：中文用 cn，其他母语直接用该语言那一行的句子
+  const glossOf = (scene) => (native === 'zh' ? scene.cn : scene[native]?.text || scene.cn);
   const [showZh, setShowZh] = useState(false);
   return (
     <div className="bg-amber-50/50 border border-amber-200 rounded-xl p-2.5 space-y-2">
@@ -85,7 +87,7 @@ const PictureWarmup = ({ scenes, targetLang, speechLang }) => {
               ) : (
                 <ReadingText text={line.text} lang={targetLang} size="sm" />
               )}
-              {showZh && <div className="text-[10.5px] text-slate-500">{scene.cn}</div>}
+              {showZh && <div className="text-[10.5px] text-slate-500">{glossOf(scene)}</div>}
             </button>
           );
         })}

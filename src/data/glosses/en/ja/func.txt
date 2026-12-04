@@ -1,0 +1,148 @@
+私|I; me
+僕|I; me (men)
+俺|I; me (men, casual)
+あなた|you
+君|you (to equals or juniors)
+彼|he; him
+彼女|she; her / girlfriend
+私たち|we; us
+彼ら|they; them
+みんな|everyone
+皆さん|everyone (polite)
+自分|oneself
+誰|who
+誰か|someone
+誰も|no one (with a negative)
+これ|this
+それ|that (near you)
+あれ|that (over there)
+どれ|which
+この|this …
+その|that …
+あの|that … (over there)
+どの|which …
+ここ|here
+そこ|there
+あそこ|over there
+どこ|where
+どこか|somewhere
+こちら|this way / this person
+そちら|that way / your side
+あちら|that way (far)
+どちら|which way / who (polite)
+こっち|this way (casual)
+そっち|that way (casual)
+あっち|over there (casual)
+どっち|which one (casual)
+こんな|this kind of
+そんな|that kind of
+あんな|that kind of (far)
+どんな|what kind of
+こう|like this
+そう|like that
+ああ|like that (far)
+どう|how
+何|what
+何か|something
+何も|nothing (with a negative)
+何でも|anything
+いつ|when
+いつも|always
+いつか|someday
+いくつ|how many / how old
+いくら|how much (price)
+どうして|why
+なぜ|why (formal)
+なんで|why (casual)
+どうやって|how (by what means)
+どのくらい|how much / how long
+は|topic particle (read "wa")
+が|subject particle / but
+を|object particle (read "o")
+に|at / to / for (target, time, place)
+へ|toward (direction, read "e")
+で|at (place of action) / by means of
+と|and / with
+も|also; too
+の|'s; of
+か|question particle
+ね|right? (seeking agreement)
+よ|you know (emphasis)
+や|and (among others)
+から|from / because
+まで|until; as far as
+より|than
+だけ|only
+しか|only (with a negative)
+など|etc.
+くらい|about; around
+ほど|degree / about
+ながら|while (doing)
+ば|if
+でも|but / even
+けど|but (casual)
+けれども|however
+のに|even though
+ので|because
+だから|so; therefore
+それで|so; and then
+そして|and then
+それから|and then / also
+しかし|however
+または|or
+それとも|or (in questions)
+もし|if
+たとえば|for example
+つまり|in other words
+ところで|by the way
+では|well then
+じゃあ|well then (casual)
+です|is; am; are (polite)
+だ|is (plain)
+ます|polite verb ending
+ません|polite negative ending
+でした|was (polite)
+ました|polite past ending
+ない|not / there is no
+ある|there is; to have (things)
+いる|there is; to be (people, animals)
+する|to do
+なる|to become
+できる|can; to be able to
+こと|thing; matter
+もの|thing; object
+ところ|place / moment
+時|when; time
+ため|for the sake of / because of
+よう|like; as if
+はず|should; expected to
+つもり|intention; plan
+方|side; direction
+方|way of doing / person (polite)
+人|person
+物|thing; object
+事|thing; matter
+所|place
+中|inside
+外|outside
+上|above; on
+下|below; under
+前|front / before
+後ろ|behind
+後|after
+右|right
+左|left
+隣|next to; next door
+近く|nearby
+間|between
+横|side
+向こう|the other side; over there
+全部|all
+全て|everything
+半分|half
+他|other
+同じ|same
+別|separate; different
+以上|or more; above
+以下|or less; below
+以外|except

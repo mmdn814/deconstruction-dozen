@@ -1,0 +1,81 @@
+la enfermedad|illness
+el resfriado|cold (illness)
+la gripe|flu
+la fiebre|fever
+la tos|cough
+el estornudo|sneeze
+el dolor de cabeza|headache
+el dolor de estómago|stomachache
+el dolor de muelas|toothache
+el dolor de garganta|sore throat
+la diarrea|diarrhea
+las náuseas|nausea
+el mareo|dizziness
+la lesión|injury
+la herida|wound
+la quemadura|burn
+la fractura|fracture
+la reacción alérgica|allergy (medical)
+el virus|virus
+la infección|infection
+el síntoma|symptom
+el estado de salud|condition
+la presión arterial|blood pressure
+el termómetro|thermometer
+el chequeo|checkup
+el examen médico|examination
+la radiografía|X-ray
+la inyección|injection
+la operación|surgery
+el tratamiento|treatment
+la prevención|prevention
+la vacuna|vaccine
+el medicamento|medicine
+la pastilla|pill
+el analgésico|painkiller
+el antibiótico|antibiotic
+la pomada|ointment
+la venda|bandage
+la tirita|band-aid
+la receta médica|prescription
+el efecto secundario|side effect
+la dosis|dose
+el seguro médico|health insurance
+la emergencia|emergency
+las urgencias|emergency room
+la ambulancia|ambulance
+el paciente|patient
+el dentista|dentist
+el cirujano|surgeon
+el farmacéutico|pharmacist
+la sala de espera|waiting room
+la cita médica|appointment (medical)
+el embarazo|pregnancy
+la discapacidad|disability
+la vida|life
+la muerte|death
+el cáncer|cancer
+la diabetes|diabetes
+la depresión|depression
+el insomnio|insomnia
+la fatiga|fatigue
+la dieta|diet
+la vitamina|vitamin
+el ejercicio|exercise
+el sueño (dormir)|sleep
+enfermarse|get sick
+resfriarse|catch a cold
+toser|cough
+estornudar|sneeze
+vomitar|vomit
+sangrar|bleed
+hincharse|swell
+recuperarse|recover
+curar|cure
+tomar medicina|take medicine
+ir al médico|see a doctor
+estar ingresado|be hospitalized
+adelgazar|lose weight
+engordar|gain weight
+estar mareado|feel dizzy
+me duele aquí|it hurts here

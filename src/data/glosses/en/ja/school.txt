@@ -1,0 +1,116 @@
+勉強|study
+学習|learning (formal)
+教育|education
+小学校|elementary school
+中学校|junior high school
+高校|high school
+大学|university
+大学院|graduate school
+専門学校|vocational school
+日本語学校|Japanese language school
+幼稚園|kindergarten
+保育園|daycare
+教室|classroom
+授業|class; lesson
+講義|lecture
+クラス|class
+宿題|homework
+試験|exam
+テスト|test
+受験|taking an entrance exam
+合格|passing (an exam)
+不合格|failing (an exam)
+成績|grades
+点|points; score
+満点|full marks
+質問|question
+答え|answer
+問い|question (written)
+練習|practice
+復習|review
+予習|preparing for class
+暗記|memorizing
+研究|research
+論文|thesis; paper
+レポート|report
+発表|presentation
+卒業|graduation
+入学|entering a school
+留学|studying abroad
+留学生|international student
+生徒|student (school pupil)
+大学生|university student
+高校生|high school student
+教師|teacher
+教授|professor
+同級生|classmate
+クラスメート|classmate
+学年|school year; grade
+学期|semester; term
+時間割|class schedule
+出席|attendance
+欠席|absence
+教科書|textbook
+参考書|study guide
+辞書|dictionary
+本|book
+小説|novel
+漫画|manga; comics
+文|sentence
+文章|text; writing
+文法|grammar
+単語|word; vocabulary
+言葉|word; language
+言語|language (formal)
+意味|meaning
+発音|pronunciation
+漢字|kanji
+ひらがな|hiragana
+カタカナ|katakana
+ローマ字|romaji (Latin letters)
+文字|letter; character
+字|character; handwriting
+読み方|how to read
+書き方|how to write
+使い方|how to use
+会話|conversation
+作文|composition
+翻訳|translation
+通訳|interpreting
+敬語|honorific language
+方言|dialect
+日本語|Japanese (language)
+中国語|Chinese (language)
+英語|English
+外国語|foreign language
+母語|native language
+科目|subject
+数学|math
+国語|national language (school subject)
+理科|science (school subject)
+科学|science
+歴史|history
+地理|geography
+社会|society / social studies
+音楽|music
+美術|art
+体育|PE; physical education
+文化|culture
+知識|knowledge
+常識|common sense
+情報|information
+説明|explanation
+例|example
+内容|content
+方法|method
+理由|reason
+目的|purpose
+基本|basics
+初級|beginner level
+中級|intermediate level
+上級|advanced level
+レベル|level
+黒板|blackboard
+学費|tuition
+奨学金|scholarship
+部活|school club activities

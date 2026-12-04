@@ -1,0 +1,99 @@
+体|body
+頭|head
+顔|face
+目|eye
+耳|ear
+鼻|nose
+口|mouth
+歯|tooth
+舌|tongue
+唇|lips
+髪|hair
+首|neck
+喉|throat
+肩|shoulder
+胸|chest
+背中|back
+お腹|stomach; belly
+腰|lower back; hips
+腕|arm
+手|hand
+指|finger
+爪|nail
+足|foot; leg
+膝|knee
+肌|skin
+骨|bone
+血|blood
+心臓|heart (organ)
+胃|stomach (organ)
+声|voice
+汗|sweat
+涙|tears
+息|breath
+力|strength
+身長|height
+体重|weight
+心|heart; mind
+気持ち|feeling
+気分|mood; how you feel
+気|spirit; mind
+感じ|feeling; impression
+元気|energetic; healthy
+健康|health
+疲れる|to get tired
+眠い|sleepy
+痛い|painful; it hurts
+かゆい|itchy
+苦しい|painful; hard to bear
+嬉しい|happy; glad
+楽しい|fun; enjoyable
+悲しい|sad
+寂しい|lonely
+怖い|scary; afraid
+恥ずかしい|embarrassed; shy
+面白い|interesting; funny
+つまらない|boring
+好き|to like
+大好き|to love; really like
+嫌い|to dislike
+嫌|unwilling; don't want to
+幸せ|happy; happiness
+安心|relief; feel at ease
+心配|worry
+不安|anxious
+緊張|nervous
+びっくり|surprised
+驚く|to be surprised
+怒る|to get angry
+笑う|to laugh; to smile
+泣く|to cry
+喜ぶ|to be glad
+困る|to be in trouble; not know what to do
+悩む|to worry about
+感じる|to feel
+慣れる|to get used to
+我慢|patience; putting up with
+興味|interest
+夢|dream
+希望|hope
+愛|love
+恋|romantic love
+気になる|to bother you; to be curious about
+気に入る|to like; to be pleased with
+お腹が空く|to get hungry
+喉が渇く|to get thirsty
+太る|to gain weight
+痩せる|to lose weight
+若い|young
+強い|strong
+弱い|weak
+背が高い|tall
+背が低い|short (height)
+姿|figure; appearance
+様子|state; how things look
+性格|personality
+笑顔|smile
+ストレス|stress
+リラックス|relaxation
+ダイエット|diet

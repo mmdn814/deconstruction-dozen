@@ -1,0 +1,146 @@
+la comida|food
+la bebida|drink
+el plato de comida|meal
+el desayuno|breakfast
+el almuerzo|lunch
+la cena|dinner
+la merienda|snack
+el arroz|rice
+el pan|bread
+los fideos|noodles
+la pasta|pasta
+la carne|meat
+la carne de res|beef
+el cerdo|pork
+el pollo|chicken
+el cordero|lamb
+el pescado|fish
+los mariscos|seafood
+la gamba|shrimp
+el cangrejo|crab
+el huevo|egg
+el jamón|ham
+la salchicha|sausage
+el tocino|bacon
+la verdura|vegetable
+la fruta|fruit
+la patata|potato
+el tomate|tomato
+la cebolla|onion
+el ajo|garlic
+la zanahoria|carrot
+el pepino|cucumber
+la lechuga|lettuce
+el repollo|cabbage
+la espinaca|spinach
+el pimiento|pepper (vegetable)
+el chile|chili
+el maíz|corn
+el frijol|bean
+el guisante|pea
+el champiñón|mushroom
+la calabaza|pumpkin
+la berenjena|eggplant
+la manzana|apple
+la naranja|orange
+el plátano|banana
+la uva|grape
+la fresa|strawberry
+el limón|lemon
+el melocotón|peach
+la pera|pear
+la sandía|watermelon
+el melón|melon
+la piña|pineapple
+el mango|mango
+la cereza|cherry
+el aguacate|avocado
+el coco|coconut
+la nuez|nut
+la leche|milk
+el queso|cheese
+la mantequilla|butter
+el yogur|yogurt
+la nata|cream
+el agua|water
+el té|tea
+el café|coffee
+el zumo|juice
+el refresco|soda
+la cerveza|beer
+el vino|wine
+el alcohol|alcohol
+el hielo|ice
+el azúcar|sugar
+la sal|salt
+la pimienta|pepper (spice)
+el aceite|oil
+el vinagre|vinegar
+la salsa|sauce
+la salsa de soja|soy sauce
+la miel|honey
+la mermelada|jam
+la harina|flour
+la especia|spice
+la sopa|soup
+la ensalada|salad
+el bocadillo|sandwich
+la hamburguesa|hamburger
+la pizza|pizza
+el filete|steak
+el pollo frito|fried chicken
+las patatas fritas|french fries
+la tortilla|omelet
+el guiso|stew
+la empanadilla|dumpling
+el pastel|cake
+la galleta|cookie
+el chocolate|chocolate
+el helado|ice cream
+el caramelo|candy
+el postre|dessert
+la tarta|pie
+el sabor|flavor
+el olor|smell
+el apetito|appetite
+el ingrediente|ingredient
+la receta|recipe
+la ración|portion
+vegetariano|vegetarian
+congelado|frozen
+asado|roasted
+hervido|boiled
+frito|fried
+a la plancha|grilled
+los cereales|cereal
+la tostada|toast
+el atún|tuna
+el salmón|salmon
+el calamar|squid
+el pulpo|octopus
+el pavo|turkey
+la carne de pato|duck meat
+la costilla|rib
+la albóndiga|meatball
+el tofu|tofu
+la aceituna|olive
+el aceite de oliva|olive oil
+la mostaza|mustard
+el kétchup|ketchup
+la mayonesa|mayonnaise
+la canela|cinnamon
+el jengibre|ginger
+el perejil|parsley
+la almendra|almond
+el cacahuete|peanut
+la pasa|raisin
+el flan|pudding
+la rosquilla|donut
+el panqueque|pancake
+las palomitas|popcorn
+las patatas de bolsa|chips
+el batido|milkshake
+el chocolate caliente|hot chocolate
+la limonada|lemonade
+el agua mineral|mineral water
+el cubito de hielo|ice cube

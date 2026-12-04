@@ -1,0 +1,118 @@
+la política|politics
+el gobierno|government
+la ley|law
+la norma|rule (regulation)
+el derecho|right
+el deber|duty
+las elecciones|election
+el presidente|president
+el primer ministro|prime minister
+el alcalde|mayor
+el rey|king
+la reina|queen
+la población|population
+la paz|peace
+la guerra|war
+el ejército|army
+el delito|crime
+el ladrón|thief
+el robo|robbery
+la estafa|fraud
+la policía|police
+el tribunal|court
+el juez|judge
+la cárcel|prison
+la víctima|victim
+el testigo|witness
+el artículo de prensa|news article
+los medios de comunicación|media
+la emisión|broadcast
+el tema|topic
+el rumor|rumor
+el hecho|fact
+la verdad|truth
+la mentira|lie
+el secreto|secret
+la influencia|influence
+el cambio social|change
+la crisis|crisis
+el coste de la vida|price level
+la inflación|inflation
+las acciones|stock (shares)
+la inversión|investment
+la pensión|pension
+el seguro|insurance
+el bienestar social|welfare
+la pobreza|poverty
+la riqueza|wealth
+el trámite|procedure
+el formulario|form
+el formulario de solicitud|application form
+el certificado|certificate
+el documento de identidad|ID card
+el permiso de residencia|residence permit
+el permiso de trabajo|work permit
+el registro|registration
+la fecha de caducidad|expiration date
+válido|valid
+caducado|expired
+los datos personales|personal data
+la fecha de nacimiento|date of birth
+el nombre completo|full name
+el código postal|zip code
+el correo|mail
+el correo certificado|registered mail
+la transferencia bancaria|bank transfer
+la comisión|commission
+el saldo|balance
+la declaración de la renta|tax return
+la infracción|violation
+la prohibición|prohibition
+el permiso oficial|permission
+la advertencia|warning
+prohibido el paso|no entry
+prohibido fumar|no smoking
+los modales|manners
+la costumbre|custom
+el hábito|habit
+la tradición|tradition
+la religión|religion
+el dios|god
+el voluntario|volunteer
+la organización|organization
+la asociación|association
+el representante|representative
+la mayoría de la gente|majority
+la minoría|minority
+la libertad|freedom
+la igualdad|equality
+la justicia|justice
+la seguridad|safety
+la violencia|violence
+la protesta|protest
+la manifestación|demonstration
+el inmigrante|immigrant
+el refugiado|refugee
+la época|era
+rellenar (un formulario)|fill out
+presentar (documentos)|submit
+renovar|renew
+inscribirse|register
+denunciar un robo|report a theft
+pagar impuestos|pay taxes
+el voto|vote
+el partido político|party (political)
+la democracia|democracy
+el parlamento|parliament
+el ministro|minister
+el embajador|ambassador
+la nación|nation
+la bandera|flag
+el himno|anthem
+el control fronterizo|border control
+el número de emergencias|emergency number
+los objetos extraviados|lost property
+la organización benéfica|charity
+la donación|donation
+la persona sin hogar|homeless person
+la huelga general|strike

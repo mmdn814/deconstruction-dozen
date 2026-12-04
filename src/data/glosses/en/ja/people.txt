@@ -1,0 +1,100 @@
+家族|family
+両親|parents
+親|parent(s)
+父|(my) father
+母|(my) mother
+お父さん|dad / (someone's) father
+お母さん|mom / (someone's) mother
+兄|(my) older brother
+姉|(my) older sister
+弟|younger brother
+妹|younger sister
+お兄さん|older brother (polite)
+お姉さん|older sister (polite)
+兄弟|siblings
+姉妹|sisters
+祖父|(my) grandfather
+祖母|(my) grandmother
+おじいさん|grandpa / old man
+おばあさん|grandma / old woman
+おじさん|uncle / middle-aged man
+おばさん|aunt / middle-aged woman
+夫|(my) husband
+妻|(my) wife
+主人|husband / master
+奥さん|(someone's) wife
+夫婦|married couple
+子供|child
+息子|son
+娘|daughter
+赤ちゃん|baby
+孫|grandchild
+いとこ|cousin
+親戚|relatives
+男|man; male
+女|woman; female
+男の人|man
+女の人|woman
+男の子|boy
+女の子|girl
+男性|male (polite)
+女性|female (polite)
+大人|adult
+若者|young people
+お年寄り|elderly person
+友達|friend
+友人|friend (formal)
+親友|best friend
+恋人|boyfriend; girlfriend; partner
+彼氏|boyfriend
+知り合い|acquaintance
+仲間|companion; buddy
+相手|the other person; partner
+他人|other people; stranger
+外国人|foreigner
+日本人|Japanese (person)
+中国人|Chinese (person)
+客|guest; customer
+お客さん|customer; guest (polite)
+店員|shop clerk
+先生|teacher / doctor
+学生|student
+医者|doctor
+看護師|nurse
+警察官|police officer
+駅員|station staff
+運転手|driver
+会社員|office worker
+社長|company president
+店長|store manager
+大家|landlord
+隣の人|the person next to you; neighbor
+近所|neighborhood
+名前|name
+苗字|family name
+年齢|age
+性別|sex; gender
+住所|address
+出身|hometown; where you are from
+国|country
+国籍|nationality
+独身|single (unmarried)
+結婚|marriage
+離婚|divorce
+さん|Mr. / Ms.
+ちゃん|-chan (affectionate)
+君|-kun (for boys, juniors)
+様|Mr. / Ms. (very polite)
+氏|Mr. (formal)
+方|people (polite plural)
+たち|plural suffix (-s)
+皆|everyone
+全員|all members
+人々|people
+人間|human being
+本人|the person themselves
+お互い|each other
+一人で|alone; by oneself
+二人で|the two of us; together
+一緒に|together
+関係|relationship

@@ -1,0 +1,109 @@
+買い物|shopping
+店|shop; store
+お店|shop (polite)
+スーパー|supermarket
+デパート|department store
+商店街|shopping street
+市場|market
+売り場|sales floor; counter
+百円ショップ|100-yen shop
+薬局|pharmacy
+ドラッグストア|drugstore
+本屋|bookstore
+花屋|florist
+パン屋|bakery
+八百屋|greengrocer
+肉屋|butcher
+魚屋|fish shop
+電気屋|electronics store
+自動販売機|vending machine
+値段|price
+価格|price (formal)
+料金|fee; charge
+代金|payment (for goods)
+税金|tax
+消費税|consumption tax
+税込み|tax included
+税抜き|before tax
+免税|tax-free
+無料|free (of charge)
+有料|paid; not free
+割引|discount
+半額|half price
+セール|sale
+特売|special sale
+お得|good deal
+安売り|bargain sale
+値引き|price reduction
+クーポン|coupon
+ポイント|points
+お金|money
+小銭|small change; coins
+お札|bill; banknote
+硬貨|coin
+財布|wallet
+クレジットカード|credit card
+支払い|payment
+現金払い|cash payment
+両替|currency exchange
+銀行|bank
+口座|bank account
+通帳|bankbook
+貯金|savings
+給料|salary
+収入|income
+借金|debt
+節約|saving money
+無駄遣い|wasting money
+商品|product; goods
+品物|item; goods
+製品|product (manufactured)
+新品|brand new
+中古|secondhand
+在庫|stock; inventory
+売り切れ|sold out
+品切れ|out of stock
+人気商品|popular item
+限定|limited (edition)
+見本|sample
+サイズ|size
+色|color
+種類|kind; type
+形|shape
+大きさ|size
+重さ|weight
+長さ|length
+試着|trying on
+試着室|fitting room
+返品|return (of goods)
+交換|exchange
+保証|warranty
+包装|wrapping
+プレゼント|present; gift
+お土産|souvenir
+贈り物|gift
+ギフト|gift
+紙袋|paper bag
+箱|box
+かご|basket
+カート|shopping cart
+エスカレーター|escalator
+エレベーター|elevator
+入口|entrance
+出口|exit
+営業時間|business hours
+開店|opening (a shop)
+閉店|closing (a shop)
+定休日|regular holiday (closed day)
+通販|online shopping; mail order
+送料|shipping fee
+配達|delivery
+宅配便|courier delivery
+荷物|luggage / package
+届け先|delivery address
+着払い|cash on delivery (paid by recipient)
+受け取り|receiving; pickup
+サービス|service / something free
+安物|cheap goods
+高級|high-class; luxury
+ブランド|brand

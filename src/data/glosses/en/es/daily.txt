@@ -1,0 +1,89 @@
+el jabón|soap
+el champú|shampoo
+el acondicionador|conditioner
+el gel de ducha|shower gel
+el cepillo de dientes|toothbrush
+la pasta de dientes|toothpaste
+la toalla|towel
+el pañuelo de papel|tissue
+el papel higiénico|toilet paper
+la toallita húmeda|wet wipe
+el pañuelo|handkerchief
+la mascarilla|mask
+la maquinilla de afeitar|razor
+el peine|comb
+el cepillo|hairbrush
+el cortaúñas|nail clipper
+el bastoncillo|cotton swab
+los cosméticos|cosmetics
+el maquillaje|makeup
+el pintalabios|lipstick
+la crema facial|face cream
+el protector solar|sunscreen
+la loción|lotion
+el perfume|perfume
+el desodorante|deodorant
+el detergente|detergent
+la lejía|bleach
+la esponja|sponge
+el trapo|cloth
+la escoba|broom
+el cubo|bucket
+la percha|hanger
+la pinza|clothespin
+el paraguas|umbrella
+el bolso|handbag
+las gafas|glasses
+las gafas de sol|sunglasses
+las lentillas|contact lenses
+el reloj de pulsera|watch
+la cantimplora|water bottle
+la fiambrera|lunch box
+la olla|pot
+la sartén|frying pan
+el hervidor|kettle
+la tabla de cortar|cutting board
+el abrelatas|can opener
+el sacacorchos|corkscrew
+el papel de aluminio|aluminum foil
+el film transparente|plastic wrap
+la cerilla|match (fire)
+la vela|candle
+la bombilla|light bulb
+el cargador|charger
+el alargador|extension cord
+las tijeras|scissors
+la cinta adhesiva|tape
+el pegamento|glue
+la cuerda|string
+la goma elástica|rubber band
+la aguja|needle
+el hilo|thread
+el botón|button
+el lápiz|pencil
+el bolígrafo|pen
+la goma de borrar|eraser
+el cuaderno|notebook
+el papel|paper
+el sobre|envelope
+la postal|postcard
+la carta|letter
+la tarjeta de visita|business card
+la herramienta|tool
+el martillo|hammer
+el destornillador|screwdriver
+el clavo|nail (metal)
+la escalera de mano|ladder
+el juguete|toy
+la muñeca|doll
+la foto|photo
+el álbum|album
+el cenicero|ashtray
+el pañal|diaper
+la compresa|sanitary pad
+el repelente de insectos|insect repellent
+el botiquín|first-aid kit
+la linterna|flashlight
+el despertador|alarm clock
+las cosas|stuff
+el objeto|object

@@ -1,0 +1,128 @@
+el empleo|job
+el trabajo|work
+la carrera profesional|career
+la profesión|profession
+el lugar de trabajo|workplace
+la sede|headquarters
+la sucursal|branch
+el departamento|department
+las ventas|sales
+el marketing|marketing
+recursos humanos|human resources
+la contabilidad|accounting
+el empleado|employee
+el empleador|employer
+el colega|colleague
+el gerente|manager
+el director|director
+el secretario|secretary
+el asistente|assistant
+el becario|intern
+el equipo|team
+el cliente (negocio)|client
+el proveedor|supplier
+el trabajo a tiempo parcial|part-time job
+a tiempo completo|full-time
+la reunión|meeting
+la conferencia|conference
+la presentación|presentation
+el proyecto|project
+la tarea|task
+el documento|document
+el informe|report
+la propuesta|proposal
+el plan|plan
+la estrategia|strategy
+el objetivo|goal
+el resultado|result
+la causa|cause
+el problema|problem
+la solución|solution
+la decisión|decision
+la opinión|opinion
+la idea|idea
+el progreso|progress
+la situación|situation
+la agenda|schedule (work)
+el turno|shift
+las horas extra|overtime
+el viaje de negocios|business trip
+el día libre|day off
+el permiso|leave
+el trayecto al trabajo|commute
+el teletrabajo|remote work
+la entrevista de trabajo|job interview
+el currículum|résumé
+la solicitud|application
+la contratación|hiring
+la formación|training
+la experiencia|experience
+la habilidad|skill
+la capacidad|ability
+la responsabilidad|responsibility
+el papel (función)|role
+el puesto|position
+el ascenso|promotion
+el aumento de sueldo|raise
+la bonificación|bonus
+el salario|wage
+la jubilación|retirement
+el desempleo|unemployment
+la dimisión|resignation
+el despido|dismissal
+la huelga|strike
+el sindicato|union
+la firma|signature
+la copia|copy
+el archivo|file
+los datos|data
+el correo electrónico|email
+el archivo adjunto|attachment
+la llamada|phone call
+el mensaje|message
+urgente|urgent
+el negocio|business
+la industria|industry
+la economía|economy
+el comercio|trade
+la exportación|export
+la importación|import
+la producción|production
+el desarrollo|development
+la tecnología|technology
+la competencia|competition
+el éxito|success
+el fracaso|failure
+la ventaja|advantage
+la desventaja|disadvantage
+la oportunidad|opportunity
+el riesgo|risk
+el esfuerzo|effort
+contratar|hire
+despedir|fire
+dimitir|resign
+jubilarse|retire
+solicitar (empleo)|apply for
+firmar|sign
+imprimir|print
+copiar|copy
+mandar un correo|send an email
+asistir a una reunión|attend a meeting
+estar a cargo|be in charge
+hacer horas extra|work overtime
+tomar un descanso|take a break
+negociar|negotiate
+invertir|invest
+producir|produce
+lanzar|launch
+programar|schedule
+el plazo de entrega|deadline (work)
+el presupuesto del proyecto|budget (work)
+la cotización|quote
+el acuerdo|agreement
+el socio|partner (business)
+el accionista|shareholder
+la satisfacción del cliente|customer satisfaction
+la carga de trabajo|workload
+el rendimiento|performance
+los comentarios|feedback

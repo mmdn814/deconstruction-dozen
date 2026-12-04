@@ -1,0 +1,124 @@
+思う|to think
+考える|to think about; to consider
+知る|to know
+分かる|to understand
+信じる|to believe
+疑う|to doubt
+思い出す|to remember; to recall
+気づく|to notice
+気をつける|to be careful
+願う|to wish
+望む|to hope for
+祈る|to pray
+期待する|to expect; to look forward to
+想像する|to imagine
+理解する|to understand (formal)
+判断する|to judge
+反対する|to oppose
+賛成する|to agree
+比較する|to compare (formal)
+経験する|to experience
+成功する|to succeed
+失敗する|to fail
+努力する|to make an effort
+頑張る|to do one's best
+挑戦する|to take on a challenge
+諦める|to give up
+伝える|to tell; to pass on
+答える|to answer
+尋ねる|to ask
+訪ねる|to visit
+頼む|to ask a favor / to order (food)
+断る|to refuse
+謝る|to apologize
+許す|to forgive / to allow
+褒める|to praise
+叱る|to scold
+誘う|to invite
+勧める|to recommend / to advise
+知らせる|to inform
+約束する|to promise
+守る|to keep (a promise) / to protect
+破る|to break (a rule) / to tear
+騙す|to deceive
+話し合う|to discuss
+しゃべる|to chat
+叫ぶ|to shout
+黙る|to be silent
+通じる|to be understood / to connect
+訳す|to translate
+翻訳する|to translate (writing)
+通訳する|to interpret (speech)
+発音する|to pronounce
+表す|to express; to show
+示す|to show; to indicate
+指す|to point to
+呼びかける|to call out to; to appeal
+付き合う|to date / to keep someone company
+仲良くする|to get along well
+喧嘩する|to fight; to argue
+いじめる|to bully
+笑わせる|to make (someone) laugh
+驚かす|to surprise
+感謝する|to thank; to be grateful
+尊敬する|to respect
+遠慮する|to hold back / to decline politely
+応援する|to cheer for; to support
+協力する|to cooperate
+競争する|to compete
+勝つ|to win
+負ける|to lose
+戦う|to fight
+選択する|to choose (formal)
+決定する|to decide (formal)
+計画する|to plan
+予想する|to predict
+予定する|to schedule
+希望する|to hope; to wish for
+目指す|to aim for
+進める|to move forward with
+中止する|to cancel
+変更する|to change (a plan)
+完成する|to complete
+実行する|to carry out
+解決する|to solve
+発見する|to discover
+発表する|to announce; to present
+研究する|to research
+調査する|to investigate
+検討する|to consider; to review
+提案する|to propose
+報告する|to report
+許可する|to permit
+禁止する|to prohibit
+命令する|to order; to command
+指示する|to instruct
+依頼する|to request
+要求する|to demand
+主張する|to insist; to claim
+議論する|to discuss; to debate
+会話する|to have a conversation
+表現する|to express
+意味する|to mean
+感動する|to be moved
+満足する|to be satisfied
+後悔する|to regret
+反省する|to reflect on (one's mistakes)
+迷惑する|to be bothered
+苦労する|to have a hard time
+成長する|to grow
+生活する|to live (daily life)
+暮らす|to live; to get by
+過ごす|to spend (time)
+楽しむ|to enjoy
+味わう|to taste; to savor
+感心する|to be impressed
+注目する|to pay attention to
+集中する|to concentrate
+確かめる|to make sure
+認める|to admit; to recognize
+受け入れる|to accept
+任せる|to leave (something) to someone
+役に立つ|to be useful
+気を使う|to be considerate; to worry about others
+やる|to do (casual)

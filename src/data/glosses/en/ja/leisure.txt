@@ -1,0 +1,102 @@
+趣味|hobby
+遊び|play; fun
+旅行|travel; trip
+観光|sightseeing
+旅|journey
+海外旅行|trip abroad
+日帰り|day trip
+一泊|one night's stay
+宿泊|lodging
+チェックイン|check-in
+チェックアウト|check-out
+フロント|front desk
+シングル|single room
+ダブル|double room
+ツイン|twin room
+朝食付き|breakfast included
+空室|vacancy
+満室|no vacancy
+キャンセル|cancellation
+ツアー|tour
+ガイド|guide
+ガイドブック|guidebook
+入場料|admission fee
+入場券|admission ticket
+チケット|ticket
+記念|commemoration; souvenir
+記念写真|souvenir photo
+撮影|photography; filming
+撮影禁止|no photography
+露天風呂|outdoor hot spring bath
+祭り|festival
+花火|fireworks
+イベント|event
+コンサート|concert
+ライブ|live show
+映画|movie
+ドラマ|TV drama
+アニメ|anime
+番組|TV program
+ニュース|news
+ゲーム|game
+歌|song
+曲|tune; piece of music
+カラオケ|karaoke
+ダンス|dance
+ピアノ|piano
+ギター|guitar
+楽器|musical instrument
+読書|reading
+絵画|painting
+芸術|art
+作品|work (of art)
+展覧会|exhibition
+スポーツ|sports
+運動|exercise
+試合|match; game
+選手|player; athlete
+野球|baseball
+サッカー|soccer
+テニス|tennis
+バスケットボール|basketball
+バレーボール|volleyball
+卓球|table tennis
+水泳|swimming
+柔道|judo
+相撲|sumo
+マラソン|marathon
+ジョギング|jogging
+ヨガ|yoga
+スキー|skiing
+登山|mountain climbing
+ハイキング|hiking
+キャンプ|camping
+釣り|fishing
+ドライブ|drive (for fun)
+散歩|walk
+デート|date
+パーティー|party
+休憩|break
+昼寝|nap
+楽しみ|something to look forward to; fun
+思い出|memory
+優勝|victory; championship
+応援|cheering
+ルール|rule
+ファン|fan
+人気者|popular person
+俳優|actor
+歌手|singer
+作家|writer
+監督|director / coach
+主人公|main character
+物語|story; tale
+話|talk; story
+冗談|joke
+茶道|tea ceremony
+生け花|flower arranging
+書道|calligraphy
+折り紙|origami
+将棋|shogi (Japanese chess)
+占い|fortune-telling
+宝くじ|lottery

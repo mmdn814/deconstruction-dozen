@@ -1,0 +1,111 @@
+muy|very
+bastante|quite
+realmente|really
+tanto|so much
+demasiado (adv.)|too (excess)
+casi|almost
+por poco|nearly
+aproximadamente|about (approx.)
+exactamente|exactly
+al menos|at least
+como máximo|at most
+especialmente|especially
+principalmente|mainly
+generalmente|generally
+probablemente|probably
+tal vez|perhaps
+ciertamente|certainly
+sin duda|definitely
+absolutamente|absolutely
+en realidad|actually
+de hecho|in fact
+por ejemplo|for example
+en primer lugar|first of all
+en segundo lugar|secondly
+al fin|at last
+al final|in the end
+al principio|at first
+luego|afterwards
+rápidamente|quickly
+lentamente|slowly
+con cuidado|carefully
+fácilmente|easily
+bien|well
+mal|badly
+mejor|better
+peor|worse
+lo mejor|best
+lo peor|worst
+conjuntamente|together
+por separado|separately
+solo (adv.)|alone
+directamente|directly
+recto|straight
+claramente|clearly
+simplemente|simply
+naturalmente|naturally
+libremente|freely
+completamente|completely
+en parte|partly
+apenas|hardly
+en absoluto|not at all
+todavía no|not yet
+ya no|no longer
+nunca más|anymore
+como siempre|as usual
+a propósito|on purpose
+por casualidad|by chance
+por cierto|by the way
+de todos modos|anyway
+sin embargo|however
+por lo tanto|therefore
+además de eso|in addition
+aparte|besides
+si no|otherwise
+en cambio|instead
+por otro lado|on the other hand
+es decir|in other words
+en resumen|in short
+aunque sea|even if
+en cuanto|as soon as
+siempre que|as long as
+por si acaso|in case
+para que|so that
+a menos que|unless
+si (duda)|whether
+cuando sea|whenever
+donde sea|wherever
+lo que sea|whatever
+quien sea|whoever
+de alguna manera|somehow
+algún día|sometime
+una vez más|once more
+paso a paso|little by little
+más o menos|more or less
+regular|so-so
+por suerte|luckily
+por desgracia|unfortunately
+sinceramente|honestly
+en serio|seriously
+personalmente|personally
+por lo general|normally
+originalmente|originally
+básicamente|basically
+obviamente|obviously
+al parecer|apparently
+efectivamente|indeed
+en el extranjero|abroad
+en casa|at home
+en el piso de arriba|upstairs
+en el piso de abajo|downstairs
+adelante (adv.)|ahead
+hacia atrás|backwards
+hacia adelante|forward
+cerca|nearby
+lejos|far away
+a un lado|aside
+en el centro|in the middle
+a pie|on foot
+de memoria|by heart
+en voz alta|out loud
+en voz baja|in a low voice

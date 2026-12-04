@@ -1,0 +1,120 @@
+pensar|think
+creer|believe
+saber|know
+conocer|know (someone)
+comprender|understand
+darse cuenta|realize
+notar|notice
+imaginar|imagine
+adivinar|guess
+dudar|doubt
+suponer|suppose
+esperar que|expect
+tener esperanza|hope
+desear|wish
+soñar|dream
+planear|plan
+tener la intención|intend
+preferir|prefer
+comparar|compare
+juzgar|judge
+estar de acuerdo|agree
+no estar de acuerdo|disagree
+aceptar|accept
+rechazar|refuse
+permitir|allow
+prohibir|forbid
+prometer|promise
+jurar|swear
+mentir|lie
+engañar|cheat
+confiar|trust
+respetar|respect
+admirar|admire
+perdonar|forgive
+culpar|blame
+elogiar|praise
+regañar|scold
+quejarse|complain
+discutir|argue
+pelear|fight
+conversar|talk
+charlar|chat
+debatir|discuss
+sugerir|suggest
+recomendar|recommend
+aconsejar|advise
+advertir|warn
+hacer recordar|remind
+informar|inform
+anunciar|announce
+reportar|report
+describir|describe
+mencionar|mention
+repetir|repeat
+traducir|translate
+pronunciar|pronounce
+deletrear|spell
+significar|mean
+expresar|express
+comunicar|communicate
+contactar|contact
+contestar|reply
+solicitar|request
+exigir|demand
+ofrecer|offer
+proponer|propose
+convencer|persuade
+animar|encourage
+apoyar|support
+cooperar|cooperate
+competir|compete
+asistir|attend
+participar|participate
+organizar|organize
+gestionar|manage
+dirigir|lead
+obedecer|obey
+resolver|solve
+descubrir|discover
+inventar|invent
+crear|create
+diseñar|design
+investigar|research
+analizar|analyze
+poner a prueba|test
+probar (demostrar)|prove
+confirmar|confirm
+corregir|correct
+equivocarse|make a mistake
+lograr|succeed in
+rendirse|give up
+esforzarse|try hard
+desafiar|challenge
+conseguir (un objetivo)|achieve
+experimentar|experience
+disfrutar|enjoy
+sufrir|suffer
+soportar|bear
+arrepentirse|regret
+echar de menos|miss (someone)
+importar|care
+molestar|mind
+incomodar|bother
+sorprender|surprise
+asustar|scare
+divertir|amuse
+acostumbrarse|get used to
+prestar atención|pay attention
+concentrarse|concentrate
+ignorar|ignore
+fingir|pretend
+comportarse|behave
+tratar|treat
+proteger|protect
+defender|defend
+atacar|attack
+castigar|punish
+votar|vote
+rezar|pray
+celebrar|celebrate

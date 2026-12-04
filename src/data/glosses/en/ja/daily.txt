@@ -1,0 +1,104 @@
+日用品|daily necessities
+石鹸|soap
+ハンドソープ|hand soap
+ボディソープ|body wash
+シャンプー|shampoo
+リンス|conditioner
+洗剤|detergent
+柔軟剤|fabric softener
+歯ブラシ|toothbrush
+歯磨き粉|toothpaste
+タオル|towel
+バスタオル|bath towel
+ティッシュ|tissues
+トイレットペーパー|toilet paper
+ウェットティッシュ|wet wipes
+ハンカチ|handkerchief
+マスク|face mask
+綿棒|cotton swab
+爪切り|nail clippers
+かみそり|razor
+くし|comb
+ブラシ|brush
+化粧品|cosmetics
+化粧水|toner (skincare)
+乳液|lotion
+クリーム|cream
+日焼け止め|sunscreen
+洗顔料|face wash
+クレンジング|makeup remover
+パック|face mask (skincare)
+口紅|lipstick
+リップクリーム|lip balm
+ファンデーション|foundation
+マスカラ|mascara
+香水|perfume
+ハンドクリーム|hand cream
+目薬|eye drops
+湿布|medicated patch
+絆創膏|adhesive bandage
+サプリメント|supplements
+ビタミン|vitamins
+コンタクトレンズ|contact lenses
+眼鏡|glasses
+生理用品|sanitary products
+おむつ|diapers
+虫よけ|insect repellent
+カイロ|heat pack
+傘|umbrella
+かばん|bag
+リュック|backpack
+水筒|water bottle
+弁当箱|lunch box
+ラップ|plastic wrap
+アルミホイル|aluminum foil
+スポンジ|sponge
+ふきん|dish towel
+雑巾|cleaning rag
+ほうき|broom
+バケツ|bucket
+ハンガー|hanger
+洗濯ばさみ|clothespin
+包丁|kitchen knife
+まな板|cutting board
+フライパン|frying pan
+やかん|kettle
+お椀|soup bowl
+皿|plate; dish
+缶切り|can opener
+栓抜き|bottle opener
+ライター|lighter
+ろうそく|candle
+電球|light bulb
+延長コード|extension cord
+充電器|charger
+はさみ|scissors
+カッター|box cutter
+のり|glue
+テープ|tape
+ひも|string
+輪ゴム|rubber band
+針|needle
+糸|thread
+ボタン|button
+鉛筆|pencil
+ペン|pen
+ボールペン|ballpoint pen
+消しゴム|eraser
+ノート|notebook
+手帳|planner; pocket diary
+紙|paper
+封筒|envelope
+はがき|postcard
+手紙|letter
+印鑑|registered seal
+はんこ|personal seal; stamp
+名刺|business card
+道具|tool
+おもちゃ|toy
+人形|doll
+写真|photo
+絵|picture; painting
+花瓶|vase
+灰皿|ashtray
+うちわ|hand fan

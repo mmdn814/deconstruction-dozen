@@ -1,0 +1,144 @@
+食べ物|food
+飲み物|drink
+ご飯|rice / meal
+朝ご飯|breakfast
+昼ご飯|lunch
+晩ご飯|dinner
+朝食|breakfast (formal)
+昼食|lunch (formal)
+夕食|dinner (formal)
+食事|meal
+料理|dish / cooking
+米|rice (uncooked)
+パン|bread
+麺|noodles
+肉|meat
+牛肉|beef
+豚肉|pork
+鶏肉|chicken
+魚|fish
+卵|egg
+野菜|vegetables
+果物|fruit
+豆腐|tofu
+納豆|natto (fermented soybeans)
+味噌|miso
+海苔|nori (seaweed)
+わかめ|wakame seaweed
+きのこ|mushroom
+じゃがいも|potato
+玉ねぎ|onion
+人参|carrot
+大根|daikon radish
+きゅうり|cucumber
+なす|eggplant
+ねぎ|green onion
+キャベツ|cabbage
+レタス|lettuce
+トマト|tomato
+ピーマン|green pepper
+ほうれん草|spinach
+かぼちゃ|pumpkin
+もやし|bean sprouts
+にんにく|garlic
+しょうが|ginger
+りんご|apple
+みかん|mandarin orange
+バナナ|banana
+いちご|strawberry
+ぶどう|grapes
+桃|peach
+梨|pear
+すいか|watermelon
+メロン|melon
+レモン|lemon
+えび|shrimp
+かに|crab
+いか|squid
+たこ|octopus
+貝|shellfish
+まぐろ|tuna
+サーモン|salmon
+ハム|ham
+ソーセージ|sausage
+チーズ|cheese
+バター|butter
+ヨーグルト|yogurt
+牛乳|milk
+水|water
+お湯|hot water
+お茶|tea
+緑茶|green tea
+紅茶|black tea
+麦茶|barley tea
+コーヒー|coffee
+ジュース|juice
+コーラ|cola
+お酒|alcohol / sake
+ビール|beer
+ワイン|wine
+日本酒|sake
+氷|ice
+砂糖|sugar
+塩|salt
+醤油|soy sauce
+酢|vinegar
+油|oil
+こしょう|pepper
+ソース|sauce
+ケチャップ|ketchup
+マヨネーズ|mayonnaise
+わさび|wasabi
+だし|soup stock
+味|taste; flavor
+匂い|smell
+スープ|soup
+味噌汁|miso soup
+サラダ|salad
+カレー|curry
+ラーメン|ramen
+うどん|udon noodles
+そば|soba noodles
+パスタ|pasta
+寿司|sushi
+刺身|sashimi
+天ぷら|tempura
+とんかつ|pork cutlet
+焼き肉|grilled meat; Korean BBQ
+焼き魚|grilled fish
+唐揚げ|fried chicken
+餃子|dumplings
+おにぎり|rice ball
+弁当|bento; boxed lunch
+丼|rice bowl dish
+牛丼|beef bowl
+お好み焼き|okonomiyaki (savory pancake)
+たこ焼き|takoyaki (octopus balls)
+鍋|hot pot / pot
+おでん|oden (stew)
+ハンバーガー|hamburger
+ピザ|pizza
+サンドイッチ|sandwich
+ステーキ|steak
+オムライス|omelet rice
+お菓子|sweets; snacks
+ケーキ|cake
+チョコレート|chocolate
+アイスクリーム|ice cream
+クッキー|cookie
+あめ|candy
+ガム|chewing gum
+プリン|custard pudding
+団子|dango (rice dumplings)
+餅|mochi (rice cake)
+せんべい|rice crackers
+ポテト|fries / potato
+デザート|dessert
+おやつ|snack
+食欲|appetite
+空腹|hunger
+栄養|nutrition
+材料|ingredients
+生|raw
+冷凍|frozen
+賞味期限|best-before date

@@ -1,0 +1,91 @@
+el teléfono|phone
+el móvil|cell phone
+el teléfono inteligente|smartphone
+el ordenador|computer
+el portátil|laptop
+la tableta|tablet
+la pantalla|screen
+el teclado|keyboard
+el ratón|mouse
+la impresora|printer
+la cámara|camera
+los auriculares|headphones
+el altavoz|speaker
+el micrófono|microphone
+el cable|cable
+la corriente|power
+el internet|internet
+la red|network
+el wifi|wifi
+la señal|signal
+el sitio web|website
+la página web|web page
+la aplicación (app)|app
+el software|software
+el programa|program
+el sistema|system
+la cuenta de usuario|account (online)
+el nombre de usuario|username
+la contraseña|password
+el código PIN|PIN
+los ajustes|settings
+la búsqueda|search
+el enlace|link
+la descarga|download
+la actualización|update
+la copia de seguridad|backup
+el almacenamiento|storage
+la memoria|memory
+la carpeta|folder
+el mensaje de texto|text message
+la notificación|notification
+el número de teléfono|phone number
+la dirección de correo|email address
+el contacto|contact
+el vídeo|video
+la imagen|image
+el audio|audio
+la grabación|recording
+las redes sociales|social media
+la publicación|post
+el comentario|comment
+el seguidor|follower
+el blog|blog
+en línea|online
+sin conexión|offline
+el código QR|QR code
+el error|error
+el fallo|bug
+la función|function
+la máquina|machine
+el robot|robot
+la inteligencia artificial|artificial intelligence
+digital|digital
+inalámbrico|wireless
+la tarjeta SIM|SIM card
+el plan de datos|data plan
+telefonear|call
+colgar (el teléfono)|hang up
+enviar un mensaje|text
+cargar (batería)|charge
+encender (aparato)|turn on (device)
+reiniciar|restart
+iniciar sesión|log in
+cerrar sesión|log out
+registrarse|sign up
+buscar en internet|search
+hacer clic|click
+teclear|type
+guardar (archivo)|save (file)
+borrar|delete
+descargar|download
+subir (archivo)|upload
+instalar|install
+actualizar|update
+conectar|connect
+desconectar|disconnect
+escanear|scan
+grabar|record
+sacar una foto|take a photo
+compartir un enlace|share a link
+no funciona|it doesn't work

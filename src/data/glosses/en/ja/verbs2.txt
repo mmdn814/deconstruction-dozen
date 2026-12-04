@@ -1,0 +1,143 @@
+行く|to go
+来る|to come
+帰る|to go home; to return
+戻る|to come back
+着く|to arrive
+通る|to pass through
+渡る|to cross (a road, river)
+曲がる|to turn
+進む|to move forward
+止まる|to stop
+泊まる|to stay (overnight)
+乗る|to ride; to get on
+降りる|to get off / to come down
+乗り換える|to change (trains)
+登る|to climb
+上がる|to go up; to rise
+下がる|to go down / to step back
+上げる|to raise
+下げる|to lower
+飛ぶ|to fly / to jump
+落ちる|to fall
+落とす|to drop
+倒れる|to fall over; to collapse
+転ぶ|to trip and fall
+滑る|to slip; to slide
+逃げる|to run away
+追う|to chase
+急ぐ|to hurry
+迷う|to get lost / to hesitate
+寄る|to drop by / to come close
+通う|to commute (to school, work)
+向かう|to head toward
+出かける|to go out
+迎える|to welcome; to pick up
+見送る|to see off
+連れる|to take (someone) along
+運ぶ|to carry
+動く|to move
+動かす|to move (something); to operate
+回る|to turn around; to go around
+回す|to turn (something)
+移る|to move; to shift
+引っ越す|to move house
+離れる|to leave; to separate
+近づく|to approach
+集まる|to gather
+集める|to collect
+別れる|to break up; to part
+変わる|to change
+変える|to change (something)
+代わる|to take the place of
+増える|to increase
+増やす|to increase (something)
+減る|to decrease
+減らす|to reduce
+始まる|to begin
+続く|to continue
+残る|to remain
+残す|to leave behind
+無くなる|to run out; to disappear
+無くす|to lose (something)
+消える|to disappear / to go out (light)
+現れる|to appear
+生まれる|to be born
+死ぬ|to die
+亡くなる|to pass away
+生きる|to live
+育つ|to grow up
+起こる|to happen
+起こす|to wake (someone) / to cause
+開く|to open (by itself)
+閉まる|to close (by itself)
+開く|to open (something) / to hold (a meeting)
+閉じる|to close (something)
+付く|to stick / to come on (light)
+壊れる|to break (by itself)
+壊す|to break (something)
+割れる|to crack; to break
+割る|to break / to divide
+折れる|to snap
+折る|to fold / to break
+破れる|to tear
+切れる|to snap / to run out
+汚れる|to get dirty
+濡れる|to get wet
+乾く|to dry
+冷える|to get cold
+温まる|to warm up
+焼ける|to be grilled / to get tanned
+沸く|to boil
+溶ける|to melt
+凍る|to freeze
+燃える|to burn
+曇る|to become cloudy
+晴れる|to clear up
+降る|to fall (rain, snow)
+止む|to stop (rain)
+吹く|to blow (wind)
+光る|to shine
+鳴る|to ring
+揺れる|to shake; to sway
+流れる|to flow
+流す|to flush; to let flow
+浮かぶ|to float / to come to mind
+沈む|to sink
+伸びる|to stretch; to grow
+伸ばす|to stretch (something); to extend
+縮む|to shrink
+広がる|to spread
+広げる|to spread out
+重なる|to overlap
+揃う|to be all there; to be complete
+足りる|to be enough
+余る|to be left over
+過ぎる|to pass / to be too much
+経つ|to pass (time)
+間違える|to make a mistake
+間違う|to be wrong
+合う|to fit; to match
+似る|to resemble
+違う|to differ; to be wrong
+決まる|to be decided
+見つかる|to be found
+見える|to be visible
+聞こえる|to be audible
+分かれる|to split; to branch
+込む|to be crowded
+空く|to become free; to open up
+空く|to get empty / hungry
+済む|to be finished
+片付く|to be tidied up
+直る|to be fixed
+直す|to fix / to correct
+治る|to recover; to heal
+治す|to cure; to treat
+出来上がる|to be finished; to be ready
+届く|to arrive (delivery) / to reach
+受ける|to receive / to take (an exam)
+当たる|to hit / to win (a prize)
+ぶつかる|to bump into
+触れる|to touch
+掛かる|to take (time, money) / to hang
+要る|to need

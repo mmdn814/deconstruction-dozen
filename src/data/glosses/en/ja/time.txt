@@ -1,0 +1,131 @@
+今|now
+今日|today
+明日|tomorrow
+昨日|yesterday
+明後日|the day after tomorrow
+一昨日|the day before yesterday
+毎日|every day
+今朝|this morning
+今晩|this evening
+今夜|tonight
+朝|morning
+昼|noon / daytime
+夕方|early evening
+夜|night
+晩|evening
+夜中|middle of the night
+午前|a.m.; morning
+午後|p.m.; afternoon
+毎朝|every morning
+毎晩|every night
+今週|this week
+来週|next week
+先週|last week
+毎週|every week
+週末|weekend
+平日|weekday
+今月|this month
+来月|next month
+先月|last month
+毎月|every month
+今年|this year
+来年|next year
+去年|last year
+毎年|every year
+月曜日|Monday
+火曜日|Tuesday
+水曜日|Wednesday
+木曜日|Thursday
+金曜日|Friday
+土曜日|Saturday
+日曜日|Sunday
+何曜日|what day of the week
+一月|January
+二月|February
+三月|March
+四月|April
+五月|May
+六月|June
+七月|July
+八月|August
+九月|September
+十月|October
+十一月|November
+十二月|December
+何月|what month
+一日|the 1st (date)
+二日|the 2nd / two days
+三日|the 3rd / three days
+四日|the 4th / four days
+五日|the 5th / five days
+六日|the 6th / six days
+七日|the 7th / seven days
+八日|the 8th / eight days
+九日|the 9th / nine days
+十日|the 10th / ten days
+二十日|the 20th
+何日|what date / how many days
+一時|one o'clock
+四時|four o'clock
+七時|seven o'clock
+九時|nine o'clock
+何時|what time
+時|… o'clock
+分|minute
+秒|second
+時間|time / hour
+一時間|one hour
+何分|how many minutes
+十分|ten minutes
+日|day / sun
+週|week
+月|month / moon
+年|year / age
+週間|… weeks (duration)
+か月|… months (duration)
+年間|… years (duration)
+春|spring
+夏|summer
+秋|autumn; fall
+冬|winter
+季節|season
+誕生日|birthday
+休み|rest / holiday; day off
+休日|holiday; day off
+祝日|public holiday
+夏休み|summer vacation
+正月|New Year
+カレンダー|calendar
+予定|plan; schedule
+約束|promise; appointment
+時刻|time (of day)
+日付|date
+最近|recently
+昔|long ago
+将来|the future (one's own)
+未来|the future
+過去|the past
+現在|the present (formal)
+さっき|a moment ago
+今度|this time / next time
+この前|the other day
+この間|recently; the other day
+今から|from now
+これから|from now on
+後で|later
+すぐ|right away
+もうすぐ|soon
+やっと|finally
+まだ|still / not yet
+もう|already
+ずっと|all along; the whole time
+しばらく|for a while / a long time
+たまに|occasionally
+時々|sometimes
+よく|often / well
+いつでも|anytime
+初めて|for the first time
+早い|early
+遅い|late / slow
+間に合う|to be in time
+遅れる|to be late; delayed

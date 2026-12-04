@@ -65,6 +65,14 @@ export default function App() {
   const i18nValue = useMemo(() => ({ native, setNative, t: (key, vars) => translate(native, key, vars) }), [native, targetLang]);
   const { t } = i18nValue;
 
+  // 打开时如果保存的目标语言和母语相同（例如母语是英语、上次学的也是英语），换成另一门语言
+  useEffect(() => {
+    if (targetLang === native) {
+      const other = Object.keys(LANGUAGE_CONFIG).find((c) => c !== native);
+      if (other) setTargetLang(other);
+    }
+  }, [native, targetLang]);
+
   useEffect(() => {
     saveToStorage(NATIVE_KEY, native);
     document.documentElement.lang = native === 'zh' ? 'zh-CN' : native;
@@ -139,8 +147,11 @@ export default function App() {
                 </div>
               </div>
               <p className="text-[11px] text-slate-500 mt-0.5">
-                {t('app.tagline', { lang: t(`lang.${targetLang}`) })}（{t('app.mastery')}{' '}
-                <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length}，{t('app.masteryRule', { n: MASTERY_TARGET })}）
+                {t('app.tagline', { lang: t(`lang.${targetLang}`) })}{native === 'zh' ? '（' : ' ('}
+                <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length} {t('app.mastery')}
+                {native === 'zh' ? '，' : ', '}
+                {t('app.masteryRule', { n: MASTERY_TARGET })}
+                {native === 'zh' ? '）' : ')'}
               </p>
               <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
                 <label className="flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold border bg-white text-slate-600 border-slate-200">

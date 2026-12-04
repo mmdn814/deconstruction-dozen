@@ -5,12 +5,13 @@
 // - 新增一种母语：复制 zh.js 翻译成新文件，在 MESSAGES 里登记，再把 NATIVE_LANGS 里对应项的 ready 改成 true。
 import { createContext, useContext } from 'react';
 import zh from './zh.js';
+import en from './en.js';
 
-const MESSAGES = { zh };
+const MESSAGES = { zh, en };
 
 export const NATIVE_LANGS = [
   { code: 'zh', name: '中文', speechLang: 'zh-CN', aiName: '简体中文', ready: true },
-  { code: 'en', name: 'English', speechLang: 'en-US', aiName: 'English', ready: false },
+  { code: 'en', name: 'English', speechLang: 'en-US', aiName: 'English', ready: true },
   { code: 'ja', name: '日本語', speechLang: 'ja-JP', aiName: '日本語', ready: false },
   { code: 'es', name: 'Español', speechLang: 'es-ES', aiName: 'español', ready: false }
 ];

@@ -1,0 +1,107 @@
+コンビニ|convenience store
+居酒屋|izakaya (Japanese pub)
+レストラン|restaurant
+食堂|cafeteria; diner
+喫茶店|coffee shop
+カフェ|café
+ファミレス|family restaurant
+定食屋|set-meal restaurant
+屋台|food stall
+バー|bar
+メニュー|menu
+注文|order
+お勧め|recommendation
+定食|set meal
+セット|set; combo
+単品|à la carte
+大盛り|large portion
+並盛り|regular portion
+小盛り|small portion
+おかわり|refill; second helping
+持ち帰り|takeout
+テイクアウト|takeout
+店内|eat in
+席|seat
+禁煙席|non-smoking seat
+喫煙|smoking
+カウンター|counter
+個室|private room
+満席|full (no seats)
+予約|reservation
+お会計|the bill; check (polite)
+会計|bill / accounting
+割り勘|splitting the bill
+別々|separately
+ご馳走|treat; feast
+おつり|change
+レシート|receipt
+領収書|official receipt
+レジ|cash register
+袋|bag
+レジ袋|plastic shopping bag
+箸|chopsticks
+スプーン|spoon
+フォーク|fork
+ナイフ|knife
+ストロー|straw
+お皿|plate
+茶碗|rice bowl
+コップ|cup; glass
+グラス|glass
+おしぼり|wet towel
+お冷|ice water
+お通し|small appetizer at an izakaya
+飲み放題|all-you-can-drink
+食べ放題|all-you-can-eat
+生ビール|draft beer
+とりあえず|for now; to start with
+ハイボール|highball (whisky soda)
+サワー|sour (fruit cocktail)
+焼酎|shochu
+梅酒|plum wine
+ウーロン茶|oolong tea
+ソフトドリンク|soft drink
+おつまみ|snacks with drinks
+枝豆|edamame
+焼き鳥|yakitori (chicken skewers)
+串|skewer
+揚げ物|fried food
+漬物|pickles
+冷奴|cold tofu
+卵焼き|rolled omelet
+締め|final dish (to end a meal)
+二次会|after-party
+飲み会|drinking party
+温めますか|shall I heat it up?
+ポイントカード|points card
+電子マネー|e-money
+現金|cash
+カード|card
+払い|payment
+一括|pay in full (one payment)
+年齢確認|age check
+肉まん|steamed meat bun
+カップ麺|cup noodles
+ホットスナック|hot snacks
+総菜|ready-made side dishes
+飲料|beverages (on labels)
+缶|can
+瓶|bottle (glass)
+ペットボトル|plastic bottle
+紙パック|carton
+雑誌|magazine
+新聞|newspaper
+たばこ|cigarettes
+切手|postage stamp
+コピー機|copy machine
+ATM|ATM
+トイレ|toilet
+お手洗い|restroom (polite)
+営業中|open
+準備中|preparing; closed
+二十四時間|24 hours
+ラストオーダー|last order
+辛口|spicy / dry (drinks)
+甘口|mild / sweet
+熱燗|hot sake
+冷や|room-temperature sake

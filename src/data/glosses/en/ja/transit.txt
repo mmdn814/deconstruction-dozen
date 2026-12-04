@@ -1,0 +1,130 @@
+駅|station
+電車|train
+地下鉄|subway
+新幹線|bullet train
+バス|bus
+タクシー|taxi
+車|car
+自動車|automobile
+自転車|bicycle
+バイク|motorcycle
+飛行機|airplane
+船|ship; boat
+空港|airport
+港|port
+バス停|bus stop
+乗り場|boarding place
+ホーム|platform
+番線|track number …
+改札|ticket gate
+切符|ticket
+乗車券|passenger ticket
+特急券|limited express ticket
+定期券|commuter pass
+回数券|book of tickets
+券売機|ticket machine
+窓口|ticket window; counter
+みどりの窓口|JR ticket office
+ICカード|IC transit card
+チャージ|top-up
+運賃|fare
+片道|one way
+往復|round trip
+指定席|reserved seat
+自由席|non-reserved seat
+グリーン車|Green Car (first class)
+各駅停車|local train (stops at every station)
+快速|rapid train
+急行|express train
+特急|limited express
+始発|first train
+終電|last train
+終点|last stop
+次の駅|next station
+乗り換え|transfer
+方面|bound for (direction)
+行き|bound for …
+上り|inbound (toward Tokyo)
+下り|outbound
+路線|line; route
+路線図|route map
+時刻表|timetable
+出発|departure
+到着|arrival
+発車|departure (of a train)
+停車|stopping
+通過|passing through without stopping
+遅延|delay
+運休|service suspended
+事故|accident
+満員|full (crowded)
+混雑|congestion
+優先席|priority seat
+女性専用車|women-only car
+車内|inside the train
+ドア|door
+忘れ物|lost item
+道|road; way
+道路|road
+通り|street
+交差点|intersection
+信号|traffic light
+横断歩道|crosswalk
+角|corner
+橋|bridge
+坂|slope
+トンネル|tunnel
+高速道路|highway
+駐車場|parking lot
+ガソリンスタンド|gas station
+地図|map
+方向|direction
+東|east
+西|west
+南|south
+北|north
+東口|east exit
+西口|west exit
+南口|south exit
+北口|north exit
+中央口|central exit
+まっすぐ行く|to go straight
+右に曲がる|to turn right
+左に曲がる|to turn left
+突き当たり|end of the road
+手前|just before; this side
+先|ahead
+向かい|across from
+途中|on the way
+近道|shortcut
+遠回り|detour
+徒歩|on foot
+歩いて|walking
+距離|distance
+目的地|destination
+行き方|how to get there
+道に迷う|to get lost
+案内|guidance; information
+案内所|information desk
+交通|traffic; transportation
+渋滞|traffic jam
+免許|license
+運転|driving
+シートベルト|seat belt
+レンタカー|rental car
+乗客|passenger
+車掌|conductor
+搭乗|boarding (a plane)
+搭乗口|boarding gate
+便|flight
+国際線|international flight
+国内線|domestic flight
+パスポート|passport
+ビザ|visa
+入国|entry (into a country)
+出国|departure (from a country)
+税関|customs
+手荷物|carry-on baggage
+スーツケース|suitcase
+ロッカー|locker
+コインロッカー|coin locker

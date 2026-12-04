@@ -1,0 +1,90 @@
+la afición|hobby
+el tiempo libre|free time
+el viaje|trip
+el turismo|tourism
+el trayecto|journey
+la excursión|tour
+el guía|guide
+la guía de viaje|guidebook
+el alojamiento|accommodation
+el registro de entrada|check-in
+la salida del hotel|check-out
+la habitación individual|single room
+la habitación doble|double room
+desayuno incluido|breakfast included
+la habitación libre|vacancy
+la entrada (precio)|admission
+la tienda de recuerdos|souvenir shop
+la fiesta|festival
+los fuegos artificiales|fireworks
+el evento|event
+el concierto|concert
+el espectáculo|show
+la película|movie
+la serie|series
+los dibujos animados|cartoon
+el programa de televisión|program (TV)
+las noticias|news
+el juego|game
+el videojuego|video game
+la canción|song
+el karaoke|karaoke
+el baile|dance
+el piano|piano
+la guitarra|guitar
+el instrumento|instrument
+la lectura|reading
+la pintura|painting
+la fotografía|photography
+la exposición|exhibition
+el deporte|sport
+el partido|match
+el jugador|player
+el fútbol|soccer
+el baloncesto|basketball
+el tenis|tennis
+el béisbol|baseball
+el voleibol|volleyball
+la natación|swimming
+correr (deporte)|running
+el ciclismo|cycling
+el yoga|yoga
+el esquí|skiing
+el senderismo|hiking
+la acampada|camping
+la pesca|fishing
+la escalada|climbing
+el paseo|walk
+el pícnic|picnic
+la fiesta (reunión)|party
+la cita romántica|date (romantic)
+el descanso|break
+la siesta|nap
+la diversión|fun
+el recuerdo (memoria)|memory (remembrance)
+el campeón|champion
+el aficionado|fan (supporter)
+la regla del juego|rule
+el árbitro|referee
+el entrenador|coach (trainer)
+el músico|musician
+el pintor|painter
+el personaje|character
+el cuento|story
+el chiste|joke
+el ajedrez|chess
+las cartas (baraja)|cards
+la lotería|lottery
+dar un paseo|go for a walk
+ir de viaje|go on a trip
+tomar vacaciones|take a vacation
+reservar una habitación|book a room
+hacer turismo|sightsee
+divertirse|have fun
+relajarse|relax
+hacer deporte|play sports
+tocar un instrumento|play an instrument
+ver la televisión|watch TV
+ir al cine|go to the movies
+salir con amigos|hang out
+coleccionar sellos|collect (hobby)

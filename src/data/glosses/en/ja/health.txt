@@ -1,0 +1,91 @@
+病気|illness
+風邪|cold
+熱|fever
+咳|cough
+鼻水|runny nose
+くしゃみ|sneeze
+頭痛|headache
+腹痛|stomachache
+下痢|diarrhea
+便秘|constipation
+吐き気|nausea
+めまい|dizziness
+寒気|chills
+痛み|pain
+怪我|injury
+傷|wound
+火傷|burn
+骨折|broken bone
+虫歯|cavity
+アレルギー|allergy
+花粉症|hay fever
+インフルエンザ|flu
+ウイルス|virus
+感染|infection
+症状|symptoms
+具合|condition (how you feel)
+体調|physical condition
+調子|condition; shape
+体温|body temperature
+体温計|thermometer
+血圧|blood pressure
+診察|medical examination
+検査|test; checkup
+注射|injection
+手術|surgery
+入院|hospitalization
+退院|leaving hospital
+治療|treatment
+予防|prevention
+ワクチン|vaccine
+薬|medicine
+風邪薬|cold medicine
+痛み止め|painkiller
+胃薬|stomach medicine
+解熱剤|fever reducer
+錠剤|tablet
+粉薬|powdered medicine
+塗り薬|ointment
+処方箋|prescription
+副作用|side effects
+食後|after meals
+食前|before meals
+一日三回|three times a day
+保険証|health insurance card
+健康保険|health insurance
+診察券|patient card
+問診票|medical questionnaire
+待合室|waiting room
+内科|internal medicine
+外科|surgery (department)
+歯科|dentistry
+歯医者|dentist
+眼科|ophthalmology (eye doctor)
+耳鼻科|ENT (ear, nose and throat)
+皮膚科|dermatology
+小児科|pediatrics
+産婦人科|obstetrics and gynecology
+整形外科|orthopedics
+救急車|ambulance
+救急|emergency
+患者|patient
+お見舞い|visiting someone who is sick
+休養|rest
+睡眠|sleep
+寝不足|lack of sleep
+疲れ|fatigue
+肩こり|stiff shoulders
+腰痛|lower back pain
+妊娠|pregnancy
+障害|disability; obstacle
+命|life
+死|death
+がん|cancer
+糖尿病|diabetes
+うつ病|depression
+健康診断|health checkup
+吐く|to throw up
+腫れる|to swell
+咳が出る|to have a cough
+熱がある|to have a fever
+気分が悪い|to feel sick

@@ -1,0 +1,110 @@
+場所|place
+町|town
+街|city streets; district
+都市|city
+都会|big city
+田舎|countryside
+村|village
+市|city (administrative)
+県|prefecture
+都|metropolis (Tokyo)
+区|ward
+国内|domestic
+海外|overseas
+外国|foreign country
+日本|Japan
+中国|China
+東京|Tokyo
+大阪|Osaka
+京都|Kyoto
+北海道|Hokkaido
+沖縄|Okinawa
+アメリカ|America; the US
+韓国|South Korea
+ヨーロッパ|Europe
+アジア|Asia
+世界|world
+中心|center
+郊外|suburbs
+地方|regions (outside big cities)
+地域|area; region
+周り|surroundings
+辺|area; vicinity
+建物|building
+ビル|building (modern)
+マンション|apartment building
+家|house; home
+うち|my home
+会社|company
+学校|school
+病院|hospital
+郵便局|post office
+交番|police box
+警察署|police station
+消防署|fire station
+市役所|city hall
+区役所|ward office
+大使館|embassy
+図書館|library
+美術館|art museum
+博物館|museum
+映画館|movie theater
+公園|park
+広場|square; plaza
+動物園|zoo
+水族館|aquarium
+遊園地|amusement park
+神社|Shinto shrine
+お寺|Buddhist temple
+教会|church
+城|castle
+温泉|hot spring
+銭湯|public bath
+ホテル|hotel
+旅館|Japanese inn
+ジム|gym
+プール|swimming pool
+美容院|hair salon
+床屋|barber
+クリーニング屋|dry cleaner
+コインランドリー|laundromat
+工場|factory
+事務所|office
+会場|venue
+受付|reception desk
+ロビー|lobby
+階段|stairs
+廊下|hallway
+屋上|rooftop
+地下|basement; underground
+一階建て|one-story
+非常口|emergency exit
+喫煙所|smoking area
+駐輪場|bicycle parking
+売店|kiosk
+観光地|tourist spot
+名所|famous sight
+景色|scenery
+眺め|view
+海|sea
+山|mountain
+川|river
+湖|lake
+島|island
+森|forest
+林|woods
+畑|field (crops)
+田んぼ|rice field
+庭|garden; yard
+海岸|coast
+浜|beach
+池|pond
+谷|valley
+ここら辺|around here
+どこにも|nowhere (with a negative)
+あちこち|here and there
+全国|the whole country
+国際|international
+現地|local; on site
+地元|hometown; local area
+故郷|hometown

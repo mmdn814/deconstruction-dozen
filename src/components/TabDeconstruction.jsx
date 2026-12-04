@@ -7,14 +7,14 @@ import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { CoreSentenceDetail } from './CoreSentenceDetail.jsx';
 import { useI18n } from '../i18n/index.js';
+import { coreFor } from '../content/index.js';
 
 export const MASTERY_TARGET = 20;
 export const coreText = (item, lang) => (lang === 'ja' ? item.en.join('') : item.en.join(' '));
 
-// 按学习者母语取这一句的讲解：数据里可以加 byNative.<母语> = { lit, nat, mapping, trap, workplaceCn, cn }，
+// 按学习者母语取这一句的讲解（逐字直译、意译、连线、易错点）：内容在 src/content/<母语>/sentences.js，
 // 没有时用原来的中文版本
-export const coreView = (item, native) =>
-  native !== 'zh' && item.byNative?.[native] ? { ...item, ...item.byNative[native] } : item;
+export const coreView = (item, native, lang) => coreFor(item, lang, native);
 
 // 卡片底部的练习入口：变时态 / 扩句 / 造句 / 跟读进度
 const PracticeRow = ({ readCount, onOpen }) => {
@@ -47,7 +47,7 @@ const PracticeRow = ({ readCount, onOpen }) => {
 // 一张 12 金句拆解卡片（彩色连线、悬停释义、常速/慢速、避坑与职场演进）
 export const DeconstructionCard = ({ item: rawItem, targetLang, isExpanded, onToggle, isCurrentActive = false, footer = null }) => {
   const { t, native } = useI18n();
-  const item = coreView(rawItem, native);
+  const item = coreView(rawItem, native, targetLang);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const fullCoreSentence = targetLang === 'ja' ? item.en.join('') : item.en.join(' ');
   const workplaceWords = item.workplace.split(' ');
@@ -190,7 +190,7 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
         cn: s.cn,
         audioUrl: `/audio/core/${targetLang}/core_${s.id}.mp3`,
         speechLang: langConfig.speechLang,
-        title: t('dec.itemTitle', { id: s.id, gloss: coreView(s, native).cn })
+        title: t('dec.itemTitle', { id: s.id, gloss: coreView(s, native, targetLang).cn })
       };
     });
   }, [sentences, targetLang, langConfig.speechLang, native, t]);

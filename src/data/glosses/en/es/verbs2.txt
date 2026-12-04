@@ -1,0 +1,128 @@
+ir|go
+venir|come
+volver|return
+regresar|go back
+llegar|arrive
+irse|leave
+salir|go out
+entrar|enter
+subir|go up
+bajar|go down
+pasar|pass
+cruzar|cross
+girar|turn
+seguir|follow
+mover|move
+mudarse|move (house)
+quedarse|stay
+permanecer|remain
+viajar|travel
+conducir|drive
+montar|ride
+volar|fly
+navegar|sail
+subirse a|get on
+bajarse de|get off
+hacer transbordo|transfer
+escalar|climb
+caer|fall
+dejar caer|drop
+resbalar|slip
+escapar|escape
+perseguir|chase
+apresurarse|hurry up
+perderse|get lost
+acercarse|approach
+alejarse|go away
+reunir|gather
+separar|separate
+cambiar|change
+convertirse en|become
+aumentar|increase
+disminuir|decrease
+crecer|grow
+encoger|shrink
+aparecer|appear
+desaparecer|disappear
+nacer|be born
+morir|die
+ocurrir|happen
+existir|exist
+perdurar|last (continue)
+acabar|end
+perder|lose
+ganar|win
+perder (el tren)|miss (a train)
+alcanzar|reach
+levantar|lift
+descender|lower
+subir (precios)|raise (prices)
+agitar|shake
+dar vueltas|spin
+rodar|roll
+fluir|flow
+flotar|float
+hundirse|sink
+quemar|burn
+derretir|melt
+congelar|freeze
+secar|dry
+mojarse|get wet
+ensuciarse|get dirty
+derramar|spill
+rasgar|tear
+doblarse|bend
+estirar|stretch
+extender|spread
+cubrir|cover
+esconder|hide
+brillar|shine
+llover|rain
+nevar|snow
+soplar|blow
+mejorar|improve
+empeorar|get worse
+reparar|repair
+destruir|destroy
+dañar|damage
+fallar|fail
+tener éxito|succeed
+caber|fit
+combinar|match
+diferenciarse|differ
+parecerse a|resemble
+pertenecer|belong
+contener|contain
+incluir|include
+faltar|lack
+bastar|be enough
+sobrar|be left
+costar|cost
+tardar|take (time)
+depender|depend
+parecer|seem
+sonar a|sound
+transformarse|turn into
+desarrollar|develop
+avanzar|advance
+retroceder|go backward
+detenerse|stop (moving)
+aparcar|park
+entregar|deliver
+coleccionar|collect
+cargar (el coche)|load
+descargar (el coche)|unload
+unir|join
+pegar|attach
+quitar|remove
+reemplazar|replace
+intercambiar|exchange
+compartir|share
+dividir|divide
+ahorrar|save
+malgastar|waste
+gastar|spend
+ganar dinero|earn
+adeudar|owe
+alquilar|rent
+poseer|own

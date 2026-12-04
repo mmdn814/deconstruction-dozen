@@ -189,7 +189,7 @@ export const ApiSettingsModal = ({
                 type="text"
                 value={endpoint}
                 onChange={(e) => setEndpoint(e.target.value)}
-                placeholder="https://api.openai.com/v1 或 https://api.deepseek.com/v1"
+                placeholder="https://api.openai.com/v1 · https://api.deepseek.com/v1"
                 className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-mono focus:outline-none focus:border-blue-500"
               />
             </div>
@@ -205,7 +205,7 @@ export const ApiSettingsModal = ({
               type="text"
               value={model}
               onChange={(e) => setModel(e.target.value)}
-              placeholder={provider === 'gemini' ? 'gemini-2.0-flash' : 'gpt-4o-mini 或 deepseek-chat'}
+              placeholder={provider === 'gemini' ? 'gemini-2.0-flash' : 'gpt-4o-mini · deepseek-chat'}
               className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-mono focus:outline-none focus:border-blue-500"
             />
           </div>
@@ -222,7 +222,7 @@ export const ApiSettingsModal = ({
               type="password"
               value={customApiKey}
               onChange={(e) => setCustomApiKey(e.target.value)}
-              placeholder="sk-... 或 AIzaSy..."
+              placeholder="sk-... · AIzaSy..."
               className="w-full px-2.5 py-1.5 rounded-lg border border-slate-300 bg-white text-xs font-mono focus:outline-none focus:border-blue-500"
             />
           </div>

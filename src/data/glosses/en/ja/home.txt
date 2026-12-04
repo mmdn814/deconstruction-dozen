@@ -1,0 +1,123 @@
+部屋|room
+アパート|apartment (small building)
+一戸建て|detached house
+賃貸|rental
+不動産屋|real estate agent
+物件|property (for rent or sale)
+間取り|floor plan
+ワンルーム|studio apartment
+家賃|rent
+敷金|security deposit
+礼金|key money (non-refundable)
+管理費|management fee
+共益費|common service fee
+更新|renewal
+契約|contract
+契約書|written contract
+保証人|guarantor
+入居|moving in
+退去|moving out
+引っ越し|moving house
+内見|viewing a property
+築年数|age of the building
+駅近|close to the station
+日当たり|sunlight
+南向き|south-facing
+玄関|entrance hall
+リビング|living room
+寝室|bedroom
+台所|kitchen
+キッチン|kitchen
+お風呂|bath; bathroom
+浴室|bathroom (formal)
+シャワー|shower
+洗面所|washroom
+ベランダ|balcony
+押し入れ|closet (Japanese-style)
+クローゼット|closet
+畳|tatami mat
+和室|Japanese-style room
+洋室|Western-style room
+床|floor
+壁|wall
+天井|ceiling
+屋根|roof
+窓|window
+戸|door (sliding)
+鍵|key / lock
+カーテン|curtain
+家具|furniture
+机|desk
+テーブル|table
+椅子|chair
+ソファ|sofa
+ベッド|bed
+布団|futon
+毛布|blanket
+枕|pillow
+棚|shelf
+本棚|bookshelf
+引き出し|drawer
+たんす|chest of drawers
+鏡|mirror
+時計|clock; watch
+電気|electricity / light
+電灯|electric light
+スイッチ|switch
+コンセント|power outlet
+電池|battery
+家電|home appliances
+冷蔵庫|refrigerator
+電子レンジ|microwave
+炊飯器|rice cooker
+洗濯機|washing machine
+掃除機|vacuum cleaner
+エアコン|air conditioner
+暖房|heating
+冷房|air conditioning (cooling)
+扇風機|electric fan
+ストーブ|heater
+テレビ|TV
+ドライヤー|hair dryer
+アイロン|iron
+ガス|gas
+水道|water supply
+光熱費|utility bills
+電気代|electricity bill
+水道代|water bill
+ガス代|gas bill
+ごみ|trash; garbage
+ごみ箱|trash can
+ごみ袋|garbage bag
+燃えるごみ|burnable trash
+燃えないごみ|non-burnable trash
+資源ごみ|recyclables
+粗大ごみ|oversized trash
+分別|sorting (trash)
+収集日|collection day
+掃除|cleaning
+洗濯|laundry
+洗濯物|laundry (clothes)
+干す|to hang out to dry
+畳む|to fold
+家事|housework
+留守|being away from home
+騒音|noise
+隣人|neighbor
+管理人|building manager
+郵便受け|mailbox
+インターホン|intercom
+オートロック|auto-lock entrance
+合鍵|spare key
+水漏れ|water leak
+故障|breakdown; out of order
+修理|repair
+停電|power outage
+火事|fire
+地震|earthquake
+避難|evacuation
+非常用|for emergencies
+生活|life; daily life
+暮らし|living; life
+一人暮らし|living alone
+実家|parents' home

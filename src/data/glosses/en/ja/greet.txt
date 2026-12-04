@@ -1,0 +1,79 @@
+こんにちは|hello
+おはよう|good morning
+おはようございます|good morning (polite)
+こんばんは|good evening
+おやすみ|good night
+おやすみなさい|good night (polite)
+さようなら|goodbye
+じゃあね|see you
+またね|see you (to friends)
+また明日|see you tomorrow
+ありがとう|thanks
+ありがとうございます|thank you (polite)
+どうも|thanks / hi (short)
+どういたしまして|you're welcome
+すみません|sorry / excuse me
+ごめん|sorry (to friends)
+ごめんなさい|I'm sorry
+失礼します|excuse me (entering or leaving)
+お願いします|please
+はい|yes / OK
+いいえ|no
+うん|yeah
+ううん|nope (casual)
+そうです|that's right
+そうですか|is that so?
+そうですね|that's true / let me think
+違います|that's wrong / no
+分かりました|I understand / got it
+分かりません|I don't understand
+知りません|I don't know
+大丈夫です|it's OK / no thanks
+いいです|OK / no thanks
+結構です|no thank you / that's fine
+もちろん|of course
+なるほど|I see
+本当|really; true
+初めまして|nice to meet you
+よろしく|nice to meet you (casual)
+よろしくお願いします|nice to meet you; thanks in advance (polite)
+こちらこそ|likewise
+お元気ですか|how are you?
+元気です|I'm fine
+久しぶり|long time no see
+お久しぶりです|long time no see (polite)
+いただきます|said before eating ("let's eat")
+ごちそうさま|said after eating ("that was good")
+ごちそうさまでした|thank you for the meal (polite)
+いってきます|I'm off (leaving home)
+いってらっしゃい|take care (to someone leaving)
+ただいま|I'm home
+おかえり|welcome back
+おかえりなさい|welcome back (polite)
+お邪魔します|sorry to intrude (entering someone's home)
+いらっしゃいませ|welcome (in shops)
+いらっしゃい|welcome
+お疲れ様|good work; thanks for your effort
+お疲れ様です|good work; thanks for your effort (polite)
+お先に|I'm leaving before you
+お大事に|get well soon
+おめでとう|congratulations
+おめでとうございます|congratulations (polite)
+乾杯|cheers
+頑張って|good luck; do your best
+頑張ります|I'll do my best
+気をつけて|take care
+どうぞ|please; go ahead
+どうぞよろしく|nice to meet you
+ちょっと待って|wait a moment
+少々お待ちください|please wait a moment (polite)
+もう一度|once more
+お願い|please; a favor
+助けて|help!
+もしもし|hello (on the phone)
+あのう|um, excuse me… (starting to talk)
+ええと|um… (thinking)
+さあ|come on / who knows
+へえ|oh? really? (surprise)
+やった|yay!
+残念|too bad

@@ -1,0 +1,125 @@
+la ciudad|city
+el pueblo|town
+la aldea|village
+la capital|capital
+el país|country
+el campo|countryside
+la región|region
+el estado|state
+la provincia|province
+el barrio|neighborhood
+el centro|downtown
+las afueras|suburb
+el mundo|world
+el continente|continent
+Asia|Asia
+Europa|Europe
+América|America
+África|Africa
+China|China
+Japón|Japan
+España|Spain
+México|Mexico
+Estados Unidos|United States
+Inglaterra|England
+Francia|France
+Alemania|Germany
+el edificio|building
+la casa|house
+el hogar|home
+el apartamento|apartment
+la oficina|office
+la empresa|company
+la fábrica|factory
+la escuela|school
+la universidad|university
+el hospital|hospital
+la clínica|clinic
+la oficina de correos|post office
+la comisaría|police station
+la estación de bomberos|fire station
+el ayuntamiento|city hall
+la embajada|embassy
+la biblioteca|library
+el museo|museum
+la galería|gallery
+el teatro|theater
+el cine|cinema
+el parque|park
+la plaza|square (plaza)
+el zoológico|zoo
+el acuario|aquarium
+el parque de atracciones|amusement park
+el estadio|stadium
+el gimnasio|gym
+la piscina|swimming pool
+la iglesia|church
+el templo|temple
+el castillo|castle
+el palacio|palace
+la torre|tower
+el monumento|monument
+el hotel|hotel
+el albergue|hostel
+la peluquería|hair salon
+la lavandería|laundry
+la granja|farm
+el jardín|garden
+la playa|beach
+el mar|sea
+el océano|ocean
+la montaña|mountain
+la colina|hill
+el río|river
+el lago|lake
+la isla|island
+el bosque|forest
+el desierto|desert
+el valle|valley
+la costa|coast
+el prado|field
+la cueva|cave
+la cascada|waterfall
+la recepción|reception
+el vestíbulo|lobby
+las escaleras|stairs
+el pasillo|hallway
+la planta|floor (level)
+la planta baja|ground floor
+el sótano|basement
+el tejado|roof
+la salida de emergencia|emergency exit
+los servicios|toilet
+el punto de referencia|landmark
+la atracción turística|tourist attraction
+la vista|view
+el paisaje|landscape
+la frontera|border
+la zona|area
+el espacio|space
+la ubicación|location
+la ciudad natal|hometown
+Italia|Italy
+Portugal|Portugal
+Rusia|Russia
+la India|India
+Corea|Korea
+Brasil|Brazil
+Argentina|Argentina
+Canadá|Canada
+Australia|Australia
+Londres|London
+Madrid|Madrid
+Nueva York|New York
+Tokio|Tokyo
+Pekín|Beijing
+el quiosco|bookshop corner
+el parque infantil|playground
+el cementerio|cemetery
+la plaza del mercado|market square
+el muelle|harbor
+el faro|lighthouse
+la fuente|fountain
+la estatua|statue
+las ruinas|ruins
+el casco antiguo|old town

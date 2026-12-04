@@ -1,0 +1,81 @@
+携帯|cell phone
+携帯電話|mobile phone (full form)
+スマホ|smartphone
+スマートフォン|smartphone (full form)
+パソコン|computer
+ノートパソコン|laptop
+タブレット|tablet
+画面|screen
+キーボード|keyboard
+マウス|mouse
+プリンター|printer
+カメラ|camera
+イヤホン|earphones
+充電|charging
+バッテリー|battery
+電源|power supply
+インターネット|internet
+ネット|the net; online
+Wi-Fi|Wi-Fi
+回線|line; connection
+通信|communication; data
+電波|signal; reception
+圏外|no signal
+サイト|website
+ホームページ|website; homepage
+アプリ|app
+ソフト|software
+システム|system
+アカウント|account
+パスワード|password
+暗証番号|PIN
+ログイン|log in
+登録|registration
+設定|settings
+検索|search
+入力|input
+保存|save
+削除|delete
+送信|send
+受信|receive
+ダウンロード|download
+アップロード|upload
+インストール|install
+アップデート|update
+再起動|restart
+クリック|click
+タップ|tap
+メッセージ|message
+メールアドレス|email address
+電話番号|phone number
+通話|call
+着信|incoming call
+留守番電話|voicemail
+通知|notification
+動画|video
+画像|image
+音声|audio; voice
+ビデオ|video (recording)
+SNS|social media
+ライン|LINE (messaging app)
+投稿|post
+コメント|comment
+フォロー|follow
+ブログ|blog
+オンライン|online
+リンク|link
+QRコード|QR code
+ウイルス対策|antivirus
+エラー|error
+バグ|bug
+容量|capacity; storage
+機能|feature; function
+操作|operation
+機械|machine
+ロボット|robot
+AI|AI
+デジタル|digital
+料金プラン|price plan
+SIMカード|SIM card
+機種|model (device)
+最新型|latest model

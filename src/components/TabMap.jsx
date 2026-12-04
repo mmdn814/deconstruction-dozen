@@ -8,20 +8,14 @@ import { LANGUAGE_CONFIG, KANA_AUDIO_MAP, IPA_AUDIO_MAP, getIpaAudioUrl, getWord
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
-import {
-  KANA_TABLES,
-  YOON_ROWS,
-  toKatakana,
-  ROLE_STYLE,
-  SENTENCE_PARTS,
-  PARTICLES,
-  VERB_FORMS,
-  VERBS,
-  ADJ_GRIDS,
-  PRONOUNS,
-  KOSOADO,
-  QUESTION_WORDS
-} from '../data/langMapJa.js';
+import * as JA_RAW from '../data/langMapJa.js';
+import { applyOverlay, getPack, localizeData } from '../content/index.js';
+
+const { toKatakana, ROLE_STYLE } = JA_RAW;
+
+// 日语挂图的数据按学习者母语替换释义，通过 context 传给各张挂图
+const MapCtx = React.createContext({ J: JA_RAW, t: (k) => k });
+const useMap = () => React.useContext(MapCtx);
 
 // 语言地图：五张「挂图」，只用来看、听、读。没有选项，没有跳转，点哪里读哪里。
 
@@ -80,19 +74,21 @@ const KanaCell = ({ cell, first, activeId = null }) => {
   );
 };
 
-const KanaPoster = ({ activeId = null }) => (
-  <Poster title="日语五十音图" note="大字是平假名，小灰字是片假名，读音一样。点一下就读。">
-    {KANA_TABLES.map((table, ti) => (
+const KanaPoster = ({ activeId = null }) => {
+  const { J, t } = useMap();
+  return (
+  <Poster title={t('map.ja.kanaTitle')} note={t('map.ja.kanaNote')}>
+    {J.KANA_TABLES.map((table, ti) => (
       <React.Fragment key={table.id}>
-        {ti > 0 && <SubTitle>浊音 · 半浊音</SubTitle>}
+        {ti > 0 && <SubTitle>{t('map.ja.dakuon')}</SubTitle>}
         <div className="grid grid-cols-5 border-t border-l border-dashed border-emerald-200">
           {table.rows.map((r, ri) => r.map((cell, ci) => <KanaCell key={`${ri}-${ci}`} cell={cell} first={ci === 0} activeId={activeId} />))}
         </div>
       </React.Fragment>
     ))}
-    <SubTitle>拗音（两个假名读成一个音）</SubTitle>
+    <SubTitle>{t('map.ja.yoonTitle')}</SubTitle>
     <div className="grid grid-cols-3 border-t border-l border-dashed border-emerald-200">
-      {YOON_ROWS.flatMap((r) => [0, 2, 4].map((i) => ({ k: r[i], r: r[i + 1] }))).map((cell, i) => {
+      {J.YOON_ROWS.flatMap((r) => [0, 2, 4].map((i) => ({ k: r[i], r: r[i + 1] }))).map((cell, i) => {
         const yoonId = `map-kana-${cell.k}`;
         const isCurrentActive = activeId === yoonId;
         return (
@@ -112,15 +108,16 @@ const KanaPoster = ({ activeId = null }) => (
       })}
     </div>
   </Poster>
-);
+  );
+};
 
 // --- 2. 句子成分 ---
 const STAGES = [
-  { ids: ['subj', 'obj', 'verb'], cn: '我喝了啤酒。' },
-  { ids: ['subj', 'time', 'obj', 'verb'], cn: '我晚上8点喝了啤酒。' },
-  { ids: ['subj', 'time', 'place', 'obj', 'verb'], cn: '我晚上8点在居酒屋喝了啤酒。' },
-  { ids: ['subj', 'time', 'place', 'with', 'obj', 'verb'], cn: '我晚上8点在居酒屋和朋友喝了啤酒。' },
-  { ids: ['subj', 'time', 'place', 'with', 'mod', 'obj', 'verb'], cn: '我晚上8点在居酒屋和朋友喝了冰啤酒。' }
+  { ids: ['subj', 'obj', 'verb'], cnKey: 'map.ja.stage0' },
+  { ids: ['subj', 'time', 'obj', 'verb'], cnKey: 'map.ja.stage1' },
+  { ids: ['subj', 'time', 'place', 'obj', 'verb'], cnKey: 'map.ja.stage2' },
+  { ids: ['subj', 'time', 'place', 'with', 'obj', 'verb'], cnKey: 'map.ja.stage3' },
+  { ids: ['subj', 'time', 'place', 'with', 'mod', 'obj', 'verb'], cnKey: 'map.ja.stage4' }
 ];
 
 const ROLE_TEXT = {
@@ -133,15 +130,16 @@ const ROLE_TEXT = {
   谓语: 'text-emerald-600'
 };
 
-const PARTICLE_GLOSS = { は: '谁', に: '几点', で: '在哪', と: '和谁', を: '对象' };
 
-const SentencePoster = ({ activeId = null }) => (
-  <Poster title="一分钟看懂日语句子" note="彩色是词，灰色虚线框是「助词」：贴在前一个词后面，标明它的角色。点词读单个词，点中文读整句。">
+const SentencePoster = ({ activeId = null }) => {
+  const { J, t } = useMap();
+  return (
+  <Poster title={t('map.ja.sentTitle')} note={t('map.ja.sentNote')}>
     <div className="space-y-2.5">
       {STAGES.map((stage, si) => {
         const ladderId = `map-ladder-${si}`;
         const isCurrentActive = activeId === ladderId;
-        const parts = stage.ids.map((id) => SENTENCE_PARTS.find((p) => p.id === id));
+        const parts = stage.ids.map((id) => J.SENTENCE_PARTS.find((p) => p.id === id));
         const text = parts.map((p) => p.w + p.p).join('') + '。';
         return (
           <div
@@ -155,7 +153,7 @@ const SentencePoster = ({ activeId = null }) => (
               {parts.map((p) => (
                 <React.Fragment key={p.id}>
                   <button type="button" onClick={() => say(p.r, 0.9, 'ja')} className="inline-flex flex-col items-center active:opacity-60">
-                    <span className={`text-[10px] font-extrabold leading-none ${ROLE_TEXT[p.role]}`}>{p.role}</span>
+                    <span className={`text-[10px] font-extrabold leading-none ${ROLE_TEXT[p.role]}`}>{t(`role.${p.role}`)}</span>
                     <span className="text-[9px] font-semibold text-slate-500 leading-none h-2.5 mt-0.5">{p.r !== p.w ? p.r : ''}</span>
                     <span className={`px-1 rounded text-[15px] font-black leading-snug ${ROLE_STYLE[p.role].replace(/border-\S+/, '')}`}>
                       {p.w}
@@ -167,8 +165,8 @@ const SentencePoster = ({ activeId = null }) => (
                       onClick={() => say(p.r + p.p, 0.9, 'ja')}
                       className="inline-flex flex-col items-center active:opacity-60"
                     >
-                      <span className="text-[10px] font-bold leading-none text-slate-400">助词</span>
-                      <span className="text-[9px] leading-none h-2.5 mt-0.5 text-slate-400">{PARTICLE_GLOSS[p.p]}</span>
+                      <span className="text-[10px] font-bold leading-none text-slate-400">{t('map.ja.particle')}</span>
+                      <span className="text-[9px] leading-none h-2.5 mt-0.5 text-slate-400">{t(`map.ja.pg.${p.p}`)}</span>
                       <span className="px-1 rounded border border-dashed border-slate-400 text-[15px] font-black text-slate-600 leading-snug">
                         {p.p}
                       </span>
@@ -187,38 +185,41 @@ const SentencePoster = ({ activeId = null }) => (
               <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-slate-800 text-white text-[10px] font-bold mr-1">
                 {si + 1}
               </span>
-              {stage.cn}
+              {t(stage.cnKey)}
             </WholeLine>
           </div>
         );
       })}
     </div>
     <div className="mt-2.5 pt-2 border-t border-dashed border-slate-300 text-xs text-slate-700 leading-relaxed">
-      <strong>动词永远在最后。</strong>
-      助词贴在词的后面：<strong>は</strong> 谁　<strong>に</strong> 几点　<strong>で</strong> 在哪　<strong>と</strong> 和谁　<strong>を</strong> 做什么
+      <strong>{t('map.ja.verbLast')}</strong> {t('map.ja.particleRule')}
     </div>
   </Poster>
-);
+  );
+};
 
 // --- 3. 时态 ---
 const FORM_HEAD = ['text-cyan-600', 'text-yellow-600', 'text-emerald-600', 'text-rose-600', 'text-fuchsia-600'];
 const FORM_BG = ['bg-cyan-100', 'bg-yellow-100', 'bg-emerald-100', 'bg-rose-100', 'bg-fuchsia-100'];
 
 const verbCn = (verb, i) => {
+  if (verb.glosses) return verb.glosses[i];
   if (i === 2 && verb.cn === '去') return '去了(人在那)';
   if (i === 2 && verb.cn === '来') return '已经来了';
   return [verb.cn, verb.cn, `正在${verb.cn}`, `${verb.cn}了`, `不${verb.cn}`][i];
 };
 
-const TensePoster = () => (
-  <Poster title="一张图看懂日语时态" note="横着看：同一个动词怎么变。礼貌形意思不变，只是说得客气。">
+const TensePoster = () => {
+  const { J, t } = useMap();
+  return (
+  <Poster title={t('map.ja.tenseTitle')} note={t('map.ja.tenseNote')}>
     <div className="grid gap-y-1 text-center" style={{ gridTemplateColumns: '1fr 1.1fr 1.4fr 1fr 1.1fr' }}>
-      {VERB_FORMS.map((f, i) => (
+      {J.VERB_FORMS.map((f, i) => (
         <div key={f.id} className={`text-xs font-black pb-1 border-b-2 border-slate-800 ${FORM_HEAD[i]}`}>
-          {f.name.replace(' / 状态', '')}
+          {f.name.replace(/ \/ (状态|state)$/, '')}
         </div>
       ))}
-      {VERBS.map((verb) =>
+      {J.VERBS.map((verb) =>
         verb.forms.map((f, i) => (
           <button key={f.w} type="button" onClick={() => say(f.w)} className="active:opacity-60 pt-1">
             <div className={`inline-block px-0.5 rounded text-[12px] font-black leading-snug whitespace-nowrap ${FORM_BG[i]}`}>
@@ -230,14 +231,14 @@ const TensePoster = () => (
       )}
     </div>
 
-    <SubTitle>形容词、名词也是同样四种</SubTitle>
+    <SubTitle>{t('map.ja.adjTitle')}</SubTitle>
     <div className="grid gap-y-1 text-center" style={{ gridTemplateColumns: '0.8fr 1.1fr 1fr 1.45fr' }}>
-      {['现在', '否定', '过去', '过去否定'].map((h, i) => (
+      {[t('map.ja.now'), t('map.ja.neg'), t('map.ja.past'), t('map.ja.pastNeg')].map((h, i) => (
         <div key={h} className={`text-[11px] font-black ${['text-cyan-600', 'text-fuchsia-600', 'text-rose-600', 'text-slate-500'][i]}`}>
           {h}
         </div>
       ))}
-      {ADJ_GRIDS.map((g) =>
+      {J.ADJ_GRIDS.map((g) =>
         g.cells.map((c, i) => (
           <button key={c[0]} type="button" onClick={() => say(c[0])} className="active:opacity-60 pt-1">
             <div
@@ -253,7 +254,8 @@ const TensePoster = () => (
       )}
     </div>
   </Poster>
-);
+  );
+};
 
 // --- 4. 语法体系：人称、こそあど、疑问词 ---
 const Word = ({ w, r, cn, tone }) => (
@@ -267,29 +269,31 @@ const Word = ({ w, r, cn, tone }) => (
 
 const TONES = ['bg-sky-100', 'bg-fuchsia-100', 'bg-emerald-100', 'bg-amber-100'];
 
-const SystemPoster = () => (
-  <Poster title="日语的小零件" note="每句话都会用到的词，数量不多。">
-    <SubTitle>人称</SubTitle>
+const SystemPoster = () => {
+  const { J, t } = useMap();
+  return (
+  <Poster title={t('map.ja.sysTitle')} note={t('map.ja.sysNote')}>
+    <SubTitle>{t('map.ja.people')}</SubTitle>
     <div className="grid grid-cols-3 gap-x-2">
-      {PRONOUNS.map((g) => (
+      {J.PRONOUNS.map((g) => (
         <div key={g.title} className="space-y-1">
           <div className="text-[10.5px] font-extrabold text-slate-400">{g.title}</div>
           {g.items.map((it, i) => (
-            <Word key={it.w} w={it.w} r={it.r} cn={it.cn.replace(/（.*）/, '')} tone={TONES[i % 4]} />
+            <Word key={it.w} w={it.w} r={it.r} cn={it.cn.replace(/（.*）|\s*\(.*\)$/, '')} tone={TONES[i % 4]} />
           ))}
         </div>
       ))}
     </div>
 
-    <SubTitle>こ · そ · あ · ど（这 / 那 / 那边 / 哪）</SubTitle>
+    <SubTitle>{t('map.ja.kosoado')}</SubTitle>
     <div className="grid gap-y-1 text-center" style={{ gridTemplateColumns: '2.6rem repeat(4, 1fr)' }}>
       <div />
-      {['近我', '近你', '都远', '疑问'].map((h) => (
+      {[t('map.ja.nearMe'), t('map.ja.nearYou'), t('map.ja.farBoth'), t('map.ja.question')].map((h) => (
         <div key={h} className="text-[10.5px] font-extrabold text-slate-400">
           {h}
         </div>
       ))}
-      {KOSOADO.rows.map((r) => (
+      {J.KOSOADO.rows.map((r) => (
         <React.Fragment key={r.name}>
           <div className="text-[10.5px] font-extrabold text-slate-400 self-center text-left">{r.name}</div>
           {r.cells.map((c, i) => (
@@ -302,14 +306,15 @@ const SystemPoster = () => (
       ))}
     </div>
 
-    <SubTitle>疑问词</SubTitle>
+    <SubTitle>{t('map.ja.qWords')}</SubTitle>
     <div className="grid grid-cols-2 gap-x-3 gap-y-1">
-      {QUESTION_WORDS.map((q, i) => (
-        <Word key={q.w} w={q.w} r={q.r} cn={`问${q.cn.replace(/（.*）/, '')}`} tone={TONES[i % 4]} />
+      {J.QUESTION_WORDS.map((q, i) => (
+        <Word key={q.w} w={q.w} r={q.r} cn={t('map.ja.ask', { w: q.cn.replace(/（.*）|\s*\(.*\)$/, '') })} tone={TONES[i % 4]} />
       ))}
     </div>
   </Poster>
-);
+  );
+};
 
 // --- 5. 助词 ---
 const P_TONES = [
@@ -327,10 +332,12 @@ const P_TONES = [
   'bg-pink-100'
 ];
 
-const ParticlePoster = () => (
-  <Poster title="助词一览" note="每个助词第一行是最常用的意思。点词读单个词，点下面的中文读整句。" wide>
+const ParticlePoster = () => {
+  const { J, t } = useMap();
+  return (
+  <Poster title={t('map.ja.partTitle')} note={t('map.ja.partNote')} wide>
     <div className="lg:columns-2 lg:gap-3">
-      {PARTICLES.map((item, pi) => {
+      {J.PARTICLES.map((item, pi) => {
         const rows = [[item.core, item.main], ...item.more];
         return (
           <div key={item.p} className="flex border-b border-slate-200 break-inside-avoid">
@@ -370,10 +377,15 @@ const ParticlePoster = () => (
       })}
     </div>
   </Poster>
-);
+  );
+};
 
 export const TabMap = ({ targetLang, onNavigate }) => {
-  const { t } = useI18n();
+  const { t, native } = useI18n();
+  const J = useMemo(() => applyOverlay({ ...JA_RAW }, getPack(native, 'langMap')?.ja), [native]);
+  const esSpec = useMemo(() => applyOverlay(MAP_ES, getPack(native, 'langMap')?.es), [native]);
+  const zData = useMemo(() => localizeData(zeroToOneDataByLang, 'zeroToOne', native), [native]);
+  const mapCtx = useMemo(() => ({ J, t }), [J, t]);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const player = useContinuousPlayer();
 
@@ -384,7 +396,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     // --- 1. 日语：严格从「五十音图（清音 46 + 浊音 25 + 拗音 33）」从头开始读 ---
     if (targetLang === 'ja') {
       // 1.1 清音 (46个) + 浊音/半浊音 (25个)
-      KANA_TABLES.forEach((table) => {
+      J.KANA_TABLES.forEach((table) => {
         table.rows.forEach((r) => {
           r.forEach((cell) => {
             if (cell && cell.k) {
@@ -403,7 +415,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
       });
 
       // 1.2 拗音 (33个)
-      YOON_ROWS.forEach((r) => {
+      J.YOON_ROWS.forEach((r) => {
         [0, 2, 4].forEach((i) => {
           const k = r[i];
           const rom = r[i + 1];
@@ -413,7 +425,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
               text: k,
               displayText: k,
               subText: rom,
-              cn: `日语拗音 · ${rom}`,
+              cn: t('map.ja.yoonItem', { r: rom }),
               audioUrl: KANA_AUDIO_MAP[k] || null,
               speechLang: 'ja-JP'
             });
@@ -423,13 +435,13 @@ export const TabMap = ({ targetLang, onNavigate }) => {
 
       // 1.3 一分钟看懂日语句子 (7 阶)
       STAGES.forEach((stage, si) => {
-        const parts = stage.ids.map((id) => SENTENCE_PARTS.find((p) => p.id === id));
+        const parts = stage.ids.map((id) => J.SENTENCE_PARTS.find((p) => p.id === id));
         const text = parts.map((p) => p.w + p.p).join('') + '。';
         list.push({
           id: `map-ladder-${si}`,
           text,
           displayText: text,
-          cn: `一分钟日语句子 · 第 ${si + 1} 阶 (${stage.cn})`,
+          cn: t('map.ladderItem', { n: si + 1, cn: t(stage.cnKey) }),
           audioUrl: `/audio/map/ja/ladder_${si}.mp3`,
           speechLang: 'ja-JP'
         });
@@ -439,7 +451,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     }
 
     // --- 2. 英语 / 西语：从第 1 张海报「发音表」从头开始读 ---
-    const soundCats = (zeroToOneDataByLang[targetLang] || {}).phoneticCategories || [];
+    const soundCats = (zData[targetLang] || {}).phoneticCategories || [];
     soundCats.forEach((cat) => {
       cat.items.forEach((it, itemIdx) => {
         const key = it.char.startsWith('/') ? it.char.split(' ')[0] : it.char;
@@ -453,7 +465,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
         list.push({
           id: `map-sound-${targetLang}-${cat.id}-${itemIdx}`,
           text: it.sound || cleanKey,
-          displayText: `${key} · 例: ${it.sample}`,
+          displayText: `${key} · ${t('zero.example', { w: it.sample })}`,
           subText: it.sub,
           cn: `${cat.name.split('(')[0].trim()} · ${it.sample} (${it.sampleCn || ''})`,
           audioUrl,
@@ -463,7 +475,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     });
 
     // 2.2 一分钟看懂句子 (5 阶)
-    const spec = targetLang === 'es' ? MAP_ES : MAP_EN;
+    const spec = targetLang === 'es' ? esSpec : MAP_EN;
     const ladderBlock = spec.posters.flatMap((p) => p.blocks).find((b) => b.t === 'ladder');
     if (ladderBlock) {
       ladderBlock.lines.forEach((line, li) => {
@@ -472,7 +484,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
           id: `map-ladder-${li}`,
           text: fullSentence,
           displayText: fullSentence,
-          cn: `一分钟长句 · 第 ${li + 1} 阶 (${line.cn})`,
+          cn: t('map.ladderItem', { n: li + 1, cn: line.cn }),
           audioUrl: `/audio/map/${targetLang}/ladder_${li}.mp3`,
           speechLang: langConfig.speechLang
         });
@@ -480,7 +492,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     }
 
     return list;
-  }, [targetLang, langConfig.speechLang]);
+  }, [targetLang, langConfig.speechLang, J, esSpec, zData, t]);
 
   useEffect(() => {
     if (player.isPlaying && player.currentItem) {
@@ -504,14 +516,14 @@ export const TabMap = ({ targetLang, onNavigate }) => {
         <div>
           <div className="flex items-center gap-1.5">
             <span className="px-2 py-0.5 rounded-md bg-blue-600 text-white text-[10.5px] font-extrabold shadow-2xs">
-              STEP 0 · 语言全景地图
+              {t('map.badge')}
             </span>
             <h2 className="text-sm font-black text-stone-900">
-              {langConfig.flag} {langConfig.name} · 一眼看清语言脉络
+              {langConfig.flag} {t(`lang.${targetLang}`)} · {t('map.heading')}
             </h2>
           </div>
           <p className="text-[11px] text-stone-500 mt-1">
-            点哪里读哪里，认清发音规律、语法小零件与长句生长逻辑。支持全景从头连读训练！
+            {t('map.intro')}
           </p>
         </div>
 
@@ -526,13 +538,13 @@ export const TabMap = ({ targetLang, onNavigate }) => {
                   ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-200'
                   : 'bg-white hover:bg-blue-50 text-blue-700 border border-blue-200'
               }`}
-              title="自动连续播放：自适应阶梯留白（音标 0.4s · 单词 0.8s · 句子 1.2s）"
+              title={t('zero.listenTitle')}
             >
               <Headphones className="w-3.5 h-3.5" />
               <span>
                 {player.isPlaying && player.mode === 'listen'
-                  ? (player.isPaused ? '▶ 继续磨耳朵' : '⏸ 暂停磨耳朵')
-                  : '🎧 磨耳朵连读'}
+                  ? (player.isPaused ? t('common.resume') : t('common.pause'))
+                  : t('common.listen')}
               </span>
             </button>
 
@@ -544,13 +556,13 @@ export const TabMap = ({ targetLang, onNavigate }) => {
                   ? 'bg-purple-600 hover:bg-purple-700 text-white shadow-purple-200'
                   : 'bg-white hover:bg-purple-50 text-purple-700 border border-purple-200'
               }`}
-              title="自动连续跟读：自适应阶梯留白（音标 1.2s · 单词 2.0s · 句子 3.0s 留足复述时间）"
+              title={t('zero.shadowTitle')}
             >
               <Mic className="w-3.5 h-3.5" />
               <span>
                 {player.isPlaying && player.mode === 'shadow'
-                  ? (player.isPaused ? '▶ 继续跟读' : '⏸ 暂停跟读')
-                  : '🗣️ 跟读留白连读'}
+                  ? (player.isPaused ? t('common.resume') : t('common.pause'))
+                  : t('common.shadowPlay')}
               </span>
             </button>
           </div>
@@ -561,8 +573,9 @@ export const TabMap = ({ targetLang, onNavigate }) => {
 
       {/* Main Map Posters Grid */}
       {targetLang === 'en' && <DataMap spec={MAP_EN} activeId={player.currentItem?.id} />}
-      {targetLang === 'es' && <DataMap spec={MAP_ES} activeId={player.currentItem?.id} />}
+      {targetLang === 'es' && <DataMap spec={esSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'ja' && (
+        <MapCtx.Provider value={mapCtx}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 items-start">
           <KanaPoster activeId={player.currentItem?.id} />
           <div className="space-y-3">
@@ -572,6 +585,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
           </div>
           <ParticlePoster />
         </div>
+        </MapCtx.Provider>
       )}
 
       {/* Floating Bottom Mini Player */}
@@ -599,8 +613,8 @@ export const TabMap = ({ targetLang, onNavigate }) => {
 
       <ContinuousPlayerBar
         player={player}
-        title={`语言地图 · ${langConfig.name}全景体系`}
-        progressText={`第 ${player.currentIndex + 1} / ${mapPlaylist.length} 项 · ${player.currentItem?.displayText || ''}`}
+        title={t('map.barTitle', { lang: t(`lang.${targetLang}`) })}
+        progressText={t('map.barProgress', { n: player.currentIndex + 1, total: mapPlaylist.length, item: player.currentItem?.displayText || '' })}
       />
     </div>
   );

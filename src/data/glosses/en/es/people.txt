@@ -1,0 +1,113 @@
+la familia|family
+los padres|parents
+el padre|father
+la madre|mother
+el papá|dad
+la mamá|mom
+el hijo|son
+la hija|daughter
+los hijos|children
+el hermano|brother
+la hermana|sister
+el hermano mayor|older brother
+la hermana menor|younger sister
+el abuelo|grandfather
+la abuela|grandmother
+los abuelos|grandparents
+el nieto|grandson
+la nieta|granddaughter
+el tío|uncle
+la tía|aunt
+el primo|cousin
+el sobrino|nephew
+la sobrina|niece
+el marido|husband
+la esposa|wife
+la pareja|couple
+el novio|boyfriend
+la novia|girlfriend
+el prometido|fiancé
+el pariente|relative
+el suegro|father-in-law
+la suegra|mother-in-law
+el gemelo|twin
+el bebé|baby
+el niño|child
+el chico|boy
+la chica|girl
+el adolescente|teenager
+el joven|young person
+el adulto|adult
+el anciano|old person
+el hombre|man
+la mujer|woman
+el señor|gentleman
+la señora|lady
+la señorita|miss
+la persona|person
+la gente|people
+el ser humano|human
+el amigo|friend
+el mejor amigo|best friend
+el vecino|neighbor
+el compañero de clase|classmate
+el compañero de piso|roommate
+el compañero|partner
+el desconocido|stranger
+el invitado|guest
+el anfitrión|host
+el cliente|customer
+el extranjero|foreigner
+el turista|tourist
+el ciudadano|citizen
+el profesor|teacher
+el estudiante|student
+el médico|doctor
+la enfermera|nurse
+el policía|police officer
+el bombero|firefighter
+el conductor|driver
+el camarero|waiter
+el cocinero|cook
+el dependiente|shop assistant
+el agricultor|farmer
+el ingeniero|engineer
+el abogado|lawyer
+el artista|artist
+el cantante|singer
+el actor|actor
+el escritor|writer
+el periodista|journalist
+el científico|scientist
+el soldado|soldier
+el trabajador|worker
+el jefe|boss
+el dueño|owner
+el casero|landlord
+el nombre|name
+el apellido|surname
+el apodo|nickname
+el género|gender
+la nacionalidad|nationality
+la dirección|address
+el lugar de nacimiento|birthplace
+soltero|single (unmarried)
+casado|married
+divorciado|divorced
+la boda|wedding
+el matrimonio|marriage
+la relación|relationship
+la amistad|friendship
+la generación|generation
+el antepasado|ancestor
+el huérfano|orphan
+la viuda|widow
+el grupo|group
+la multitud|crowd
+el miembro|member
+la sociedad|society
+la comunidad|community
+don|Mr.
+juntos|together
+a solas|alone
+el uno al otro|each other

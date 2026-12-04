@@ -2,6 +2,8 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Volume2 } from 'lucide-react';
 import { speakText, getWordAudioUrl, LANGUAGE_CONFIG } from '../lib/core.js';
 import { baseWordDict } from '../data/sentences.js';
+import { useI18n } from '../i18n/index.js';
+import { wordDictFor } from '../content/index.js';
 
 // --- Harmonious Line Color Palette ---
 export const HARMONIOUS_LINE_COLORS = [
@@ -26,6 +28,8 @@ export const WordWithTooltip = ({
   targetLang = 'en'
 }) => {
   const [hovered, setHovered] = useState(false);
+  const { t, native } = useI18n();
+  const dict = wordDictFor(baseWordDict, native);
   const speechLang = LANGUAGE_CONFIG[targetLang]?.speechLang || 'en-US';
   const cleanKey = String(word || '')
     .toLowerCase()
@@ -34,11 +38,11 @@ export const WordWithTooltip = ({
 
   const meta =
     customMeta ||
-    baseWordDict[word] ||
-    baseWordDict[cleanKey] || {
+    dict[word] ||
+    dict[cleanKey] || {
       ipa: `/${cleanKey}/`,
-      pos: '核心词块',
-      meaning: '点击喇叭可单独听该词常速/慢速发音'
+      pos: t('dict.pos'),
+      meaning: t('dict.meaning')
     };
 
   return (
@@ -98,7 +102,7 @@ export const WordWithTooltip = ({
                 className="px-1.5 py-0.5 rounded bg-blue-600 hover:bg-blue-500 text-[10px] font-bold flex items-center gap-0.5"
               >
                 <Volume2 className="w-2.5 h-2.5" />
-                <span>发音</span>
+                <span>{t('dict.play')}</span>
               </button>
               <button
                 type="button"

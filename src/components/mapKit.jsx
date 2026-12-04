@@ -2,6 +2,14 @@ import React, { useState } from 'react';
 import { Volume2 } from 'lucide-react';
 import { speakText, playPurePhoneme, getWordAudioUrl, detectLang } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
+import { useI18n } from '../i18n/index.js';
+import { localizeData } from '../content/index.js';
+
+// 句子成分的名字（数据里用中文名做键，显示时按母语翻译）
+const RoleLabel = ({ role }) => {
+  const { t } = useI18n();
+  return <>{t(`role.${role}`)}</>;
+};
 
 // 语言地图的公用零件。地图只用来看、听、读：没有选项，没有跳转，点哪里读哪里。
 
@@ -16,12 +24,13 @@ export const say = (text, rate = 0.85, langCode = null, audioUrl = null) => {
 
 export const SlowToggle = () => {
   const [slow, setSlow] = useState(slowMode);
+  const { t } = useI18n();
   return (
     <div className="lg:col-span-2 sticky top-1 z-10 flex justify-end pointer-events-none">
       <div className="pointer-events-auto flex gap-0.5 bg-white/95 backdrop-blur p-0.5 rounded-full border border-slate-300 shadow-sm">
         {[
-          [false, '常速'],
-          [true, '🐢 龟速']
+          [false, t('common.normal')],
+          [true, t('map.slow')]
         ].map(([val, label]) => (
           <button
             key={label}
@@ -93,7 +102,8 @@ const HEAD_TONES = {
 
 // 音标 / 字母发音表：直接用「发音与辨音」里已有的数据
 const SoundsBlock = ({ lang, activeId = null }) => {
-  const cats = (zeroToOneDataByLang[lang] || {}).phoneticCategories || [];
+  const { native } = useI18n();
+  const cats = (localizeData(zeroToOneDataByLang, 'zeroToOne', native)[lang] || {}).phoneticCategories || [];
   return cats.map((cat, ci) => (
     <React.Fragment key={cat.id}>
       <SubTitle>{cat.name.replace(/\s*[(（].*$/, '')}</SubTitle>
@@ -212,7 +222,7 @@ const LadderBlock = ({ lines, foot, lang = 'en', activeId = null }) => (
                     className="inline-flex flex-col items-center active:opacity-60"
                   >
                     <span className={`text-[10px] font-extrabold leading-none mb-0.5 ${tone ? tone[0] : 'text-slate-400'}`}>
-                      {role}
+                      <RoleLabel role={role} />
                     </span>
                     <span
                       className={`px-1 rounded text-[15px] font-black leading-snug ${

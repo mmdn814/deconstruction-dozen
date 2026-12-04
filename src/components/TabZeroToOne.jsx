@@ -2,6 +2,8 @@ import React, { useState, useEffect, useMemo } from 'react';
 import { Volume2, Mic, Play, Headphones, X } from 'lucide-react';
 import { LANGUAGE_CONFIG, playPurePhoneme, speakText, getWordAudioUrl, IPA_AUDIO_MAP, getIpaAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
+import { useI18n } from '../i18n/index.js';
+import { localizeData } from '../content/index.js';
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
@@ -12,6 +14,7 @@ export const TabZeroToOne = ({
   getReadCount,
   onIncrementReadCount
 }) => {
+  const { t, native } = useI18n();
   const [subStage, setSubStage] = useState('decoder'); // 'decoder' | 'pairs' | 'clusters'
   const [activePhoneticCatIdx, setActivePhoneticCatIdx] = useState(0);
 
@@ -24,7 +27,8 @@ export const TabZeroToOne = ({
   const [activeClusterPracticeIdx, setActiveClusterPracticeIdx] = useState(null);
 
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
-  const data = zeroToOneDataByLang[targetLang] || zeroToOneDataByLang.en;
+  const localized = useMemo(() => localizeData(zeroToOneDataByLang, 'zeroToOne', native), [native]);
+  const data = localized[targetLang] || localized.en;
   const phoneticCategories = data.phoneticCategories || [];
   const activePhoneticCat = phoneticCategories[activePhoneticCatIdx] || phoneticCategories[0];
 
@@ -48,7 +52,7 @@ export const TabZeroToOne = ({
         text: soundText,
         displayText: c.char,
         subText: c.sub,
-        cn: `${c.tip || ''} · 例: ${c.sample || ''} (${c.sampleCn || ''})`,
+        cn: `${c.tip || ''} · ${t('zero.example', { w: c.sample || '' })} (${c.sampleCn || ''})`,
         audioUrl,
         speechLang: langConfig.speechLang
       };
@@ -74,9 +78,9 @@ export const TabZeroToOne = ({
           idx,
           type: 'word',
           text: cleanW1,
-          displayText: `${p.tag || '混淆音'} · ① ${p.w1}`,
+          displayText: `${p.tag || t('zero.pairTag')} · ① ${p.w1}`,
           subText: p.ipa1,
-          cn: `对比词 ①: ${p.w1} (${p.ipa1 || ''})`,
+          cn: t('zero.compare', { n: '①', w: p.w1, ipa: p.ipa1 || '' }),
           audioUrl: getWordAudioUrl(cleanW1, targetLang),
           speechLang: langConfig.speechLang
         },
@@ -86,9 +90,9 @@ export const TabZeroToOne = ({
           idx,
           type: 'word',
           text: cleanW2,
-          displayText: `${p.tag || '混淆音'} · ② ${p.w2}`,
+          displayText: `${p.tag || t('zero.pairTag')} · ② ${p.w2}`,
           subText: p.ipa2,
-          cn: `对比词 ②: ${p.w2} (${p.ipa2 || ''})`,
+          cn: t('zero.compare', { n: '②', w: p.w2, ipa: p.ipa2 || '' }),
           audioUrl: getWordAudioUrl(cleanW2, targetLang),
           speechLang: langConfig.speechLang
         },
@@ -199,14 +203,14 @@ export const TabZeroToOne = ({
         <div>
           <div className="flex items-center gap-1.5">
             <span className="px-2 py-0.5 rounded-md bg-blue-600 text-white text-[10.5px] font-extrabold">
-              STEP 1 · 发音与辨音训练营
+              {t('zero.badge')}
             </span>
             <h2 className="text-sm font-black text-stone-900">
-              {langConfig.flag} {langConfig.name} · {data.subtitle}
+              {langConfig.flag} {t(`lang.${targetLang}`)} · {data.subtitle}
             </h2>
           </div>
           <p className="text-[11px] text-stone-500 mt-1">
-            先认全所有基础音素与拼读铁律，再通过「易混音对决」与「同音词族串烧」，边听边录彻底调校耳朵和舌头！
+            {t('zero.intro')}
           </p>
         </div>
 
@@ -214,9 +218,9 @@ export const TabZeroToOne = ({
         <div className="flex flex-wrap items-center gap-2 shrink-0">
           <div className="flex items-center gap-1 bg-stone-100 p-0.5 rounded-xl border border-stone-200 overflow-x-auto scrollbar-none max-w-full">
             {[
-              { id: 'decoder', label: '① 全景发音表' },
-              { id: 'pairs', label: `② 易混音对决 (${data.minimalPairs.length}组)` },
-              { id: 'clusters', label: `③ 词族串串烧 (${data.soundClusters.length}族)` }
+              { id: 'decoder', label: t('zero.tab.decoder') },
+              { id: 'pairs', label: t('zero.tab.pairs', { n: data.minimalPairs.length }) },
+              { id: 'clusters', label: t('zero.tab.clusters', { n: data.soundClusters.length }) }
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -243,13 +247,13 @@ export const TabZeroToOne = ({
                   ? 'bg-blue-600 hover:bg-blue-700 text-white shadow-blue-200'
                   : 'bg-white hover:bg-blue-50 text-blue-700 border border-blue-200'
               }`}
-              title="自动连续播放当前板块：自适应阶梯留白（音标 0.4s · 单词 0.8s · 句子 1.2s）"
+              title={t('zero.listenTitle')}
             >
               <Headphones className="w-3.5 h-3.5" />
               <span>
                 {player.isPlaying && player.mode === 'listen'
-                  ? (player.isPaused ? '▶ 继续磨耳朵' : '⏸ 暂停磨耳朵')
-                  : '🎧 磨耳朵连读'}
+                  ? (player.isPaused ? t('common.resume') : t('common.pause'))
+                  : t('common.listen')}
               </span>
             </button>
 
@@ -261,13 +265,13 @@ export const TabZeroToOne = ({
                   ? 'bg-purple-600 hover:bg-purple-700 text-white shadow-purple-200'
                   : 'bg-white hover:bg-purple-50 text-purple-700 border border-purple-200'
               }`}
-              title="自动连续跟读当前板块：自适应阶梯留白（音标 1.2s · 单词 2.0s · 句子 3.0s 留足复述时间）"
+              title={t('zero.shadowTitle')}
             >
               <Mic className="w-3.5 h-3.5" />
               <span>
                 {player.isPlaying && player.mode === 'shadow'
-                  ? (player.isPaused ? '▶ 继续跟读' : '⏸ 暂停跟读')
-                  : '🗣️ 跟读留白连读'}
+                  ? (player.isPaused ? t('common.resume') : t('common.pause'))
+                  : t('common.shadowPlay')}
               </span>
             </button>
           </div>
@@ -347,14 +351,14 @@ export const TabZeroToOne = ({
                               playPurePhoneme(c.char, singleSoundText, langConfig.speechLang, null, false, phonemeAudioUrl);
                             }}
                             className="px-1.5 py-0.5 rounded-md bg-indigo-600 hover:bg-indigo-700 text-white text-[10px] font-bold flex items-center gap-0.5 shrink-0 transition-colors shadow-2xs"
-                            title={`播放 ${c.char} 的纯粹单音`}
+                            title={t('zero.pureTitle', { c: c.char })}
                           >
                             <Volume2 className="w-2.5 h-2.5" />
-                            <span>纯单音</span>
+                            <span>{t('zero.pure')}</span>
                           </button>
                           {isCurrentActive && (
                             <span className="px-1.5 py-0.2 rounded bg-blue-600 text-white text-[9.5px] font-extrabold animate-pulse">
-                              连读中
+                              {t('zero.playing')}
                             </span>
                           )}
                         </div>
@@ -377,11 +381,11 @@ export const TabZeroToOne = ({
                             speakText(sampleText, 0.95, 1.0, null, langConfig.speechLang, wordAudio);
                           }}
                           className="font-bold text-slate-800 hover:text-blue-600 flex items-center gap-1 text-left min-w-0 truncate"
-                          title="点击朗读下方示例单词"
+                          title={t('zero.sampleTitle')}
                         >
                           <Volume2 className="w-3 h-3 text-blue-600 shrink-0" />
                           <span className="truncate">
-                            例: {c.sample}
+                            {t('zero.example', { w: c.sample })}
                             {c.sampleCn && (
                               <span className="text-slate-500 font-normal ml-1">
                                 ({c.sampleCn})
@@ -399,7 +403,7 @@ export const TabZeroToOne = ({
                             speakText(sampleText, 0.6, 1.0, null, langConfig.speechLang, wordAudio);
                           }}
                           className="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0"
-                          title="0.6x 慢速读示例词"
+                          title={t('zero.slowSampleTitle')}
                         >
                           🐢
                         </button>
@@ -415,7 +419,7 @@ export const TabZeroToOne = ({
           <div className="bg-slate-50 border border-slate-200 rounded-xl p-3">
             <h3 className="text-xs font-extrabold text-slate-800 mb-2 flex items-center gap-1.5">
               <Volume2 className="w-4 h-4 text-blue-600" />
-              <span>一页纸拼读密码 (4条铁律开口能读)</span>
+              <span>{t('zero.rulesTitle')}</span>
             </h3>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
               {data.rules.map((r, i) => (
@@ -441,11 +445,11 @@ export const TabZeroToOne = ({
             <h3 className="text-xs font-extrabold text-slate-800 flex items-center gap-1.5">
               <Mic className="w-4 h-4 text-rose-500" />
               <span>
-                Gabriel Wyner 最小对立体耳训与同句跟读 ({data.minimalPairs.length} 组高频易混音全收录)
+                {t('zero.pairsTitle', { n: data.minimalPairs.length })}
               </span>
             </h3>
             <p className="text-[11px] text-slate-500 mt-0.5">
-              每组均配有<strong>【👂 盲听测耳力】</strong>、<strong>【🎤 双词对比跟读】</strong>以及把两个易混词放进同一句话的<strong>【🔥 同句实战绕口跟读】</strong>（支持回放你自己的录音 + AI 评判）！
+              {t('zero.pairsIntro')}
             </p>
           </div>
 
@@ -510,7 +514,7 @@ export const TabZeroToOne = ({
                           }}
                           className="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0 ml-1"
                         >
-                          🐢 慢速
+                          {t('common.slow')}
                         </button>
                       </div>
 
@@ -542,7 +546,7 @@ export const TabZeroToOne = ({
                           }}
                           className="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0 ml-1"
                         >
-                          🐢 慢速
+                          {t('common.slow')}
                         </button>
                       </div>
                     </div>
@@ -558,7 +562,7 @@ export const TabZeroToOne = ({
                             : 'bg-rose-50 hover:bg-rose-100 text-rose-700 border-rose-200'
                         }`}
                       >
-                        👂 盲听测耳力
+                        {t('zero.blindTest')}
                       </button>
                       <button
                         type="button"
@@ -575,7 +579,7 @@ export const TabZeroToOne = ({
                             : 'bg-blue-50 hover:bg-blue-100 text-blue-700 border-blue-200'
                         }`}
                       >
-                        🎤 跟读这两词
+                        {t('zero.shadowPair')}
                       </button>
                     </div>
                   </div>
@@ -590,16 +594,16 @@ export const TabZeroToOne = ({
                           className="bg-indigo-600 hover:bg-indigo-700 text-white px-2.5 py-1 rounded-lg font-bold text-[11px] flex items-center gap-1 shadow-2xs"
                         >
                           <Volume2 className="w-3.5 h-3.5" />
-                          <span>再听一遍谜题</span>
+                          <span>{t('zero.replay')}</span>
                         </button>
                         <button
                           type="button"
                           onClick={() => speakText(earQuiz.word, 0.6, 1.0, null, langConfig.speechLang, getWordAudioUrl(earQuiz.word, targetLang))}
                           className="bg-amber-500 hover:bg-amber-600 text-white px-2 py-1 rounded-lg font-bold text-[11px]"
                         >
-                          🐢 慢速
+                          {t('common.slow')}
                         </button>
-                        <span className="text-indigo-950 font-semibold ml-1">刚刚读的是哪一个？</span>
+                        <span className="text-indigo-950 font-semibold ml-1">{t('zero.whichOne')}</span>
                       </div>
                       <div className="flex items-center gap-1.5 flex-wrap">
                         <button
@@ -613,7 +617,7 @@ export const TabZeroToOne = ({
                               : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
                           }`}
                         >
-                          猜 A: {pair.w1}
+                          {t('zero.guess', { side: 'A', w: pair.w1 })}
                         </button>
                         <button
                           type="button"
@@ -626,7 +630,7 @@ export const TabZeroToOne = ({
                               : 'bg-white text-slate-700 border-slate-300 hover:bg-slate-100'
                           }`}
                         >
-                          猜 B: {pair.w2}
+                          {t('zero.guess', { side: 'B', w: pair.w2 })}
                         </button>
                         {earQuiz.guessed !== null && (
                           <span
@@ -635,15 +639,15 @@ export const TabZeroToOne = ({
                             }`}
                           >
                             {earQuiz.guessed === earQuiz.targetSide
-                              ? '🎉 耳力超准！'
-                              : `💡 正确是 ${earQuiz.targetSide === 1 ? 'A' : 'B'}，再对比听听！`}
+                              ? t('zero.quizRight')
+                              : t('zero.quizWrong', { side: earQuiz.targetSide === 1 ? 'A' : 'B' })}
                           </span>
                         )}
                         <button
                           type="button"
                           onClick={() => setEarQuiz(null)}
                           className="p-1 text-slate-400 hover:text-slate-600 rounded ml-1"
-                          title="收起测耳力"
+                          title={t('zero.closeQuiz')}
                         >
                           <X className="w-3.5 h-3.5" />
                         </button>
@@ -663,13 +667,13 @@ export const TabZeroToOne = ({
                         <div className="space-y-0.5">
                           <div className="flex items-center flex-wrap gap-1.5">
                             <span className="px-1.5 py-0.5 rounded bg-amber-100 text-amber-900 font-extrabold text-[10px]">
-                              🔥 同句对比实战
+                              {t('zero.sameSentence')}
                             </span>
                             <span className="text-xs font-extrabold text-slate-900">{pair.sentence}</span>
                             <span className="text-[11px] text-slate-500">（{pair.sentenceCn}）</span>
                           </div>
                           <p className="text-[10.5px] text-slate-500">
-                            🎯 <strong>发音要领：</strong>
+                            🎯 <strong>{t('zero.tipLabel')}</strong>
                             {pair.tip}
                           </p>
                         </div>
@@ -681,14 +685,14 @@ export const TabZeroToOne = ({
                             className="px-2 py-1 rounded-lg bg-white hover:bg-blue-50 text-blue-600 border border-slate-200 text-[11px] font-bold flex items-center gap-1"
                           >
                             <Volume2 className="w-3.5 h-3.5" />
-                            <span>读整句</span>
+                            <span>{t('zero.readSentence')}</span>
                           </button>
                           <button
                             type="button"
                             onClick={() => speakText(pair.sentence, 0.6, 1.0, null, langConfig.speechLang, pairAudioUrl)}
                             className="px-2 py-1 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-[11px] font-bold"
                           >
-                            🐢 慢速
+                            {t('common.slow')}
                           </button>
                           <button
                             type="button"
@@ -705,7 +709,7 @@ export const TabZeroToOne = ({
                                 : 'bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border-emerald-200'
                             }`}
                           >
-                            🎤 跟读对比句
+                            {t('zero.shadowSentence')}
                           </button>
                         </div>
                       </div>
@@ -717,7 +721,7 @@ export const TabZeroToOne = ({
                     <div className="p-2.5 rounded-xl bg-blue-50/60 border border-blue-200 space-y-1.5">
                       <div className="flex items-center justify-between text-xs">
                         <span className="font-extrabold text-blue-900">
-                          🎙️ 当前跟读测评目标：
+                          {t('zero.evalTarget')}
                           <span className="ml-1 px-2 py-0.5 rounded bg-white border border-blue-200 text-blue-700 font-mono">
                             {isPracticingWords ? bothWordsTarget : pair.sentence}
                           </span>
@@ -727,7 +731,7 @@ export const TabZeroToOne = ({
                           onClick={() => setActivePairPractice(null)}
                           className="text-[11px] text-slate-400 hover:text-slate-600"
                         >
-                          收起测评 ✕
+                          {t('zero.closeEval')}
                         </button>
                       </div>
                       <PronunciationEvaluator
@@ -767,14 +771,14 @@ export const TabZeroToOne = ({
                       className="bg-blue-600 hover:bg-blue-700 text-white font-bold text-[11px] px-2.5 py-1.5 rounded-lg flex items-center gap-1 shadow-2xs"
                     >
                       <Play className="w-3 h-3 fill-current" />
-                      <span>🔊 连读整串词族</span>
+                      <span>{t('zero.playCluster')}</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => startClusterQuiz(cluster, idx)}
                       className="bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-200 font-bold text-[11px] px-2.5 py-1.5 rounded-lg"
                     >
-                      👂 盲听测耳力
+                      {t('zero.blindTest')}
                     </button>
                     <button
                       type="button"
@@ -787,7 +791,7 @@ export const TabZeroToOne = ({
                           : 'bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border-emerald-200'
                       }`}
                     >
-                      🎤 整串跟读测评
+                      {t('zero.shadowCluster')}
                     </button>
                   </div>
                 </div>
@@ -840,17 +844,17 @@ export const TabZeroToOne = ({
                           className="bg-indigo-600 text-white px-2.5 py-1 rounded-lg font-bold text-[11px] flex items-center gap-1"
                         >
                           <Volume2 className="w-3.5 h-3.5" />
-                          <span>重播谜题词</span>
+                          <span>{t('zero.replayWord')}</span>
                         </button>
                         <button
                           type="button"
                           onClick={() => speakText(clusterQuiz.wordStr, 0.6, 1.0, null, langConfig.speechLang, getWordAudioUrl(clusterQuiz.wordStr, targetLang))}
                           className="bg-amber-500 text-white px-2 py-1 rounded-lg font-bold text-[11px]"
                         >
-                          🐢 慢速听
+                          {t('zero.slowListen')}
                         </button>
                         <span className="font-bold text-indigo-950">
-                          请盲听：刚才读的是本组 5 个词中的哪一个？
+                          {t('zero.clusterQuestion')}
                         </span>
                       </div>
                       <button
@@ -858,7 +862,7 @@ export const TabZeroToOne = ({
                         onClick={() => setClusterQuiz(null)}
                         className="text-[11px] text-slate-400 hover:text-slate-600"
                       >
-                        关闭测验 ✕
+                        {t('zero.closeTest')}
                       </button>
                     </div>
 
@@ -894,8 +898,8 @@ export const TabZeroToOne = ({
                           }`}
                         >
                           {clusterQuiz.guessedIdx === clusterQuiz.targetWordIdx
-                            ? '🎉 完全正确！同音家族辨音通关！'
-                            : `💡 正确答案是「${cluster.words[clusterQuiz.targetWordIdx].w}」，再点重播听听看！`}
+                            ? t('zero.clusterRight')
+                            : t('zero.clusterWrong', { w: cluster.words[clusterQuiz.targetWordIdx].w })}
                         </span>
                       )}
                     </div>
@@ -907,7 +911,7 @@ export const TabZeroToOne = ({
                   <div className="p-2.5 rounded-xl bg-emerald-50/70 border border-emerald-200 space-y-1.5">
                     <div className="flex items-center justify-between text-xs">
                       <span className="font-extrabold text-emerald-950">
-                        🎙️ 整串词族连读测评：
+                        {t('zero.clusterEval')}
                         <span className="ml-1 px-2 py-0.5 rounded bg-white border border-emerald-200 text-emerald-800 font-mono">
                           {chainTargetText}
                         </span>
@@ -917,7 +921,7 @@ export const TabZeroToOne = ({
                         onClick={() => setActiveClusterPracticeIdx(null)}
                         className="text-[11px] text-slate-400 hover:text-slate-600"
                       >
-                        收起测评 ✕
+                        {t('zero.closeEval')}
                       </button>
                     </div>
                     <PronunciationEvaluator
@@ -942,10 +946,10 @@ export const TabZeroToOne = ({
         onToggleMode={player.toggleMode}
         title={
           subStage === 'decoder'
-            ? `发音与辨音 · ${activePhoneticCat?.name || ''}`
+            ? t('zero.barDecoder', { name: activePhoneticCat?.name || '' })
             : subStage === 'pairs'
-              ? `易混相似音对决 (${data.minimalPairs.length}组)`
-              : `同音词族串串烧 (${data.soundClusters.length}族)`
+              ? t('zero.barPairs', { n: data.minimalPairs.length })
+              : t('zero.barClusters', { n: data.soundClusters.length })
         }
         progressText={`${player.currentIndex + 1} / ${currentPlaylist.length}`}
         currentText={player.currentItem?.displayText || player.currentItem?.text}

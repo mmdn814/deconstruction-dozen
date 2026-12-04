@@ -1,0 +1,149 @@
+食べる|to eat
+飲む|to drink
+見る|to see; to watch
+聞く|to listen / to ask
+読む|to read
+書く|to write
+話す|to talk; to speak
+言う|to say
+買う|to buy
+売る|to sell
+使う|to use
+作る|to make
+寝る|to sleep
+起きる|to get up
+座る|to sit
+立つ|to stand
+歩く|to walk
+走る|to run
+泳ぐ|to swim
+遊ぶ|to play; to hang out
+働く|to work
+休む|to rest / to take time off
+住む|to live (somewhere)
+洗う|to wash
+着る|to wear (tops)
+脱ぐ|to take off (clothes)
+履く|to wear (shoes, pants)
+かぶる|to wear (a hat)
+かける|to hang / to wear (glasses) / to make (a call)
+持つ|to hold; to have
+取る|to take
+置く|to put
+入れる|to put in
+出す|to take out / to hand in
+開ける|to open
+閉める|to close
+つける|to turn on
+消す|to turn off / to erase
+押す|to push; to press
+切る|to cut
+貼る|to stick on
+塗る|to paint; to spread
+拭く|to wipe
+磨く|to brush; to polish
+浴びる|to take (a shower)
+入る|to enter
+出る|to go out; to come out
+待つ|to wait
+会う|to meet
+呼ぶ|to call
+あげる|to give (to others)
+もらう|to receive
+くれる|to give (to me)
+貸す|to lend
+借りる|to borrow
+返す|to return
+送る|to send
+届ける|to deliver
+受け取る|to receive; to accept
+払う|to pay
+選ぶ|to choose
+決める|to decide
+始める|to start (something)
+終わる|to end
+続ける|to continue
+やめる|to stop; to quit
+止める|to stop (something)
+手伝う|to help (with a task)
+助ける|to help; to save
+教える|to teach / to tell
+習う|to learn (a skill)
+覚える|to remember; to memorize
+忘れる|to forget
+探す|to look for
+見つける|to find
+見せる|to show
+調べる|to look up; to check
+試す|to try
+比べる|to compare
+数える|to count
+並ぶ|to line up
+並べる|to arrange
+片付ける|to tidy up
+掃除する|to clean
+洗濯する|to do the laundry
+料理する|to cook
+買い物する|to go shopping
+散歩する|to take a walk
+運動する|to exercise
+勉強する|to study
+練習する|to practice
+仕事する|to work
+電話する|to call (by phone)
+連絡する|to contact
+予約する|to reserve; to book
+注文する|to order
+準備する|to prepare
+用意する|to get ready
+確認する|to confirm; to check
+説明する|to explain
+質問する|to ask a question
+相談する|to consult; to talk over
+紹介する|to introduce
+案内する|to guide; to show around
+招待する|to invite
+利用する|to use; to make use of
+参加する|to take part
+出席する|to attend
+出発する|to depart
+到着する|to arrive
+運転する|to drive
+結婚する|to get married
+卒業する|to graduate
+入学する|to enter a school
+旅行する|to travel
+見物する|to go sightseeing
+食事する|to have a meal
+心配する|to worry
+安心する|to feel relieved
+失礼する|to excuse oneself; to leave
+挨拶する|to greet
+返事する|to reply
+注意する|to be careful / to warn
+世話する|to look after
+修理する|to repair
+用事|errand; things to do
+撮る|to take (a photo)
+歌う|to sing
+踊る|to dance
+弾く|to play (an instrument)
+描く|to draw
+吸う|to smoke; to breathe in
+噛む|to bite; to chew
+触る|to touch
+抱く|to hold; to hug
+捨てる|to throw away
+拾う|to pick up
+包む|to wrap
+結ぶ|to tie / to connect
+飾る|to decorate
+育てる|to raise; to grow
+飼う|to keep (a pet)
+植える|to plant
+焼く|to grill; to bake
+煮る|to simmer; to boil
+沸かす|to boil (water)
+冷やす|to chill
+温める|to heat up
+混ぜる|to mix

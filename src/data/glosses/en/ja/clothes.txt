@@ -1,0 +1,87 @@
+服|clothes
+洋服|Western clothes
+着物|kimono
+浴衣|yukata (summer kimono)
+制服|uniform
+スーツ|suit
+シャツ|shirt
+Tシャツ|T-shirt
+ワイシャツ|dress shirt
+ブラウス|blouse
+セーター|sweater
+パーカー|hoodie
+ジャケット|jacket
+コート|coat
+上着|jacket; outerwear
+下着|underwear
+パジャマ|pajamas
+ズボン|pants; trousers
+パンツ|pants / underwear
+ジーンズ|jeans
+スカート|skirt
+ワンピース|dress (one-piece)
+ドレス|dress (formal)
+水着|swimsuit
+靴|shoes
+靴下|socks
+スニーカー|sneakers
+サンダル|sandals
+ブーツ|boots
+スリッパ|slippers
+ハイヒール|high heels
+帽子|hat
+手袋|gloves
+マフラー|scarf
+ネクタイ|necktie
+ベルト|belt
+指輪|ring
+ネックレス|necklace
+ピアス|earrings (pierced)
+腕時計|wristwatch
+アクセサリー|accessories
+ポケット|pocket
+袖|sleeve
+襟|collar
+長袖|long sleeves
+半袖|short sleeves
+生地|fabric
+綿|cotton
+絹|silk
+革|leather
+ウール|wool
+柄|pattern
+無地|plain (no pattern)
+デザイン|design
+ファッション|fashion
+流行|trend
+似合う|to suit; to look good on
+着替える|to change clothes
+赤|red
+青|blue
+白|white
+黒|black
+黄色|yellow
+緑|green
+茶色|brown
+紫|purple
+灰色|gray
+ピンク|pink
+オレンジ|orange
+グレー|gray (loanword)
+ベージュ|beige
+金色|gold
+銀色|silver
+紺|navy blue
+水色|light blue
+赤い|red (adjective)
+青い|blue (adjective)
+白い|white (adjective)
+黒い|black (adjective)
+黄色い|yellow (adjective)
+茶色い|brown (adjective)
+きつい|tight / tough
+緩い|loose
+だぶだぶ|baggy
+Sサイズ|size S
+Mサイズ|size M
+Lサイズ|size L

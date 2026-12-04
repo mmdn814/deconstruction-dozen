@@ -2,11 +2,11 @@
 import { LANGUAGE_CONFIG, IPA_AUDIO_MAP, getIpaAudioUrl, getWordAudioUrl } from './core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { sentencesByLang } from '../data/sentences.js';
-import { flattenDrills } from '../data/drills.js';
+import { drillsFor, coreFor, localizeData } from '../content/index.js';
 import { getDrillAudio } from '../data/drillAudio.js';
 import { LADDER_LESSONS, getLadderAudio } from '../data/ladder/index.js';
 import { WORD_THEMES } from '../data/wordThemes.js';
-import { localized, getNative } from '../i18n/index.js';
+import { localized, getNative, translate } from '../i18n/index.js';
 
 const wordFiles = import.meta.glob('../data/words/*/*.txt', { query: '?raw', import: 'default', eager: true });
 
@@ -21,8 +21,8 @@ export const EAR_SOURCES = [
 
 export const EAR_WORD_THEMES = WORD_THEMES.filter((t) => wordFiles[`../data/words/en/${t.id}.txt`]);
 
-const pronItems = (lang) => {
-  const cats = zeroToOneDataByLang[lang]?.phoneticCategories || [];
+const pronItems = (lang, native) => {
+  const cats = localizeData(zeroToOneDataByLang, 'zeroToOne', native)[lang]?.phoneticCategories || [];
   const speechLang = LANGUAGE_CONFIG[lang].speechLang;
   return cats.flatMap((cat) =>
     cat.items.map((c, idx) => {
@@ -35,7 +35,7 @@ const pronItems = (lang) => {
         type: 'phoneme',
         text: c.sound || primary,
         displayText: c.char,
-        cn: c.sample ? `例：${c.sample}${c.sampleCn ? `（${c.sampleCn}）` : ''}` : '',
+        cn: c.sample ? translate(native, 'zero.example', { w: `${c.sample}${c.sampleCn ? ` (${c.sampleCn})` : ''}` }) : '',
         audioUrl: lang === 'en' ? (enFile ? getIpaAudioUrl(enFile) : null) : `/audio/phonemes/${lang}/${cat.id}_${idx}.mp3`,
         speechLang
       };
@@ -73,7 +73,7 @@ const coreItems = (lang, native) => {
     id: `ear-core-${s.id}`,
     type: 'sentence',
     text: lang === 'ja' ? s.en.join('') : s.en.join(' '),
-    cn: (native !== 'zh' && s.byNative?.[native]?.nat ? s.byNative[native].nat : s.nat).join(''),
+    cn: coreFor(s, lang, native).cn,
     audioUrl: `/audio/core/${lang}/core_${s.id}.mp3`,
     speechLang
   }));
@@ -82,7 +82,7 @@ const coreItems = (lang, native) => {
 const drillItems = (lang, native) => {
   const speechLang = LANGUAGE_CONFIG[lang].speechLang;
   return (sentencesByLang[lang] || []).flatMap((s) => {
-    const d = flattenDrills(lang, s.id);
+    const d = drillsFor(lang, s.id, native);
     const rows = [...d.tenses.flatMap((g) => g.rows), ...d.expand];
     return rows.map((r) => ({
       id: `ear-drill-${r.key}`,
@@ -114,7 +114,7 @@ const ladderItems = (lang, from, to, native) => {
  */
 export const buildEarPlaylist = ({ lang, native = 'zh', sources, wordTheme = 'greet', ladderFrom = 0, ladderTo = 4, repeat = 1, withZh = false }) => {
   const groups = {
-    pron: () => pronItems(lang),
+    pron: () => pronItems(lang, native),
     words: () => wordItems(lang, wordTheme, native),
     core: () => coreItems(lang, native),
     drills: () => drillItems(lang, native),

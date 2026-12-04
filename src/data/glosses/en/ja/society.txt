@@ -1,0 +1,111 @@
+政治|politics
+政府|government
+法律|law
+規則|rule; regulation
+決まり|rule
+制度|system
+権利|right
+義務|duty
+選挙|election
+首相|prime minister
+大統領|president
+国民|citizens (of a country)
+市民|citizens (of a city)
+人口|population
+平和|peace
+戦争|war
+事件|incident; case
+犯罪|crime
+泥棒|thief
+詐欺|fraud; scam
+警察|police
+裁判|trial
+逮捕|arrest
+被害|damage; harm
+記事|article
+報道|news report
+放送|broadcast
+話題|topic
+噂|rumor
+意見|opinion
+考え|idea; thought
+事実|fact
+真実|truth
+嘘|lie
+秘密|secret
+影響|influence
+変化|change
+発展|development
+増加|increase
+減少|decrease
+物価|prices (cost of living)
+景気|economy (business conditions)
+円安|weak yen
+円高|strong yen
+株|stocks
+投資|investment
+年金|pension
+保険|insurance
+福祉|welfare
+少子化|declining birth rate
+高齢化|aging society
+手続き|procedure; paperwork
+申請|application
+申し込み|application; sign-up
+申込書|application form
+届け|notification (to an office)
+記入|filling in (a form)
+提出|submission
+証明書|certificate
+身分証明書|ID card
+在留カード|residence card
+マイナンバー|My Number (ID number)
+住民票|certificate of residence
+転入届|moving-in notification
+転出届|moving-out notification
+国民健康保険|National Health Insurance
+在留資格|residence status
+入国管理局|immigration bureau
+期限|deadline; expiry
+有効|valid
+無効|invalid
+再発行|reissue
+発行|issue (a document)
+本人確認|identity verification
+個人情報|personal information
+生年月日|date of birth
+氏名|full name
+連絡先|contact information
+郵便番号|postal code
+郵便|mail; post
+書留|registered mail
+速達|express mail
+不在票|missed-delivery notice
+再配達|redelivery
+振り込み|bank transfer
+引き落とし|automatic debit
+手数料|fee; commission
+残高|balance
+預金|deposit; savings
+送金|money transfer
+納税|paying taxes
+確定申告|tax return
+罰金|fine
+違反|violation
+禁止|prohibition
+許可|permission
+注意|caution
+危険物|hazardous materials
+立入禁止|no entry
+禁煙|no smoking
+マナー|manners
+習慣|custom; habit
+伝統|tradition
+宗教|religion
+ボランティア|volunteer
+団体|group; organization
+組織|organization
+会員|member
+代表|representative
+世の中|the world; society
+時代|era

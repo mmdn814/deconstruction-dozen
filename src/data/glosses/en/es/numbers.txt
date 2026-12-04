@@ -1,0 +1,119 @@
+cero|zero
+uno|one
+dos|two
+tres|three
+cuatro|four
+cinco|five
+seis|six
+siete|seven
+ocho|eight
+nueve|nine
+diez|ten
+once|eleven
+doce|twelve
+trece|thirteen
+catorce|fourteen
+quince|fifteen
+dieciséis|sixteen
+diecisiete|seventeen
+dieciocho|eighteen
+diecinueve|nineteen
+veinte|twenty
+veintiuno|twenty-one
+treinta|thirty
+cuarenta|forty
+cincuenta|fifty
+sesenta|sixty
+setenta|seventy
+ochenta|eighty
+noventa|ninety
+cien|hundred
+doscientos|two hundred
+quinientos|five hundred
+mil|thousand
+diez mil|ten thousand
+el millón|million
+mil millones|billion
+primero|first
+segundo|second
+tercero|third
+cuarto|fourth
+quinto|fifth
+sexto|sixth
+séptimo|seventh
+octavo|eighth
+noveno|ninth
+décimo|tenth
+último|last
+siguiente|next
+el número|number
+la cantidad|amount
+el total|total
+la mitad|half
+el cuarto|quarter
+el doble|double
+el par|pair
+la docena|dozen
+por ciento|percent
+el trozo|piece
+la rebanada|slice
+la taza|cup
+el vaso|glass
+la botella|bottle
+la lata|can (container)
+la caja|box
+la bolsa|bag
+el paquete|pack
+el kilo|kilo
+el gramo|gram
+el litro|liter
+el metro|meter
+el kilómetro|kilometer
+el centímetro|centimeter
+la milla|mile
+el tamaño|size
+el peso|weight
+la longitud|length
+la altura|height
+la anchura|width
+la distancia|distance
+la velocidad|speed
+la temperatura|temperature
+el grado|degree
+muchos|many
+mucho|much
+pocos|few
+poco|little
+un poco|a little
+un montón|a lot
+más|more
+menos|less
+la mayoría|most
+lo mínimo|least
+suficiente|enough
+demasiado|too much
+varios|several
+entero|whole
+los dos|both of them
+ninguno|none
+único|single
+más (suma)|plus
+menos (resta)|minus
+por (veces)|times
+dividido por|divided by
+igual a|equals
+contar|count
+sumar|add
+calcular|calculate
+medir|measure
+pesar|weigh
+una vez|once
+dos veces|twice
+el precio|price
+el dólar|dollar
+el euro|euro
+el céntimo|cent
+el peso (moneda)|peso
+la moneda|coin
+el billete|bill
+el cambio|change

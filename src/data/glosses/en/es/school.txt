@@ -1,0 +1,113 @@
+el estudio (aprendizaje)|study
+la educación|education
+la guardería|kindergarten
+la escuela primaria|primary school
+el instituto|secondary school
+la facultad|college
+la academia de idiomas|language school
+el aula|classroom
+la clase|class
+la lección|lesson
+el curso|course
+los deberes|homework
+el examen|exam
+la prueba|quiz
+la nota|grade
+la puntuación|score
+aprobar|pass an exam
+suspender|fail (exam)
+la pregunta|question
+la respuesta|answer
+el ejercicio (de clase)|exercise (study)
+el repaso|review
+la investigación|research
+la tesis|thesis
+el ensayo|essay
+la graduación|graduation
+el título|degree (academic)
+el diploma|diploma
+la beca|scholarship
+la matrícula|tuition
+el estudiante de intercambio|exchange student
+el alumno|pupil
+el catedrático|professor
+el director de escuela|principal
+el semestre|semester
+el año escolar|school year
+el horario de clases|timetable (school)
+la asistencia|attendance
+la ausencia|absence
+el libro de texto|textbook
+el diccionario|dictionary
+el libro|book
+la novela|novel
+el cómic|comic
+la página|page
+el capítulo|chapter
+la frase|sentence
+el párrafo|paragraph
+el texto|text
+la gramática|grammar
+el vocabulario|vocabulary
+la palabra|word
+la letra|letter (alphabet)
+el alfabeto|alphabet
+el idioma|language
+el significado|meaning
+la pronunciación|pronunciation
+el acento|accent
+la ortografía|spelling
+la conversación|conversation
+la redacción|composition
+la traducción|translation
+el intérprete|interpreter
+el dialecto|dialect
+el inglés|English
+el español|Spanish
+el chino|Chinese
+el japonés|Japanese
+la lengua extranjera|foreign language
+la lengua materna|mother tongue
+la asignatura|subject
+las matemáticas|mathematics
+la ciencia|science
+la física|physics
+la química|chemistry
+la biología|biology
+la historia|history
+la geografía|geography
+la literatura|literature
+el arte|art
+la música|music
+la educación física|physical education
+la cultura|culture
+el conocimiento|knowledge
+la información|information
+la explicación|explanation
+el ejemplo|example
+el contenido|content
+el método|method
+la razón|reason
+el propósito|purpose
+la teoría|theory
+el nivel|level
+el principiante|beginner
+intermedio|intermediate
+avanzado|advanced
+la pizarra|blackboard
+la tiza|chalk
+la regla|ruler
+la mochila escolar|schoolbag
+el recreo|recess
+el club|club
+hacer un examen|take an exam
+tomar apuntes|take notes
+memorizar|memorize
+repasar|review
+graduarse|graduate
+matricularse|enroll
+faltar a clase|skip class
+levantar la mano|raise your hand
+consultar|look up
+subrayar|underline
+resumir|summarize

@@ -588,7 +588,7 @@ export const sentencesByLang = {
         { enIdx: 2, litIdx: 2, natIdx: 3 },
         { enIdx: 3, litIdx: 3, natIdx: 4 }
       ],
-      trap: 'Quiero (我想要) 后直接跟动词原形，ไม่ต้อง加 to；为明确性别可加 a ella (向她)。',
+      trap: 'Quiero (我想要) 后直接跟动词原形，不需要加 to；为明确性别可加 a ella (向她)。',
       workplace: 'Quiero presentárselo a ella.',
       workplaceCn: '我想向她做汇报展示。'
     },
@@ -728,7 +728,8 @@ export const scenarioBatchesBySkeleton = {
 };
 
 // --- Lego Block Builder Generator (Creates Clickable Word Tiles for Zero-Basis Users) ---
-export const buildLegoBlocksForSentence = (targetLang, skeletonId) => {
+// opts.lit：逐字释义（按学习者母语）；opts.extraHints：额外词块的提示（按学习者母语，顺序同 extraPoolByLang）
+export const buildLegoBlocksForSentence = (targetLang, skeletonId, opts = {}) => {
   const list = sentencesByLang[targetLang] || sentencesByLang.en;
   const skel = list.find((s) => s.id === skeletonId) || list[0];
 
@@ -773,13 +774,13 @@ export const buildLegoBlocksForSentence = (targetLang, skeletonId) => {
   const baseBlocks = skel.en.map((w, idx) => ({
     id: `base-${idx}-${w}`,
     word: w.replace(/[.。?？!！]/g, ''),
-    hint: skel.lit[idx] || '核心词'
+    hint: (opts.lit || skel.lit)[idx] || ''
   }));
 
   const extras = (extraPoolByLang[targetLang] || extraPoolByLang.en).map((item, idx) => ({
     id: `extra-${idx}-${item.word}`,
     word: item.word,
-    hint: item.hint
+    hint: opts.extraHints?.[idx] ?? item.hint
   }));
 
   return {

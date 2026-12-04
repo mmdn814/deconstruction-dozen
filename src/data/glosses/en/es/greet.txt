@@ -1,0 +1,75 @@
+hola|hello
+buenas|hi
+buenos días|good morning
+buenas tardes|good afternoon
+buenas noches|good evening
+adiós|goodbye
+chao|bye
+hasta luego|see you later
+hasta mañana|see you tomorrow
+hasta pronto|see you soon
+gracias|thank you
+muchas gracias|thanks a lot
+de nada|you're welcome
+por favor|please
+perdón|sorry
+lo siento|I'm sorry
+disculpe|excuse me
+no hay problema|no problem
+sí|yes
+no|no
+vale|okay
+claro|of course
+quizás|maybe
+así es|that's right
+ya veo|I see
+de verdad|really
+entiendo|I understand
+no entiendo|I don't understand
+no sé|I don't know
+mucho gusto|nice to meet you
+cómo estás|how are you
+estoy bien|I'm fine
+y tú|and you
+cómo te llamas|what's your name
+me llamo|my name is
+bienvenido|welcome
+adelante|come in
+felicidades|congratulations
+feliz cumpleaños|happy birthday
+buena suerte|good luck
+salud|cheers
+buen provecho|enjoy your meal
+cuídate|take care
+ten cuidado|be careful
+que te mejores|get well soon
+socorro|help
+un momento|wait a moment
+otra vez|one more time
+más despacio por favor|slowly please
+puede ayudarme|can you help me
+cuánto cuesta|how much is it
+dónde está|where is it
+qué es esto|what is this
+qué hora es|what time is it
+quisiera|I would like
+necesito|I need
+me gusta|I like it
+no me gusta|I don't like it
+está bien|it's fine
+no importa|it doesn't matter
+vamos|let's go
+ven aquí|come here
+mira|look
+oye|hey
+bueno (pues)|well
+vaya|wow
+genial|great
+qué lástima|what a pity
+cuánto tiempo|long time no see
+que descanses|good night
+que tengas un buen día|have a nice day
+yo también|me too
+yo tampoco|me neither
+hablas inglés|do you speak English
+hablo un poco|I speak a little

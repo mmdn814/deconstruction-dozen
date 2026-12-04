@@ -1,0 +1,147 @@
+仕事|work; job
+職場|workplace
+オフィス|office
+企業|company; enterprise
+本社|head office
+支店|branch office
+部署|department
+営業|sales
+人事|human resources
+経理|accounting
+総務|general affairs
+社員|employee
+正社員|full-time employee
+アルバイト|part-time job
+バイト|part-time job (casual)
+パート|part-time worker
+派遣|temp staffing
+上司|boss
+部下|subordinate
+同僚|coworker
+先輩|senior (colleague)
+後輩|junior (colleague)
+部長|department head
+課長|section chief
+係長|team leader
+担当|in charge of
+担当者|person in charge
+新人|newcomer
+取引先|client company; business partner
+お客様|customer (polite)
+会議|meeting
+会議室|meeting room
+打ち合わせ|meeting; discussion
+ミーティング|meeting
+プレゼン|presentation
+資料|materials; documents
+書類|documents; paperwork
+報告書|written report
+企画|plan; project
+計画|plan
+提案|proposal
+報告|report
+連絡|contact
+相談|consultation
+確認|confirmation; check
+指示|instructions
+依頼|request
+返事|reply
+返信|reply (message)
+締め切り|deadline
+納期|delivery date
+予算|budget
+見積もり|estimate; quote
+請求書|invoice
+売上|sales
+利益|profit
+目標|goal
+成果|results
+結果|result
+原因|cause
+問題|problem
+課題|issue; task
+対応|response; handling
+対策|countermeasure
+改善|improvement
+進捗|progress
+状況|situation
+予定表|schedule
+スケジュール|schedule
+出勤|going to work
+退勤|leaving work
+通勤|commuting
+残業|overtime
+出張|business trip
+休暇|vacation; leave
+有給|paid leave
+早退|leaving early
+遅刻|being late
+欠勤|absence from work
+在宅勤務|working from home
+テレワーク|remote work
+就職|getting a job
+転職|changing jobs
+退職|leaving a job; retiring
+面接|interview
+履歴書|résumé
+採用|hiring
+研修|training
+経験|experience
+能力|ability
+責任|responsibility
+役割|role
+立場|position; standpoint
+ボーナス|bonus
+時給|hourly wage
+月給|monthly salary
+交通費|commuting allowance
+経費|expenses
+署名|signature
+印刷|printing
+コピー|copy
+ファイル|file; folder
+データ|data
+メール|email
+添付|attachment
+件名|subject (email)
+宛先|recipient
+電話|telephone
+内線|extension (phone)
+伝言|message
+不在|absent; not in
+外出中|out of the office
+会議中|in a meeting
+至急|urgent
+念のため|just in case
+お世話になっております|thank you for your continued support (business opener)
+よろしくお願いいたします|thank you in advance (very polite)
+申し訳ありません|I'm very sorry
+かしこまりました|certainly (to customers)
+承知しました|understood (polite)
+お待たせしました|sorry to keep you waiting
+恐れ入ります|excuse me; thank you (very polite)
+ご確認ください|please check
+ご連絡ください|please contact me
+お手数ですが|sorry to trouble you, but
+少々|a little; a moment
+弊社|our company (humble)
+御社|your company (polite)
+契約社員|contract employee
+プロジェクト|project
+チーム|team
+リーダー|leader
+マネージャー|manager
+ビジネス|business
+産業|industry
+経済|economy
+貿易|trade
+輸出|export
+輸入|import
+生産|production
+販売|sales; selling
+開発|development
+技術|technology; skill
+品質|quality
+競争|competition
+成功|success
+失敗|failure

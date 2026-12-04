@@ -1,0 +1,107 @@
+la habitación|room
+el piso|flat
+el estudio|studio
+el alquiler|rent
+el inquilino|tenant
+el contrato|contract
+la fianza|deposit (rental)
+la inmobiliaria|real estate agency
+amueblado|furnished
+los suministros|utilities
+la mudanza|moving
+el salón|living room
+el dormitorio|bedroom
+el comedor (de casa)|dining room
+el cuarto de baño|bathroom
+el balcón|balcony
+el garaje|garage
+el patio|yard
+el ático|attic
+la puerta|door
+la ventana|window
+la pared|wall
+el suelo|floor
+el techo|ceiling
+la llave|key
+la cerradura|lock
+el timbre|doorbell
+el buzón|mailbox
+los muebles|furniture
+el escritorio|desk
+la silla|chair
+el sofá|sofa
+el sillón|armchair
+la cama|bed
+el colchón|mattress
+la almohada|pillow
+la manta|blanket
+la sábana|sheet
+el armario|wardrobe
+el cajón|drawer
+el estante|shelf
+la estantería|bookshelf
+el espejo|mirror
+la lámpara|lamp
+la luz|light
+la cortina|curtain
+la alfombra|carpet
+el cuadro|picture
+el jarrón|vase
+el interruptor|switch
+el enchufe|socket
+la pila|battery
+el electrodoméstico|appliance
+la nevera|refrigerator
+el congelador|freezer
+el horno|oven
+la estufa|stove
+la lavadora|washing machine
+la secadora|dryer
+el lavavajillas|dishwasher
+la aspiradora|vacuum cleaner
+el aire acondicionado|air conditioner
+la calefacción|heating
+el ventilador|fan
+la televisión|television
+el secador de pelo|hair dryer
+la plancha|iron
+el fregadero|sink
+el grifo|tap
+la bañera|bathtub
+la ducha|shower
+el inodoro|toilet bowl
+el gas|gas
+la electricidad|electricity
+la factura del agua|water bill
+la basura|garbage
+el cubo de basura|trash can
+el reciclaje|recycling
+las tareas domésticas|housework
+la limpieza|cleaning
+la colada|laundry (clothes)
+el polvo|dust
+el ruido|noise
+la fuga|leak
+la avería|breakdown
+el apagón|power cut
+el incendio|fire
+el terremoto|earthquake
+el fontanero|plumber
+el electricista|electrician
+el portero|doorman
+el administrador|building manager
+el vecino de arriba|upstairs neighbor
+vivir solo|live alone
+compartir piso|share a flat
+instalarse|move in
+barrer|sweep
+fregar|mop
+lavar los platos|wash the dishes
+hacer la colada|do the laundry
+tender la ropa|hang out clothes
+hacer la cama|make the bed
+sacar la basura|take out the trash
+acogedor|cozy
+espacioso|spacious
+ruidoso (lugar)|noisy
+luminoso|sunny (room)

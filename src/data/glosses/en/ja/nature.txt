@@ -1,0 +1,102 @@
+天気|weather
+天気予報|weather forecast
+晴れ|sunny
+曇り|cloudy
+雨|rain
+雪|snow
+風|wind
+台風|typhoon
+雷|thunder
+嵐|storm
+霧|fog
+虹|rainbow
+大雨|heavy rain
+梅雨|rainy season
+夕立|evening shower
+気温|temperature (air)
+温度|temperature
+湿度|humidity
+気候|climate
+蒸し暑い|hot and humid
+空|sky
+雲|cloud
+太陽|sun
+星|star
+宇宙|space; universe
+地球|Earth
+光|light
+影|shadow
+空気|air
+火|fire
+煙|smoke
+土|soil
+石|stone
+岩|rock
+砂|sand
+波|wave
+自然|nature
+環境|environment
+植物|plant
+木|tree
+花|flower
+草|grass
+葉|leaf
+枝|branch
+根|root
+種|seed
+実|fruit; nut
+桜|cherry blossom
+梅|plum (blossom)
+松|pine tree
+竹|bamboo
+紅葉|autumn leaves
+花見|cherry blossom viewing
+動物|animal
+犬|dog
+猫|cat
+鳥|bird
+馬|horse
+牛|cow
+豚|pig
+羊|sheep
+鶏|chicken
+猿|monkey
+熊|bear
+鹿|deer
+狐|fox
+うさぎ|rabbit
+ねずみ|mouse; rat
+象|elephant
+ライオン|lion
+虎|tiger
+パンダ|panda
+蛇|snake
+かえる|frog
+亀|turtle
+虫|insect; bug
+蚊|mosquito
+ハエ|fly
+蜂|bee
+蝶|butterfly
+ゴキブリ|cockroach
+くも|spider
+ペット|pet
+鳴く|to make a sound (animals)
+咲く|to bloom
+枯れる|to wither
+散る|to scatter; to fall (petals)
+暑さ|heat
+寒さ|cold
+災害|disaster
+津波|tsunami
+洪水|flood
+警報|warning (alert)
+注意報|advisory
+エネルギー|energy
+資源|resources
+ガラス|glass
+金属|metal
+鉄|iron
+金|gold
+銀|silver
+プラスチック|plastic

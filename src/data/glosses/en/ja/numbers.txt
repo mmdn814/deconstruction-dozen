@@ -1,0 +1,109 @@
+零|zero
+ゼロ|zero
+一|one
+二|two
+三|three
+四|four
+五|five
+六|six
+七|seven
+八|eight
+九|nine
+十|ten
+十一|eleven
+十二|twelve
+二十|twenty
+三十|thirty
+四十|forty
+五十|fifty
+百|one hundred
+三百|three hundred
+六百|six hundred
+八百|eight hundred
+千|one thousand
+三千|three thousand
+八千|eight thousand
+一万|ten thousand
+十万|one hundred thousand
+百万|one million
+億|one hundred million
+一つ|one (thing)
+二つ|two (things)
+三つ|three (things)
+四つ|four (things)
+五つ|five (things)
+六つ|six (things)
+七つ|seven (things)
+八つ|eight (things)
+九つ|nine (things)
+十|ten (things)
+一人|one person
+二人|two people
+三人|three people
+何人|how many people
+一個|one (small item)
+一枚|one (flat thing)
+一本|one (long thing; bottle)
+一杯|one cup / full
+一冊|one (book)
+一台|one (machine, car)
+一匹|one (small animal)
+一回|once
+一度|once / one degree
+一番|first; the most
+一階|first floor
+二階|second floor
+一円|one yen
+百円|100 yen
+千円|1,000 yen
+一万円|10,000 yen
+円|yen
+ドル|dollar
+元|yuan
+番号|number
+数|number; amount
+数字|digit; number
+番|number … / one's turn
+号|number … (issue, room)
+個|counter for small items
+枚|counter for flat things
+冊|counter for books
+台|counter for machines, cars
+匹|counter for small animals
+人|counter for people
+回|times
+階|floor
+歳|years old
+倍|times (multiple)
+半|half
+パーセント|percent
+キロ|kilogram / kilometer
+グラム|gram
+メートル|meter
+センチ|centimeter
+リットル|liter
+ページ|page
+何個|how many (small items)
+何枚|how many (flat things)
+何本|how many (long things; bottles)
+何回|how many times
+何階|which floor
+何番|what number
+何歳|how old
+多い|many; a lot
+少ない|few
+たくさん|a lot
+少し|a little
+ちょっと|a little / a moment
+もっと|more
+全部で|in total
+両方|both
+最初|first; beginning
+最後|last
+次|next
+一つ目|the first one
+二番目|the second
+合計|total
+計算|calculation
+足す|to add
+引く|to subtract / to pull

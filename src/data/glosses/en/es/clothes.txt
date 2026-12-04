@@ -1,0 +1,81 @@
+la ropa|clothes
+el uniforme|uniform
+el traje|suit
+la camisa|shirt
+la camiseta|T-shirt
+la blusa|blouse
+el jersey|sweater
+la sudadera|hoodie
+la chaqueta|jacket
+el abrigo|coat
+el impermeable|raincoat
+el chaleco|vest
+la ropa interior|underwear
+el pijama|pajamas
+los pantalones|pants
+los vaqueros|jeans
+los pantalones cortos|shorts
+la falda|skirt
+el vestido|dress
+el bañador|swimsuit
+los zapatos|shoes
+los calcetines|socks
+las zapatillas deportivas|sneakers
+las sandalias|sandals
+las botas|boots
+las pantuflas|slippers
+los tacones|high heels
+el sombrero|hat
+la gorra|cap
+los guantes|gloves
+la bufanda|scarf
+la corbata|tie
+el cinturón|belt
+el anillo|ring
+el collar|necklace
+los pendientes|earrings
+la pulsera|bracelet
+las joyas|jewelry
+el bolsillo|pocket
+la manga|sleeve
+el cuello de camisa|collar
+la cremallera|zipper
+manga larga|long sleeve
+manga corta|short sleeve
+la tela|fabric
+el algodón|cotton
+la seda|silk
+la lana|wool
+el cuero|leather
+el estampado|pattern
+a rayas|striped
+liso (sin dibujo)|plain
+el estilo|style
+la moda|fashion
+talla pequeña|size S
+talla mediana|size M
+talla grande|size L
+rojo|red
+azul|blue
+blanco|white
+negro|black
+amarillo|yellow
+verde|green
+marrón|brown
+morado|purple
+gris|gray
+rosa|pink
+naranja (color)|orange (color)
+dorado|gold
+plateado|silver
+beis|beige
+azul marino|navy blue
+azul claro|light blue
+color oscuro|dark color
+color claro|light color
+colorido|colorful
+elegante|elegant
+informal|casual
+formal|formal
+quedar bien|suit
+cambiarse de ropa|change clothes
