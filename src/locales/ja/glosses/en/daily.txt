@@ -1,0 +1,89 @@
+soap|せっけん
+shampoo|シャンプー
+conditioner|リンス
+shower gel|ボディソープ
+toothbrush|歯ブラシ
+toothpaste|歯みがき粉
+towel|タオル
+tissue|ティッシュ
+toilet paper|トイレットペーパー
+wet wipe|ウェットティッシュ
+handkerchief|ハンカチ
+mask|マスク
+razor|かみそり
+comb (n.)|くし
+hairbrush|ヘアブラシ
+nail clipper|つめ切り
+cotton swab|綿棒
+cosmetics|化粧品
+makeup|メイク
+lipstick|口紅
+face cream|フェイスクリーム
+sunscreen|日焼け止め
+lotion|乳液；ローション
+perfume|香水
+deodorant|制汗剤
+detergent|洗剤
+bleach|漂白剤
+sponge|スポンジ
+cloth|ぞうきん
+broom|ほうき
+bucket|バケツ
+hanger|ハンガー
+clothespin|洗濯ばさみ
+umbrella|かさ
+handbag|ハンドバッグ
+glasses|めがね
+sunglasses|サングラス
+contact lenses|コンタクトレンズ
+watch (n.)|腕時計
+water bottle|水筒
+lunch box|弁当箱
+pot|なべ
+frying pan|フライパン
+kettle|やかん
+cutting board|まな板
+can opener|缶切り
+corkscrew|コルク抜き
+aluminum foil|アルミホイル
+plastic wrap|ラップ
+match (fire)|マッチ
+candle|ろうそく
+light bulb|電球
+charger|充電器
+extension cord|延長コード
+scissors|はさみ
+tape|テープ
+glue|のり
+string|ひも
+rubber band|輪ゴム
+needle|針
+thread|糸
+button|ボタン
+pencil|えんぴつ
+pen|ボールペン
+eraser|消しゴム
+notebook|ノート
+paper|紙
+envelope|封筒
+postcard|はがき
+letter|手紙
+business card|名刺
+tool|道具
+hammer|かなづち
+screwdriver|ドライバー
+nail (metal)|くぎ
+ladder|はしご
+toy|おもちゃ
+doll|人形
+photo|写真
+album|アルバム
+ashtray|灰皿
+diaper|おむつ
+sanitary pad|生理用ナプキン
+insect repellent|虫よけ
+first-aid kit|救急箱
+flashlight|懐中電灯
+alarm clock|目覚まし時計
+stuff|もの（身の回りの品）
+object|物体

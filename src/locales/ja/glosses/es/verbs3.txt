@@ -1,0 +1,120 @@
+pensar|考える；思う
+creer|信じる
+saber|知っている
+conocer|（人を）知っている
+comprender|理解する
+darse cuenta|気づく（はっと）
+notar|気づく
+imaginar|想像する
+adivinar|推測する
+dudar|疑う
+suponer|〜だと思う
+esperar que|予想する
+tener esperanza|望む
+desear|願う
+soñar|夢を見る
+planear|計画する
+tener la intención|〜するつもりである
+preferir|〜のほうを好む
+comparar|比べる
+juzgar|判断する
+estar de acuerdo|賛成する
+no estar de acuerdo|反対する
+aceptar|受け入れる
+rechazar|断る
+permitir|許可する
+prohibir|禁止する
+prometer|約束する
+jurar|誓う
+mentir|うそをつく
+engañar|だます
+confiar|信頼する
+respetar|尊敬する
+admirar|感心する
+perdonar|許す
+culpar|責める
+elogiar|ほめる
+regañar|しかる
+quejarse|文句を言う
+discutir|言い争う
+pelear|けんかする
+conversar|話す
+charlar|おしゃべりする
+debatir|話し合う
+sugerir|提案する
+recomendar|すすめる
+aconsejar|助言する
+advertir|警告する
+hacer recordar|思い出させる
+informar|知らせる
+anunciar|発表する
+reportar|報告する
+describir|描写する
+mencionar|言及する
+repetir|くり返す
+traducir|翻訳する
+pronunciar|発音する
+deletrear|つづる
+significar|意味する
+expresar|表現する
+comunicar|コミュニケーションをとる
+contactar|連絡する
+contestar|返事をする
+solicitar|依頼する
+exigir|要求する
+ofrecer|申し出る
+proponer|提案する（正式に）
+convencer|説得する
+animar|励ます
+apoyar|支持する
+cooperar|協力する
+competir|競争する
+asistir|出席する
+participar|参加する
+organizar|企画する
+gestionar|管理する
+dirigir|導く
+obedecer|従う
+resolver|解決する
+descubrir|発見する
+inventar|発明する
+crear|創造する
+diseñar|デザインする
+investigar|研究する
+analizar|分析する
+poner a prueba|テストする
+probar (demostrar)|証明する
+confirmar|確認する
+corregir|訂正する
+equivocarse|まちがえる
+lograr|うまく〜する
+rendirse|あきらめる
+esforzarse|がんばる
+desafiar|挑戦する
+conseguir (un objetivo)|達成する
+experimentar|経験する
+disfrutar|楽しむ
+sufrir|苦しむ
+soportar|がまんする
+arrepentirse|後悔する
+echar de menos|（人が）いなくてさびしい
+importar|気にかける
+molestar|気にする
+incomodar|じゃまをする
+sorprender|驚かせる
+asustar|こわがらせる
+divertir|楽しませる
+acostumbrarse|慣れる
+prestar atención|注意を払う
+concentrarse|集中する
+ignorar|無視する
+fingir|ふりをする
+comportarse|ふるまう
+tratar|扱う
+proteger|守る
+defender|防御する
+atacar|攻撃する
+castigar|罰する
+votar|投票する
+rezar|祈る
+celebrar|祝う

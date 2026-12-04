@@ -1,0 +1,81 @@
+clothes|服
+uniform|制服
+suit|スーツ
+shirt|シャツ
+T-shirt|T シャツ
+blouse|ブラウス
+sweater|セーター
+hoodie|パーカー
+jacket|ジャケット
+coat|コート
+raincoat|レインコート
+vest|ベスト
+underwear|下着
+pajamas|パジャマ
+pants|ズボン
+jeans|ジーンズ
+shorts|短パン
+skirt|スカート
+dress|ワンピース
+swimsuit|水着
+shoes|靴
+socks|靴下
+sneakers|スニーカー
+sandals|サンダル
+boots|ブーツ
+slippers|スリッパ
+high heels|ハイヒール
+hat|帽子
+cap|キャップ
+gloves|手袋
+scarf|マフラー
+tie (n.)|ネクタイ
+belt|ベルト
+ring (n.)|指輪
+necklace|ネックレス
+earrings|イヤリング
+bracelet|ブレスレット
+jewelry|アクセサリー
+pocket|ポケット
+sleeve|そで
+collar|えり
+zipper|ファスナー
+long sleeve|長そで
+short sleeve|半そで
+fabric|布地
+cotton|綿
+silk|絹
+wool|羊毛
+leather|革
+pattern|柄
+striped|しま模様の
+plain|無地の
+style|スタイル
+fashion|ファッション
+size S|S サイズ
+size M|M サイズ
+size L|L サイズ
+red|赤
+blue|青
+white|白
+black|黒
+yellow|黄色
+green|緑
+brown|茶色
+purple|紫
+gray|灰色
+pink|ピンク
+orange (color)|オレンジ色
+gold|金色
+silver|銀色
+beige|ベージュ
+navy blue|紺色
+light blue|水色
+dark color|濃い色
+light color|薄い色
+colorful|カラフルな
+elegant|上品な
+casual|カジュアルな
+formal|フォーマルな
+suit (v.)|似合う
+change clothes|着替える

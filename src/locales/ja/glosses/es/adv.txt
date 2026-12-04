@@ -1,0 +1,111 @@
+muy|とても
+bastante|かなり
+realmente|本当に
+tanto|そんなにたくさん
+demasiado (adv.)|〜すぎる
+casi|ほとんど
+por poco|もう少しで
+aproximadamente|約
+exactamente|ちょうど
+al menos|少なくとも
+como máximo|多くても
+especialmente|特に
+principalmente|主に
+generalmente|一般的に
+probablemente|たぶん
+tal vez|もしかすると
+ciertamente|確かに
+sin duda|きっと
+absolutamente|絶対に
+en realidad|実は
+de hecho|実際に
+por ejemplo|たとえば
+en primer lugar|まず第一に
+en segundo lugar|第二に
+al fin|ついに
+al final|最終的に
+al principio|最初は
+luego|その後
+rápidamente|速く
+lentamente|ゆっくり
+con cuidado|注意深く
+fácilmente|簡単に
+bien|上手に
+mal|下手に
+mejor|もっとよく
+peor|もっと悪く
+lo mejor|いちばんよく
+lo peor|いちばん悪く
+conjuntamente|いっしょに
+por separado|別々に
+solo (adv.)|ひとりで
+directamente|直接
+recto|まっすぐに
+claramente|はっきりと
+simplemente|単に
+naturalmente|自然に
+libremente|自由に
+completamente|完全に
+en parte|部分的に
+apenas|ほとんど〜ない
+en absoluto|まったく〜ない
+todavía no|まだ〜ない
+ya no|もはや〜ない
+nunca más|もう〜ない
+como siempre|いつものように
+a propósito|わざと
+por casualidad|偶然
+por cierto|ところで
+de todos modos|とにかく
+sin embargo|しかしながら
+por lo tanto|したがって
+además de eso|さらに
+aparte|そのうえ
+si no|さもないと
+en cambio|その代わりに
+por otro lado|一方で
+es decir|言いかえれば
+en resumen|要するに
+aunque sea|たとえ〜でも
+en cuanto|〜するとすぐに
+siempre que|〜するかぎり
+por si acaso|〜の場合に備えて
+para que|〜するように
+a menos que|〜でないかぎり
+si (duda)|〜かどうか
+cuando sea|〜するときはいつでも
+donde sea|どこへ〜しても
+lo que sea|何を〜しても
+quien sea|だれが〜しても
+de alguna manera|なんとかして
+algún día|いつか
+una vez más|もう一度
+paso a paso|少しずつ
+más o menos|だいたい
+regular|まあまあ
+por suerte|幸いにも
+por desgracia|残念ながら
+sinceramente|正直に言うと
+en serio|まじめに
+personalmente|個人的には
+por lo general|ふつうは
+originalmente|もともと
+básicamente|基本的に
+obviamente|明らかに
+al parecer|どうやら
+efectivamente|実に
+en el extranjero|外国で
+en casa|家で
+en el piso de arriba|上の階に
+en el piso de abajo|下の階に
+adelante (adv.)|前方に
+hacia atrás|後ろへ
+hacia adelante|前へ
+cerca|近くに
+lejos|遠くに
+a un lado|わきへ
+en el centro|真ん中に
+a pie|歩いて
+de memoria|暗記して
+en voz alta|声に出して
+en voz baja|小声で

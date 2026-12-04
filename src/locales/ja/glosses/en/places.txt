@@ -1,0 +1,125 @@
+city|都市
+town|町
+village|村
+capital|首都
+country|国
+countryside|田舎
+region|地方
+state|州；国家
+province|省；県
+neighborhood|近所
+downtown|中心街
+suburb|郊外
+world|世界
+continent|大陸
+Asia|アジア
+Europe|ヨーロッパ
+America|アメリカ大陸
+Africa|アフリカ
+China|中国
+Japan|日本
+Spain|スペイン
+Mexico|メキシコ
+United States|アメリカ合衆国
+England|イングランド
+France|フランス
+Germany|ドイツ
+building|建物
+house|家（建物）
+home|家；自宅
+apartment|アパート；マンション
+office|事務所
+company|会社
+factory|工場
+school|学校
+university|大学
+hospital|病院
+clinic|診療所
+post office|郵便局
+police station|警察署
+fire station|消防署
+city hall|市役所
+embassy|大使館
+library|図書館
+museum|博物館；美術館
+gallery|画廊
+theater|劇場
+cinema|映画館
+park|公園
+square (plaza)|広場
+zoo|動物園
+aquarium|水族館
+amusement park|遊園地
+stadium|スタジアム
+gym|ジム
+swimming pool|プール
+church|教会
+temple|寺
+castle|城
+palace|宮殿
+tower|塔
+monument|記念碑
+hotel|ホテル
+hostel|ゲストハウス
+hair salon|美容院
+laundry|クリーニング店
+farm|農場
+garden|庭
+beach|ビーチ
+sea|海
+ocean|大洋
+mountain|山
+hill|丘
+river|川
+lake|湖
+island|島
+forest|森
+desert|砂漠
+valley|谷
+coast|海岸
+field|畑；野原
+cave|洞窟
+waterfall|滝
+reception|受付；フロント
+lobby|ロビー
+stairs|階段
+hallway|廊下
+floor (level)|階
+ground floor|1 階
+basement|地下
+roof|屋根
+emergency exit|非常口
+toilet|トイレ
+landmark|ランドマーク
+tourist attraction|観光名所
+view|眺め
+landscape|風景
+border|国境
+area|地域
+space|空間
+location|位置
+hometown|故郷
+Italy|イタリア
+Portugal|ポルトガル
+Russia|ロシア
+India|インド
+Korea|韓国
+Brazil|ブラジル
+Argentina|アルゼンチン
+Canada|カナダ
+Australia|オーストラリア
+London|ロンドン
+Madrid|マドリード
+New York|ニューヨーク
+Tokyo|東京
+Beijing|北京
+bookshop corner|売店；キオスク
+playground|（子どもの）遊び場
+cemetery|墓地
+market square|市の立つ広場
+harbor|波止場
+lighthouse|灯台
+fountain|噴水
+statue|像
+ruins|遺跡
+old town|旧市街

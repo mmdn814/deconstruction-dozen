@@ -1,0 +1,102 @@
+restaurant|レストラン
+cafe|カフェ
+bar|バー
+fast food|ファストフード
+bakery|パン屋
+food stand|屋台
+canteen|食堂
+menu|メニュー
+dish|料理；皿
+starter|前菜
+main course|メインディッシュ
+daily special|本日のおすすめ
+set meal|定食；セットメニュー
+specialty|名物料理
+order (n.)|注文
+table|テーブル
+seat|席
+reservation|予約
+table for two|2 名用のテーブル
+waitress|ウェイトレス
+chef|シェフ
+bill (check)|お会計（伝票）
+tip|チップ
+receipt|レシート
+cash|現金
+card|カード
+to go|持ち帰り
+to eat here|店内で
+delivery|デリバリー
+fork|フォーク
+knife|ナイフ
+spoon|スプーン
+chopsticks|はし
+plate|平皿
+bowl|おわん；ボウル
+napkin|紙ナプキン
+straw|ストロー
+tray|トレー
+toothpick|つまようじ
+hot drink|温かい飲み物
+cold drink|冷たい飲み物
+with ice|氷入りで
+without ice|氷なしで
+with milk|ミルク入りで
+sugar-free|砂糖なし
+black coffee|ブラックコーヒー
+latte|ラテ
+tap water|水道水
+sparkling water|炭酸水
+still water|炭酸なしの水
+red wine|赤ワイン
+white wine|白ワイン
+draft beer|生ビール
+cocktail|カクテル
+whisky|ウイスキー
+soft drink|ソフトドリンク
+refill|おかわり
+large|大盛り；L サイズ
+medium|並盛り；M サイズ
+small (size)|小盛り；S サイズ
+extra|追加の；大盛りの
+half portion|ハーフサイズ
+rare (meat)|レア
+medium (meat)|ミディアム
+well done|ウェルダン
+allergy|アレルギー
+gluten-free|グルテンフリー
+vegan|ヴィーガンの
+recommend (dish)|（料理を）すすめる
+smoking area|喫煙席
+non-smoking|禁煙
+terrace|テラス席
+counter|カウンター
+kitchen|キッチン
+open|営業中
+closed|閉店
+opening hours|営業時間
+full (no seats)|満席
+waiting list|順番待ちリスト
+happy hour|ハッピーアワー
+toast (cheers)|乾杯
+hangover|二日酔い
+drunk|酔っぱらった
+split the bill|割り勘にする
+my treat|私のおごり
+keep the change|おつりはとっておいて
+supermarket|スーパー
+convenience store|コンビニ
+checkout|レジ
+plastic bag|レジ袋
+microwave|電子レンジ
+ready meal|お惣菜；調理済み食品
+canned food|缶詰
+instant noodles|インスタントラーメン
+chewing gum|ガム
+cigarette|たばこ
+lighter|ライター
+newspaper|新聞
+magazine|雑誌
+stamp|切手
+ATM|ATM
+restroom|トイレ

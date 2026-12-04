@@ -1,0 +1,102 @@
+restaurant|el restaurante
+cafe|la cafetería
+bar|el bar
+fast food|la comida rápida
+bakery|la panadería
+food stand|el puesto de comida
+canteen|el comedor
+menu|el menú
+dish|el plato
+starter|el entrante
+main course|el plato principal
+daily special|el menú del día
+set meal|el combo
+specialty|la especialidad
+order (n.)|el pedido
+table|la mesa
+seat|el asiento
+reservation|la reserva
+table for two|mesa para dos
+waitress|la camarera
+chef|el chef
+bill (check)|la cuenta
+tip|la propina
+receipt|el recibo
+cash|el efectivo
+card|la tarjeta
+to go|para llevar
+to eat here|para comer aquí
+delivery|el reparto a domicilio
+fork|el tenedor
+knife|el cuchillo
+spoon|la cuchara
+chopsticks|los palillos
+plate|el plato llano
+bowl|el cuenco
+napkin|la servilleta
+straw|la pajita
+tray|la bandeja
+toothpick|el palillo de dientes
+hot drink|la bebida caliente
+cold drink|la bebida fría
+with ice|con hielo
+without ice|sin hielo
+with milk|con leche
+sugar-free|sin azúcar
+black coffee|el café solo
+latte|el café con leche
+tap water|el agua del grifo
+sparkling water|el agua con gas
+still water|el agua sin gas
+red wine|el vino tinto
+white wine|el vino blanco
+draft beer|la cerveza de barril
+cocktail|el cóctel
+whisky|el whisky
+soft drink|la gaseosa
+refill|rellenar
+large|grande (tamaño)
+medium|mediano
+small (size)|pequeño (tamaño)
+extra|adicional
+half portion|media ración
+rare (meat)|poco hecho
+medium (meat)|al punto
+well done|muy hecho
+allergy|la alergia
+gluten-free|sin gluten
+vegan|vegano
+recommend (dish)|la recomendación
+smoking area|la zona de fumadores
+non-smoking|no fumadores
+terrace|la terraza
+counter|la barra
+kitchen|la cocina
+open|abierto
+closed|cerrado
+opening hours|el horario de apertura
+full (no seats)|completo
+waiting list|la lista de espera
+happy hour|la hora feliz
+toast (cheers)|el brindis
+hangover|la resaca
+drunk|borracho
+split the bill|dividir la cuenta
+my treat|invito yo
+keep the change|quédese con el cambio
+supermarket|el supermercado
+convenience store|la tienda de conveniencia
+checkout|la caja registradora
+plastic bag|la bolsa de plástico
+microwave|el microondas
+ready meal|la comida preparada
+canned food|la comida enlatada
+instant noodles|los fideos instantáneos
+chewing gum|el chicle
+cigarette|el cigarrillo
+lighter|el mechero
+newspaper|el periódico
+magazine|la revista
+stamp|el sello
+ATM|el cajero automático
+restroom|el baño

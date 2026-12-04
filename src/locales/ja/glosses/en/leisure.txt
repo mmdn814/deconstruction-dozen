@@ -1,0 +1,90 @@
+hobby|趣味
+free time|自由な時間
+trip|旅行
+tourism|観光
+journey|旅
+tour|ツアー
+guide|ガイド
+guidebook|ガイドブック
+accommodation|宿泊
+check-in|チェックイン
+check-out|チェックアウト
+single room|シングルルーム
+double room|ダブルルーム
+breakfast included|朝食つき
+vacancy|空室
+admission|入場料
+souvenir shop|おみやげ屋
+festival|祭り
+fireworks|花火
+event|イベント
+concert|コンサート
+show (n.)|ショー
+movie|映画
+series|ドラマ
+cartoon|アニメ
+program (TV)|テレビ番組
+news|ニュース
+game|ゲーム
+video game|テレビゲーム
+song|歌
+karaoke|カラオケ
+dance (n.)|ダンス
+piano|ピアノ
+guitar|ギター
+instrument|楽器
+reading|読書
+painting|絵画
+photography|写真撮影
+exhibition|展覧会
+sport|スポーツ
+match|試合
+player|選手
+soccer|サッカー
+basketball|バスケットボール
+tennis|テニス
+baseball|野球
+volleyball|バレーボール
+swimming|水泳
+running|ランニング
+cycling|サイクリング
+yoga|ヨガ
+skiing|スキー
+hiking|ハイキング
+camping|キャンプ
+fishing|釣り
+climbing|登山；クライミング
+walk (n.)|散歩
+picnic|ピクニック
+party|パーティー
+date (romantic)|デート
+break|休憩
+nap|昼寝
+fun|楽しみ
+memory (remembrance)|思い出
+champion|チャンピオン
+fan (supporter)|ファン
+rule|ルール
+referee|審判
+coach (trainer)|コーチ
+musician|音楽家
+painter|画家
+character|登場人物
+story|物語
+joke|冗談
+chess|チェス
+cards|トランプ
+lottery|宝くじ
+go for a walk|散歩に行く
+go on a trip|旅行に行く
+take a vacation|休暇をとる
+book a room|部屋を予約する
+sightsee|観光する
+have fun|楽しむ
+relax|リラックスする
+play sports|スポーツをする
+play an instrument|楽器を演奏する
+watch TV|テレビを見る
+go to the movies|映画を見に行く
+hang out|（友達と）遊びに行く
+collect (hobby)|（趣味で）集める

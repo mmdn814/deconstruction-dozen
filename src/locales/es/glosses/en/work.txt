@@ -1,0 +1,128 @@
+job|el empleo
+work (n.)|el trabajo
+career|la carrera profesional
+profession|la profesión
+workplace|el lugar de trabajo
+headquarters|la sede
+branch|la sucursal
+department|el departamento
+sales|las ventas
+marketing|el marketing
+human resources|recursos humanos
+accounting|la contabilidad
+employee|el empleado
+employer|el empleador
+colleague|el colega
+manager|el gerente
+director|el director
+secretary|el secretario
+assistant|el asistente
+intern|el becario
+team|el equipo
+client|el cliente (negocio)
+supplier|el proveedor
+part-time job|el trabajo a tiempo parcial
+full-time|a tiempo completo
+meeting|la reunión
+conference|la conferencia
+presentation|la presentación
+project|el proyecto
+task|la tarea
+document|el documento
+report (n.)|el informe
+proposal|la propuesta
+plan (n.)|el plan
+strategy|la estrategia
+goal|el objetivo
+result|el resultado
+cause|la causa
+problem|el problema
+solution|la solución
+decision|la decisión
+opinion|la opinión
+idea|la idea
+progress|el progreso
+situation|la situación
+schedule (work)|la agenda
+shift|el turno
+overtime|las horas extra
+business trip|el viaje de negocios
+day off|el día libre
+leave (n.)|el permiso
+commute|el trayecto al trabajo
+remote work|el teletrabajo
+job interview|la entrevista de trabajo
+résumé|el currículum
+application|la solicitud
+hiring|la contratación
+training|la formación
+experience (n.)|la experiencia
+skill|la habilidad
+ability|la capacidad
+responsibility|la responsabilidad
+role|el papel (función)
+position|el puesto
+promotion|el ascenso
+raise (n.)|el aumento de sueldo
+bonus|la bonificación
+wage|el salario
+retirement|la jubilación
+unemployment|el desempleo
+resignation|la dimisión
+dismissal|el despido
+strike|la huelga
+union|el sindicato
+signature|la firma
+copy|la copia
+file|el archivo
+data|los datos
+email|el correo electrónico
+attachment|el archivo adjunto
+phone call|la llamada
+message|el mensaje
+urgent|urgente
+business|el negocio
+industry|la industria
+economy|la economía
+trade|el comercio
+export|la exportación
+import|la importación
+production|la producción
+development|el desarrollo
+technology|la tecnología
+competition|la competencia
+success|el éxito
+failure|el fracaso
+advantage|la ventaja
+disadvantage|la desventaja
+opportunity|la oportunidad
+risk|el riesgo
+effort|el esfuerzo
+hire|contratar
+fire (v.)|despedir
+resign|dimitir
+retire|jubilarse
+apply for|solicitar (empleo)
+sign|firmar
+print|imprimir
+copy (v.)|copiar
+send an email|mandar un correo
+attend a meeting|asistir a una reunión
+be in charge|estar a cargo
+work overtime|hacer horas extra
+take a break|tomar un descanso
+negotiate|negociar
+invest|invertir
+produce|producir
+launch|lanzar
+schedule (v.)|programar
+deadline (work)|el plazo de entrega
+budget (work)|el presupuesto del proyecto
+quote|la cotización
+agreement|el acuerdo
+partner (business)|el socio
+shareholder|el accionista
+customer satisfaction|la satisfacción del cliente
+workload|la carga de trabajo
+performance|el rendimiento
+feedback|los comentarios

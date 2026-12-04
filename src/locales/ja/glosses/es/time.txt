@@ -1,0 +1,121 @@
+ahora|今
+hoy|今日
+mañana|明日
+ayer|昨日
+pasado mañana|あさって
+anteayer|おととい
+esta noche|今夜
+la mañana|朝
+el mediodía|正午
+la tarde|午後
+el atardecer|夕方
+la noche|夜
+la medianoche|真夜中
+el amanecer|夜明け
+el día|日
+la semana|週
+el mes|月（暦）
+el año|年
+el fin de semana|週末
+el día laborable|平日
+esta semana|今週
+la próxima semana|来週
+la semana pasada|先週
+este mes|今月
+el próximo mes|来月
+el mes pasado|先月
+este año|今年
+el próximo año|来年
+el año pasado|去年
+todos los días|毎日
+lunes|月曜日
+martes|火曜日
+miércoles|水曜日
+jueves|木曜日
+viernes|金曜日
+sábado|土曜日
+domingo|日曜日
+enero|1 月
+febrero|2 月
+marzo|3 月
+abril|4 月
+mayo|5 月
+junio|6 月
+julio|7 月
+agosto|8 月
+septiembre|9 月
+octubre|10 月
+noviembre|11 月
+diciembre|12 月
+la primavera|春
+el verano|夏
+el otoño|秋
+el invierno|冬
+la estación del año|季節
+la hora|1 時間
+el minuto|分
+el segundo (tiempo)|秒
+el momento|瞬間
+el tiempo|時間；時刻
+en punto|〜時ちょうど
+y media|〜時半
+y cuarto|〜時 15 分
+el reloj|時計
+el calendario|カレンダー
+la fecha|日付
+el cumpleaños|誕生日
+el día festivo|祝日
+las vacaciones|休暇
+el aniversario|記念日
+la Navidad|クリスマス
+el Año Nuevo|新年
+el horario|予定表
+la cita|予約；約束
+la fecha límite|締め切り
+el pasado|過去
+el presente|現在
+el futuro|未来
+el siglo|世紀
+la edad|年齢
+el período|期間；時代
+el principio|始まり
+el final|終わり
+temprano|早い
+tarde|遅い
+pronto|もうすぐ
+más tarde|あとで
+antes|以前に
+después|その後
+recientemente|最近
+hace mucho|ずっと前に
+hace un momento|たった今
+ahora mismo|今すぐ
+siempre|いつも
+normalmente|ふだん
+a menudo|よく
+a veces|ときどき
+rara vez|めったに〜ない
+a diario|毎日（副詞）
+cada semana|毎週
+cada mes|毎月
+cada año|毎年
+para siempre|永遠に
+hace|〜前に
+por mucho tiempo|長い間
+todo el día|一日中
+a tiempo|時間どおりに
+con prisa|急いで
+al mismo tiempo|同時に
+mientras tanto|その間に
+por fin|ついに
+de repente|突然
+inmediatamente|すぐに
+poco a poco|だんだん
+empezar|始める
+terminar|終える
+durar|続く
+esperar|待つ
+llegar tarde|遅れる
+darse prisa|急ぐ
+pasar (tiempo)|（時間を）過ごす
+aplazar|延期する

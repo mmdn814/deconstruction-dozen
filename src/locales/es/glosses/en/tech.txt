@@ -1,0 +1,91 @@
+phone|el teléfono
+cell phone|el móvil
+smartphone|el teléfono inteligente
+computer|el ordenador
+laptop|el portátil
+tablet|la tableta
+screen|la pantalla
+keyboard|el teclado
+mouse|el ratón
+printer|la impresora
+camera|la cámara
+headphones|los auriculares
+speaker|el altavoz
+microphone|el micrófono
+cable|el cable
+power|la corriente
+internet|el internet
+network|la red
+wifi|el wifi
+signal|la señal
+website|el sitio web
+web page|la página web
+app|la aplicación (app)
+software|el software
+program|el programa
+system|el sistema
+account (online)|la cuenta de usuario
+username|el nombre de usuario
+password|la contraseña
+PIN|el código PIN
+settings|los ajustes
+search|la búsqueda
+link|el enlace
+download|la descarga
+update|la actualización
+backup|la copia de seguridad
+storage|el almacenamiento
+memory|la memoria
+folder|la carpeta
+text message|el mensaje de texto
+notification|la notificación
+phone number|el número de teléfono
+email address|la dirección de correo
+contact (n.)|el contacto
+video|el vídeo
+image|la imagen
+audio|el audio
+recording|la grabación
+social media|las redes sociales
+post|la publicación
+comment|el comentario
+follower|el seguidor
+blog|el blog
+online|en línea
+offline|sin conexión
+QR code|el código QR
+error|el error
+bug|el fallo
+function|la función
+machine|la máquina
+robot|el robot
+artificial intelligence|la inteligencia artificial
+digital|digital
+wireless|inalámbrico
+SIM card|la tarjeta SIM
+data plan|el plan de datos
+call (v.)|telefonear
+hang up|colgar (el teléfono)
+text (v.)|enviar un mensaje
+charge|cargar (batería)
+turn on (device)|encender (aparato)
+restart|reiniciar
+log in|iniciar sesión
+log out|cerrar sesión
+sign up|registrarse
+search (v.)|buscar en internet
+click|hacer clic
+type|teclear
+save (file)|guardar (archivo)
+delete|borrar
+download (v.)|descargar
+upload|subir (archivo)
+install|instalar
+update (v.)|actualizar
+connect|conectar
+disconnect|desconectar
+scan|escanear
+record|grabar
+take a photo|sacar una foto
+share a link|compartir un enlace
+it doesn't work|no funciona

@@ -1,0 +1,146 @@
+food|食べ物
+drink (n.)|飲み物
+meal|食事
+breakfast|朝食
+lunch|昼食
+dinner|夕食
+snack|おやつ
+rice|ご飯；米
+bread|パン
+noodles|めん
+pasta|パスタ
+meat|肉
+beef|牛肉
+pork|豚肉
+chicken|鶏肉
+lamb|羊肉
+fish|魚
+seafood|シーフード
+shrimp|えび
+crab|かに
+egg|卵
+ham|ハム
+sausage|ソーセージ
+bacon|ベーコン
+vegetable|野菜
+fruit|果物
+potato|じゃがいも
+tomato|トマト
+onion|たまねぎ
+garlic|にんにく
+carrot|にんじん
+cucumber|きゅうり
+lettuce|レタス
+cabbage|キャベツ
+spinach|ほうれん草
+pepper (vegetable)|ピーマン
+chili|とうがらし
+corn|とうもろこし
+bean|豆
+pea|グリーンピース
+mushroom|きのこ
+pumpkin|かぼちゃ
+eggplant|なす
+apple|りんご
+orange|オレンジ
+banana|バナナ
+grape|ぶどう
+strawberry|いちご
+lemon|レモン
+peach|もも
+pear|洋なし
+watermelon|すいか
+melon|メロン
+pineapple|パイナップル
+mango|マンゴー
+cherry|さくらんぼ
+avocado|アボカド
+coconut|ココナッツ
+nut|ナッツ
+milk|牛乳
+cheese|チーズ
+butter|バター
+yogurt|ヨーグルト
+cream|クリーム
+water|水
+tea|お茶
+coffee|コーヒー
+juice|ジュース
+soda|炭酸飲料
+beer|ビール
+wine|ワイン
+alcohol|アルコール
+ice|氷
+sugar|砂糖
+salt|塩
+pepper (spice)|こしょう
+oil|油
+vinegar|酢
+sauce|ソース
+soy sauce|しょうゆ
+honey|はちみつ
+jam|ジャム
+flour|小麦粉
+spice|スパイス
+soup|スープ
+salad|サラダ
+sandwich|サンドイッチ
+hamburger|ハンバーガー
+pizza|ピザ
+steak|ステーキ
+fried chicken|フライドチキン
+french fries|フライドポテト
+omelet|オムレツ
+stew|シチュー
+dumpling|ぎょうざ
+cake|ケーキ
+cookie|クッキー
+chocolate|チョコレート
+ice cream|アイスクリーム
+candy|あめ
+dessert|デザート
+pie|パイ
+flavor|味
+smell (n.)|におい
+appetite|食欲
+ingredient|材料
+recipe|レシピ
+portion|1 人前
+vegetarian|菜食の
+frozen|冷凍の
+roasted|ローストした
+boiled|ゆでた
+fried|揚げた
+grilled|グリルした
+cereal|シリアル
+toast|トースト
+tuna|ツナ
+salmon|サーモン
+squid|いか
+octopus|たこ
+turkey|七面鳥
+duck meat|鴨肉
+rib|スペアリブ
+meatball|ミートボール
+tofu|豆腐
+olive|オリーブ
+olive oil|オリーブオイル
+mustard|マスタード
+ketchup|ケチャップ
+mayonnaise|マヨネーズ
+cinnamon|シナモン
+ginger|しょうが
+parsley|パセリ
+almond|アーモンド
+peanut|ピーナッツ
+raisin|レーズン
+pudding|プリン
+donut|ドーナツ
+pancake|パンケーキ
+popcorn|ポップコーン
+chips|ポテトチップス
+milkshake|ミルクシェイク
+hot chocolate|ホットチョコレート
+lemonade|レモネード
+mineral water|ミネラルウォーター
+ice cube|角氷

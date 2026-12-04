@@ -1,0 +1,89 @@
+soap|el jabón
+shampoo|el champú
+conditioner|el acondicionador
+shower gel|el gel de ducha
+toothbrush|el cepillo de dientes
+toothpaste|la pasta de dientes
+towel|la toalla
+tissue|el pañuelo de papel
+toilet paper|el papel higiénico
+wet wipe|la toallita húmeda
+handkerchief|el pañuelo
+mask|la mascarilla
+razor|la maquinilla de afeitar
+comb (n.)|el peine
+hairbrush|el cepillo
+nail clipper|el cortaúñas
+cotton swab|el bastoncillo
+cosmetics|los cosméticos
+makeup|el maquillaje
+lipstick|el pintalabios
+face cream|la crema facial
+sunscreen|el protector solar
+lotion|la loción
+perfume|el perfume
+deodorant|el desodorante
+detergent|el detergente
+bleach|la lejía
+sponge|la esponja
+cloth|el trapo
+broom|la escoba
+bucket|el cubo
+hanger|la percha
+clothespin|la pinza
+umbrella|el paraguas
+handbag|el bolso
+glasses|las gafas
+sunglasses|las gafas de sol
+contact lenses|las lentillas
+watch (n.)|el reloj de pulsera
+water bottle|la cantimplora
+lunch box|la fiambrera
+pot|la olla
+frying pan|la sartén
+kettle|el hervidor
+cutting board|la tabla de cortar
+can opener|el abrelatas
+corkscrew|el sacacorchos
+aluminum foil|el papel de aluminio
+plastic wrap|el film transparente
+match (fire)|la cerilla
+candle|la vela
+light bulb|la bombilla
+charger|el cargador
+extension cord|el alargador
+scissors|las tijeras
+tape|la cinta adhesiva
+glue|el pegamento
+string|la cuerda
+rubber band|la goma elástica
+needle|la aguja
+thread|el hilo
+button|el botón
+pencil|el lápiz
+pen|el bolígrafo
+eraser|la goma de borrar
+notebook|el cuaderno
+paper|el papel
+envelope|el sobre
+postcard|la postal
+letter|la carta
+business card|la tarjeta de visita
+tool|la herramienta
+hammer|el martillo
+screwdriver|el destornillador
+nail (metal)|el clavo
+ladder|la escalera de mano
+toy|el juguete
+doll|la muñeca
+photo|la foto
+album|el álbum
+ashtray|el cenicero
+diaper|el pañal
+sanitary pad|la compresa
+insect repellent|el repelente de insectos
+first-aid kit|el botiquín
+flashlight|la linterna
+alarm clock|el despertador
+stuff|las cosas
+object|el objeto

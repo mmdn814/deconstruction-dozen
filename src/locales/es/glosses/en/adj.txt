@@ -1,0 +1,191 @@
+good|bueno
+bad|malo
+big|grande
+small|pequeño
+long|largo
+short|corto
+high|elevado
+low|bajo (altura)
+wide|ancho
+narrow|estrecho
+thick|grueso
+slim|fino
+heavy|pesado
+light|ligero
+new|nuevo
+used|usado
+fast|rápido
+slow|lento
+near (adj.)|cercano
+far|lejano
+hot|caliente
+cold|frío
+warm|templado
+cool (adj.)|fresco
+bright|brillante
+dark|oscuro
+loud|ruidoso
+quiet|silencioso
+clean (adj.)|limpio
+dirty|sucio
+pretty|bonito
+cute|lindo
+delicious|delicioso
+tasty|rico
+sweet|dulce
+spicy|picante
+bitter|amargo
+sour|agrio
+salty|salado
+hard|duro
+soft|blando
+round|redondo
+square|cuadrado
+flat|plano
+deep|profundo
+shallow|poco profundo
+full|lleno
+empty|vacío
+dry (adj.)|seco
+wet|mojado
+sharp|afilado
+smooth|liso
+rough|áspero
+difficult|difícil
+easy|fácil
+simple|sencillo
+complicated|complicado
+convenient|conveniente
+busy|ocupado
+free|libre
+important|importante
+necessary|necesario
+possible|posible
+impossible|imposible
+dangerous|peligroso
+safe|seguro
+correct (adj.)|correcto
+wrong|equivocado
+true|verdadero
+false|falso
+strange|extraño
+normal|normal
+special|especial
+famous|famoso
+popular|popular
+kind (adj.)|amable
+polite|educado
+rude|grosero
+serious|serio
+honest|honesto
+funny|gracioso
+interesting|interesante
+boring|pesado (aburrido)
+smart|inteligente
+stupid|tonto
+lazy|perezoso
+hardworking|trabajador (adj.)
+brave|valiente
+shy|tímido
+friendly|simpático
+strict|estricto
+gentle|suave
+patient|paciente
+careful|cuidadoso
+rich|rico (dinero)
+poor|pobre
+cheap|barato
+expensive|caro
+free (no cost)|gratis
+wonderful|maravilloso
+terrible|terrible
+excellent|excelente
+perfect|perfecto
+ordinary|corriente
+modern|moderno
+traditional|tradicional
+ancient|antiguo
+fresh|fresco (comida)
+rotten|podrido
+raw|crudo
+ripe|maduro
+alive|vivo
+dead|muerto
+real|real
+fake|falso (imitación)
+public|público
+private|privado
+main|principal
+different|diferente
+similar|parecido
+equal|igual
+opposite|opuesto
+various|diversos
+common|común
+rare|raro
+general|general
+specific|específico
+clear|claro (adj.)
+obvious|evidente
+certain|cierto
+ready|listo
+available|disponible
+useful|útil
+useless|inútil
+lucky|afortunado
+fair|justo (adj.)
+tight|apretado
+loose|suelto
+crowded|abarrotado
+tidy|ordenado
+messy|desordenado
+fashionable|a la moda
+national|nacional
+international|internacional
+local|local
+foreign|extranjero (adj.)
+huge|enorme
+tiny|diminuto
+giant|gigante
+medium-sized|de tamaño medio
+double (adj.)|doble
+extra large|extra grande
+whole (adj.)|completo (entero)
+broken|roto
+closed (adj.)|cerrado (adj.)
+open (adj.)|abierto (adj.)
+lost|perdido
+missing|desaparecido
+hidden|oculto
+visible|visible
+silent|callado
+awake|despierto
+asleep|dormido
+pregnant|embarazada
+naked|desnudo
+blind|ciego
+deaf|sordo
+curious|curioso
+generous|generoso
+selfish|egoísta
+stubborn|terco
+cheerful|alegre
+grumpy|gruñón
+sensitive|sensible
+responsible|responsable
+independent|independiente
+creative|creativo
+talented|talentoso
+professional|profesional
+official|oficial
+legal|legal
+illegal|ilegal
+guilty|culpable
+innocent|inocente
+urgent (adj.)|apremiante
+temporary|temporal
+permanent|permanente
+recent|reciente
+previous|anterior
+following|posterior
+final|definitivo

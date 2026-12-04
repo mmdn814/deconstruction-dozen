@@ -1,0 +1,128 @@
+el empleo|仕事（職）
+el trabajo|仕事
+la carrera profesional|キャリア
+la profesión|職業
+el lugar de trabajo|職場
+la sede|本社
+la sucursal|支社
+el departamento|部署
+las ventas|営業
+el marketing|マーケティング
+recursos humanos|人事
+la contabilidad|経理
+el empleado|従業員
+el empleador|雇い主
+el colega|同僚
+el gerente|マネージャー
+el director|部長；ディレクター
+el secretario|秘書
+el asistente|アシスタント
+el becario|インターン
+el equipo|チーム
+el cliente (negocio)|顧客；クライアント
+el proveedor|仕入れ先
+el trabajo a tiempo parcial|アルバイト
+a tiempo completo|フルタイムの
+la reunión|会議
+la conferencia|大会；カンファレンス
+la presentación|プレゼン
+el proyecto|プロジェクト
+la tarea|タスク
+el documento|書類
+el informe|報告書
+la propuesta|提案書
+el plan|計画
+la estrategia|戦略
+el objetivo|目標
+el resultado|結果
+la causa|原因
+el problema|問題
+la solución|解決策
+la decisión|決定
+la opinión|意見
+la idea|アイデア
+el progreso|進み具合
+la situación|状況
+la agenda|スケジュール
+el turno|シフト
+las horas extra|残業
+el viaje de negocios|出張
+el día libre|休みの日
+el permiso|休暇
+el trayecto al trabajo|通勤
+el teletrabajo|リモートワーク
+la entrevista de trabajo|面接
+el currículum|履歴書
+la solicitud|応募
+la contratación|採用
+la formación|研修
+la experiencia|経験
+la habilidad|スキル
+la capacidad|能力
+la responsabilidad|責任
+el papel (función)|役割
+el puesto|地位；ポジション
+el ascenso|昇進
+el aumento de sueldo|昇給
+la bonificación|ボーナス
+el salario|賃金
+la jubilación|退職
+el desempleo|失業
+la dimisión|辞職
+el despido|解雇
+la huelga|ストライキ
+el sindicato|労働組合
+la firma|署名
+la copia|コピー
+el archivo|ファイル
+los datos|データ
+el correo electrónico|メール
+el archivo adjunto|添付ファイル
+la llamada|電話
+el mensaje|メッセージ
+urgente|急ぎの
+el negocio|ビジネス
+la industria|産業
+la economía|経済
+el comercio|貿易
+la exportación|輸出
+la importación|輸入
+la producción|生産
+el desarrollo|開発
+la tecnología|技術
+la competencia|競争
+el éxito|成功
+el fracaso|失敗
+la ventaja|長所
+la desventaja|短所
+la oportunidad|機会
+el riesgo|リスク
+el esfuerzo|努力
+contratar|雇う
+despedir|解雇する
+dimitir|辞める
+jubilarse|退職する
+solicitar (empleo)|〜に応募する
+firmar|署名する
+imprimir|印刷する
+copiar|コピーする
+mandar un correo|メールを送る
+asistir a una reunión|会議に出る
+estar a cargo|担当する
+hacer horas extra|残業する
+tomar un descanso|休憩する
+negociar|交渉する
+invertir|投資する
+producir|生産する
+lanzar|発売する
+programar|予定を組む
+el plazo de entrega|納期
+el presupuesto del proyecto|予算
+la cotización|見積もり
+el acuerdo|合意
+el socio|ビジネスパートナー
+el accionista|株主
+la satisfacción del cliente|顧客満足度
+la carga de trabajo|仕事量
+el rendimiento|業績
+los comentarios|フィードバック

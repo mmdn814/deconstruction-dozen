@@ -1,0 +1,119 @@
+zero|0（ゼロ）
+one|1
+two|2
+three|3
+four|4
+five|5
+six|6
+seven|7
+eight|8
+nine|9
+ten|10
+eleven|11
+twelve|12
+thirteen|13
+fourteen|14
+fifteen|15
+sixteen|16
+seventeen|17
+eighteen|18
+nineteen|19
+twenty|20
+twenty-one|21
+thirty|30
+forty|40
+fifty|50
+sixty|60
+seventy|70
+eighty|80
+ninety|90
+hundred|100
+two hundred|200
+five hundred|500
+thousand|1,000（千）
+ten thousand|10,000（1 万）
+million|100 万
+billion|10 億
+first|1 番目
+second|2 番目
+third|3 番目
+fourth|4 番目
+fifth|5 番目
+sixth|6 番目
+seventh|7 番目
+eighth|8 番目
+ninth|9 番目
+tenth|10 番目
+last|最後の
+next|次の
+number|数；番号
+amount|量
+total|合計
+half|半分
+quarter|4 分の 1
+double|2 倍
+pair|1 組
+dozen|1 ダース（12 個）
+percent|パーセント
+piece|1 個；1 切れ
+slice|1 枚（パンなど）
+cup|カップ；1 杯
+glass|グラス
+bottle|びん
+can (container)|缶
+box|箱
+bag|袋
+pack|パック
+kilo|キロ
+gram|グラム
+liter|リットル
+meter|メートル
+kilometer|キロメートル
+centimeter|センチメートル
+mile|マイル
+size|大きさ；サイズ
+weight|重さ
+length|長さ
+height|高さ
+width|幅
+distance|距離
+speed|速さ
+temperature|温度
+degree|度
+many|たくさんの（数えられる）
+much|たくさんの（数えられない）
+few|少しの（数えられる）
+little|少しの（数えられない）
+a little|少し
+a lot|たくさん
+more|もっと
+less|より少なく
+most|ほとんどの
+least|最も少ない
+enough|十分な
+too much|多すぎる
+several|いくつかの
+whole|全体の
+both of them|両方とも
+none|ひとつも〜ない
+single|ひとつの；単独の
+plus|プラス（足す）
+minus|マイナス（引く）
+times|かける
+divided by|割る
+equals|イコール
+count|数える
+add|足す
+calculate|計算する
+measure|はかる
+weigh|重さをはかる
+once|1 回
+twice|2 回
+price|値段
+dollar|ドル
+euro|ユーロ
+cent|セント
+peso|ペソ
+coin|硬貨
+bill|紙幣
+change|おつり

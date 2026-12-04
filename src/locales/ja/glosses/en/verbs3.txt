@@ -1,0 +1,120 @@
+think|考える；思う
+believe|信じる
+know|知っている
+know (someone)|（人を）知っている
+understand|理解する
+realize|気づく（はっと）
+notice|気づく
+imagine|想像する
+guess|推測する
+doubt|疑う
+suppose|〜だと思う
+expect|予想する
+hope (v.)|望む
+wish|願う
+dream (v.)|夢を見る
+plan|計画する
+intend|〜するつもりである
+prefer|〜のほうを好む
+compare|比べる
+judge|判断する
+agree|賛成する
+disagree|反対する
+accept|受け入れる
+refuse|断る
+allow|許可する
+forbid|禁止する
+promise|約束する
+swear|誓う
+lie|うそをつく
+cheat|だます
+trust|信頼する
+respect|尊敬する
+admire|感心する
+forgive|許す
+blame|責める
+praise|ほめる
+scold|しかる
+complain|文句を言う
+argue|言い争う
+fight|けんかする
+talk|話す
+chat|おしゃべりする
+discuss|話し合う
+suggest|提案する
+recommend|すすめる
+advise|助言する
+warn|警告する
+remind|思い出させる
+inform|知らせる
+announce|発表する
+report|報告する
+describe|描写する
+mention|言及する
+repeat|くり返す
+translate|翻訳する
+pronounce|発音する
+spell|つづる
+mean|意味する
+express|表現する
+communicate|コミュニケーションをとる
+contact|連絡する
+reply|返事をする
+request|依頼する
+demand|要求する
+offer|申し出る
+propose|提案する（正式に）
+persuade|説得する
+encourage|励ます
+support|支持する
+cooperate|協力する
+compete|競争する
+attend|出席する
+participate|参加する
+organize|企画する
+manage|管理する
+lead|導く
+obey|従う
+solve|解決する
+discover|発見する
+invent|発明する
+create|創造する
+design|デザインする
+research|研究する
+analyze|分析する
+test|テストする
+prove|証明する
+confirm|確認する
+correct|訂正する
+make a mistake|まちがえる
+succeed in|うまく〜する
+give up|あきらめる
+try hard|がんばる
+challenge|挑戦する
+achieve|達成する
+experience|経験する
+enjoy|楽しむ
+suffer|苦しむ
+bear (v.)|がまんする
+regret|後悔する
+miss (someone)|（人が）いなくてさびしい
+care|気にかける
+mind (v.)|気にする
+bother|じゃまをする
+surprise|驚かせる
+scare|こわがらせる
+amuse|楽しませる
+get used to|慣れる
+pay attention|注意を払う
+concentrate|集中する
+ignore|無視する
+pretend|ふりをする
+behave|ふるまう
+treat|扱う
+protect|守る
+defend|防御する
+attack|攻撃する
+punish|罰する
+vote|投票する
+pray|祈る
+celebrate|祝う

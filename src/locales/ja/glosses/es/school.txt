@@ -1,0 +1,113 @@
+el estudio (aprendizaje)|勉強
+la educación|教育
+la guardería|幼稚園
+la escuela primaria|小学校
+el instituto|中学校；高校
+la facultad|大学；専門学校
+la academia de idiomas|語学学校
+el aula|教室
+la clase|授業
+la lección|レッスン
+el curso|コース
+los deberes|宿題
+el examen|試験
+la prueba|小テスト
+la nota|成績
+la puntuación|点数
+aprobar|試験に受かる
+suspender|不合格になる
+la pregunta|質問
+la respuesta|答え
+el ejercicio (de clase)|練習問題
+el repaso|復習
+la investigación|研究
+la tesis|論文
+el ensayo|作文；エッセイ
+la graduación|卒業
+el título|学位
+el diploma|卒業証書
+la beca|奨学金
+la matrícula|授業料
+el estudiante de intercambio|交換留学生
+el alumno|生徒
+el catedrático|教授
+el director de escuela|校長
+el semestre|学期
+el año escolar|学年
+el horario de clases|時間割
+la asistencia|出席
+la ausencia|欠席
+el libro de texto|教科書
+el diccionario|辞書
+el libro|本
+la novela|小説
+el cómic|マンガ
+la página|ページ
+el capítulo|章
+la frase|文
+el párrafo|段落
+el texto|文章
+la gramática|文法
+el vocabulario|語彙
+la palabra|単語
+la letra|文字
+el alfabeto|アルファベット
+el idioma|言語
+el significado|意味
+la pronunciación|発音
+el acento|なまり；アクセント
+la ortografía|つづり
+la conversación|会話
+la redacción|作文
+la traducción|翻訳
+el intérprete|通訳者
+el dialecto|方言
+el inglés|英語
+el español|スペイン語
+el chino|中国語
+el japonés|日本語
+la lengua extranjera|外国語
+la lengua materna|母語
+la asignatura|科目
+las matemáticas|数学
+la ciencia|理科
+la física|物理
+la química|化学
+la biología|生物
+la historia|歴史
+la geografía|地理
+la literatura|文学
+el arte|芸術
+la música|音楽
+la educación física|体育
+la cultura|文化
+el conocimiento|知識
+la información|情報
+la explicación|説明
+el ejemplo|例
+el contenido|内容
+el método|方法
+la razón|理由
+el propósito|目的
+la teoría|理論
+el nivel|レベル
+el principiante|初心者
+intermedio|中級
+avanzado|上級
+la pizarra|黒板
+la tiza|チョーク
+la regla|定規
+la mochila escolar|通学かばん
+el recreo|休み時間
+el club|クラブ；部活
+hacer un examen|試験を受ける
+tomar apuntes|メモをとる
+memorizar|暗記する
+repasar|復習する
+graduarse|卒業する
+matricularse|入学する
+faltar a clase|授業をサボる
+levantar la mano|手を挙げる
+consultar|調べる
+subrayar|下線を引く
+resumir|要約する

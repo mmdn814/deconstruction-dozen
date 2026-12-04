@@ -1,0 +1,107 @@
+la habitación|部屋
+el piso|アパート（の部屋）
+el estudio|ワンルーム
+el alquiler|家賃
+el inquilino|借り主
+el contrato|契約
+la fianza|敷金
+la inmobiliaria|不動産屋
+amueblado|家具つきの
+los suministros|光熱費
+la mudanza|引っ越し
+el salón|リビング
+el dormitorio|寝室
+el comedor (de casa)|ダイニング
+el cuarto de baño|浴室
+el balcón|ベランダ
+el garaje|ガレージ
+el patio|庭
+el ático|屋根裏部屋
+la puerta|ドア
+la ventana|窓
+la pared|壁
+el suelo|床
+el techo|天井
+la llave|鍵
+la cerradura|錠
+el timbre|玄関のチャイム
+el buzón|郵便受け
+los muebles|家具
+el escritorio|机
+la silla|いす
+el sofá|ソファ
+el sillón|ひじかけいす
+la cama|ベッド
+el colchón|マットレス
+la almohada|まくら
+la manta|毛布
+la sábana|シーツ
+el armario|洋服ダンス
+el cajón|引き出し
+el estante|棚
+la estantería|本棚
+el espejo|鏡
+la lámpara|ランプ
+la luz|明かり；電気
+la cortina|カーテン
+la alfombra|じゅうたん
+el cuadro|絵
+el jarrón|花びん
+el interruptor|スイッチ
+el enchufe|コンセント
+la pila|電池
+el electrodoméstico|家電
+la nevera|冷蔵庫
+el congelador|冷凍庫
+el horno|オーブン
+la estufa|コンロ
+la lavadora|洗濯機
+la secadora|乾燥機
+el lavavajillas|食器洗い機
+la aspiradora|掃除機
+el aire acondicionado|エアコン
+la calefacción|暖房
+el ventilador|扇風機
+la televisión|テレビ
+el secador de pelo|ドライヤー
+la plancha|アイロン
+el fregadero|流し
+el grifo|蛇口
+la bañera|浴槽
+la ducha|シャワー
+el inodoro|便器
+el gas|ガス
+la electricidad|電気
+la factura del agua|水道料金の請求書
+la basura|ごみ
+el cubo de basura|ごみ箱
+el reciclaje|リサイクル
+las tareas domésticas|家事
+la limpieza|掃除
+la colada|洗濯物
+el polvo|ほこり
+el ruido|騒音
+la fuga|水漏れ
+la avería|故障
+el apagón|停電
+el incendio|火事
+el terremoto|地震
+el fontanero|配管工
+el electricista|電気工事士
+el portero|ドアマン
+el administrador|管理人
+el vecino de arriba|上の階の住人
+vivir solo|ひとり暮らしをする
+compartir piso|ルームシェアをする
+instalarse|入居する
+barrer|（ほうきで）掃く
+fregar|モップをかける
+lavar los platos|皿を洗う
+hacer la colada|洗濯をする
+tender la ropa|洗濯物を干す
+hacer la cama|ベッドを整える
+sacar la basura|ごみを出す
+acogedor|居心地のいい
+espacioso|広々とした
+ruidoso (lugar)|うるさい
+luminoso|日当たりのいい

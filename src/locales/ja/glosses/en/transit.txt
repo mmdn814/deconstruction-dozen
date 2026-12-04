@@ -1,0 +1,105 @@
+station|駅
+train|電車
+subway|地下鉄
+high-speed train|高速鉄道（新幹線）
+bus|バス
+coach|長距離バス
+tram|路面電車
+taxi|タクシー
+car|車
+bicycle|自転車
+motorcycle|オートバイ
+truck|トラック
+airplane|飛行機
+ship|船
+ferry|フェリー
+airport|空港
+port|港
+bus stop|バス停
+platform|ホーム
+track|線路；番線
+ticket|切符
+ticket office|切符売り場
+ticket machine|券売機
+one-way|片道
+round trip|往復
+pass|定期券；パス
+fare|運賃
+reserved seat|指定席
+window seat|窓側の席
+aisle seat|通路側の席
+first class|ファーストクラス
+timetable|時刻表
+departure|出発
+arrival|到着
+delay|遅れ
+cancellation|運休；キャンセル
+transfer (n.)|乗り換え
+line|路線
+route|ルート
+direction|方向
+destination|目的地
+terminal|ターミナル
+next stop|次の停留所
+last train|終電
+rush hour|ラッシュアワー
+passenger|乗客
+conductor|車掌
+pilot|パイロット
+flight|フライト
+boarding|搭乗
+boarding pass|搭乗券
+gate|搭乗口
+passport|パスポート
+visa|ビザ
+customs|税関
+immigration|入国審査
+baggage claim|手荷物受取所
+hand luggage|機内持ち込み手荷物
+suitcase|スーツケース
+backpack|リュック
+locker|ロッカー
+lost and found|遺失物取扱所
+road|道路
+street|通り
+avenue|大通り
+highway|高速道路
+intersection|交差点
+traffic light|信号
+crosswalk|横断歩道
+corner|角
+bridge|橋
+tunnel|トンネル
+sidewalk|歩道
+parking lot|駐車場
+gas station|ガソリンスタンド
+map|地図
+north|北
+south|南
+east|東
+west|西
+straight ahead|まっすぐ
+turn left|左に曲がる
+turn right|右に曲がる
+at the end|突き当たりに
+shortcut|近道
+on the way|途中で
+traffic|交通
+traffic jam|渋滞
+accident|事故
+driver's license|運転免許証
+seat belt|シートベルト
+rental car|レンタカー
+gasoline|ガソリン
+wheel|車輪
+engine|エンジン
+brake|ブレーキ
+helmet|ヘルメット
+pedestrian|歩行者
+speed limit|制限速度
+fine|罰金
+how do I get to|〜へはどう行けばいいですか
+is it far|遠いですか
+get in (car)|（車に）乗る
+take a taxi|タクシーに乗る
+miss the bus|バスに乗り遅れる

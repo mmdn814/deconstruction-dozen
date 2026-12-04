@@ -1,0 +1,128 @@
+job|仕事（職）
+work (n.)|仕事
+career|キャリア
+profession|職業
+workplace|職場
+headquarters|本社
+branch|支社
+department|部署
+sales|営業
+marketing|マーケティング
+human resources|人事
+accounting|経理
+employee|従業員
+employer|雇い主
+colleague|同僚
+manager|マネージャー
+director|部長；ディレクター
+secretary|秘書
+assistant|アシスタント
+intern|インターン
+team|チーム
+client|顧客；クライアント
+supplier|仕入れ先
+part-time job|アルバイト
+full-time|フルタイムの
+meeting|会議
+conference|大会；カンファレンス
+presentation|プレゼン
+project|プロジェクト
+task|タスク
+document|書類
+report (n.)|報告書
+proposal|提案書
+plan (n.)|計画
+strategy|戦略
+goal|目標
+result|結果
+cause|原因
+problem|問題
+solution|解決策
+decision|決定
+opinion|意見
+idea|アイデア
+progress|進み具合
+situation|状況
+schedule (work)|スケジュール
+shift|シフト
+overtime|残業
+business trip|出張
+day off|休みの日
+leave (n.)|休暇
+commute|通勤
+remote work|リモートワーク
+job interview|面接
+résumé|履歴書
+application|応募
+hiring|採用
+training|研修
+experience (n.)|経験
+skill|スキル
+ability|能力
+responsibility|責任
+role|役割
+position|地位；ポジション
+promotion|昇進
+raise (n.)|昇給
+bonus|ボーナス
+wage|賃金
+retirement|退職
+unemployment|失業
+resignation|辞職
+dismissal|解雇
+strike|ストライキ
+union|労働組合
+signature|署名
+copy|コピー
+file|ファイル
+data|データ
+email|メール
+attachment|添付ファイル
+phone call|電話
+message|メッセージ
+urgent|急ぎの
+business|ビジネス
+industry|産業
+economy|経済
+trade|貿易
+export|輸出
+import|輸入
+production|生産
+development|開発
+technology|技術
+competition|競争
+success|成功
+failure|失敗
+advantage|長所
+disadvantage|短所
+opportunity|機会
+risk|リスク
+effort|努力
+hire|雇う
+fire (v.)|解雇する
+resign|辞める
+retire|退職する
+apply for|〜に応募する
+sign|署名する
+print|印刷する
+copy (v.)|コピーする
+send an email|メールを送る
+attend a meeting|会議に出る
+be in charge|担当する
+work overtime|残業する
+take a break|休憩する
+negotiate|交渉する
+invest|投資する
+produce|生産する
+launch|発売する
+schedule (v.)|予定を組む
+deadline (work)|納期
+budget (work)|予算
+quote|見積もり
+agreement|合意
+partner (business)|ビジネスパートナー
+shareholder|株主
+customer satisfaction|顧客満足度
+workload|仕事量
+performance|業績
+feedback|フィードバック

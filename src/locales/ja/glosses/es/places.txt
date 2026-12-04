@@ -1,0 +1,125 @@
+la ciudad|都市
+el pueblo|町
+la aldea|村
+la capital|首都
+el país|国
+el campo|田舎
+la región|地方
+el estado|州；国家
+la provincia|省；県
+el barrio|近所
+el centro|中心街
+las afueras|郊外
+el mundo|世界
+el continente|大陸
+Asia|アジア
+Europa|ヨーロッパ
+América|アメリカ大陸
+África|アフリカ
+China|中国
+Japón|日本
+España|スペイン
+México|メキシコ
+Estados Unidos|アメリカ合衆国
+Inglaterra|イングランド
+Francia|フランス
+Alemania|ドイツ
+el edificio|建物
+la casa|家（建物）
+el hogar|家；自宅
+el apartamento|アパート；マンション
+la oficina|事務所
+la empresa|会社
+la fábrica|工場
+la escuela|学校
+la universidad|大学
+el hospital|病院
+la clínica|診療所
+la oficina de correos|郵便局
+la comisaría|警察署
+la estación de bomberos|消防署
+el ayuntamiento|市役所
+la embajada|大使館
+la biblioteca|図書館
+el museo|博物館；美術館
+la galería|画廊
+el teatro|劇場
+el cine|映画館
+el parque|公園
+la plaza|広場
+el zoológico|動物園
+el acuario|水族館
+el parque de atracciones|遊園地
+el estadio|スタジアム
+el gimnasio|ジム
+la piscina|プール
+la iglesia|教会
+el templo|寺
+el castillo|城
+el palacio|宮殿
+la torre|塔
+el monumento|記念碑
+el hotel|ホテル
+el albergue|ゲストハウス
+la peluquería|美容院
+la lavandería|クリーニング店
+la granja|農場
+el jardín|庭
+la playa|ビーチ
+el mar|海
+el océano|大洋
+la montaña|山
+la colina|丘
+el río|川
+el lago|湖
+la isla|島
+el bosque|森
+el desierto|砂漠
+el valle|谷
+la costa|海岸
+el prado|畑；野原
+la cueva|洞窟
+la cascada|滝
+la recepción|受付；フロント
+el vestíbulo|ロビー
+las escaleras|階段
+el pasillo|廊下
+la planta|階
+la planta baja|1 階
+el sótano|地下
+el tejado|屋根
+la salida de emergencia|非常口
+los servicios|トイレ
+el punto de referencia|ランドマーク
+la atracción turística|観光名所
+la vista|眺め
+el paisaje|風景
+la frontera|国境
+la zona|地域
+el espacio|空間
+la ubicación|位置
+la ciudad natal|故郷
+Italia|イタリア
+Portugal|ポルトガル
+Rusia|ロシア
+la India|インド
+Corea|韓国
+Brasil|ブラジル
+Argentina|アルゼンチン
+Canadá|カナダ
+Australia|オーストラリア
+Londres|ロンドン
+Madrid|マドリード
+Nueva York|ニューヨーク
+Tokio|東京
+Pekín|北京
+el quiosco|売店；キオスク
+el parque infantil|（子どもの）遊び場
+el cementerio|墓地
+la plaza del mercado|市の立つ広場
+el muelle|波止場
+el faro|灯台
+la fuente|噴水
+la estatua|像
+las ruinas|遺跡
+el casco antiguo|旧市街

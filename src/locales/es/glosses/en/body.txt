@@ -1,0 +1,113 @@
+body|el cuerpo
+head|la cabeza
+face|la cara
+hair|el pelo
+eye|el ojo
+ear|la oreja
+nose|la nariz
+mouth|la boca
+lip|el labio
+tooth|el diente
+tongue|la lengua
+neck|el cuello
+throat|la garganta
+shoulder|el hombro
+chest|el pecho
+back (body)|la espalda
+stomach|el estómago
+belly|la barriga
+waist|la cintura
+arm|el brazo
+elbow|el codo
+hand|la mano
+finger|el dedo
+nail|la uña
+leg|la pierna
+knee|la rodilla
+foot|el pie
+toe|el dedo del pie
+skin|la piel
+bone|el hueso
+blood|la sangre
+heart|el corazón
+brain|el cerebro
+lung|el pulmón
+muscle|el músculo
+voice|la voz
+breath|el aliento
+sweat|el sudor
+tear|la lágrima
+beard|la barba
+feeling|el sentimiento
+emotion|la emoción
+mood|el humor
+mind|la mente
+soul|el alma
+health|la salud
+strength|la fuerza
+energy|la energía
+happy|feliz
+glad|contento
+sad|triste
+angry|enfadado
+afraid|asustado
+worried|preocupado
+nervous|nervioso
+calm|tranquilo
+tired|cansado
+sleepy|con sueño
+hungry|con hambre
+thirsty|con sed
+sick|enfermo
+healthy|sano
+strong|fuerte
+weak|débil
+surprised|sorprendido
+excited|emocionado
+bored|aburrido
+lonely|solitario
+proud|orgulloso
+ashamed|avergonzado
+jealous|celoso
+confused|confundido
+disappointed|decepcionado
+satisfied|satisfecho
+relaxed|relajado
+stressed|estresado
+comfortable|cómodo
+painful|doloroso
+love|el amor
+hate|el odio
+fear|el miedo
+joy|la alegría
+sadness|la tristeza
+anger|la ira
+hope|la esperanza
+dream|el sueño
+pain|el dolor
+stress|el estrés
+smile|la sonrisa
+laugh|reír
+cry|llorar
+feel|sentir
+love (v.)|amar
+like|gustar
+hate (v.)|odiar
+fear (v.)|temer
+worry|preocuparse
+get angry|enfadarse
+get tired|cansarse
+rest|descansar
+breathe|respirar
+hurt|doler
+tall|alto
+short (height)|bajo
+fat|gordo
+thin|delgado
+young|joven
+old|viejo
+beautiful|hermoso
+handsome|guapo
+ugly|feo
+personality|la personalidad
+appearance|la apariencia

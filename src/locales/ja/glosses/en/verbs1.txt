@@ -1,0 +1,169 @@
+eat|食べる
+drink|飲む
+see|見える；見る
+look at|（〜を）見る
+watch|（じっと）見る；観る
+hear|聞こえる
+listen|聞く
+read|読む
+write|書く
+speak|話す
+say|言う
+tell|伝える；話す
+ask|たずねる；頼む
+answer|答える
+buy|買う
+sell|売る
+pay|払う
+use|使う
+make|作る
+sleep|寝る
+wake up|目を覚ます
+get up|起きる
+sit|座る
+stand|立つ
+walk|歩く
+run|走る
+jump|跳ぶ
+swim|泳ぐ
+play|遊ぶ；（スポーツを）する
+work|働く
+study|勉強する
+live|住む；生きる
+wash|洗う
+clean|掃除する
+cook (v.)|料理する
+wear|着ている
+put on|着る；身につける
+take off|脱ぐ
+get dressed|服を着る
+shower|シャワーを浴びる
+brush|みがく；ブラシをかける
+comb|（髪を）とかす
+shave|ひげをそる
+hold|持つ；にぎる
+take|取る；持っていく
+put|置く
+give|あげる；与える
+receive|受け取る
+get|手に入れる；もらう
+bring|持ってくる
+carry|運ぶ
+send|送る
+lend|貸す
+borrow|借りる
+return (give back)|返す
+keep|とっておく
+open (v.)|開ける
+close|閉める
+turn on|（電気を）つける
+turn off|（電気を）消す
+push|押す
+pull|引く
+press|押す（ボタンを）
+cut|切る
+break (v.)|こわす
+fix|直す
+build|建てる
+draw|（線で）描く
+paint|（絵の具で）描く；塗る
+sing|歌う
+dance|踊る
+wait for|待つ
+meet|会う
+visit|訪ねる
+call|電話する；呼ぶ
+invite|招待する
+help (v.)|手伝う
+teach|教える
+learn|学ぶ
+practice|練習する
+remember|覚えている
+forget|忘れる
+look for|探す
+find|見つける
+show|見せる
+try|やってみる
+choose|選ぶ
+decide|決める
+begin|始める
+stop|止める；やめる
+continue|続ける
+order|注文する
+reserve|予約する
+prepare|準備する
+check|確認する
+explain|説明する
+introduce|紹介する
+greet|あいさつする
+thank|感謝する
+apologize|謝る
+smoke|たばこを吸う
+bite|かむ
+touch|さわる
+hug|抱きしめる
+kiss|キスする
+throw|投げる
+catch|つかまえる；受け止める
+pick up|拾う；迎えに行く
+wrap|包む
+tie|結ぶ
+hang|かける；つるす
+fold|たたむ
+fill|満たす
+empty (v.)|空にする
+pour|注ぐ
+mix|混ぜる
+boil|沸かす
+fry|焼く；揚げる（油で）
+bake|（オーブンで）焼く
+heat (v.)|温める
+cool|冷ます
+taste|味見する
+smell|においをかぐ
+feed|えさをやる
+water (v.)|水をやる
+plant (v.)|植える
+grow (plants)|育てる（植物を）
+raise|育てる（子どもを）
+take care of|世話をする
+tidy up|片づける
+iron|アイロンをかける
+sew|縫う
+lock|鍵をかける
+knock|ノックする
+ring|鳴る；鳴らす
+shout|叫ぶ
+whisper|ささやく
+lie down|横になる
+stand up|立ち上がる
+sit down|座る（腰を下ろす）
+go to bed|寝る（ベッドに入る）
+have breakfast|朝ごはんを食べる
+have lunch|昼ごはんを食べる
+have dinner|夕ごはんを食べる
+go shopping|買い物に行く
+take a shower|シャワーを浴びる
+brush your teeth|歯をみがく
+wash your hands|手を洗う
+set the table|食卓の準備をする
+peel|皮をむく
+chop|細かく切る
+stir|かき混ぜる
+serve|（料理を）出す；仕える
+swallow|飲みこむ
+chew|かむ（よく）
+lick|なめる
+yawn|あくびをする
+snore|いびきをかく
+dream of|〜の夢を見る
+stare|じっと見つめる
+point|指さす
+wave (v.)|手を振る
+nod|うなずく
+clap|拍手する
+kick|ける
+hit|たたく；打つ
+squeeze|しぼる；にぎる
+scratch|かく（かゆいところを）
+rub|こする

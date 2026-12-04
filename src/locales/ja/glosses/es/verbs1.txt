@@ -1,0 +1,169 @@
+comer|食べる
+beber|飲む
+ver|見える；見る
+mirar|（〜を）見る
+observar|（じっと）見る；観る
+oír|聞こえる
+escuchar|聞く
+leer|読む
+escribir|書く
+hablar|話す
+decir|言う
+contar (decir)|伝える；話す
+preguntar|たずねる；頼む
+responder|答える
+comprar|買う
+vender|売る
+pagar|払う
+usar|使う
+fabricar|作る
+dormir|寝る
+despertarse|目を覚ます
+levantarse|起きる
+sentarse|座る
+estar de pie|立つ
+caminar|歩く
+correr|走る
+saltar|跳ぶ
+nadar|泳ぐ
+jugar|遊ぶ；（スポーツを）する
+trabajar|働く
+estudiar|勉強する
+vivir|住む；生きる
+lavar|洗う
+limpiar|掃除する
+cocinar|料理する
+llevar puesto|着ている
+ponerse|着る；身につける
+quitarse|脱ぐ
+vestirse|服を着る
+ducharse|シャワーを浴びる
+cepillar|みがく；ブラシをかける
+peinar|（髪を）とかす
+afeitarse|ひげをそる
+sostener|持つ；にぎる
+tomar|取る；持っていく
+poner|置く
+dar|あげる；与える
+recibir|受け取る
+conseguir|手に入れる；もらう
+traer|持ってくる
+cargar|運ぶ
+enviar|送る
+prestar|貸す
+pedir prestado|借りる
+devolver|返す
+guardar|とっておく
+abrir|開ける
+cerrar|閉める
+encender|（電気を）つける
+apagar|（電気を）消す
+empujar|押す
+tirar de|引く
+presionar|押す（ボタンを）
+cortar|切る
+romper|こわす
+arreglar|直す
+construir|建てる
+dibujar|（線で）描く
+pintar|（絵の具で）描く；塗る
+cantar|歌う
+bailar|踊る
+aguardar|待つ
+encontrarse con|会う
+visitar|訪ねる
+llamar|電話する；呼ぶ
+invitar|招待する
+ayudar|手伝う
+enseñar|教える
+aprender|学ぶ
+practicar|練習する
+recordar|覚えている
+olvidar|忘れる
+buscar|探す
+encontrar|見つける
+mostrar|見せる
+intentar|やってみる
+elegir|選ぶ
+decidir|決める
+comenzar|始める
+parar|止める；やめる
+continuar|続ける
+pedir|注文する
+reservar|予約する
+preparar|準備する
+comprobar|確認する
+explicar|説明する
+presentar|紹介する
+saludar|あいさつする
+agradecer|感謝する
+disculparse|謝る
+fumar|たばこを吸う
+morder|かむ
+tocar|さわる
+abrazar|抱きしめる
+besar|キスする
+tirar|投げる
+atrapar|つかまえる；受け止める
+recoger|拾う；迎えに行く
+envolver|包む
+atar|結ぶ
+colgar|かける；つるす
+doblar|たたむ
+llenar|満たす
+vaciar|空にする
+verter|注ぐ
+mezclar|混ぜる
+hervir|沸かす
+freír|焼く；揚げる（油で）
+hornear|（オーブンで）焼く
+calentar|温める
+enfriar|冷ます
+probar|味見する
+oler|においをかぐ
+dar de comer|えさをやる
+regar|水をやる
+plantar|植える
+cultivar|育てる（植物を）
+criar|育てる（子どもを）
+cuidar|世話をする
+ordenar|片づける
+planchar|アイロンをかける
+coser|縫う
+cerrar con llave|鍵をかける
+llamar a la puerta|ノックする
+sonar|鳴る；鳴らす
+gritar|叫ぶ
+susurrar|ささやく
+acostarse|横になる
+ponerse de pie|立ち上がる
+tomar asiento|座る（腰を下ろす）
+irse a la cama|寝る（ベッドに入る）
+desayunar|朝ごはんを食べる
+almorzar|昼ごはんを食べる
+cenar|夕ごはんを食べる
+ir de compras|買い物に行く
+darse una ducha|シャワーを浴びる
+cepillarse los dientes|歯をみがく
+lavarse las manos|手を洗う
+poner la mesa|食卓の準備をする
+pelar|皮をむく
+picar|細かく切る
+remover|かき混ぜる
+servir|（料理を）出す；仕える
+tragar|飲みこむ
+masticar|かむ（よく）
+lamer|なめる
+bostezar|あくびをする
+roncar|いびきをかく
+soñar con|〜の夢を見る
+mirar fijamente|じっと見つめる
+señalar|指さす
+saludar con la mano|手を振る
+asentir|うなずく
+aplaudir|拍手する
+dar una patada|ける
+golpear|たたく；打つ
+apretar|しぼる；にぎる
+rascar|かく（かゆいところを）
+frotar|こする

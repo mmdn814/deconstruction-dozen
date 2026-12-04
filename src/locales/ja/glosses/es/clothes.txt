@@ -1,0 +1,81 @@
+la ropa|服
+el uniforme|制服
+el traje|スーツ
+la camisa|シャツ
+la camiseta|T シャツ
+la blusa|ブラウス
+el jersey|セーター
+la sudadera|パーカー
+la chaqueta|ジャケット
+el abrigo|コート
+el impermeable|レインコート
+el chaleco|ベスト
+la ropa interior|下着
+el pijama|パジャマ
+los pantalones|ズボン
+los vaqueros|ジーンズ
+los pantalones cortos|短パン
+la falda|スカート
+el vestido|ワンピース
+el bañador|水着
+los zapatos|靴
+los calcetines|靴下
+las zapatillas deportivas|スニーカー
+las sandalias|サンダル
+las botas|ブーツ
+las pantuflas|スリッパ
+los tacones|ハイヒール
+el sombrero|帽子
+la gorra|キャップ
+los guantes|手袋
+la bufanda|マフラー
+la corbata|ネクタイ
+el cinturón|ベルト
+el anillo|指輪
+el collar|ネックレス
+los pendientes|イヤリング
+la pulsera|ブレスレット
+las joyas|アクセサリー
+el bolsillo|ポケット
+la manga|そで
+el cuello de camisa|えり
+la cremallera|ファスナー
+manga larga|長そで
+manga corta|半そで
+la tela|布地
+el algodón|綿
+la seda|絹
+la lana|羊毛
+el cuero|革
+el estampado|柄
+a rayas|しま模様の
+liso (sin dibujo)|無地の
+el estilo|スタイル
+la moda|ファッション
+talla pequeña|S サイズ
+talla mediana|M サイズ
+talla grande|L サイズ
+rojo|赤
+azul|青
+blanco|白
+negro|黒
+amarillo|黄色
+verde|緑
+marrón|茶色
+morado|紫
+gris|灰色
+rosa|ピンク
+naranja (color)|オレンジ色
+dorado|金色
+plateado|銀色
+beis|ベージュ
+azul marino|紺色
+azul claro|水色
+color oscuro|濃い色
+color claro|薄い色
+colorido|カラフルな
+elegante|上品な
+informal|カジュアルな
+formal|フォーマルな
+quedar bien|似合う
+cambiarse de ropa|着替える

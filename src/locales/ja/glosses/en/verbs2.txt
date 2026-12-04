@@ -1,0 +1,128 @@
+go|行く
+come|来る
+return|戻る
+go back|帰る；戻っていく
+arrive|着く
+leave|出発する；去る
+go out|出かける
+enter|入る
+go up|上がる；のぼる
+go down|下りる
+pass (v.)|通り過ぎる
+cross|渡る
+turn|曲がる
+follow|ついて行く
+move|動く；動かす
+move (house)|引っ越す
+stay|とどまる
+remain|〜のままでいる
+travel|旅行する
+drive|運転する
+ride|乗る（自転車・馬など）
+fly|飛ぶ
+sail|航海する
+get on|（乗り物に）乗る
+get off|（乗り物から）降りる
+transfer|乗り換える
+climb|登る
+fall|落ちる
+drop|落とす
+slip|すべる
+escape|逃げる
+chase|追いかける
+hurry up|急ぐ
+get lost|道に迷う
+approach|近づく
+go away|立ち去る
+gather|集まる
+separate|分ける；離れる
+change (v.)|変える；変わる
+become|〜になる
+increase|増える
+decrease|減る
+grow|成長する
+shrink|縮む
+appear|現れる
+disappear|消える
+be born|生まれる
+die|死ぬ
+happen|起こる
+exist|存在する
+last (continue)|続く
+end (v.)|終わる
+lose|なくす；負ける
+win|勝つ
+miss (a train)|（電車に）乗り遅れる
+reach|届く；達する
+lift|持ち上げる
+lower|下げる
+raise (prices)|（値段を）上げる
+shake|振る
+spin|回る
+roll|転がる
+flow|流れる
+float|浮かぶ
+sink (v.)|沈む
+burn|燃える
+melt|溶ける
+freeze|凍る
+dry|乾かす
+get wet|ぬれる
+get dirty|汚れる
+spill|こぼす
+tear (v.)|破る
+bend|曲げる
+stretch|伸ばす
+spread|広げる
+cover|おおう
+hide|隠す
+shine|輝く
+rain (v.)|雨が降る
+snow (v.)|雪が降る
+blow|（風が）吹く
+improve|よくする；よくなる
+get worse|悪化する
+repair|修理する
+destroy|破壊する
+damage|損傷を与える
+fail|失敗する；故障する
+succeed|成功する
+fit|（サイズが）合う
+match (v.)|似合う；合う
+differ|異なる
+resemble|似ている
+belong|属する
+contain|含む
+include|含める
+lack|欠けている
+be enough|足りる
+be left|残る
+cost|（費用が）かかる
+take (time)|（時間が）かかる
+depend|〜次第である
+seem|〜のように見える
+sound|〜のように聞こえる
+turn into|〜に変わる
+develop|発展する
+advance|前進する
+go backward|後退する
+stop (moving)|止まる
+park (v.)|駐車する
+deliver|配達する
+collect|集める
+load|積む
+unload|降ろす
+join|つなぐ；参加する
+attach|貼りつける
+remove|取り除く
+replace|取り替える
+exchange|交換する
+share|分け合う
+divide|分ける
+save|節約する；保存する
+waste|むだにする
+spend|（お金を）使う
+earn|かせぐ
+owe|借りがある
+rent|借りる（料金を払って）
+own|所有する

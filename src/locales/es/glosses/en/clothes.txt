@@ -1,0 +1,81 @@
+clothes|la ropa
+uniform|el uniforme
+suit|el traje
+shirt|la camisa
+T-shirt|la camiseta
+blouse|la blusa
+sweater|el jersey
+hoodie|la sudadera
+jacket|la chaqueta
+coat|el abrigo
+raincoat|el impermeable
+vest|el chaleco
+underwear|la ropa interior
+pajamas|el pijama
+pants|los pantalones
+jeans|los vaqueros
+shorts|los pantalones cortos
+skirt|la falda
+dress|el vestido
+swimsuit|el bañador
+shoes|los zapatos
+socks|los calcetines
+sneakers|las zapatillas deportivas
+sandals|las sandalias
+boots|las botas
+slippers|las pantuflas
+high heels|los tacones
+hat|el sombrero
+cap|la gorra
+gloves|los guantes
+scarf|la bufanda
+tie (n.)|la corbata
+belt|el cinturón
+ring (n.)|el anillo
+necklace|el collar
+earrings|los pendientes
+bracelet|la pulsera
+jewelry|las joyas
+pocket|el bolsillo
+sleeve|la manga
+collar|el cuello de camisa
+zipper|la cremallera
+long sleeve|manga larga
+short sleeve|manga corta
+fabric|la tela
+cotton|el algodón
+silk|la seda
+wool|la lana
+leather|el cuero
+pattern|el estampado
+striped|a rayas
+plain|liso (sin dibujo)
+style|el estilo
+fashion|la moda
+size S|talla pequeña
+size M|talla mediana
+size L|talla grande
+red|rojo
+blue|azul
+white|blanco
+black|negro
+yellow|amarillo
+green|verde
+brown|marrón
+purple|morado
+gray|gris
+pink|rosa
+orange (color)|naranja (color)
+gold|dorado
+silver|plateado
+beige|beis
+navy blue|azul marino
+light blue|azul claro
+dark color|color oscuro
+light color|color claro
+colorful|colorido
+elegant|elegante
+casual|informal
+formal|formal
+suit (v.)|quedar bien
+change clothes|cambiarse de ropa

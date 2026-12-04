@@ -1,0 +1,147 @@
+yo|私は
+tú|あなたは
+él|彼は
+ella|彼女は
+ello|それは
+nosotros|私たちは
+ellos|彼らは
+ustedes|あなたたちは
+me|私を；私に
+lo|彼を；彼に
+la|彼女を；彼女に
+nos|私たちを；私たちに
+los|彼らを；彼らに
+mi|私の
+tu|あなたの
+su|彼の
+nuestro|私たちの
+suyo|彼らの
+mío|私のもの
+tuyo|あなたのもの
+mí mismo|私自身
+todos|みんな
+alguien|だれか
+nadie|だれも〜ない
+algo|何か
+nada|何も〜ない
+todo|すべて
+cualquier cosa|何でも
+esto|これ
+eso|あれ；それ
+estos|これら
+esos|あれら
+aquí|ここ
+allí|そこ
+allá|あそこ
+en algún lugar|どこか
+en todas partes|どこでも
+en ninguna parte|どこにも〜ない
+qué|何
+quién|だれ
+dónde|どこ
+cuándo|いつ
+por qué|なぜ
+cómo|どうやって
+cuál|どれ
+de quién|だれの
+cuánto|いくら（量）
+cuántos|いくつ
+el|その（定冠詞）
+un|ひとつの（不定冠詞）
+algunos|いくつかの
+alguno|どんな〜でも
+cada|それぞれの
+cada uno|すべての（ひとつひとつ）
+ambos|両方の
+todo el|全部の
+otro|ほかの
+otro más|もうひとつの
+mismo|同じ
+tal|そのような
+y|と；そして
+o|または
+pero|しかし
+porque|なぜなら
+así que|だから
+si|もし
+cuando|〜するとき
+mientras|〜する間；一方で
+aunque|〜だけれども
+que|〜より
+como|〜のように；〜として
+que (conj.)|〜ということ（節をつなぐ）
+entonces|それから；それでは
+también|〜も
+además|〜も；そのうえ
+tampoco|〜も（否定文で）
+no (adv.)|〜ない
+nunca|決して〜ない
+solo|〜だけ
+justo|ちょうど；ただ
+incluso|〜さえ
+todavía|まだ（今も）
+ya|もう；すでに
+aún|まだ（否定・疑問）
+de nuevo|また；もう一度
+en|〜の中に
+sobre|〜の上に
+a|〜で（地点）
+hacia|〜へ
+desde|〜から
+de|〜の
+con|〜と；〜で（道具）
+sin|〜なしで
+para|〜のために；〜に
+por|〜によって；〜で（交通手段）
+acerca de|〜について
+entre|（2 つ）の間に
+en medio de|（3 つ以上）の中で
+antes de|〜の前に
+después de|〜の後に
+durante|〜の間（期間）
+hasta|〜まで
+desde que|〜以来
+contra|〜に反対して；〜にもたれて
+a través de|〜を通り抜けて
+al otro lado de|〜を横切って；向かい側に
+dentro de|〜の中へ
+fuera de|〜の中から外へ
+arriba|上へ
+abajo|下へ
+encima de|〜の上方に
+debajo de|〜の下に
+cerca de|〜の近くに
+lejos de|〜から遠く
+al lado de|〜のとなりに
+delante de|〜の前に（場所）
+detrás de|〜のうしろに
+dentro|内側
+fuera|外側
+alrededor de|〜のまわりに
+a lo largo de|〜に沿って
+en dirección a|〜の方へ
+según|〜によると
+en lugar de|〜の代わりに
+a causa de|〜のせいで
+ser|〜である
+estar|（状態・場所に）ある；いる
+tener|持っている
+hacer|する
+poder|できる
+deber|〜しなければならない
+querer|欲しい
+necesitar|必要とする
+hay|〜がある（存在）
+la cosa|もの；こと
+la manera|方法；道
+el lugar|場所
+la parte|部分
+el tipo|種類
+el lado|側
+la cima|上部
+el fondo|底
+el medio|真ん中
+el frente|前
+la parte de atrás|後ろ
+la izquierda|左
+la derecha|右

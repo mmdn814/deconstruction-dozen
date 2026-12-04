@@ -1,0 +1,100 @@
+shopping|買い物
+shop|店
+department store|デパート
+mall|ショッピングモール
+market|市場
+pharmacy|薬局
+bookstore|本屋
+florist|花屋
+butcher shop|肉屋
+fish shop|魚屋
+greengrocer|八百屋
+clothing store|洋服屋
+shoe store|靴屋
+jewelry store|宝石店
+hardware store|金物屋
+vending machine|自動販売機
+cost (n.)|費用
+fee|料金
+tax|税金
+discount|割引
+sale|セール
+offer (n.)|特売；お得な品
+coupon|クーポン
+bargain|掘り出し物
+half price|半額
+money|お金
+wallet|財布
+credit card|クレジットカード
+payment|支払い
+installment|分割払い
+refund|返金
+exchange (n.)|交換
+exchange rate|為替レート
+bank|銀行
+account|口座
+savings|貯金
+salary|給料
+income|収入
+expense|支出
+debt|借金
+loan|ローン
+budget|予算
+product|製品
+goods|商品
+item|品物
+brand|ブランド
+quality|品質
+quantity|数量
+stock|在庫
+sold out|売り切れ
+new arrival|新商品
+second-hand|中古の
+sample|見本
+model|型；モデル
+color|色
+shape|形
+material|素材
+fitting room|試着室
+try on|試着する
+warranty|保証
+gift|プレゼント
+souvenir|おみやげ
+wrapping|包装
+basket|かご
+cart|カート
+escalator|エスカレーター
+elevator|エレベーター
+entrance|入口
+exit|出口
+cashier|レジ係
+seller|売り手
+buyer|買い手
+queue|列
+online shopping|ネットショッピング
+shipping|配送
+shipping fee|送料
+package|小包
+parcel|郵便小包
+luggage|荷物
+luxury|ぜいたく
+customer service|カスタマーサービス
+complaint|苦情
+label|ラベル
+barcode|バーコード
+invoice|請求書
+profit|利益
+wholesale|卸売り
+retail|小売り
+cheap goods|安物
+on sale|セール中
+for free|無料で
+worth|〜の価値がある
+afford|（お金の）余裕がある
+bargain (v.)|値切る
+compare prices|値段を比べる
+pay in cash|現金で払う
+pay by card|カードで払う
+withdraw money|お金を引き出す
+deposit|預金する
+change money|両替する

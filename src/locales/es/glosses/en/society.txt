@@ -1,0 +1,118 @@
+politics|la política
+government|el gobierno
+law|la ley
+rule (regulation)|la norma
+right (n.)|el derecho
+duty|el deber
+election|las elecciones
+president|el presidente
+prime minister|el primer ministro
+mayor|el alcalde
+king|el rey
+queen|la reina
+population|la población
+peace|la paz
+war|la guerra
+army|el ejército
+crime|el delito
+thief|el ladrón
+robbery|el robo
+fraud|la estafa
+police|la policía
+court|el tribunal
+judge (n.)|el juez
+prison|la cárcel
+victim|la víctima
+witness|el testigo
+news article|el artículo de prensa
+media|los medios de comunicación
+broadcast|la emisión
+topic|el tema
+rumor|el rumor
+fact|el hecho
+truth|la verdad
+lie (n.)|la mentira
+secret|el secreto
+influence|la influencia
+change (n.)|el cambio social
+crisis|la crisis
+price level|el coste de la vida
+inflation|la inflación
+stock (shares)|las acciones
+investment|la inversión
+pension|la pensión
+insurance|el seguro
+welfare|el bienestar social
+poverty|la pobreza
+wealth|la riqueza
+procedure|el trámite
+form|el formulario
+application form|el formulario de solicitud
+certificate|el certificado
+ID card|el documento de identidad
+residence permit|el permiso de residencia
+work permit|el permiso de trabajo
+registration|el registro
+expiration date|la fecha de caducidad
+valid|válido
+expired|caducado
+personal data|los datos personales
+date of birth|la fecha de nacimiento
+full name|el nombre completo
+zip code|el código postal
+mail|el correo
+registered mail|el correo certificado
+bank transfer|la transferencia bancaria
+commission|la comisión
+balance|el saldo
+tax return|la declaración de la renta
+violation|la infracción
+prohibition|la prohibición
+permission|el permiso oficial
+warning|la advertencia
+no entry|prohibido el paso
+no smoking|prohibido fumar
+manners|los modales
+custom|la costumbre
+habit|el hábito
+tradition|la tradición
+religion|la religión
+god|el dios
+volunteer|el voluntario
+organization|la organización
+association|la asociación
+representative|el representante
+majority|la mayoría de la gente
+minority|la minoría
+freedom|la libertad
+equality|la igualdad
+justice|la justicia
+safety|la seguridad
+violence|la violencia
+protest|la protesta
+demonstration|la manifestación
+immigrant|el inmigrante
+refugee|el refugiado
+era|la época
+fill out|rellenar (un formulario)
+submit|presentar (documentos)
+renew|renovar
+register|inscribirse
+report a theft|denunciar un robo
+pay taxes|pagar impuestos
+vote (n.)|el voto
+party (political)|el partido político
+democracy|la democracia
+parliament|el parlamento
+minister|el ministro
+ambassador|el embajador
+nation|la nación
+flag|la bandera
+anthem|el himno
+border control|el control fronterizo
+emergency number|el número de emergencias
+lost property|los objetos extraviados
+charity|la organización benéfica
+donation|la donación
+homeless person|la persona sin hogar
+strike (n.)|la huelga general

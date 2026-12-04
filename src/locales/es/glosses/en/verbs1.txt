@@ -1,0 +1,169 @@
+eat|comer
+drink|beber
+see|ver
+look at|mirar
+watch|observar
+hear|oír
+listen|escuchar
+read|leer
+write|escribir
+speak|hablar
+say|decir
+tell|contar (decir)
+ask|preguntar
+answer|responder
+buy|comprar
+sell|vender
+pay|pagar
+use|usar
+make|fabricar
+sleep|dormir
+wake up|despertarse
+get up|levantarse
+sit|sentarse
+stand|estar de pie
+walk|caminar
+run|correr
+jump|saltar
+swim|nadar
+play|jugar
+work|trabajar
+study|estudiar
+live|vivir
+wash|lavar
+clean|limpiar
+cook (v.)|cocinar
+wear|llevar puesto
+put on|ponerse
+take off|quitarse
+get dressed|vestirse
+shower|ducharse
+brush|cepillar
+comb|peinar
+shave|afeitarse
+hold|sostener
+take|tomar
+put|poner
+give|dar
+receive|recibir
+get|conseguir
+bring|traer
+carry|cargar
+send|enviar
+lend|prestar
+borrow|pedir prestado
+return (give back)|devolver
+keep|guardar
+open (v.)|abrir
+close|cerrar
+turn on|encender
+turn off|apagar
+push|empujar
+pull|tirar de
+press|presionar
+cut|cortar
+break (v.)|romper
+fix|arreglar
+build|construir
+draw|dibujar
+paint|pintar
+sing|cantar
+dance|bailar
+wait for|aguardar
+meet|encontrarse con
+visit|visitar
+call|llamar
+invite|invitar
+help (v.)|ayudar
+teach|enseñar
+learn|aprender
+practice|practicar
+remember|recordar
+forget|olvidar
+look for|buscar
+find|encontrar
+show|mostrar
+try|intentar
+choose|elegir
+decide|decidir
+begin|comenzar
+stop|parar
+continue|continuar
+order|pedir
+reserve|reservar
+prepare|preparar
+check|comprobar
+explain|explicar
+introduce|presentar
+greet|saludar
+thank|agradecer
+apologize|disculparse
+smoke|fumar
+bite|morder
+touch|tocar
+hug|abrazar
+kiss|besar
+throw|tirar
+catch|atrapar
+pick up|recoger
+wrap|envolver
+tie|atar
+hang|colgar
+fold|doblar
+fill|llenar
+empty (v.)|vaciar
+pour|verter
+mix|mezclar
+boil|hervir
+fry|freír
+bake|hornear
+heat (v.)|calentar
+cool|enfriar
+taste|probar
+smell|oler
+feed|dar de comer
+water (v.)|regar
+plant (v.)|plantar
+grow (plants)|cultivar
+raise|criar
+take care of|cuidar
+tidy up|ordenar
+iron|planchar
+sew|coser
+lock|cerrar con llave
+knock|llamar a la puerta
+ring|sonar
+shout|gritar
+whisper|susurrar
+lie down|acostarse
+stand up|ponerse de pie
+sit down|tomar asiento
+go to bed|irse a la cama
+have breakfast|desayunar
+have lunch|almorzar
+have dinner|cenar
+go shopping|ir de compras
+take a shower|darse una ducha
+brush your teeth|cepillarse los dientes
+wash your hands|lavarse las manos
+set the table|poner la mesa
+peel|pelar
+chop|picar
+stir|remover
+serve|servir
+swallow|tragar
+chew|masticar
+lick|lamer
+yawn|bostezar
+snore|roncar
+dream of|soñar con
+stare|mirar fijamente
+point|señalar
+wave (v.)|saludar con la mano
+nod|asentir
+clap|aplaudir
+kick|dar una patada
+hit|golpear
+squeeze|apretar
+scratch|rascar
+rub|frotar

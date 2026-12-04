@@ -1,0 +1,105 @@
+station|la estación
+train|el tren
+subway|el metro (transporte)
+high-speed train|el tren de alta velocidad
+bus|el autobús
+coach|el autocar
+tram|el tranvía
+taxi|el taxi
+car|el coche
+bicycle|la bicicleta
+motorcycle|la moto
+truck|el camión
+airplane|el avión
+ship|el barco
+ferry|el ferri
+airport|el aeropuerto
+port|el puerto
+bus stop|la parada de autobús
+platform|el andén
+track|la vía
+ticket|el billete (de viaje)
+ticket office|la taquilla
+ticket machine|la máquina de billetes
+one-way|de ida
+round trip|de ida y vuelta
+pass|el abono
+fare|el pasaje
+reserved seat|el asiento reservado
+window seat|el asiento de ventanilla
+aisle seat|el asiento de pasillo
+first class|primera clase
+timetable|el horario de trenes
+departure|la salida (de viaje)
+arrival|la llegada
+delay|el retraso
+cancellation|la cancelación
+transfer (n.)|el transbordo
+line|la línea
+route|la ruta
+direction|la dirección (sentido)
+destination|el destino
+terminal|la terminal
+next stop|la próxima parada
+last train|el último tren
+rush hour|la hora punta
+passenger|el pasajero
+conductor|el revisor
+pilot|el piloto
+flight|el vuelo
+boarding|el embarque
+boarding pass|la tarjeta de embarque
+gate|la puerta de embarque
+passport|el pasaporte
+visa|el visado
+customs|la aduana
+immigration|el control de pasaportes
+baggage claim|la recogida de equipaje
+hand luggage|el equipaje de mano
+suitcase|la maleta
+backpack|la mochila
+locker|la taquilla (consigna)
+lost and found|objetos perdidos
+road|la carretera
+street|la calle
+avenue|la avenida
+highway|la autopista
+intersection|el cruce
+traffic light|el semáforo
+crosswalk|el paso de peatones
+corner|la esquina
+bridge|el puente
+tunnel|el túnel
+sidewalk|la acera
+parking lot|el aparcamiento
+gas station|la gasolinera
+map|el mapa
+north|el norte
+south|el sur
+east|el este
+west|el oeste
+straight ahead|todo recto
+turn left|girar a la izquierda
+turn right|girar a la derecha
+at the end|al fondo
+shortcut|el atajo
+on the way|de camino
+traffic|el tráfico
+traffic jam|el atasco
+accident|el accidente
+driver's license|el carné de conducir
+seat belt|el cinturón de seguridad
+rental car|el coche de alquiler
+gasoline|la gasolina
+wheel|la rueda
+engine|el motor
+brake|el freno
+helmet|el casco
+pedestrian|el peatón
+speed limit|el límite de velocidad
+fine|la multa
+how do I get to|cómo llego a
+is it far|está lejos
+get in (car)|subir al coche
+take a taxi|coger un taxi
+miss the bus|perder el autobús

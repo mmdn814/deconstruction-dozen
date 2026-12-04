@@ -1,0 +1,111 @@
+very|とても
+quite|かなり
+really (adv.)|本当に
+so much|そんなにたくさん
+too (excess)|〜すぎる
+almost|ほとんど
+nearly|もう少しで
+about (approx.)|約
+exactly|ちょうど
+at least|少なくとも
+at most|多くても
+especially|特に
+mainly|主に
+generally|一般的に
+probably|たぶん
+perhaps|もしかすると
+certainly|確かに
+definitely|きっと
+absolutely|絶対に
+actually|実は
+in fact|実際に
+for example|たとえば
+first of all|まず第一に
+secondly|第二に
+at last|ついに
+in the end|最終的に
+at first|最初は
+afterwards|その後
+quickly|速く
+slowly|ゆっくり
+carefully|注意深く
+easily|簡単に
+well (adv.)|上手に
+badly|下手に
+better|もっとよく
+worse|もっと悪く
+best|いちばんよく
+worst|いちばん悪く
+together (adv.)|いっしょに
+separately|別々に
+alone (adv.)|ひとりで
+directly|直接
+straight|まっすぐに
+clearly|はっきりと
+simply|単に
+naturally|自然に
+freely|自由に
+completely|完全に
+partly|部分的に
+hardly|ほとんど〜ない
+not at all|まったく〜ない
+not yet|まだ〜ない
+no longer|もはや〜ない
+anymore|もう〜ない
+as usual|いつものように
+on purpose|わざと
+by chance|偶然
+by the way|ところで
+anyway|とにかく
+however|しかしながら
+therefore|したがって
+in addition|さらに
+besides|そのうえ
+otherwise|さもないと
+instead|その代わりに
+on the other hand|一方で
+in other words|言いかえれば
+in short|要するに
+even if|たとえ〜でも
+as soon as|〜するとすぐに
+as long as|〜するかぎり
+in case|〜の場合に備えて
+so that|〜するように
+unless|〜でないかぎり
+whether|〜かどうか
+whenever|〜するときはいつでも
+wherever|どこへ〜しても
+whatever|何を〜しても
+whoever|だれが〜しても
+somehow|なんとかして
+sometime|いつか
+once more|もう一度
+little by little|少しずつ
+more or less|だいたい
+so-so|まあまあ
+luckily|幸いにも
+unfortunately|残念ながら
+honestly|正直に言うと
+seriously|まじめに
+personally|個人的には
+normally|ふつうは
+originally|もともと
+basically|基本的に
+obviously|明らかに
+apparently|どうやら
+indeed|実に
+abroad|外国で
+at home|家で
+upstairs|上の階に
+downstairs|下の階に
+ahead|前方に
+backwards|後ろへ
+forward|前へ
+nearby|近くに
+far away|遠くに
+aside|わきへ
+in the middle|真ん中に
+on foot|歩いて
+by heart|暗記して
+out loud|声に出して
+in a low voice|小声で

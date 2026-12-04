@@ -1,0 +1,147 @@
+I|私は
+you|あなたは
+he|彼は
+she|彼女は
+it|それは
+we|私たちは
+they|彼らは
+you all|あなたたちは
+me|私を；私に
+him|彼を；彼に
+her|彼女を；彼女に
+us|私たちを；私たちに
+them|彼らを；彼らに
+my|私の
+your|あなたの
+his|彼の
+our|私たちの
+their|彼らの
+mine|私のもの
+yours|あなたのもの
+myself|私自身
+everyone|みんな
+someone|だれか
+nobody|だれも〜ない
+something|何か
+nothing|何も〜ない
+everything|すべて
+anything|何でも
+this|これ
+that|あれ；それ
+these|これら
+those|あれら
+here|ここ
+there|そこ
+over there|あそこ
+somewhere|どこか
+everywhere|どこでも
+nowhere|どこにも〜ない
+what|何
+who|だれ
+where|どこ
+when|いつ
+why|なぜ
+how|どうやって
+which|どれ
+whose|だれの
+how much|いくら（量）
+how many|いくつ
+the|その（定冠詞）
+a|ひとつの（不定冠詞）
+some|いくつかの
+any|どんな〜でも
+each|それぞれの
+every|すべての（ひとつひとつ）
+both|両方の
+all|全部の
+other|ほかの
+another|もうひとつの
+same|同じ
+such|そのような
+and|と；そして
+or|または
+but|しかし
+because|なぜなら
+so|だから
+if|もし
+when (conj.)|〜するとき
+while|〜する間；一方で
+although|〜だけれども
+than|〜より
+as|〜のように；〜として
+that (conj.)|〜ということ（節をつなぐ）
+then|それから；それでは
+also|〜も
+too|〜も；そのうえ
+either|〜も（否定文で）
+not|〜ない
+never|決して〜ない
+only|〜だけ
+just|ちょうど；ただ
+even|〜さえ
+still|まだ（今も）
+already|もう；すでに
+yet|まだ（否定・疑問）
+again|また；もう一度
+in|〜の中に
+on|〜の上に
+at|〜で（地点）
+to|〜へ
+from|〜から
+of|〜の
+with|〜と；〜で（道具）
+without|〜なしで
+for|〜のために；〜に
+by|〜によって；〜で（交通手段）
+about|〜について
+between|（2 つ）の間に
+among|（3 つ以上）の中で
+before|〜の前に
+after|〜の後に
+during|〜の間（期間）
+until|〜まで
+since|〜以来
+against|〜に反対して；〜にもたれて
+through|〜を通り抜けて
+across|〜を横切って；向かい側に
+into|〜の中へ
+out of|〜の中から外へ
+up|上へ
+down|下へ
+over|〜の上方に
+under|〜の下に
+near|〜の近くに
+far from|〜から遠く
+next to|〜のとなりに
+in front of|〜の前に（場所）
+behind|〜のうしろに
+inside|内側
+outside|外側
+around|〜のまわりに
+along|〜に沿って
+toward|〜の方へ
+according to|〜によると
+instead of|〜の代わりに
+because of|〜のせいで
+be|〜である
+be (state)|（状態・場所に）ある；いる
+have|持っている
+do|する
+can|できる
+must|〜しなければならない
+want|欲しい
+need|必要とする
+there is|〜がある（存在）
+thing|もの；こと
+way|方法；道
+place|場所
+part|部分
+kind|種類
+side|側
+top|上部
+bottom|底
+middle|真ん中
+front|前
+back|後ろ
+left|左
+right|右

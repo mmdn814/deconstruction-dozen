@@ -1,0 +1,81 @@
+illness|病気
+cold (illness)|かぜ
+flu|インフルエンザ
+fever|熱
+cough|せき
+sneeze|くしゃみ
+headache|頭痛
+stomachache|腹痛
+toothache|歯痛
+sore throat|のどの痛み
+diarrhea|下痢
+nausea|吐き気
+dizziness|めまい
+injury|けが
+wound|傷
+burn (n.)|やけど
+fracture|骨折
+allergy (medical)|アレルギー反応
+virus|ウイルス
+infection|感染
+symptom|症状
+condition|体調
+blood pressure|血圧
+thermometer|体温計
+checkup|健康診断
+examination|検査
+X-ray|レントゲン
+injection|注射
+surgery|手術
+treatment|治療
+prevention|予防
+vaccine|ワクチン
+medicine|薬
+pill|錠剤
+painkiller|痛み止め
+antibiotic|抗生物質
+ointment|ぬり薬
+bandage|包帯
+band-aid|ばんそうこう
+prescription|処方せん
+side effect|副作用
+dose|服用量
+health insurance|健康保険
+emergency|緊急事態
+emergency room|救急外来
+ambulance|救急車
+patient (n.)|患者
+dentist|歯医者
+surgeon|外科医
+pharmacist|薬剤師
+waiting room|待合室
+appointment (medical)|診察の予約
+pregnancy|妊娠
+disability|障がい
+life|命；生活
+death|死
+cancer|がん
+diabetes|糖尿病
+depression|うつ病
+insomnia|不眠症
+fatigue|疲労
+diet|食生活
+vitamin|ビタミン
+exercise|運動
+sleep (n.)|睡眠
+get sick|病気になる
+catch a cold|かぜをひく
+cough (v.)|せきをする
+sneeze (v.)|くしゃみをする
+vomit|吐く
+bleed|出血する
+swell|はれる
+recover|回復する
+cure|治す
+take medicine|薬を飲む
+see a doctor|医者に診てもらう
+be hospitalized|入院する
+lose weight|やせる
+gain weight|太る
+feel dizzy|めまいがする
+it hurts here|ここが痛いです

@@ -1,0 +1,91 @@
+phone|電話
+cell phone|携帯電話
+smartphone|スマートフォン
+computer|パソコン
+laptop|ノートパソコン
+tablet|タブレット
+screen|画面
+keyboard|キーボード
+mouse|マウス
+printer|プリンター
+camera|カメラ
+headphones|ヘッドホン
+speaker|スピーカー
+microphone|マイク
+cable|ケーブル
+power|電源
+internet|インターネット
+network|ネットワーク
+wifi|Wi-Fi
+signal|電波
+website|ウェブサイト
+web page|ウェブページ
+app|アプリ
+software|ソフトウェア
+program|プログラム
+system|システム
+account (online)|アカウント
+username|ユーザー名
+password|パスワード
+PIN|暗証番号
+settings|設定
+search|検索
+link|リンク
+download|ダウンロード
+update|アップデート
+backup|バックアップ
+storage|保存容量
+memory|メモリ
+folder|フォルダ
+text message|ショートメッセージ
+notification|通知
+phone number|電話番号
+email address|メールアドレス
+contact (n.)|連絡先
+video|動画
+image|画像
+audio|音声
+recording|録音
+social media|SNS
+post|投稿
+comment|コメント
+follower|フォロワー
+blog|ブログ
+online|オンライン
+offline|オフライン
+QR code|QR コード
+error|エラー
+bug|バグ
+function|機能
+machine|機械
+robot|ロボット
+artificial intelligence|人工知能
+digital|デジタルの
+wireless|無線の
+SIM card|SIM カード
+data plan|データプラン
+call (v.)|電話をかける
+hang up|電話を切る
+text (v.)|メッセージを送る
+charge|充電する
+turn on (device)|電源を入れる
+restart|再起動する
+log in|ログインする
+log out|ログアウトする
+sign up|登録する
+search (v.)|検索する
+click|クリックする
+type|入力する
+save (file)|保存する
+delete|削除する
+download (v.)|ダウンロードする
+upload|アップロードする
+install|インストールする
+update (v.)|更新する
+connect|接続する
+disconnect|切断する
+scan|スキャンする
+record|録画する；録音する
+take a photo|写真を撮る
+share a link|リンクを共有する
+it doesn't work|動きません

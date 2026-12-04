@@ -1,0 +1,128 @@
+el tiempo (clima)|天気
+el pronóstico del tiempo|天気予報
+el sol|太陽
+la lluvia|雨
+la nieve|雪
+el viento|風
+la nube|雲
+la tormenta|嵐
+el trueno|雷
+el relámpago|稲妻
+la niebla|霧
+el arcoíris|虹
+el huracán|ハリケーン
+la inundación|洪水
+la sequía|干ばつ
+el clima|気候
+la humedad|湿度
+soleado|晴れた
+nublado|くもりの
+lluvioso|雨の
+ventoso|風の強い
+húmedo|蒸し暑い
+el cielo|空
+la luna|月
+la estrella|星
+el planeta|惑星
+la tierra|地球；大地
+el universo|宇宙
+el aire|空気
+el fuego|火
+el humo|煙
+el suelo (tierra)|土
+la piedra|石
+la roca|岩
+la arena|砂
+la ola|波
+la naturaleza|自然
+el medio ambiente|環境
+la contaminación|汚染
+la planta (vegetal)|植物
+el árbol|木
+la flor|花
+la hierba|草
+la hoja|葉
+la rama|枝
+la raíz|根
+la semilla|種
+la rosa|バラ
+el pino|松
+el bambú|竹
+el animal|動物
+el perro|犬
+el gato|猫
+el pájaro|鳥
+el caballo|馬
+la vaca|牛
+el cerdo (animal)|豚
+la oveja|羊
+la cabra|ヤギ
+la gallina|ニワトリ
+el pato|アヒル
+el conejo|ウサギ
+el ratón (animal)|ネズミ
+el mono|サル
+el oso|クマ
+el lobo|オオカミ
+el zorro|キツネ
+el ciervo|シカ
+el elefante|ゾウ
+el león|ライオン
+el tigre|トラ
+el oso panda|パンダ
+la serpiente|ヘビ
+la rana|カエル
+la tortuga|カメ
+la ballena|クジラ
+el delfín|イルカ
+el tiburón|サメ
+el insecto|昆虫
+el mosquito|蚊
+la mosca|ハエ
+la abeja|ハチ
+la mariposa|チョウ
+la hormiga|アリ
+la araña|クモ
+la cucaracha|ゴキブリ
+la mascota|ペット
+el ala|つばさ
+la cola (de animal)|しっぽ
+florecer|花が咲く
+marchitarse|しおれる
+ladrar|（犬が）ほえる
+el desastre|災害
+la energía (recurso)|エネルギー（資源）
+el metal|金属
+el hierro|鉄
+el oro|金
+la plata|銀
+el vidrio|ガラス
+el plástico|プラスチック
+la madera|木材
+la salida del sol|日の出
+la puesta de sol|日の入り
+la sombra|影
+el calor|暑さ
+el frío|寒さ
+el hielo natural|氷
+la escarcha|霜
+el granizo|ひょう
+la brisa|そよ風
+la marea|潮
+el volcán|火山
+la selva|ジャングル
+el pantano|沼
+el arroyo|小川
+el estanque|池
+el acantilado|がけ
+el pico|山頂
+el barro|泥
+la pluma|羽
+el pelaje|毛皮
+el cuerno|角
+el nido|巣
+la jaula|かご；おり
+el árbol frutal|果樹
+el arbusto|低木
+la espina|とげ
+la cosecha|収穫

@@ -1,0 +1,113 @@
+study (n.)|勉強
+education|教育
+kindergarten|幼稚園
+primary school|小学校
+secondary school|中学校；高校
+college|大学；専門学校
+language school|語学学校
+classroom|教室
+class|授業
+lesson|レッスン
+course|コース
+homework|宿題
+exam|試験
+quiz|小テスト
+grade|成績
+score|点数
+pass an exam|試験に受かる
+fail (exam)|不合格になる
+question|質問
+answer (n.)|答え
+exercise (study)|練習問題
+review|復習
+research (n.)|研究
+thesis|論文
+essay|作文；エッセイ
+graduation|卒業
+degree (academic)|学位
+diploma|卒業証書
+scholarship|奨学金
+tuition|授業料
+exchange student|交換留学生
+pupil|生徒
+professor|教授
+principal|校長
+semester|学期
+school year|学年
+timetable (school)|時間割
+attendance|出席
+absence|欠席
+textbook|教科書
+dictionary|辞書
+book|本
+novel|小説
+comic|マンガ
+page|ページ
+chapter|章
+sentence|文
+paragraph|段落
+text|文章
+grammar|文法
+vocabulary|語彙
+word|単語
+letter (alphabet)|文字
+alphabet|アルファベット
+language|言語
+meaning|意味
+pronunciation|発音
+accent|なまり；アクセント
+spelling|つづり
+conversation|会話
+composition|作文
+translation|翻訳
+interpreter|通訳者
+dialect|方言
+English|英語
+Spanish|スペイン語
+Chinese|中国語
+Japanese|日本語
+foreign language|外国語
+mother tongue|母語
+subject|科目
+mathematics|数学
+science|理科
+physics|物理
+chemistry|化学
+biology|生物
+history|歴史
+geography|地理
+literature|文学
+art|芸術
+music|音楽
+physical education|体育
+culture|文化
+knowledge|知識
+information|情報
+explanation|説明
+example|例
+content|内容
+method|方法
+reason|理由
+purpose|目的
+theory|理論
+level|レベル
+beginner|初心者
+intermediate|中級
+advanced|上級
+blackboard|黒板
+chalk|チョーク
+ruler|定規
+schoolbag|通学かばん
+recess|休み時間
+club|クラブ；部活
+take an exam|試験を受ける
+take notes|メモをとる
+memorize|暗記する
+review (v.)|復習する
+graduate|卒業する
+enroll|入学する
+skip class|授業をサボる
+raise your hand|手を挙げる
+look up|調べる
+underline|下線を引く
+summarize|要約する

@@ -1,0 +1,128 @@
+weather|el tiempo (clima)
+weather forecast|el pronóstico del tiempo
+sun|el sol
+rain|la lluvia
+snow|la nieve
+wind|el viento
+cloud|la nube
+storm|la tormenta
+thunder|el trueno
+lightning|el relámpago
+fog|la niebla
+rainbow|el arcoíris
+hurricane|el huracán
+flood|la inundación
+drought|la sequía
+climate|el clima
+humidity|la humedad
+sunny|soleado
+cloudy|nublado
+rainy|lluvioso
+windy|ventoso
+humid|húmedo
+sky|el cielo
+moon|la luna
+star|la estrella
+planet|el planeta
+earth|la tierra
+universe|el universo
+air|el aire
+fire (n.)|el fuego
+smoke (n.)|el humo
+soil|el suelo (tierra)
+stone|la piedra
+rock|la roca
+sand|la arena
+wave|la ola
+nature|la naturaleza
+environment|el medio ambiente
+pollution|la contaminación
+plant|la planta (vegetal)
+tree|el árbol
+flower|la flor
+grass|la hierba
+leaf|la hoja
+branch (tree)|la rama
+root|la raíz
+seed|la semilla
+rose|la rosa
+pine|el pino
+bamboo|el bambú
+animal|el animal
+dog|el perro
+cat|el gato
+bird|el pájaro
+horse|el caballo
+cow|la vaca
+pig|el cerdo (animal)
+sheep|la oveja
+goat|la cabra
+chicken (animal)|la gallina
+duck|el pato
+rabbit|el conejo
+mouse (animal)|el ratón (animal)
+monkey|el mono
+bear|el oso
+wolf|el lobo
+fox|el zorro
+deer|el ciervo
+elephant|el elefante
+lion|el león
+tiger|el tigre
+panda|el oso panda
+snake|la serpiente
+frog|la rana
+turtle|la tortuga
+whale|la ballena
+dolphin|el delfín
+shark|el tiburón
+insect|el insecto
+mosquito|el mosquito
+fly (insect)|la mosca
+bee|la abeja
+butterfly|la mariposa
+ant|la hormiga
+spider|la araña
+cockroach|la cucaracha
+pet|la mascota
+wing|el ala
+tail|la cola (de animal)
+bloom|florecer
+wither|marchitarse
+bark|ladrar
+disaster|el desastre
+energy (resource)|la energía (recurso)
+metal|el metal
+iron (metal)|el hierro
+gold (metal)|el oro
+silver (metal)|la plata
+glass (material)|el vidrio
+plastic|el plástico
+wood|la madera
+sunrise|la salida del sol
+sunset|la puesta de sol
+shadow|la sombra
+heat|el calor
+cold (n.)|el frío
+ice (nature)|el hielo natural
+frost|la escarcha
+hail|el granizo
+breeze|la brisa
+tide|la marea
+volcano|el volcán
+jungle|la selva
+swamp|el pantano
+stream|el arroyo
+pond|el estanque
+cliff|el acantilado
+peak|el pico
+mud|el barro
+feather|la pluma
+fur|el pelaje
+horn|el cuerno
+nest|el nido
+cage|la jaula
+fruit tree|el árbol frutal
+bush|el arbusto
+thorn|la espina
+harvest|la cosecha

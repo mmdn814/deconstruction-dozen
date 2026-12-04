@@ -1,0 +1,89 @@
+el jabón|せっけん
+el champú|シャンプー
+el acondicionador|リンス
+el gel de ducha|ボディソープ
+el cepillo de dientes|歯ブラシ
+la pasta de dientes|歯みがき粉
+la toalla|タオル
+el pañuelo de papel|ティッシュ
+el papel higiénico|トイレットペーパー
+la toallita húmeda|ウェットティッシュ
+el pañuelo|ハンカチ
+la mascarilla|マスク
+la maquinilla de afeitar|かみそり
+el peine|くし
+el cepillo|ヘアブラシ
+el cortaúñas|つめ切り
+el bastoncillo|綿棒
+los cosméticos|化粧品
+el maquillaje|メイク
+el pintalabios|口紅
+la crema facial|フェイスクリーム
+el protector solar|日焼け止め
+la loción|乳液；ローション
+el perfume|香水
+el desodorante|制汗剤
+el detergente|洗剤
+la lejía|漂白剤
+la esponja|スポンジ
+el trapo|ぞうきん
+la escoba|ほうき
+el cubo|バケツ
+la percha|ハンガー
+la pinza|洗濯ばさみ
+el paraguas|かさ
+el bolso|ハンドバッグ
+las gafas|めがね
+las gafas de sol|サングラス
+las lentillas|コンタクトレンズ
+el reloj de pulsera|腕時計
+la cantimplora|水筒
+la fiambrera|弁当箱
+la olla|なべ
+la sartén|フライパン
+el hervidor|やかん
+la tabla de cortar|まな板
+el abrelatas|缶切り
+el sacacorchos|コルク抜き
+el papel de aluminio|アルミホイル
+el film transparente|ラップ
+la cerilla|マッチ
+la vela|ろうそく
+la bombilla|電球
+el cargador|充電器
+el alargador|延長コード
+las tijeras|はさみ
+la cinta adhesiva|テープ
+el pegamento|のり
+la cuerda|ひも
+la goma elástica|輪ゴム
+la aguja|針
+el hilo|糸
+el botón|ボタン
+el lápiz|えんぴつ
+el bolígrafo|ボールペン
+la goma de borrar|消しゴム
+el cuaderno|ノート
+el papel|紙
+el sobre|封筒
+la postal|はがき
+la carta|手紙
+la tarjeta de visita|名刺
+la herramienta|道具
+el martillo|かなづち
+el destornillador|ドライバー
+el clavo|くぎ
+la escalera de mano|はしご
+el juguete|おもちゃ
+la muñeca|人形
+la foto|写真
+el álbum|アルバム
+el cenicero|灰皿
+el pañal|おむつ
+la compresa|生理用ナプキン
+el repelente de insectos|虫よけ
+el botiquín|救急箱
+la linterna|懐中電灯
+el despertador|目覚まし時計
+las cosas|もの（身の回りの品）
+el objeto|物体

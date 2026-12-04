@@ -1,0 +1,146 @@
+la comida|食べ物
+la bebida|飲み物
+el plato de comida|食事
+el desayuno|朝食
+el almuerzo|昼食
+la cena|夕食
+la merienda|おやつ
+el arroz|ご飯；米
+el pan|パン
+los fideos|めん
+la pasta|パスタ
+la carne|肉
+la carne de res|牛肉
+el cerdo|豚肉
+el pollo|鶏肉
+el cordero|羊肉
+el pescado|魚
+los mariscos|シーフード
+la gamba|えび
+el cangrejo|かに
+el huevo|卵
+el jamón|ハム
+la salchicha|ソーセージ
+el tocino|ベーコン
+la verdura|野菜
+la fruta|果物
+la patata|じゃがいも
+el tomate|トマト
+la cebolla|たまねぎ
+el ajo|にんにく
+la zanahoria|にんじん
+el pepino|きゅうり
+la lechuga|レタス
+el repollo|キャベツ
+la espinaca|ほうれん草
+el pimiento|ピーマン
+el chile|とうがらし
+el maíz|とうもろこし
+el frijol|豆
+el guisante|グリーンピース
+el champiñón|きのこ
+la calabaza|かぼちゃ
+la berenjena|なす
+la manzana|りんご
+la naranja|オレンジ
+el plátano|バナナ
+la uva|ぶどう
+la fresa|いちご
+el limón|レモン
+el melocotón|もも
+la pera|洋なし
+la sandía|すいか
+el melón|メロン
+la piña|パイナップル
+el mango|マンゴー
+la cereza|さくらんぼ
+el aguacate|アボカド
+el coco|ココナッツ
+la nuez|ナッツ
+la leche|牛乳
+el queso|チーズ
+la mantequilla|バター
+el yogur|ヨーグルト
+la nata|クリーム
+el agua|水
+el té|お茶
+el café|コーヒー
+el zumo|ジュース
+el refresco|炭酸飲料
+la cerveza|ビール
+el vino|ワイン
+el alcohol|アルコール
+el hielo|氷
+el azúcar|砂糖
+la sal|塩
+la pimienta|こしょう
+el aceite|油
+el vinagre|酢
+la salsa|ソース
+la salsa de soja|しょうゆ
+la miel|はちみつ
+la mermelada|ジャム
+la harina|小麦粉
+la especia|スパイス
+la sopa|スープ
+la ensalada|サラダ
+el bocadillo|サンドイッチ
+la hamburguesa|ハンバーガー
+la pizza|ピザ
+el filete|ステーキ
+el pollo frito|フライドチキン
+las patatas fritas|フライドポテト
+la tortilla|オムレツ
+el guiso|シチュー
+la empanadilla|ぎょうざ
+el pastel|ケーキ
+la galleta|クッキー
+el chocolate|チョコレート
+el helado|アイスクリーム
+el caramelo|あめ
+el postre|デザート
+la tarta|パイ
+el sabor|味
+el olor|におい
+el apetito|食欲
+el ingrediente|材料
+la receta|レシピ
+la ración|1 人前
+vegetariano|菜食の
+congelado|冷凍の
+asado|ローストした
+hervido|ゆでた
+frito|揚げた
+a la plancha|グリルした
+los cereales|シリアル
+la tostada|トースト
+el atún|ツナ
+el salmón|サーモン
+el calamar|いか
+el pulpo|たこ
+el pavo|七面鳥
+la carne de pato|鴨肉
+la costilla|スペアリブ
+la albóndiga|ミートボール
+el tofu|豆腐
+la aceituna|オリーブ
+el aceite de oliva|オリーブオイル
+la mostaza|マスタード
+el kétchup|ケチャップ
+la mayonesa|マヨネーズ
+la canela|シナモン
+el jengibre|しょうが
+el perejil|パセリ
+la almendra|アーモンド
+el cacahuete|ピーナッツ
+la pasa|レーズン
+el flan|プリン
+la rosquilla|ドーナツ
+el panqueque|パンケーキ
+las palomitas|ポップコーン
+las patatas de bolsa|ポテトチップス
+el batido|ミルクシェイク
+el chocolate caliente|ホットチョコレート
+la limonada|レモネード
+el agua mineral|ミネラルウォーター
+el cubito de hielo|角氷

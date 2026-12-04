@@ -1,0 +1,105 @@
+la estación|駅
+el tren|電車
+el metro (transporte)|地下鉄
+el tren de alta velocidad|高速鉄道（新幹線）
+el autobús|バス
+el autocar|長距離バス
+el tranvía|路面電車
+el taxi|タクシー
+el coche|車
+la bicicleta|自転車
+la moto|オートバイ
+el camión|トラック
+el avión|飛行機
+el barco|船
+el ferri|フェリー
+el aeropuerto|空港
+el puerto|港
+la parada de autobús|バス停
+el andén|ホーム
+la vía|線路；番線
+el billete (de viaje)|切符
+la taquilla|切符売り場
+la máquina de billetes|券売機
+de ida|片道
+de ida y vuelta|往復
+el abono|定期券；パス
+el pasaje|運賃
+el asiento reservado|指定席
+el asiento de ventanilla|窓側の席
+el asiento de pasillo|通路側の席
+primera clase|ファーストクラス
+el horario de trenes|時刻表
+la salida (de viaje)|出発
+la llegada|到着
+el retraso|遅れ
+la cancelación|運休；キャンセル
+el transbordo|乗り換え
+la línea|路線
+la ruta|ルート
+la dirección (sentido)|方向
+el destino|目的地
+la terminal|ターミナル
+la próxima parada|次の停留所
+el último tren|終電
+la hora punta|ラッシュアワー
+el pasajero|乗客
+el revisor|車掌
+el piloto|パイロット
+el vuelo|フライト
+el embarque|搭乗
+la tarjeta de embarque|搭乗券
+la puerta de embarque|搭乗口
+el pasaporte|パスポート
+el visado|ビザ
+la aduana|税関
+el control de pasaportes|入国審査
+la recogida de equipaje|手荷物受取所
+el equipaje de mano|機内持ち込み手荷物
+la maleta|スーツケース
+la mochila|リュック
+la taquilla (consigna)|ロッカー
+objetos perdidos|遺失物取扱所
+la carretera|道路
+la calle|通り
+la avenida|大通り
+la autopista|高速道路
+el cruce|交差点
+el semáforo|信号
+el paso de peatones|横断歩道
+la esquina|角
+el puente|橋
+el túnel|トンネル
+la acera|歩道
+el aparcamiento|駐車場
+la gasolinera|ガソリンスタンド
+el mapa|地図
+el norte|北
+el sur|南
+el este|東
+el oeste|西
+todo recto|まっすぐ
+girar a la izquierda|左に曲がる
+girar a la derecha|右に曲がる
+al fondo|突き当たりに
+el atajo|近道
+de camino|途中で
+el tráfico|交通
+el atasco|渋滞
+el accidente|事故
+el carné de conducir|運転免許証
+el cinturón de seguridad|シートベルト
+el coche de alquiler|レンタカー
+la gasolina|ガソリン
+la rueda|車輪
+el motor|エンジン
+el freno|ブレーキ
+el casco|ヘルメット
+el peatón|歩行者
+el límite de velocidad|制限速度
+la multa|罰金
+cómo llego a|〜へはどう行けばいいですか
+está lejos|遠いですか
+subir al coche|（車に）乗る
+coger un taxi|タクシーに乗る
+perder el autobús|バスに乗り遅れる

@@ -1,0 +1,90 @@
+hobby|la afición
+free time|el tiempo libre
+trip|el viaje
+tourism|el turismo
+journey|el trayecto
+tour|la excursión
+guide|el guía
+guidebook|la guía de viaje
+accommodation|el alojamiento
+check-in|el registro de entrada
+check-out|la salida del hotel
+single room|la habitación individual
+double room|la habitación doble
+breakfast included|desayuno incluido
+vacancy|la habitación libre
+admission|la entrada (precio)
+souvenir shop|la tienda de recuerdos
+festival|la fiesta
+fireworks|los fuegos artificiales
+event|el evento
+concert|el concierto
+show (n.)|el espectáculo
+movie|la película
+series|la serie
+cartoon|los dibujos animados
+program (TV)|el programa de televisión
+news|las noticias
+game|el juego
+video game|el videojuego
+song|la canción
+karaoke|el karaoke
+dance (n.)|el baile
+piano|el piano
+guitar|la guitarra
+instrument|el instrumento
+reading|la lectura
+painting|la pintura
+photography|la fotografía
+exhibition|la exposición
+sport|el deporte
+match|el partido
+player|el jugador
+soccer|el fútbol
+basketball|el baloncesto
+tennis|el tenis
+baseball|el béisbol
+volleyball|el voleibol
+swimming|la natación
+running|correr (deporte)
+cycling|el ciclismo
+yoga|el yoga
+skiing|el esquí
+hiking|el senderismo
+camping|la acampada
+fishing|la pesca
+climbing|la escalada
+walk (n.)|el paseo
+picnic|el pícnic
+party|la fiesta (reunión)
+date (romantic)|la cita romántica
+break|el descanso
+nap|la siesta
+fun|la diversión
+memory (remembrance)|el recuerdo (memoria)
+champion|el campeón
+fan (supporter)|el aficionado
+rule|la regla del juego
+referee|el árbitro
+coach (trainer)|el entrenador
+musician|el músico
+painter|el pintor
+character|el personaje
+story|el cuento
+joke|el chiste
+chess|el ajedrez
+cards|las cartas (baraja)
+lottery|la lotería
+go for a walk|dar un paseo
+go on a trip|ir de viaje
+take a vacation|tomar vacaciones
+book a room|reservar una habitación
+sightsee|hacer turismo
+have fun|divertirse
+relax|relajarse
+play sports|hacer deporte
+play an instrument|tocar un instrumento
+watch TV|ver la televisión
+go to the movies|ir al cine
+hang out|salir con amigos
+collect (hobby)|coleccionar sellos

@@ -1,0 +1,81 @@
+la enfermedad|病気
+el resfriado|かぜ
+la gripe|インフルエンザ
+la fiebre|熱
+la tos|せき
+el estornudo|くしゃみ
+el dolor de cabeza|頭痛
+el dolor de estómago|腹痛
+el dolor de muelas|歯痛
+el dolor de garganta|のどの痛み
+la diarrea|下痢
+las náuseas|吐き気
+el mareo|めまい
+la lesión|けが
+la herida|傷
+la quemadura|やけど
+la fractura|骨折
+la reacción alérgica|アレルギー反応
+el virus|ウイルス
+la infección|感染
+el síntoma|症状
+el estado de salud|体調
+la presión arterial|血圧
+el termómetro|体温計
+el chequeo|健康診断
+el examen médico|検査
+la radiografía|レントゲン
+la inyección|注射
+la operación|手術
+el tratamiento|治療
+la prevención|予防
+la vacuna|ワクチン
+el medicamento|薬
+la pastilla|錠剤
+el analgésico|痛み止め
+el antibiótico|抗生物質
+la pomada|ぬり薬
+la venda|包帯
+la tirita|ばんそうこう
+la receta médica|処方せん
+el efecto secundario|副作用
+la dosis|服用量
+el seguro médico|健康保険
+la emergencia|緊急事態
+las urgencias|救急外来
+la ambulancia|救急車
+el paciente|患者
+el dentista|歯医者
+el cirujano|外科医
+el farmacéutico|薬剤師
+la sala de espera|待合室
+la cita médica|診察の予約
+el embarazo|妊娠
+la discapacidad|障がい
+la vida|命；生活
+la muerte|死
+el cáncer|がん
+la diabetes|糖尿病
+la depresión|うつ病
+el insomnio|不眠症
+la fatiga|疲労
+la dieta|食生活
+la vitamina|ビタミン
+el ejercicio|運動
+el sueño (dormir)|睡眠
+enfermarse|病気になる
+resfriarse|かぜをひく
+toser|せきをする
+estornudar|くしゃみをする
+vomitar|吐く
+sangrar|出血する
+hincharse|はれる
+recuperarse|回復する
+curar|治す
+tomar medicina|薬を飲む
+ir al médico|医者に診てもらう
+estar ingresado|入院する
+adelgazar|やせる
+engordar|太る
+estar mareado|めまいがする
+me duele aquí|ここが痛いです

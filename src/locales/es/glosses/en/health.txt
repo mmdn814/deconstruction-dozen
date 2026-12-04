@@ -1,0 +1,81 @@
+illness|la enfermedad
+cold (illness)|el resfriado
+flu|la gripe
+fever|la fiebre
+cough|la tos
+sneeze|el estornudo
+headache|el dolor de cabeza
+stomachache|el dolor de estómago
+toothache|el dolor de muelas
+sore throat|el dolor de garganta
+diarrhea|la diarrea
+nausea|las náuseas
+dizziness|el mareo
+injury|la lesión
+wound|la herida
+burn (n.)|la quemadura
+fracture|la fractura
+allergy (medical)|la reacción alérgica
+virus|el virus
+infection|la infección
+symptom|el síntoma
+condition|el estado de salud
+blood pressure|la presión arterial
+thermometer|el termómetro
+checkup|el chequeo
+examination|el examen médico
+X-ray|la radiografía
+injection|la inyección
+surgery|la operación
+treatment|el tratamiento
+prevention|la prevención
+vaccine|la vacuna
+medicine|el medicamento
+pill|la pastilla
+painkiller|el analgésico
+antibiotic|el antibiótico
+ointment|la pomada
+bandage|la venda
+band-aid|la tirita
+prescription|la receta médica
+side effect|el efecto secundario
+dose|la dosis
+health insurance|el seguro médico
+emergency|la emergencia
+emergency room|las urgencias
+ambulance|la ambulancia
+patient (n.)|el paciente
+dentist|el dentista
+surgeon|el cirujano
+pharmacist|el farmacéutico
+waiting room|la sala de espera
+appointment (medical)|la cita médica
+pregnancy|el embarazo
+disability|la discapacidad
+life|la vida
+death|la muerte
+cancer|el cáncer
+diabetes|la diabetes
+depression|la depresión
+insomnia|el insomnio
+fatigue|la fatiga
+diet|la dieta
+vitamin|la vitamina
+exercise|el ejercicio
+sleep (n.)|el sueño (dormir)
+get sick|enfermarse
+catch a cold|resfriarse
+cough (v.)|toser
+sneeze (v.)|estornudar
+vomit|vomitar
+bleed|sangrar
+swell|hincharse
+recover|recuperarse
+cure|curar
+take medicine|tomar medicina
+see a doctor|ir al médico
+be hospitalized|estar ingresado
+lose weight|adelgazar
+gain weight|engordar
+feel dizzy|estar mareado
+it hurts here|me duele aquí

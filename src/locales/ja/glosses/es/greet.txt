@@ -1,0 +1,75 @@
+hola|こんにちは
+buenas|やあ
+buenos días|おはよう
+buenas tardes|こんにちは（午後）
+buenas noches|こんばんは
+adiós|さようなら
+chao|バイバイ
+hasta luego|またあとで
+hasta mañana|また明日
+hasta pronto|またすぐに
+gracias|ありがとう
+muchas gracias|どうもありがとう
+de nada|どういたしまして
+por favor|どうぞ；お願いします
+perdón|ごめんなさい
+lo siento|申し訳ありません
+disculpe|すみません（呼びかけ）
+no hay problema|大丈夫です；問題ありません
+sí|はい
+no|いいえ
+vale|オーケー；いいよ
+claro|もちろん
+quizás|たぶん
+así es|そのとおり
+ya veo|なるほど
+de verdad|本当？
+entiendo|わかります
+no entiendo|わかりません
+no sé|知りません
+mucho gusto|はじめまして
+cómo estás|お元気ですか
+estoy bien|元気です
+y tú|あなたは？
+cómo te llamas|お名前は？
+me llamo|私の名前は…です
+bienvenido|ようこそ
+adelante|どうぞお入りください
+felicidades|おめでとう
+feliz cumpleaños|お誕生日おめでとう
+buena suerte|がんばって；幸運を
+salud|乾杯
+buen provecho|どうぞ召し上がれ
+cuídate|気をつけてね（別れ際）
+ten cuidado|気をつけて
+que te mejores|お大事に
+socorro|助けて
+un momento|少々お待ちください
+otra vez|もう一度
+más despacio por favor|ゆっくりお願いします
+puede ayudarme|手伝ってもらえますか
+cuánto cuesta|いくらですか
+dónde está|どこですか
+qué es esto|これは何ですか
+qué hora es|今何時ですか
+quisiera|…が欲しいのですが
+necesito|…が必要です
+me gusta|気に入りました
+no me gusta|好きではありません
+está bien|大丈夫です
+no importa|かまいません
+vamos|行きましょう
+ven aquí|こっちに来て
+mira|見て
+oye|ねえ；ちょっと
+bueno (pues)|ええと；さて
+vaya|わあ
+genial|すばらしい
+qué lástima|残念ですね
+cuánto tiempo|久しぶり
+que descanses|おやすみなさい
+que tengas un buen día|よい一日を
+yo también|私も
+yo tampoco|私もそうではありません
+hablas inglés|英語を話せますか
+hablo un poco|少し話せます

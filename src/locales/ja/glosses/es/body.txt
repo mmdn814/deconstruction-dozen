@@ -1,0 +1,113 @@
+el cuerpo|体
+la cabeza|頭
+la cara|顔
+el pelo|髪
+el ojo|目
+la oreja|耳
+la nariz|鼻
+la boca|口
+el labio|くちびる
+el diente|歯
+la lengua|舌
+el cuello|首
+la garganta|のど
+el hombro|肩
+el pecho|胸
+la espalda|背中
+el estómago|胃；おなか
+la barriga|おなか
+la cintura|腰
+el brazo|腕
+el codo|ひじ
+la mano|手
+el dedo|指
+la uña|つめ
+la pierna|脚
+la rodilla|ひざ
+el pie|足
+el dedo del pie|足の指
+la piel|皮膚
+el hueso|骨
+la sangre|血
+el corazón|心臓
+el cerebro|脳
+el pulmón|肺
+el músculo|筋肉
+la voz|声
+el aliento|息
+el sudor|汗
+la lágrima|涙
+la barba|ひげ
+el sentimiento|感情；気持ち
+la emoción|感情
+el humor|気分
+la mente|心；頭
+el alma|魂
+la salud|健康
+la fuerza|力
+la energía|元気；エネルギー
+feliz|幸せな
+contento|うれしい
+triste|悲しい
+enfadado|怒った
+asustado|こわがった
+preocupado|心配した
+nervioso|緊張した
+tranquilo|落ち着いた
+cansado|疲れた
+con sueño|眠い
+con hambre|おなかがすいた
+con sed|のどが渇いた
+enfermo|病気の
+sano|健康な
+fuerte|強い
+débil|弱い
+sorprendido|驚いた
+emocionado|わくわくした
+aburrido|退屈した
+solitario|さびしい
+orgulloso|誇りに思う
+avergonzado|恥ずかしい
+celoso|うらやましい
+confundido|混乱した
+decepcionado|がっかりした
+satisfecho|満足した
+relajado|リラックスした
+estresado|ストレスがたまった
+cómodo|快適な
+doloroso|痛い
+el amor|愛
+el odio|憎しみ
+el miedo|恐れ
+la alegría|喜び
+la tristeza|悲しみ
+la ira|怒り
+la esperanza|希望
+el sueño|夢
+el dolor|痛み
+el estrés|ストレス
+la sonrisa|ほほえみ
+reír|笑う
+llorar|泣く
+sentir|感じる
+amar|愛する
+gustar|好きだ
+odiar|大きらいだ
+temer|恐れる
+preocuparse|心配する
+enfadarse|怒る
+cansarse|疲れる
+descansar|休む
+respirar|呼吸する
+doler|痛む；傷つける
+alto|背が高い
+bajo|背が低い
+gordo|太った
+delgado|やせた
+joven|若い
+viejo|年をとった
+hermoso|美しい
+guapo|ハンサムな
+feo|醜い
+la personalidad|性格
+la apariencia|外見

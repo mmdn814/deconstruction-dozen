@@ -1,0 +1,147 @@
+I|yo
+you|tú
+he|él
+she|ella
+it|ello
+we|nosotros
+they|ellos
+you all|ustedes
+me|me
+him|lo
+her|la
+us|nos
+them|los
+my|mi
+your|tu
+his|su
+our|nuestro
+their|suyo
+mine|mío
+yours|tuyo
+myself|mí mismo
+everyone|todos
+someone|alguien
+nobody|nadie
+something|algo
+nothing|nada
+everything|todo
+anything|cualquier cosa
+this|esto
+that|eso
+these|estos
+those|esos
+here|aquí
+there|allí
+over there|allá
+somewhere|en algún lugar
+everywhere|en todas partes
+nowhere|en ninguna parte
+what|qué
+who|quién
+where|dónde
+when|cuándo
+why|por qué
+how|cómo
+which|cuál
+whose|de quién
+how much|cuánto
+how many|cuántos
+the|el
+a|un
+some|algunos
+any|alguno
+each|cada
+every|cada uno
+both|ambos
+all|todo el
+other|otro
+another|otro más
+same|mismo
+such|tal
+and|y
+or|o
+but|pero
+because|porque
+so|así que
+if|si
+when (conj.)|cuando
+while|mientras
+although|aunque
+than|que
+as|como
+that (conj.)|que (conj.)
+then|entonces
+also|también
+too|además
+either|tampoco
+not|no (adv.)
+never|nunca
+only|solo
+just|justo
+even|incluso
+still|todavía
+already|ya
+yet|aún
+again|de nuevo
+in|en
+on|sobre
+at|a
+to|hacia
+from|desde
+of|de
+with|con
+without|sin
+for|para
+by|por
+about|acerca de
+between|entre
+among|en medio de
+before|antes de
+after|después de
+during|durante
+until|hasta
+since|desde que
+against|contra
+through|a través de
+across|al otro lado de
+into|dentro de
+out of|fuera de
+up|arriba
+down|abajo
+over|encima de
+under|debajo de
+near|cerca de
+far from|lejos de
+next to|al lado de
+in front of|delante de
+behind|detrás de
+inside|dentro
+outside|fuera
+around|alrededor de
+along|a lo largo de
+toward|en dirección a
+according to|según
+instead of|en lugar de
+because of|a causa de
+be|ser
+be (state)|estar
+have|tener
+do|hacer
+can|poder
+must|deber
+want|querer
+need|necesitar
+there is|hay
+thing|la cosa
+way|la manera
+place|el lugar
+part|la parte
+kind|el tipo
+side|el lado
+top|la cima
+bottom|el fondo
+middle|el medio
+front|el frente
+back|la parte de atrás
+left|la izquierda
+right|la derecha

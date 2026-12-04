@@ -1,0 +1,102 @@
+el restaurante|レストラン
+la cafetería|カフェ
+el bar|バー
+la comida rápida|ファストフード
+la panadería|パン屋
+el puesto de comida|屋台
+el comedor|食堂
+el menú|メニュー
+el plato|料理；皿
+el entrante|前菜
+el plato principal|メインディッシュ
+el menú del día|本日のおすすめ
+el combo|定食；セットメニュー
+la especialidad|名物料理
+el pedido|注文
+la mesa|テーブル
+el asiento|席
+la reserva|予約
+mesa para dos|2 名用のテーブル
+la camarera|ウェイトレス
+el chef|シェフ
+la cuenta|お会計（伝票）
+la propina|チップ
+el recibo|レシート
+el efectivo|現金
+la tarjeta|カード
+para llevar|持ち帰り
+para comer aquí|店内で
+el reparto a domicilio|デリバリー
+el tenedor|フォーク
+el cuchillo|ナイフ
+la cuchara|スプーン
+los palillos|はし
+el plato llano|平皿
+el cuenco|おわん；ボウル
+la servilleta|紙ナプキン
+la pajita|ストロー
+la bandeja|トレー
+el palillo de dientes|つまようじ
+la bebida caliente|温かい飲み物
+la bebida fría|冷たい飲み物
+con hielo|氷入りで
+sin hielo|氷なしで
+con leche|ミルク入りで
+sin azúcar|砂糖なし
+el café solo|ブラックコーヒー
+el café con leche|ラテ
+el agua del grifo|水道水
+el agua con gas|炭酸水
+el agua sin gas|炭酸なしの水
+el vino tinto|赤ワイン
+el vino blanco|白ワイン
+la cerveza de barril|生ビール
+el cóctel|カクテル
+el whisky|ウイスキー
+la gaseosa|ソフトドリンク
+rellenar|おかわり
+grande (tamaño)|大盛り；L サイズ
+mediano|並盛り；M サイズ
+pequeño (tamaño)|小盛り；S サイズ
+adicional|追加の；大盛りの
+media ración|ハーフサイズ
+poco hecho|レア
+al punto|ミディアム
+muy hecho|ウェルダン
+la alergia|アレルギー
+sin gluten|グルテンフリー
+vegano|ヴィーガンの
+la recomendación|（料理を）すすめる
+la zona de fumadores|喫煙席
+no fumadores|禁煙
+la terraza|テラス席
+la barra|カウンター
+la cocina|キッチン
+abierto|営業中
+cerrado|閉店
+el horario de apertura|営業時間
+completo|満席
+la lista de espera|順番待ちリスト
+la hora feliz|ハッピーアワー
+el brindis|乾杯
+la resaca|二日酔い
+borracho|酔っぱらった
+dividir la cuenta|割り勘にする
+invito yo|私のおごり
+quédese con el cambio|おつりはとっておいて
+el supermercado|スーパー
+la tienda de conveniencia|コンビニ
+la caja registradora|レジ
+la bolsa de plástico|レジ袋
+el microondas|電子レンジ
+la comida preparada|お惣菜；調理済み食品
+la comida enlatada|缶詰
+los fideos instantáneos|インスタントラーメン
+el chicle|ガム
+el cigarrillo|たばこ
+el mechero|ライター
+el periódico|新聞
+la revista|雑誌
+el sello|切手
+el cajero automático|ATM
+el baño|トイレ

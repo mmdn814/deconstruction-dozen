@@ -1,0 +1,100 @@
+shopping|las compras
+shop|la tienda
+department store|los grandes almacenes
+mall|el centro comercial
+market|el mercado
+pharmacy|la farmacia
+bookstore|la librería
+florist|la floristería
+butcher shop|la carnicería
+fish shop|la pescadería
+greengrocer|la frutería
+clothing store|la tienda de ropa
+shoe store|la zapatería
+jewelry store|la joyería
+hardware store|la ferretería
+vending machine|la máquina expendedora
+cost (n.)|el coste
+fee|la tarifa
+tax|el impuesto
+discount|el descuento
+sale|las rebajas
+offer (n.)|la oferta
+coupon|el cupón
+bargain|la ganga
+half price|a mitad de precio
+money|el dinero
+wallet|la cartera
+credit card|la tarjeta de crédito
+payment|el pago
+installment|el plazo
+refund|el reembolso
+exchange (n.)|el intercambio
+exchange rate|el tipo de cambio
+bank|el banco
+account|la cuenta bancaria
+savings|los ahorros
+salary|el sueldo
+income|los ingresos
+expense|el gasto
+debt|la deuda
+loan|el préstamo
+budget|el presupuesto
+product|el producto
+goods|la mercancía
+item|el artículo
+brand|la marca
+quality|la calidad
+quantity|la cantidad (de producto)
+stock|las existencias
+sold out|agotado
+new arrival|la novedad
+second-hand|de segunda mano
+sample|la muestra
+model|el modelo
+color|el color
+shape|la forma
+material|el material
+fitting room|el probador
+try on|probarse
+warranty|la garantía
+gift|el regalo
+souvenir|el recuerdo
+wrapping|el envoltorio
+basket|la cesta
+cart|el carrito
+escalator|la escalera mecánica
+elevator|el ascensor
+entrance|la entrada
+exit|la salida
+cashier|el cajero
+seller|el vendedor
+buyer|el comprador
+queue|la cola
+online shopping|las compras en línea
+shipping|el envío
+shipping fee|los gastos de envío
+package|el paquete (envío)
+parcel|el bulto
+luggage|el equipaje
+luxury|el lujo
+customer service|la atención al cliente
+complaint|la queja
+label|la etiqueta
+barcode|el código de barras
+invoice|la factura
+profit|el beneficio
+wholesale|al por mayor
+retail|al por menor
+cheap goods|la baratija
+on sale|en oferta
+for free|de regalo
+worth|valer
+afford|permitirse
+bargain (v.)|regatear
+compare prices|comparar precios
+pay in cash|pagar en efectivo
+pay by card|pagar con tarjeta
+withdraw money|sacar dinero
+deposit|ingresar dinero
+change money|cambiar dinero

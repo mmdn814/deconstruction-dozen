@@ -1,0 +1,107 @@
+room|部屋
+flat (n.)|アパート（の部屋）
+studio|ワンルーム
+rent (n.)|家賃
+tenant|借り主
+contract|契約
+deposit (rental)|敷金
+real estate agency|不動産屋
+furnished|家具つきの
+utilities|光熱費
+moving|引っ越し
+living room|リビング
+bedroom|寝室
+dining room|ダイニング
+bathroom|浴室
+balcony|ベランダ
+garage|ガレージ
+yard|庭
+attic|屋根裏部屋
+door|ドア
+window|窓
+wall|壁
+floor|床
+ceiling|天井
+key|鍵
+lock (n.)|錠
+doorbell|玄関のチャイム
+mailbox|郵便受け
+furniture|家具
+desk|机
+chair|いす
+sofa|ソファ
+armchair|ひじかけいす
+bed|ベッド
+mattress|マットレス
+pillow|まくら
+blanket|毛布
+sheet|シーツ
+wardrobe|洋服ダンス
+drawer|引き出し
+shelf|棚
+bookshelf|本棚
+mirror|鏡
+lamp|ランプ
+light (n.)|明かり；電気
+curtain|カーテン
+carpet|じゅうたん
+picture|絵
+vase|花びん
+switch|スイッチ
+socket|コンセント
+battery|電池
+appliance|家電
+refrigerator|冷蔵庫
+freezer|冷凍庫
+oven|オーブン
+stove|コンロ
+washing machine|洗濯機
+dryer|乾燥機
+dishwasher|食器洗い機
+vacuum cleaner|掃除機
+air conditioner|エアコン
+heating|暖房
+fan|扇風機
+television|テレビ
+hair dryer|ドライヤー
+iron (n.)|アイロン
+sink|流し
+tap|蛇口
+bathtub|浴槽
+shower (n.)|シャワー
+toilet bowl|便器
+gas|ガス
+electricity|電気
+water bill|水道料金の請求書
+garbage|ごみ
+trash can|ごみ箱
+recycling|リサイクル
+housework|家事
+cleaning|掃除
+laundry (clothes)|洗濯物
+dust|ほこり
+noise|騒音
+leak|水漏れ
+breakdown|故障
+power cut|停電
+fire|火事
+earthquake|地震
+plumber|配管工
+electrician|電気工事士
+doorman|ドアマン
+building manager|管理人
+upstairs neighbor|上の階の住人
+live alone|ひとり暮らしをする
+share a flat|ルームシェアをする
+move in|入居する
+sweep|（ほうきで）掃く
+mop|モップをかける
+wash the dishes|皿を洗う
+do the laundry|洗濯をする
+hang out clothes|洗濯物を干す
+make the bed|ベッドを整える
+take out the trash|ごみを出す
+cozy|居心地のいい
+spacious|広々とした
+noisy|うるさい
+sunny (room)|日当たりのいい

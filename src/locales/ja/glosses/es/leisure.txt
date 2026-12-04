@@ -1,0 +1,90 @@
+la afición|趣味
+el tiempo libre|自由な時間
+el viaje|旅行
+el turismo|観光
+el trayecto|旅
+la excursión|ツアー
+el guía|ガイド
+la guía de viaje|ガイドブック
+el alojamiento|宿泊
+el registro de entrada|チェックイン
+la salida del hotel|チェックアウト
+la habitación individual|シングルルーム
+la habitación doble|ダブルルーム
+desayuno incluido|朝食つき
+la habitación libre|空室
+la entrada (precio)|入場料
+la tienda de recuerdos|おみやげ屋
+la fiesta|祭り
+los fuegos artificiales|花火
+el evento|イベント
+el concierto|コンサート
+el espectáculo|ショー
+la película|映画
+la serie|ドラマ
+los dibujos animados|アニメ
+el programa de televisión|テレビ番組
+las noticias|ニュース
+el juego|ゲーム
+el videojuego|テレビゲーム
+la canción|歌
+el karaoke|カラオケ
+el baile|ダンス
+el piano|ピアノ
+la guitarra|ギター
+el instrumento|楽器
+la lectura|読書
+la pintura|絵画
+la fotografía|写真撮影
+la exposición|展覧会
+el deporte|スポーツ
+el partido|試合
+el jugador|選手
+el fútbol|サッカー
+el baloncesto|バスケットボール
+el tenis|テニス
+el béisbol|野球
+el voleibol|バレーボール
+la natación|水泳
+correr (deporte)|ランニング
+el ciclismo|サイクリング
+el yoga|ヨガ
+el esquí|スキー
+el senderismo|ハイキング
+la acampada|キャンプ
+la pesca|釣り
+la escalada|登山；クライミング
+el paseo|散歩
+el pícnic|ピクニック
+la fiesta (reunión)|パーティー
+la cita romántica|デート
+el descanso|休憩
+la siesta|昼寝
+la diversión|楽しみ
+el recuerdo (memoria)|思い出
+el campeón|チャンピオン
+el aficionado|ファン
+la regla del juego|ルール
+el árbitro|審判
+el entrenador|コーチ
+el músico|音楽家
+el pintor|画家
+el personaje|登場人物
+el cuento|物語
+el chiste|冗談
+el ajedrez|チェス
+las cartas (baraja)|トランプ
+la lotería|宝くじ
+dar un paseo|散歩に行く
+ir de viaje|旅行に行く
+tomar vacaciones|休暇をとる
+reservar una habitación|部屋を予約する
+hacer turismo|観光する
+divertirse|楽しむ
+relajarse|リラックスする
+hacer deporte|スポーツをする
+tocar un instrumento|楽器を演奏する
+ver la televisión|テレビを見る
+ir al cine|映画を見に行く
+salir con amigos|（友達と）遊びに行く
+coleccionar sellos|（趣味で）集める

@@ -1,0 +1,118 @@
+la política|政治
+el gobierno|政府
+la ley|法律
+la norma|規則
+el derecho|権利
+el deber|義務
+las elecciones|選挙
+el presidente|大統領
+el primer ministro|首相
+el alcalde|市長
+el rey|王
+la reina|女王
+la población|人口
+la paz|平和
+la guerra|戦争
+el ejército|軍隊
+el delito|犯罪
+el ladrón|どろぼう
+el robo|強盗
+la estafa|詐欺
+la policía|警察
+el tribunal|裁判所
+el juez|裁判官
+la cárcel|刑務所
+la víctima|被害者
+el testigo|証人
+el artículo de prensa|ニュース記事
+los medios de comunicación|メディア
+la emisión|放送
+el tema|話題
+el rumor|うわさ
+el hecho|事実
+la verdad|真実
+la mentira|うそ
+el secreto|秘密
+la influencia|影響
+el cambio social|変化
+la crisis|危機
+el coste de la vida|物価
+la inflación|インフレ
+las acciones|株
+la inversión|投資
+la pensión|年金
+el seguro|保険
+el bienestar social|福祉
+la pobreza|貧困
+la riqueza|富
+el trámite|手続き
+el formulario|用紙
+el formulario de solicitud|申込書
+el certificado|証明書
+el documento de identidad|身分証明書
+el permiso de residencia|在留許可
+el permiso de trabajo|就労許可
+el registro|登録
+la fecha de caducidad|有効期限
+válido|有効な
+caducado|期限切れの
+los datos personales|個人情報
+la fecha de nacimiento|生年月日
+el nombre completo|氏名
+el código postal|郵便番号
+el correo|郵便
+el correo certificado|書留
+la transferencia bancaria|銀行振込
+la comisión|手数料
+el saldo|残高
+la declaración de la renta|確定申告
+la infracción|違反
+la prohibición|禁止
+el permiso oficial|許可
+la advertencia|警告
+prohibido el paso|立入禁止
+prohibido fumar|禁煙
+los modales|マナー
+la costumbre|習慣（社会の）
+el hábito|習慣（個人の）
+la tradición|伝統
+la religión|宗教
+el dios|神
+el voluntario|ボランティア
+la organización|組織
+la asociación|協会
+el representante|代表者
+la mayoría de la gente|多数派
+la minoría|少数派
+la libertad|自由
+la igualdad|平等
+la justicia|正義
+la seguridad|安全
+la violencia|暴力
+la protesta|抗議
+la manifestación|デモ
+el inmigrante|移民
+el refugiado|難民
+la época|時代
+rellenar (un formulario)|記入する
+presentar (documentos)|提出する
+renovar|更新する
+inscribirse|登録する
+denunciar un robo|盗難を届け出る
+pagar impuestos|税金を払う
+el voto|票
+el partido político|政党
+la democracia|民主主義
+el parlamento|議会
+el ministro|大臣
+el embajador|大使
+la nación|国家；国民
+la bandera|旗
+el himno|国歌
+el control fronterizo|国境検査
+el número de emergencias|緊急電話番号
+los objetos extraviados|遺失物
+la organización benéfica|慈善団体
+la donación|寄付
+la persona sin hogar|ホームレスの人
+la huelga general|ゼネスト

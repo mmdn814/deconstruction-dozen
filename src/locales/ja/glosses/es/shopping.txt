@@ -1,0 +1,100 @@
+las compras|買い物
+la tienda|店
+los grandes almacenes|デパート
+el centro comercial|ショッピングモール
+el mercado|市場
+la farmacia|薬局
+la librería|本屋
+la floristería|花屋
+la carnicería|肉屋
+la pescadería|魚屋
+la frutería|八百屋
+la tienda de ropa|洋服屋
+la zapatería|靴屋
+la joyería|宝石店
+la ferretería|金物屋
+la máquina expendedora|自動販売機
+el coste|費用
+la tarifa|料金
+el impuesto|税金
+el descuento|割引
+las rebajas|セール
+la oferta|特売；お得な品
+el cupón|クーポン
+la ganga|掘り出し物
+a mitad de precio|半額
+el dinero|お金
+la cartera|財布
+la tarjeta de crédito|クレジットカード
+el pago|支払い
+el plazo|分割払い
+el reembolso|返金
+el intercambio|交換
+el tipo de cambio|為替レート
+el banco|銀行
+la cuenta bancaria|口座
+los ahorros|貯金
+el sueldo|給料
+los ingresos|収入
+el gasto|支出
+la deuda|借金
+el préstamo|ローン
+el presupuesto|予算
+el producto|製品
+la mercancía|商品
+el artículo|品物
+la marca|ブランド
+la calidad|品質
+la cantidad (de producto)|数量
+las existencias|在庫
+agotado|売り切れ
+la novedad|新商品
+de segunda mano|中古の
+la muestra|見本
+el modelo|型；モデル
+el color|色
+la forma|形
+el material|素材
+el probador|試着室
+probarse|試着する
+la garantía|保証
+el regalo|プレゼント
+el recuerdo|おみやげ
+el envoltorio|包装
+la cesta|かご
+el carrito|カート
+la escalera mecánica|エスカレーター
+el ascensor|エレベーター
+la entrada|入口
+la salida|出口
+el cajero|レジ係
+el vendedor|売り手
+el comprador|買い手
+la cola|列
+las compras en línea|ネットショッピング
+el envío|配送
+los gastos de envío|送料
+el paquete (envío)|小包
+el bulto|郵便小包
+el equipaje|荷物
+el lujo|ぜいたく
+la atención al cliente|カスタマーサービス
+la queja|苦情
+la etiqueta|ラベル
+el código de barras|バーコード
+la factura|請求書
+el beneficio|利益
+al por mayor|卸売り
+al por menor|小売り
+la baratija|安物
+en oferta|セール中
+de regalo|無料で
+valer|〜の価値がある
+permitirse|（お金の）余裕がある
+regatear|値切る
+comparar precios|値段を比べる
+pagar en efectivo|現金で払う
+pagar con tarjeta|カードで払う
+sacar dinero|お金を引き出す
+ingresar dinero|預金する
+cambiar dinero|両替する

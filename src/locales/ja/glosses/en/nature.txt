@@ -1,0 +1,128 @@
+weather|天気
+weather forecast|天気予報
+sun|太陽
+rain|雨
+snow|雪
+wind|風
+cloud|雲
+storm|嵐
+thunder|雷
+lightning|稲妻
+fog|霧
+rainbow|虹
+hurricane|ハリケーン
+flood|洪水
+drought|干ばつ
+climate|気候
+humidity|湿度
+sunny|晴れた
+cloudy|くもりの
+rainy|雨の
+windy|風の強い
+humid|蒸し暑い
+sky|空
+moon|月
+star|星
+planet|惑星
+earth|地球；大地
+universe|宇宙
+air|空気
+fire (n.)|火
+smoke (n.)|煙
+soil|土
+stone|石
+rock|岩
+sand|砂
+wave|波
+nature|自然
+environment|環境
+pollution|汚染
+plant|植物
+tree|木
+flower|花
+grass|草
+leaf|葉
+branch (tree)|枝
+root|根
+seed|種
+rose|バラ
+pine|松
+bamboo|竹
+animal|動物
+dog|犬
+cat|猫
+bird|鳥
+horse|馬
+cow|牛
+pig|豚
+sheep|羊
+goat|ヤギ
+chicken (animal)|ニワトリ
+duck|アヒル
+rabbit|ウサギ
+mouse (animal)|ネズミ
+monkey|サル
+bear|クマ
+wolf|オオカミ
+fox|キツネ
+deer|シカ
+elephant|ゾウ
+lion|ライオン
+tiger|トラ
+panda|パンダ
+snake|ヘビ
+frog|カエル
+turtle|カメ
+whale|クジラ
+dolphin|イルカ
+shark|サメ
+insect|昆虫
+mosquito|蚊
+fly (insect)|ハエ
+bee|ハチ
+butterfly|チョウ
+ant|アリ
+spider|クモ
+cockroach|ゴキブリ
+pet|ペット
+wing|つばさ
+tail|しっぽ
+bloom|花が咲く
+wither|しおれる
+bark|（犬が）ほえる
+disaster|災害
+energy (resource)|エネルギー（資源）
+metal|金属
+iron (metal)|鉄
+gold (metal)|金
+silver (metal)|銀
+glass (material)|ガラス
+plastic|プラスチック
+wood|木材
+sunrise|日の出
+sunset|日の入り
+shadow|影
+heat|暑さ
+cold (n.)|寒さ
+ice (nature)|氷
+frost|霜
+hail|ひょう
+breeze|そよ風
+tide|潮
+volcano|火山
+jungle|ジャングル
+swamp|沼
+stream|小川
+pond|池
+cliff|がけ
+peak|山頂
+mud|泥
+feather|羽
+fur|毛皮
+horn|角
+nest|巣
+cage|かご；おり
+fruit tree|果樹
+bush|低木
+thorn|とげ
+harvest|収穫

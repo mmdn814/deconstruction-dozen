@@ -1,0 +1,118 @@
+politics|政治
+government|政府
+law|法律
+rule (regulation)|規則
+right (n.)|権利
+duty|義務
+election|選挙
+president|大統領
+prime minister|首相
+mayor|市長
+king|王
+queen|女王
+population|人口
+peace|平和
+war|戦争
+army|軍隊
+crime|犯罪
+thief|どろぼう
+robbery|強盗
+fraud|詐欺
+police|警察
+court|裁判所
+judge (n.)|裁判官
+prison|刑務所
+victim|被害者
+witness|証人
+news article|ニュース記事
+media|メディア
+broadcast|放送
+topic|話題
+rumor|うわさ
+fact|事実
+truth|真実
+lie (n.)|うそ
+secret|秘密
+influence|影響
+change (n.)|変化
+crisis|危機
+price level|物価
+inflation|インフレ
+stock (shares)|株
+investment|投資
+pension|年金
+insurance|保険
+welfare|福祉
+poverty|貧困
+wealth|富
+procedure|手続き
+form|用紙
+application form|申込書
+certificate|証明書
+ID card|身分証明書
+residence permit|在留許可
+work permit|就労許可
+registration|登録
+expiration date|有効期限
+valid|有効な
+expired|期限切れの
+personal data|個人情報
+date of birth|生年月日
+full name|氏名
+zip code|郵便番号
+mail|郵便
+registered mail|書留
+bank transfer|銀行振込
+commission|手数料
+balance|残高
+tax return|確定申告
+violation|違反
+prohibition|禁止
+permission|許可
+warning|警告
+no entry|立入禁止
+no smoking|禁煙
+manners|マナー
+custom|習慣（社会の）
+habit|習慣（個人の）
+tradition|伝統
+religion|宗教
+god|神
+volunteer|ボランティア
+organization|組織
+association|協会
+representative|代表者
+majority|多数派
+minority|少数派
+freedom|自由
+equality|平等
+justice|正義
+safety|安全
+violence|暴力
+protest|抗議
+demonstration|デモ
+immigrant|移民
+refugee|難民
+era|時代
+fill out|記入する
+submit|提出する
+renew|更新する
+register|登録する
+report a theft|盗難を届け出る
+pay taxes|税金を払う
+vote (n.)|票
+party (political)|政党
+democracy|民主主義
+parliament|議会
+minister|大臣
+ambassador|大使
+nation|国家；国民
+flag|旗
+anthem|国歌
+border control|国境検査
+emergency number|緊急電話番号
+lost property|遺失物
+charity|慈善団体
+donation|寄付
+homeless person|ホームレスの人
+strike (n.)|ゼネスト

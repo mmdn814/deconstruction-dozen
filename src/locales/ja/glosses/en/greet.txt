@@ -1,0 +1,75 @@
+hello|こんにちは
+hi|やあ
+good morning|おはよう
+good afternoon|こんにちは（午後）
+good evening|こんばんは
+goodbye|さようなら
+bye|バイバイ
+see you later|またあとで
+see you tomorrow|また明日
+see you soon|またすぐに
+thank you|ありがとう
+thanks a lot|どうもありがとう
+you're welcome|どういたしまして
+please|どうぞ；お願いします
+sorry|ごめんなさい
+I'm sorry|申し訳ありません
+excuse me|すみません（呼びかけ）
+no problem|大丈夫です；問題ありません
+yes|はい
+no|いいえ
+okay|オーケー；いいよ
+of course|もちろん
+maybe|たぶん
+that's right|そのとおり
+I see|なるほど
+really|本当？
+I understand|わかります
+I don't understand|わかりません
+I don't know|知りません
+nice to meet you|はじめまして
+how are you|お元気ですか
+I'm fine|元気です
+and you|あなたは？
+what's your name|お名前は？
+my name is|私の名前は…です
+welcome|ようこそ
+come in|どうぞお入りください
+congratulations|おめでとう
+happy birthday|お誕生日おめでとう
+good luck|がんばって；幸運を
+cheers|乾杯
+enjoy your meal|どうぞ召し上がれ
+take care|気をつけてね（別れ際）
+be careful|気をつけて
+get well soon|お大事に
+help|助けて
+wait a moment|少々お待ちください
+one more time|もう一度
+slowly please|ゆっくりお願いします
+can you help me|手伝ってもらえますか
+how much is it|いくらですか
+where is it|どこですか
+what is this|これは何ですか
+what time is it|今何時ですか
+I would like|…が欲しいのですが
+I need|…が必要です
+I like it|気に入りました
+I don't like it|好きではありません
+it's fine|大丈夫です
+it doesn't matter|かまいません
+let's go|行きましょう
+come here|こっちに来て
+look|見て
+hey|ねえ；ちょっと
+well|ええと；さて
+wow|わあ
+great|すばらしい
+what a pity|残念ですね
+long time no see|久しぶり
+good night|おやすみなさい
+have a nice day|よい一日を
+me too|私も
+me neither|私もそうではありません
+do you speak English|英語を話せますか
+I speak a little|少し話せます

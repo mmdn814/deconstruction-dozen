@@ -1,0 +1,121 @@
+now|ahora
+today|hoy
+tomorrow|mañana
+yesterday|ayer
+day after tomorrow|pasado mañana
+day before yesterday|anteayer
+tonight|esta noche
+morning|la mañana
+noon|el mediodía
+afternoon|la tarde
+evening|el atardecer
+night|la noche
+midnight|la medianoche
+dawn|el amanecer
+day|el día
+week|la semana
+month|el mes
+year|el año
+weekend|el fin de semana
+weekday|el día laborable
+this week|esta semana
+next week|la próxima semana
+last week|la semana pasada
+this month|este mes
+next month|el próximo mes
+last month|el mes pasado
+this year|este año
+next year|el próximo año
+last year|el año pasado
+every day|todos los días
+Monday|lunes
+Tuesday|martes
+Wednesday|miércoles
+Thursday|jueves
+Friday|viernes
+Saturday|sábado
+Sunday|domingo
+January|enero
+February|febrero
+March|marzo
+April|abril
+May|mayo
+June|junio
+July|julio
+August|agosto
+September|septiembre
+October|octubre
+November|noviembre
+December|diciembre
+spring|la primavera
+summer|el verano
+autumn|el otoño
+winter|el invierno
+season|la estación del año
+hour|la hora
+minute|el minuto
+second (time)|el segundo (tiempo)
+moment|el momento
+time|el tiempo
+o'clock|en punto
+half past|y media
+quarter past|y cuarto
+clock|el reloj
+calendar|el calendario
+date|la fecha
+birthday|el cumpleaños
+holiday|el día festivo
+vacation|las vacaciones
+anniversary|el aniversario
+Christmas|la Navidad
+New Year|el Año Nuevo
+schedule|el horario
+appointment|la cita
+deadline|la fecha límite
+past|el pasado
+present|el presente
+future|el futuro
+century|el siglo
+age|la edad
+period|el período
+beginning|el principio
+end|el final
+early|temprano
+late|tarde
+soon|pronto
+later|más tarde
+before (adv.)|antes
+after (adv.)|después
+recently|recientemente
+long ago|hace mucho
+just now|hace un momento
+right now|ahora mismo
+always|siempre
+usually|normalmente
+often|a menudo
+sometimes|a veces
+rarely|rara vez
+daily|a diario
+weekly|cada semana
+monthly|cada mes
+yearly|cada año
+forever|para siempre
+ago|hace
+for a long time|por mucho tiempo
+all day|todo el día
+on time|a tiempo
+in a hurry|con prisa
+at the same time|al mismo tiempo
+meanwhile|mientras tanto
+finally|por fin
+suddenly|de repente
+immediately|inmediatamente
+gradually|poco a poco
+start|empezar
+finish|terminar
+last (v.)|durar
+wait|esperar
+be late|llegar tarde
+hurry|darse prisa
+spend (time)|pasar (tiempo)
+postpone|aplazar
