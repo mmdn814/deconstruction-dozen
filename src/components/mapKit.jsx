@@ -3,7 +3,7 @@ import { Volume2 } from 'lucide-react';
 import { speakText, playPurePhoneme, getWordAudioUrl, detectLang } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useI18n } from '../i18n/index.js';
-import { localizeData } from '../content/index.js';
+import { localizeData } from '../i18n/content.js';
 
 // 句子成分的名字（数据里用中文名做键，显示时按母语翻译）
 const RoleLabel = ({ role }) => {

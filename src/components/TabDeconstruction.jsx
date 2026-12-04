@@ -7,7 +7,7 @@ import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { CoreSentenceDetail } from './CoreSentenceDetail.jsx';
 import { useI18n } from '../i18n/index.js';
-import { coreFor } from '../content/index.js';
+import { coreFor } from '../i18n/content.js';
 
 export const MASTERY_TARGET = 20;
 export const coreText = (item, lang) => (lang === 'ja' ? item.en.join('') : item.en.join(' '));

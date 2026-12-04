@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import { useI18n, getNative } from '../i18n/index.js';
-import { localizeData, wordGlossesFor, themeNameFor } from '../content/index.js';
+import { localizeData, wordGlossesFor, themeNameFor } from '../i18n/content.js';
 import {
   Check,
   ChevronLeft,

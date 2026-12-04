@@ -9,7 +9,7 @@ import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import * as JA_RAW from '../data/langMapJa.js';
-import { applyOverlay, getPack, localizeData } from '../content/index.js';
+import { applyOverlay, getPack, localizeData } from '../i18n/content.js';
 
 const { toKatakana, ROLE_STYLE } = JA_RAW;
 

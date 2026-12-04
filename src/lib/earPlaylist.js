@@ -2,7 +2,7 @@
 import { LANGUAGE_CONFIG, IPA_AUDIO_MAP, getIpaAudioUrl, getWordAudioUrl } from './core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { sentencesByLang } from '../data/sentences.js';
-import { drillsFor, coreFor, localizeData } from '../content/index.js';
+import { drillsFor, coreFor, localizeData } from '../i18n/content.js';
 import { getDrillAudio } from '../data/drillAudio.js';
 import { LADDER_LESSONS, getLadderAudio } from '../data/ladder/index.js';
 import { WORD_THEMES } from '../data/wordThemes.js';

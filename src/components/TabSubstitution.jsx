@@ -5,7 +5,7 @@ import { sentencesByLang, scenarioBatchesBySkeleton, buildLegoBlocksForSentence 
 import { WordWithTooltip } from './SentenceVisualizer.jsx';
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useI18n, getNative } from '../i18n/index.js';
-import { coreFor, scenarioBatchesFor, legoHintsFor } from '../content/index.js';
+import { coreFor, scenarioBatchesFor, legoHintsFor } from '../i18n/content.js';
 
 const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish' };
 

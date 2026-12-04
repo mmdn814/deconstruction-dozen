@@ -31,7 +31,7 @@ import { ReadingAidContext } from './lib/readingAid.js';
 import { sentencesByLang } from './data/sentences.js';
 import { MASTERY_TARGET, coreText } from './components/TabDeconstruction.jsx';
 import { AboutModal } from './components/AboutModal.jsx';
-import { I18nContext, NATIVE_LANGS, translate } from './i18n/index.js';
+import { I18nContext, NATIVE_LANGS, DEFAULT_NATIVE, getNative, translate } from './i18n/index.js';
 
 const READING_AID_KEY = 'dd_reading_aid_v1';
 const NATIVE_KEY = 'dd_native_v1';
@@ -53,7 +53,7 @@ export default function App() {
   // 学习者的母语：决定界面文字和释义用哪种语言；要学的语言不能和母语相同
   const [native, setNativeState] = useState(() => {
     const saved = loadFromStorage(NATIVE_KEY, 'zh');
-    return NATIVE_LANGS.some((n) => n.code === saved && n.ready) ? saved : 'zh';
+    return NATIVE_LANGS.some((n) => n.code === saved) ? saved : DEFAULT_NATIVE;
   });
   const setNative = (code) => {
     setNativeState(code);
@@ -75,7 +75,7 @@ export default function App() {
 
   useEffect(() => {
     saveToStorage(NATIVE_KEY, native);
-    document.documentElement.lang = native === 'zh' ? 'zh-CN' : native;
+    document.documentElement.lang = getNative(native).htmlLang || native;
   }, [native]);
 
   useEffect(() => {
@@ -162,9 +162,9 @@ export default function App() {
                     className="bg-transparent font-bold text-slate-800 outline-none"
                   >
                     {NATIVE_LANGS.map((n) => (
-                      <option key={n.code} value={n.code} disabled={!n.ready}>
+                      <option key={n.code} value={n.code}>
                         {n.name}
-                        {n.ready ? '' : ` (${t('app.comingSoon')})`}
+                        {n.beta ? ' (Beta)' : ''}
                       </option>
                     ))}
                   </select>

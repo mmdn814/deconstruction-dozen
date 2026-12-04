@@ -3,7 +3,7 @@ import { Volume2, Mic, Play, Headphones, X } from 'lucide-react';
 import { LANGUAGE_CONFIG, playPurePhoneme, speakText, getWordAudioUrl, IPA_AUDIO_MAP, getIpaAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useI18n } from '../i18n/index.js';
-import { localizeData } from '../content/index.js';
+import { localizeData } from '../i18n/content.js';
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';

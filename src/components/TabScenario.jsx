@@ -3,7 +3,7 @@ import { Volume2, Send, Loader2 } from 'lucide-react';
 import { LANGUAGE_CONFIG, speakText, callGemini } from '../lib/core.js';
 import { personasByLang } from '../data/personas.js';
 import { useI18n, getNative } from '../i18n/index.js';
-import { personasFor } from '../content/index.js';
+import { personasFor } from '../i18n/content.js';
 
 const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish' };
 

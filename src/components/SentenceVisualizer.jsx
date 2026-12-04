@@ -3,7 +3,7 @@ import { Volume2 } from 'lucide-react';
 import { speakText, getWordAudioUrl, LANGUAGE_CONFIG } from '../lib/core.js';
 import { baseWordDict } from '../data/sentences.js';
 import { useI18n } from '../i18n/index.js';
-import { wordDictFor } from '../content/index.js';
+import { wordDictFor } from '../i18n/content.js';
 
 // --- Harmonious Line Color Palette ---
 export const HARMONIOUS_LINE_COLORS = [

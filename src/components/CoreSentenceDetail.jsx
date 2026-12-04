@@ -3,7 +3,7 @@ import { ArrowLeft, Volume2, Headphones, Mic, Eye, EyeOff } from 'lucide-react';
 import { LANGUAGE_CONFIG, speakText, scrollIntoViewComfortably } from '../lib/core.js';
 import { sentencesByLang } from '../data/sentences.js';
 import { CORE_KANA_JA } from '../data/drills.js';
-import { drillsFor } from '../content/index.js';
+import { drillsFor } from '../i18n/content.js';
 import { getDrillAudio } from '../data/drillAudio.js';
 import { DeconstructionCard, MASTERY_TARGET, coreText, coreView } from './TabDeconstruction.jsx';
 import { TabSubstitution } from './TabSubstitution.jsx';

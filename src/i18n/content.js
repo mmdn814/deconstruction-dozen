@@ -1,16 +1,11 @@
 // 母语内容包：按学习者母语替换内容里的释义和讲解。
 //
-// 原始数据（src/data/*）是中文母语版。其他母语的内容放在 src/content/<母语>/，结构和原始数据一样，
-// 只写需要替换的字段：数组按位置对应，对象按键对应，其余字段保持原样。
-import enZeroToOne from './en/zeroToOne.js';
-import enLangMap from './en/langMap.js';
-import enSentences from './en/sentences.js';
-import enMisc from './en/misc.js';
+// 原始数据（src/data/*）是中文母语版。其他母语的内容放在 src/locales/<母语>/content/，结构和原始数据一样，
+// 只写需要替换的字段：数组按位置对应，对象按键对应，其余字段保持原样（null = 沿用底稿）。
 import { flattenDrills, TENSE_LABELS, EXPAND_NOTE } from '../data/drills.js';
+import { LOCALES } from './index.js';
 
-const PACKS = {
-  en: { zeroToOne: enZeroToOne, langMap: enLangMap, sentences: enSentences, ...enMisc }
-};
+const PACKS = Object.fromEntries(Object.entries(LOCALES).map(([code, m]) => [code, m.content || {}]));
 
 /** 把 overlay 合并进 base，返回新对象；base 不会被修改。 */
 export const applyOverlay = (base, overlay) => {
@@ -88,14 +83,14 @@ export const themeNameFor = (theme, targetLang, native) => {
   return (targetLang !== 'ja' && t.alt) || t.name || '';
 };
 
-// 单词释义：src/data/glosses/<母语>/<要学的语言>/<主题>.txt，每行 `词|释义`，顺序和词表一致
-const glossFiles = import.meta.glob('../data/glosses/*/*/*.txt', { query: '?raw', import: 'default', eager: true });
+// 单词释义：src/locales/<母语>/glosses/<要学的语言>/<主题>.txt，每行 `词|释义`，顺序和词表一致
+const glossFiles = import.meta.glob('../locales/*/glosses/*/*.txt', { query: '?raw', import: 'default', eager: true });
 const glossCache = {};
 export const wordGlossesFor = (native, lang, themeId) => {
   if (!native || native === 'zh') return null;
   const key = `${native}/${lang}/${themeId}`;
   if (glossCache[key] !== undefined) return glossCache[key];
-  const raw = glossFiles[`../data/glosses/${key}.txt`];
+  const raw = glossFiles[`../locales/${native}/glosses/${lang}/${themeId}.txt`];
   if (!raw) return (glossCache[key] = null);
   const rows = String(raw).split('\n').filter(Boolean).map((l) => {
     const i = l.indexOf('|');
