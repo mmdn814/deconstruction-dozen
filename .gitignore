@@ -23,6 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 *.pdf
+*.PDF
 ouside/
 
 # Tatoeba 下载缓存与校验报告

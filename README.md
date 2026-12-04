@@ -1,83 +1,92 @@
 # Deconstruction Dozen
 
-给**所有零基础学外语的同学**的免费、开源学习工具：从发音开始，到 3000 个常用词、12 个金句，再到短文练习。目标是听得懂、看得懂、说得出，不是应试。目前支持学英语、日语、西班牙语；母语可选中文或英语（英语母语者学日语、西班牙语），日语、西班牙语母语开发中。
+**English** | [简体中文](README.zh-CN.md) | [日本語](README.ja.md) | [Español](README.es.md)
 
-- 在线使用：<https://mmdn814.github.io/deconstruction-dozen/>（手机上可以「添加到主屏幕」，像 App 一样使用）
-- 任何人都可以把这个仓库改造成自己想要的样子，**唯一的要求是署名，并且用同样的方式开源**，详见下面的「授权」。
+A free, open-source tool for **anyone learning a foreign language from zero**: start with the sounds, then 3,000 common words and 12 key sentences, and finish with short texts. The goal is to understand, read and speak, not to pass exams.
 
-## 学习路径
+| Your native language | Languages you can learn |
+|---|---|
+| 中文 (Chinese) | English, Japanese, Spanish |
+| English | Japanese, Spanish |
+| 日本語 (Japanese) | coming soon |
+| Español (Spanish) | coming soon |
 
-0. 🗺️ 概览（语言地图）：五张挂图看清一门语言的全貌（发音、句子怎么搭、时态、小零件、助词或介词），看完按顺序进入下面四步
-1. 🗣️ 发音：全景发音表、混淆音对决、词组串串烧
-2. 🧱 单词：3000 个常用词；每张词卡带拼读过程（日语按拍、英语按音素、西语按音节）
-3. 🔑 句子
-   - **12 金句**（Tim Ferriss 12 句解构法，本项目的初衷）：彩色连线拆解每一句；每句可以继续练「变时态」「扩句」「造句」，跟读满 20 遍算掌握
-   - 常用句子：40 课 400 句原创分级短句，部分课开头有小人图热身
-   - 场景实战：和 AI 角色对话
-4. 📝 短文：贴一篇短文（或上传 .txt），逐句跟读、录音纠音、AI 出题一问一答
+- Use it online: <https://mmdn814.github.io/deconstruction-dozen/> (on a phone, “Add to Home Screen” to use it like an app)
+- Anyone may adapt this repository into whatever they like. **The only requirements are credit and sharing it the same way**; see “License” below.
 
-贯穿全程的工具（页面顶部）：
+## Learning path
 
-- 🔤 **注音**：句子按词空开；日语汉字标假名、每个词标罗马音，英语标音标，西语拆音节并标出重音
-- 🎧 **磨耳朵电台**：选好内容（发音、单词、12 金句、变时态和扩句、常用句子）连续播放，可设置每句重复次数、是否加读中文
-- ℹ️ **关于**：音频来源、授权和隐私说明
+0. 🗺️ Overview (language map): five charts showing the whole language at a glance (sounds, how sentences are built, tenses, small building blocks, particles or prepositions), then on to the four steps below
+1. 🗣️ Sounds: full sound chart, look-alike sound duels, word family chains
+2. 🧱 Words: 3,000 common words; every card shows how the word is sounded out (Japanese by mora, English by phoneme, Spanish by syllable)
+3. 🔑 Sentences
+   - **12 key sentences** (Tim Ferriss’s Deconstruction Dozen, the reason this project exists): colored lines break down each sentence; every sentence can be practiced further with “Tenses”, “Expand” and “Build”, and counts as mastered after 20 shadowing reps
+   - Everyday sentences: 40 lessons, 400 original graded sentences; some lessons start with a stick-figure warm-up
+   - Role-play: talk with an AI character
+4. 📝 Reading: paste a short text (or upload a .txt) and shadow it sentence by sentence, record yourself for feedback, and answer AI questions
 
-不填 API Key 也能从头学到尾；AI 只用于额外的生成和批改（场景对话、造句批改、短文问答、纠音建议等）。
+Tools available throughout (top of the page):
 
-## 设计来源与致谢
+- 🔤 **Reading aid**: sentences are split into words; Japanese kanji get kana, every word gets romaji; English gets IPA; Spanish is split into syllables with the stress marked
+- 🎧 **Listening radio**: pick content (sounds, words, 12 key sentences, tenses and expansions, everyday sentences) and play it continuously, with repeats and an optional translation read after each item
+- ℹ️ **About**: where the audio comes from, licenses and privacy
 
-这个项目的学习方法参考了下面这些人和书，在此致谢：
+You can learn from start to finish without an API key; AI is only used for extra generation and feedback (role-play, sentence checks, reading Q&A, pronunciation tips).
 
-- **Tim Ferriss 的 12 句解构法（Deconstruction Dozen）**：用 12 个精心挑选的句子快速看清一门语言的语法骨架。这是本项目的出发点，「12 金句」一步就是按这个方法设计的。
-- **I. A. Richards 与 Christine M. Gibson《English Through Pictures》**：分级、看图、不靠翻译的直接教学法。「常用句子」的由浅入深和小人图热身参考了这种思路。**本仓库不包含这本书的任何内容**：早期版本用过的扫描图、句子和音频已从全部历史记录中删除，现在的句子和插图都是本项目原创。想系统学习这套方法，推荐购买原书。
-- **Gabriel Wyner《Fluent Forever》**：发音先行、最小对立体（混淆音对决）。
-- **Michel Thomas 教学法**：积木式拼句（造句里的拼词块）。
+## Methods and thanks
 
-## 用到的开源内容和工具
+The learning approach draws on these people and books:
 
-**内容与音频**
+- **Tim Ferriss’s Deconstruction Dozen**: 12 carefully chosen sentences that quickly reveal the grammar skeleton of a language. This is where the project started; the “12 key sentences” step follows this method.
+- **I. A. Richards and Christine M. Gibson, *English Through Pictures***: graded, picture-based direct teaching without translation. The step-by-step progression and stick-figure warm-ups of “Everyday sentences” follow this idea. **This repository contains no content from the book**: scans, sentences and audio used by early versions were removed from the entire history, and all current sentences and pictures are original. If you want to study the method properly, buy the book.
+- **Gabriel Wyner, *Fluent Forever***: sounds first, minimal pairs (look-alike sound duels).
+- **The Michel Thomas method**: building sentences from blocks (the word blocks in “Build”).
 
-| 名称 | 用在哪里 | 授权 |
+## Open content and tools used
+
+**Content and audio**
+
+| Name | Where it is used | License |
 |---|---|---|
-| [Tatoeba](https://tatoeba.org) 社区录音 | 常用句子、变时态和扩句中标「🎙️ 真人」的录音 | 每条录音保留原作者的授权（CC BY、CC BY-NC 等），录音者和授权逐条列在 `public/audio/CREDITS-real-voices.txt`，页面上也会显示 |
-| Tatoeba 句库数据 | 只用于查找和句子完全一致的录音，不包含在仓库里 | CC BY 2.0 FR |
-| 英语 44 个音标单音（`public/audio/ipa/*_isolation.mp3`） | 发音步骤的音标发音 | 来自第三方开源仓库（见 `scripts/fetch-oxford-ipa.sh`），原始授权待确认，计划替换 |
-| 微软神经网络语音（通过 edge-tts 生成） | 没有真人录音的句子 | 不属于开源内容，本仓库不对这些音频授权，计划改用 Azure 语音服务正式生成 |
-| 有道词典在线发音 | 单词发音（在线播放，不在仓库里） | 第三方服务，计划改为自行生成 |
+| [Tatoeba](https://tatoeba.org) community recordings | Recordings marked “🎙️ Human” in everyday sentences, tenses and expansions | Each recording keeps its author’s license (CC BY, CC BY-NC, etc.); speakers and licenses are listed one by one in `public/audio/CREDITS-real-voices.txt` and shown on the page |
+| Tatoeba sentence data | Only used to find recordings that match a sentence exactly; not included in the repository | CC BY 2.0 FR |
+| 44 English IPA sounds (`public/audio/ipa/*_isolation.mp3`) | IPA sounds in the Sounds step | From a third-party open repository (see `scripts/fetch-oxford-ipa.sh`); original license to be confirmed, planned to be replaced |
+| Microsoft neural voices (generated with edge-tts) | Sentences without a human recording | Not open content; this repository does not license these files. Planned to be regenerated through Azure Speech |
+| Youdao dictionary online audio | Word pronunciation (streamed, not in the repository) | Third-party service, planned to be replaced with self-generated audio |
 
-**软件**
+**Software**
 
-| 名称 | 用途 | 授权 |
+| Name | Purpose | License |
 |---|---|---|
-| [React](https://react.dev) | 界面 | MIT |
-| [Vite](https://vite.dev) 与 @vitejs/plugin-react | 开发与构建 | MIT |
-| [Tailwind CSS](https://tailwindcss.com) | 样式 | MIT |
-| [Lucide](https://lucide.dev)（lucide-react） | 图标 | ISC |
-| [oxlint](https://oxc.rs) | 代码检查 | MIT |
-| [edge-tts](https://github.com/rany2/edge-tts) | 生成合成语音（脚本） | LGPL-3.0 |
-| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 校验合成语音（脚本） | MIT |
+| [React](https://react.dev) | UI | MIT |
+| [Vite](https://vite.dev) and @vitejs/plugin-react | Development and build | MIT |
+| [Tailwind CSS](https://tailwindcss.com) | Styling | MIT |
+| [Lucide](https://lucide.dev) (lucide-react) | Icons | ISC |
+| [oxlint](https://oxc.rs) | Linting | MIT |
+| [edge-tts](https://github.com/rany2/edge-tts) | Generating synthetic speech (scripts) | LGPL-3.0 |
+| [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Checking synthetic speech (scripts) | MIT |
 
-更细的说明见 `LICENSE-CONTENT.md`。
+More details in `LICENSE-CONTENT.md`.
 
-## 授权：欢迎改造成你自己的版本
+## License: make it your own
 
-任何人都可以使用、修改、再发布这个项目，包括改成其他语言、换成自己的内容、部署成自己的网站。**唯一的要求是署名，并且用同样的方式开源**：
+Anyone may use, modify and republish this project, including adapting it to other languages, replacing the content, or deploying it as their own site. **The only requirements are credit and sharing it the same way**:
 
-| 部分 | 授权 | 你需要做的 |
+| Part | License | What you need to do |
 |---|---|---|
-| 代码 | [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html)（或更高版本），见 `LICENSE` | 保留版权和授权声明；修改后的代码只要发布，或者做成网站给别人用，就要用 AGPL-3.0 公开完整源码 |
-| 本项目原创的句子、讲解、词表、插图、图标 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hans) | 署名，并且修改后的内容也用 CC BY-SA 4.0 开放 |
-| 第三方录音和合成语音 | 各自的授权，见上表和 `LICENSE-CONTENT.md` | 按原作者的要求署名；带 NC 的录音不能商用 |
+| Code | [GNU AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) (or later), see `LICENSE` | Keep the copyright and license notices; if you publish modified code, or run it as a website for others, release the full source under AGPL-3.0 |
+| Original sentences, explanations, word lists, illustrations and icons of this project | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Give credit and share modified content under CC BY-SA 4.0 too |
+| Third-party recordings and synthetic speech | Their own licenses, see the table above and `LICENSE-CONTENT.md` | Credit the authors as they require; recordings marked NC may not be used commercially |
 
-署名可以这样写（放在你的 README 或网站的「关于」里）：
+You can credit it like this (in your README or your site’s “About”):
 
-> 本项目基于 [Deconstruction Dozen](https://github.com/mmdn814/deconstruction-dozen)（代码：AGPL-3.0；内容：CC BY-SA 4.0）。
+> Based on [Deconstruction Dozen](https://github.com/mmdn814/deconstruction-dozen) (code: AGPL-3.0; content: CC BY-SA 4.0).
 
-## 手机上使用
+## On your phone
 
-网站支持「添加到主屏幕」（PWA）：iPhone 用 Safari 打开网站，点分享按钮 →「添加到主屏幕」；Android 用 Chrome 打开后选「安装应用」。之后可以像 App 一样从桌面打开。
+The site can be added to your home screen (PWA): on iPhone, open it in Safari, tap Share → “Add to Home Screen”; on Android, open it in Chrome and choose “Install app”. It then opens from your home screen like an app.
 
-## 开发
+## Development
 
 ```bash
 npm install
@@ -91,36 +100,63 @@ npm run dev
 npm run build
 ```
 
-推送到 `main` 后由 GitHub Actions 自动构建并发布到 GitHub Pages。
+Pushing to `main` builds and publishes the site to GitHub Pages through GitHub Actions.
 
-AI 功能需要在页面右上角「API 设置」里填入自己的 Key，支持 OpenAI 兼容接口（DeepSeek、OpenAI 等）和 Google Gemini。Key 只保存在本机浏览器，由浏览器直接发给你选的服务。
+AI features need your own key in “API settings” (top right). OpenAI-compatible APIs (DeepSeek, OpenAI, etc.) and Google Gemini are supported. The key is stored only in your browser and sent directly to the service you choose.
 
-## 内容维护
+## Maintaining content
 
-### 词库
+### Native languages (one folder each)
 
-| 语言 | 内置词数 | 拼读方式 |
+Everything for one native language lives in **one folder**, `src/locales/<code>/`. Folders are discovered automatically: no registration anywhere else.
+
+```
+src/locales/en/
+  index.js                    meta: name, speech language, language name for AI prompts, order, beta
+  ui.js                       UI text, same keys as src/locales/zh/ui.js (missing keys fall back to Chinese)
+  content/                    explanations rewritten for this native language
+    zeroToOne.js              Sounds step: tips, sample word glosses
+    langMap.js                Overview charts
+    sentences.js              12 key sentences: literal gloss, translation, linking lines, traps; Build scenarios
+    misc.js                   tense / expansion glosses, role-play personas, word theme names
+  glosses/<target>/<theme>.txt  word glosses, one `word|gloss` per line, in the same order as the word list
+```
+
+Chinese is the base: the Chinese explanations are written directly in `src/data/`, so `src/locales/zh/` only holds UI text. Other languages overlay the base with `applyOverlay` (arrays by position, objects by key, `null` keeps the base); see `src/i18n/content.js`. AI prompts are written in English and ask the AI to reply in the learner’s native language. Everyday sentences are already parallel in English, Chinese, Japanese and Spanish, so they use the learner’s column directly.
+
+**Adding a native language (e.g. French)**
+
+1. Copy `src/locales/en/` to `src/locales/fr/`, change `meta` in `index.js`, and translate `ui.js`.
+2. Rewrite the files in `content/` for French speakers. The languages a French speaker can learn need their explanations (for example, the English pack has no content for learning English, because English speakers don’t learn English here).
+3. Write `glosses/<target>/` for each language they can learn, then run `node scripts/build-glosses.mjs` to check coverage and line order.
+4. Ask native speakers to review. Set `beta: true` in `meta` until then.
+
+**Adding a language to learn (e.g. Korean)** is a much bigger job: sound chart, 3,000-word list with readings, 12 key sentences with breakdowns, tenses and expansions, 400 everyday sentences, language map, and audio (human recordings first). Every existing native language then also needs explanations and glosses for it.
+
+### Word lists
+
+| Language | Built-in words | Sounded out by |
 |---|---|---|
-| 日语 | 3112 | 假名一拍一拍 |
-| 英语 | 3011 | 音标一个音素一个音素 |
-| 西班牙语 | 3011 | 音节，标出重音 |
+| Japanese | 3112 | mora |
+| English | 3011 | phoneme |
+| Spanish | 3011 | syllable, stress marked |
 
-词表在 `src/data/words/<语言>/<主题>.txt`，每行 `词|读音|中文`。改完后运行：
+Word lists live in `src/data/words/<language>/<theme>.txt`, one `word|reading|Chinese` per line. After editing, run:
 
 ```bash
 node scripts/build-word-index.mjs
 ```
 
-它会重新统计各主题舱词数，并检查重复和格式。
+It recounts the words per theme and checks for duplicates and formatting.
 
-英语和西语共用一份对照表 `scripts/wordsrc/<主题>.txt`（每行 `英语|西语|中文`），改完后先运行 `node scripts/split-enes.mjs` 拆成两种语言的词表。英语音标由 `scripts/en-lookup.swift` 查 macOS 自带词典、再由 `scripts/en-ipa.mjs` 换算成国际音标，结果存在 `scripts/en-ipa.json`；只有新增英语词时才需要在 Mac 上重跑。句子里用到、词表里没有的英语词，音标写在 `src/data/enIpaExtra.json`。
+English and Spanish share one table, `scripts/wordsrc/<theme>.txt` (one `English|Spanish|Chinese` per line); after editing, run `node scripts/split-enes.mjs` to split it into the two word lists. English IPA comes from the macOS dictionary via `scripts/en-lookup.swift`, converted by `scripts/en-ipa.mjs` and stored in `scripts/en-ipa.json`; you only need to rerun it on a Mac when adding English words. IPA for English words used in sentences but missing from the word list goes in `src/data/enIpaExtra.json`.
 
-### 句子与真人录音
+### Sentences and human recordings
 
-- 常用句子：`src/data/ladder/part1.json`、`part2.json`，每句 `[英语, 中文, 日语, 假名读音, 西语, (日语合成读音)]`
-- 12 金句的变时态和扩句：`src/data/drills.js`，按每种语言自己的 12 句来写
+- Everyday sentences: `src/data/ladder/part1.json`, `part2.json`, each `[English, Chinese, Japanese, kana reading, Spanish, (Japanese TTS reading)]`
+- Tenses and expansions of the 12 key sentences: `src/data/drills.js`, written for each language’s own 12 sentences
 
-音频规则：**优先用真人录音，找不到再用合成音**。在能访问 tatoeba.org 的电脑上运行：
+Audio rule: **human recordings first, synthetic speech only when none is found**. On a computer that can reach tatoeba.org, run:
 
 ```bash
 pip install edge-tts faster-whisper
@@ -130,37 +166,12 @@ pip install edge-tts faster-whisper
 python3 scripts/sentence-audio.py --verify
 ```
 
-脚本会：
+The script:
 
-1. 到 Tatoeba 开源句库里找和句子完全一致、带开放授权（CC 系列）的母语者录音；
-2. 找不到的用 edge-tts 合成，并在页面上标为「合成」；
-3. 加 `--verify` 时，用语音识别把合成音转写回来和原文比对，可疑的列在 `scripts/audio-check-report.csv`，需要人工听一下。
+1. looks in the Tatoeba corpus for native-speaker recordings that match the sentence exactly and have an open (CC) license;
+2. synthesizes the rest with edge-tts and marks them “Synthetic” on the page;
+3. with `--verify`, transcribes synthetic audio back with speech recognition and compares it with the text; suspicious items are listed in `scripts/audio-check-report.csv` for a human to listen to.
 
-只会写入 `public/audio/ladder/`、`public/audio/drills/` 和对应的 `audio.json`，不会改动其他音频。以后 Tatoeba 新增了录音，重跑一次就会自动把合成音换成真人录音。加 `--no-nc` 可以排除“禁止商用”授权的录音，`--set ladder` / `--set drills` 只处理一组。
+It only writes to `public/audio/ladder/`, `public/audio/drills/` and their `audio.json`; no other audio is touched. When Tatoeba adds recordings later, rerun it and synthetic audio is replaced with human recordings automatically. `--no-nc` excludes non-commercial recordings; `--set ladder` / `--set drills` processes one set only.
 
-### 多母语
-
-目标是让不同母语的人都能用：中文母语的人学英、日、西；英语母语的人学日、西；以此类推。页面顶部的「我的母语」决定界面文字、释义和讲解用哪种语言，要学的语言会自动排除母语。
-
-| 母语 | 状态 |
-| --- | --- |
-| 中文 | ✅ 完成 |
-| English | ✅ 完成（可学日语、西班牙语；讲解按英语母语者重写，待母语者审核） |
-| 日本語 / Español | 即将推出 |
-
-**结构**
-
-- 界面文字：`src/i18n/<母语>.js`（`zh.js`、`en.js`），组件里用 `t('键')` 取，缺的键回退到中文。
-- 内容包：`src/content/<母语>/`，按母语改写的讲解（发音、语言地图、12 金句的直译 / 连线 / 易错点、变时态和扩句的释义、造句场景、场景人设、主题名）。用 `applyOverlay` 叠加在中文底稿上：数组按位置、对象按键对应，`null` 表示沿用底稿。入口见 `src/content/index.js`。
-- 单词释义：`src/data/glosses/<母语>/<要学的语言>/<主题>.txt`，每行 `单词|释义`，和词表逐行对应。
-- 常用句子：本身就是英、中、日、西四语对照，释义直接用学习者母语那一列。
-- AI：提示词用英文写，并要求用学习者的母语回答。
-
-**新增一种母语（以日语为例）**
-
-1. 复制 `src/i18n/en.js` 为 `ja.js`，翻译所有值；在 `src/i18n/index.js` 的 `MESSAGES` 里登记，把 `NATIVE_LANGS` 里 `ja` 的 `ready` 改成 `true`。
-2. 参照 `src/content/en/` 写 `src/content/ja/`，并在 `src/content/index.js` 里登记。
-3. 写 `src/data/glosses/ja/<要学的语言>/` 的单词释义（`scripts/build-glosses.mjs` 会检查是否逐行对齐）。
-4. 请母语者审核讲解。
-
-欢迎提 Issue 或 Pull Request 一起完善。
+Issues and pull requests are welcome.
