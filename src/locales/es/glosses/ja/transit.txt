@@ -1,0 +1,130 @@
+駅|estación
+電車|tren
+地下鉄|metro
+新幹線|tren bala (shinkansen)
+バス|autobús
+タクシー|taxi
+車|coche
+自動車|automóvil
+自転車|bicicleta
+バイク|moto
+飛行機|avión
+船|barco
+空港|aeropuerto
+港|puerto
+バス停|parada de autobús
+乗り場|lugar de embarque
+ホーム|andén
+番線|vía n.º …
+改札|torniquete; control de billetes
+切符|billete
+乗車券|billete de viaje
+特急券|billete de tren expreso limitado
+定期券|abono de transporte
+回数券|bono de viajes
+券売機|máquina de billetes
+窓口|ventanilla
+みどりの窓口|oficina de billetes de JR
+ICカード|tarjeta de transporte IC
+チャージ|recargar
+運賃|tarifa
+片道|ida
+往復|ida y vuelta
+指定席|asiento reservado
+自由席|asiento sin reserva
+グリーン車|vagón Green (primera clase)
+各駅停車|tren local (para en todas)
+快速|tren rápido
+急行|tren expreso
+特急|expreso limitado
+始発|primer tren
+終電|último tren
+終点|última parada
+次の駅|siguiente estación
+乗り換え|transbordo
+方面|dirección a
+行き|con destino a …
+上り|hacia Tokio (entrante)
+下り|desde Tokio (saliente)
+路線|línea
+路線図|plano de líneas
+時刻表|horario
+出発|salida
+到着|llegada
+発車|salida (de un tren)
+停車|parada
+通過|pasar sin parar
+遅延|retraso
+運休|servicio suspendido
+事故|accidente
+満員|lleno (abarrotado)
+混雑|aglomeración
+優先席|asiento preferente
+女性専用車|vagón solo para mujeres
+車内|dentro del tren
+ドア|puerta
+忘れ物|objeto olvidado
+道|camino
+道路|carretera
+通り|calle
+交差点|cruce
+信号|semáforo
+横断歩道|paso de peatones
+角|esquina
+橋|puente
+坂|cuesta
+トンネル|túnel
+高速道路|autopista
+駐車場|aparcamiento
+ガソリンスタンド|gasolinera
+地図|mapa
+方向|dirección
+東|este
+西|oeste
+南|sur
+北|norte
+東口|salida este
+西口|salida oeste
+南口|salida sur
+北口|salida norte
+中央口|salida central
+まっすぐ行く|ir recto
+右に曲がる|girar a la derecha
+左に曲がる|girar a la izquierda
+突き当たり|final de la calle
+手前|justo antes; este lado
+先|más adelante
+向かい|enfrente
+途中|a medio camino
+近道|atajo
+遠回り|rodeo
+徒歩|a pie
+歩いて|caminando
+距離|distancia
+目的地|destino
+行き方|cómo llegar
+道に迷う|perderse
+案内|información; orientación
+案内所|oficina de información
+交通|tráfico; transporte
+渋滞|atasco
+免許|carné
+運転|conducción
+シートベルト|cinturón de seguridad
+レンタカー|coche de alquiler
+乗客|pasajero
+車掌|revisor
+搭乗|embarque (en un avión)
+搭乗口|puerta de embarque
+便|vuelo
+国際線|vuelo internacional
+国内線|vuelo nacional
+パスポート|pasaporte
+ビザ|visado
+入国|entrada (en un país)
+出国|salida (de un país)
+税関|aduana
+手荷物|equipaje de mano
+スーツケース|maleta
+ロッカー|taquilla
+コインロッカー|taquilla de monedas

@@ -1,0 +1,144 @@
+食べ物|comida
+飲み物|bebida
+ご飯|arroz cocido / comida
+朝ご飯|desayuno
+昼ご飯|almuerzo
+晩ご飯|cena
+朝食|desayuno (formal)
+昼食|almuerzo (formal)
+夕食|cena (formal)
+食事|comida (ocasión)
+料理|plato / cocina
+米|arroz (crudo)
+パン|pan
+麺|fideos
+肉|carne
+牛肉|ternera
+豚肉|cerdo
+鶏肉|pollo
+魚|pescado
+卵|huevo
+野菜|verduras
+果物|fruta
+豆腐|tofu
+納豆|natto (soja fermentada)
+味噌|miso
+海苔|nori (alga)
+わかめ|alga wakame
+きのこ|seta
+じゃがいも|patata
+玉ねぎ|cebolla
+人参|zanahoria
+大根|rábano daikon
+きゅうり|pepino
+なす|berenjena
+ねぎ|cebolleta
+キャベツ|repollo
+レタス|lechuga
+トマト|tomate
+ピーマン|pimiento verde
+ほうれん草|espinacas
+かぼちゃ|calabaza
+もやし|brotes de soja
+にんにく|ajo
+しょうが|jengibre
+りんご|manzana
+みかん|mandarina
+バナナ|plátano
+いちご|fresa
+ぶどう|uvas
+桃|melocotón
+梨|pera
+すいか|sandía
+メロン|melón
+レモン|limón
+えび|gamba
+かに|cangrejo
+いか|calamar
+たこ|pulpo
+貝|marisco (conchas)
+まぐろ|atún
+サーモン|salmón
+ハム|jamón
+ソーセージ|salchicha
+チーズ|queso
+バター|mantequilla
+ヨーグルト|yogur
+牛乳|leche
+水|agua
+お湯|agua caliente
+お茶|té
+緑茶|té verde
+紅茶|té negro
+麦茶|té de cebada
+コーヒー|café
+ジュース|zumo
+コーラ|refresco de cola
+お酒|alcohol / sake
+ビール|cerveza
+ワイン|vino
+日本酒|sake
+氷|hielo
+砂糖|azúcar
+塩|sal
+醤油|salsa de soja
+酢|vinagre
+油|aceite
+こしょう|pimienta
+ソース|salsa
+ケチャップ|kétchup
+マヨネーズ|mayonesa
+わさび|wasabi
+だし|caldo (dashi)
+味|sabor
+匂い|olor
+スープ|sopa
+味噌汁|sopa de miso
+サラダ|ensalada
+カレー|curry
+ラーメン|ramen
+うどん|fideos udon
+そば|fideos soba
+パスタ|pasta
+寿司|sushi
+刺身|sashimi
+天ぷら|tempura
+とんかつ|filete de cerdo empanado
+焼き肉|carne a la parrilla
+焼き魚|pescado a la parrilla
+唐揚げ|pollo frito
+餃子|empanadillas (gyoza)
+おにぎり|bola de arroz
+弁当|bento; comida en caja
+丼|bol de arroz
+牛丼|bol de ternera
+お好み焼き|okonomiyaki (tortita salada)
+たこ焼き|takoyaki (bolitas de pulpo)
+鍋|olla caliente / olla
+おでん|oden (guiso)
+ハンバーガー|hamburguesa
+ピザ|pizza
+サンドイッチ|sándwich
+ステーキ|filete
+オムライス|tortilla con arroz
+お菓子|dulces; tentempiés
+ケーキ|pastel
+チョコレート|chocolate
+アイスクリーム|helado
+クッキー|galleta
+あめ|caramelo
+ガム|chicle
+プリン|flan
+団子|dango (bolitas de arroz)
+餅|mochi (pastel de arroz)
+せんべい|galletas de arroz
+ポテト|patatas fritas / patata
+デザート|postre
+おやつ|merienda
+食欲|apetito
+空腹|hambre
+栄養|nutrición
+材料|ingredientes
+生|crudo
+冷凍|congelado
+賞味期限|fecha de consumo preferente

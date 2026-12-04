@@ -1,0 +1,149 @@
+食べる|comer
+飲む|beber
+見る|ver; mirar
+聞く|escuchar / preguntar
+読む|leer
+書く|escribir
+話す|hablar
+言う|decir
+買う|comprar
+売る|vender
+使う|usar
+作る|hacer; fabricar
+寝る|dormir
+起きる|levantarse
+座る|sentarse
+立つ|estar de pie
+歩く|caminar
+走る|correr
+泳ぐ|nadar
+遊ぶ|jugar; salir a divertirse
+働く|trabajar
+休む|descansar / faltar (al trabajo)
+住む|vivir (en un lugar)
+洗う|lavar
+着る|ponerse (ropa de arriba)
+脱ぐ|quitarse (ropa)
+履く|ponerse (zapatos, pantalones)
+かぶる|ponerse (gorro)
+かける|colgar / ponerse (gafas) / hacer (una llamada)
+持つ|sujetar; tener
+取る|tomar; coger
+置く|poner
+入れる|meter
+出す|sacar / entregar
+開ける|abrir
+閉める|cerrar
+つける|encender
+消す|apagar / borrar
+押す|empujar; pulsar
+切る|cortar
+貼る|pegar
+塗る|pintar; untar
+拭く|limpiar (con un trapo)
+磨く|cepillar; pulir
+浴びる|darse (una ducha)
+入る|entrar
+出る|salir
+待つ|esperar
+会う|encontrarse con
+呼ぶ|llamar
+あげる|dar (a otros)
+もらう|recibir
+くれる|dar (a mí)
+貸す|prestar
+借りる|pedir prestado
+返す|devolver
+送る|enviar
+届ける|entregar
+受け取る|recibir; aceptar
+払う|pagar
+選ぶ|elegir
+決める|decidir
+始める|empezar (algo)
+終わる|terminar
+続ける|continuar
+やめる|dejar; abandonar
+止める|parar (algo)
+手伝う|ayudar (con una tarea)
+助ける|ayudar; salvar
+教える|enseñar / decir
+習う|aprender (una habilidad)
+覚える|recordar; memorizar
+忘れる|olvidar
+探す|buscar
+見つける|encontrar
+見せる|mostrar
+調べる|investigar; consultar
+試す|probar
+比べる|comparar
+数える|contar
+並ぶ|hacer cola
+並べる|colocar en fila
+片付ける|ordenar
+掃除する|limpiar
+洗濯する|lavar la ropa
+料理する|cocinar
+買い物する|ir de compras
+散歩する|dar un paseo
+運動する|hacer ejercicio
+勉強する|estudiar
+練習する|practicar
+仕事する|trabajar
+電話する|llamar (por teléfono)
+連絡する|contactar
+予約する|reservar
+注文する|pedir (en un restaurante)
+準備する|preparar
+用意する|prepararse
+確認する|confirmar; comprobar
+説明する|explicar
+質問する|hacer una pregunta
+相談する|consultar; hablar de algo
+紹介する|presentar
+案内する|guiar; mostrar el lugar
+招待する|invitar
+利用する|utilizar
+参加する|participar
+出席する|asistir
+出発する|salir (de viaje)
+到着する|llegar
+運転する|conducir
+結婚する|casarse
+卒業する|graduarse
+入学する|entrar en una escuela
+旅行する|viajar
+見物する|hacer turismo
+食事する|comer (una comida)
+心配する|preocuparse
+安心する|quedarse tranquilo
+失礼する|disculparse; retirarse
+挨拶する|saludar
+返事する|responder
+注意する|tener cuidado / advertir
+世話する|cuidar de
+修理する|reparar
+用事|recado; algo que hacer
+撮る|sacar (una foto)
+歌う|cantar
+踊る|bailar
+弾く|tocar (un instrumento)
+描く|dibujar
+吸う|fumar; aspirar
+噛む|morder; masticar
+触る|tocar (con la mano)
+抱く|abrazar; sostener
+捨てる|tirar (a la basura)
+拾う|recoger
+包む|envolver
+結ぶ|atar / conectar
+飾る|decorar
+育てる|criar; cultivar
+飼う|tener (una mascota)
+植える|plantar
+焼く|asar; hornear
+煮る|cocer a fuego lento
+沸かす|hervir (agua)
+冷やす|enfriar
+温める|calentar
+混ぜる|mezclar

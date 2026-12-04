@@ -1,0 +1,163 @@
+いい|bueno
+良い|bueno (escrito)
+悪い|malo
+大きい|grande
+小さい|pequeño
+高い|alto / caro
+安い|barato
+低い|bajo
+長い|largo
+短い|corto
+広い|amplio; ancho
+狭い|estrecho; apretado
+太い|grueso (redondo)
+細い|fino; delgado
+厚い|grueso (plano)
+薄い|fino / suave (sabor)
+重い|pesado
+軽い|ligero
+新しい|nuevo
+古い|viejo (cosas)
+速い|rápido
+近い|cerca
+遠い|lejos
+暑い|caluroso (tiempo)
+寒い|frío (tiempo)
+熱い|caliente (al tacto)
+冷たい|frío (al tacto)
+暖かい|templado; cálido
+涼しい|fresco
+明るい|luminoso / alegre
+暗い|oscuro
+うるさい|ruidoso
+静か|tranquilo
+賑やか|animado
+綺麗|bonito / limpio
+汚い|sucio
+美しい|hermoso
+可愛い|mono; lindo
+かっこいい|guapo; chulo
+素敵|encantador
+おいしい|delicioso
+まずい|malo de sabor / incómodo
+甘い|dulce
+辛い|picante
+苦い|amargo
+酸っぱい|ácido
+しょっぱい|salado
+濃い|fuerte; espeso (sabor, color)
+硬い|duro
+柔らかい|blando
+丸い|redondo
+四角い|cuadrado
+深い|profundo
+浅い|poco profundo
+難しい|difícil
+易しい|fácil
+優しい|amable; tierno
+簡単|sencillo; fácil
+複雑|complicado
+便利|práctico
+不便|poco práctico
+忙しい|ocupado
+暇|libre (sin ocupaciones)
+大変|duro / terrible
+楽|fácil; cómodo
+大切|importante; valioso
+大事|importante
+重要|importante (formal)
+必要|necesario
+危ない|peligroso
+危険|peligroso (formal)
+安全|seguro
+丈夫|resistente
+大丈夫|bien; vale
+正しい|correcto
+変|raro
+おかしい|extraño / gracioso
+普通|normal; corriente
+特別|especial
+有名|famoso
+人気|popular
+親切|amable; servicial
+丁寧|cortés / cuidadoso
+真面目|serio; aplicado
+正直|honesto
+上手|hábil en
+下手|torpe en
+得意|bueno en; punto fuerte
+苦手|flojo en / que no gusta
+立派|espléndido
+偉い|admirable
+賢い|listo
+厳しい|estricto
+詳しい|detallado / entendido
+珍しい|poco común
+素晴らしい|maravilloso
+ひどい|horrible
+すごい|increíble
+すばやい|rápido; ágil
+眩しい|deslumbrante
+懐かしい|nostálgico
+羨ましい|envidioso
+うまい|rico / hábil
+欲しい|querer (una cosa)
+足りない|no ser suficiente
+少しずつ|poco a poco
+無理|imposible / excesivo
+駄目|no vale; no está permitido
+色々|varios
+様々|diversos (formal)
+自由|libre; libertad
+十分|suficiente
+完全|completo
+確か|seguro / si mal no recuerdo
+本当に|de verdad
+同様|parecido; igualmente
+逆|contrario
+反対|opuesto / oposición
+最高|lo mejor
+最低|lo peor
+最新|lo más nuevo
+最大|lo más grande
+新鮮|fresco
+清潔|limpio; higiénico
+快適|cómodo
+豊か|rico; abundante
+貧しい|pobre
+幸運|afortunado
+不思議|misterioso
+失礼|maleducado
+迷惑|molesto; molestia
+面倒|engorroso
+邪魔|que estorba
+素直|sincero; obediente
+熱心|entusiasta
+穏やか|tranquilo; apacible
+派手|llamativo
+地味|sobrio
+おしゃれ|elegante; a la moda
+盛ん|próspero
+急|urgente / repentino
+単純|simple
+具体的|concreto; específico
+基本的|básico
+一般的|general
+積極的|activo; proactivo
+国際的|internacional
+伝統的|tradicional
+可能|posible
+不可能|imposible
+適当|adecuado / descuidado
+正確|exacto
+明らか|evidente
+主な|principal
+大型|de tamaño grande
+小型|de tamaño pequeño
+空っぽ|vacío
+いっぱい|lleno / mucho
+ぴったり|justo; perfecto
+そっくり|idéntico
+ばらばら|desordenado; disperso
+まっすぐ|recto
+ゆっくり|despacio

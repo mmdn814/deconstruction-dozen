@@ -1,0 +1,104 @@
+日用品|artículos de uso diario
+石鹸|jabón
+ハンドソープ|jabón de manos
+ボディソープ|gel de ducha
+シャンプー|champú
+リンス|acondicionador
+洗剤|detergente
+柔軟剤|suavizante
+歯ブラシ|cepillo de dientes
+歯磨き粉|pasta de dientes
+タオル|toalla
+バスタオル|toalla de baño
+ティッシュ|pañuelos de papel
+トイレットペーパー|papel higiénico
+ウェットティッシュ|toallitas húmedas
+ハンカチ|pañuelo
+マスク|mascarilla
+綿棒|bastoncillo
+爪切り|cortaúñas
+かみそり|cuchilla de afeitar
+くし|peine
+ブラシ|cepillo
+化粧品|cosméticos
+化粧水|tónico facial
+乳液|loción hidratante
+クリーム|crema
+日焼け止め|protector solar
+洗顔料|limpiador facial
+クレンジング|desmaquillante
+パック|mascarilla facial
+口紅|pintalabios
+リップクリーム|bálsamo labial
+ファンデーション|base de maquillaje
+マスカラ|rímel
+香水|perfume
+ハンドクリーム|crema de manos
+目薬|colirio
+湿布|parche medicinal
+絆創膏|tirita
+サプリメント|suplementos
+ビタミン|vitaminas
+コンタクトレンズ|lentillas
+眼鏡|gafas
+生理用品|productos de higiene femenina
+おむつ|pañales
+虫よけ|repelente de insectos
+カイロ|calentador de bolsillo
+傘|paraguas
+かばん|bolso
+リュック|mochila
+水筒|botella de agua
+弁当箱|fiambrera
+ラップ|film transparente
+アルミホイル|papel de aluminio
+スポンジ|esponja
+ふきん|paño de cocina
+雑巾|trapo
+ほうき|escoba
+バケツ|cubo
+ハンガー|percha
+洗濯ばさみ|pinza de la ropa
+包丁|cuchillo de cocina
+まな板|tabla de cortar
+フライパン|sartén
+やかん|hervidor
+お椀|cuenco de sopa
+皿|plato
+缶切り|abrelatas
+栓抜き|abrebotellas
+ライター|mechero
+ろうそく|vela
+電球|bombilla
+延長コード|alargador
+充電器|cargador
+はさみ|tijeras
+カッター|cúter
+のり|pegamento
+テープ|cinta adhesiva
+ひも|cuerda
+輪ゴム|goma elástica
+針|aguja
+糸|hilo
+ボタン|botón
+鉛筆|lápiz
+ペン|bolígrafo
+ボールペン|bolígrafo
+消しゴム|goma de borrar
+ノート|cuaderno
+手帳|agenda
+紙|papel
+封筒|sobre
+はがき|postal
+手紙|carta
+印鑑|sello oficial registrado
+はんこ|sello personal (hanko)
+名刺|tarjeta de visita
+道具|herramienta
+おもちゃ|juguete
+人形|muñeca
+写真|foto
+絵|cuadro; dibujo
+花瓶|jarrón
+灰皿|cenicero
+うちわ|abanico (uchiwa)

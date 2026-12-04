@@ -1,0 +1,110 @@
+場所|lugar
+町|pueblo; ciudad
+街|calles; barrio
+都市|ciudad
+都会|gran ciudad
+田舎|campo
+村|aldea
+市|ciudad (administrativa)
+県|prefectura
+都|metrópoli (Tokio)
+区|distrito
+国内|nacional
+海外|extranjero (fuera del país)
+外国|país extranjero
+日本|Japón
+中国|China
+東京|Tokio
+大阪|Osaka
+京都|Kioto
+北海道|Hokkaido
+沖縄|Okinawa
+アメリカ|Estados Unidos
+韓国|Corea del Sur
+ヨーロッパ|Europa
+アジア|Asia
+世界|mundo
+中心|centro
+郊外|afueras
+地方|regiones (fuera de las grandes ciudades)
+地域|zona; región
+周り|alrededores
+辺|zona; cercanías
+建物|edificio
+ビル|edificio (moderno)
+マンション|bloque de pisos
+家|casa; hogar
+うち|mi casa
+会社|empresa
+学校|escuela
+病院|hospital
+郵便局|oficina de correos
+交番|caseta de policía
+警察署|comisaría
+消防署|parque de bomberos
+市役所|ayuntamiento
+区役所|oficina del distrito
+大使館|embajada
+図書館|biblioteca
+美術館|museo de arte
+博物館|museo
+映画館|cine
+公園|parque
+広場|plaza
+動物園|zoo
+水族館|acuario
+遊園地|parque de atracciones
+神社|santuario sintoísta
+お寺|templo budista
+教会|iglesia
+城|castillo
+温泉|aguas termales
+銭湯|baño público
+ホテル|hotel
+旅館|posada japonesa
+ジム|gimnasio
+プール|piscina
+美容院|peluquería
+床屋|barbería
+クリーニング屋|tintorería
+コインランドリー|lavandería
+工場|fábrica
+事務所|oficina
+会場|recinto; sede
+受付|recepción
+ロビー|vestíbulo
+階段|escaleras
+廊下|pasillo
+屋上|azotea
+地下|sótano; subterráneo
+一階建て|de una planta
+非常口|salida de emergencia
+喫煙所|zona de fumadores
+駐輪場|aparcamiento de bicicletas
+売店|quiosco
+観光地|lugar turístico
+名所|lugar famoso
+景色|paisaje
+眺め|vista
+海|mar
+山|montaña
+川|río
+湖|lago
+島|isla
+森|bosque
+林|arboleda
+畑|campo (de cultivo)
+田んぼ|arrozal
+庭|jardín; patio
+海岸|costa
+浜|playa
+池|estanque
+谷|valle
+ここら辺|por aquí
+どこにも|en ninguna parte (con negación)
+あちこち|aquí y allá
+全国|todo el país
+国際|internacional
+現地|local; en el lugar
+地元|tierra natal; zona local
+故郷|pueblo natal

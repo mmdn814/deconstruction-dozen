@@ -1,0 +1,102 @@
+天気|tiempo (meteorológico)
+天気予報|previsión del tiempo
+晴れ|soleado
+曇り|nublado
+雨|lluvia
+雪|nieve
+風|viento
+台風|tifón
+雷|trueno
+嵐|tormenta
+霧|niebla
+虹|arcoíris
+大雨|lluvia intensa
+梅雨|estación de lluvias
+夕立|chubasco de la tarde
+気温|temperatura (del aire)
+温度|temperatura
+湿度|humedad
+気候|clima
+蒸し暑い|caluroso y húmedo
+空|cielo
+雲|nube
+太陽|sol
+星|estrella
+宇宙|espacio; universo
+地球|la Tierra
+光|luz
+影|sombra
+空気|aire
+火|fuego
+煙|humo
+土|tierra (suelo)
+石|piedra
+岩|roca
+砂|arena
+波|ola
+自然|naturaleza
+環境|medio ambiente
+植物|planta
+木|árbol
+花|flor
+草|hierba
+葉|hoja
+枝|rama
+根|raíz
+種|semilla
+実|fruto
+桜|flor del cerezo
+梅|ciruelo (flor)
+松|pino
+竹|bambú
+紅葉|hojas de otoño
+花見|fiesta para ver los cerezos
+動物|animal
+犬|perro
+猫|gato
+鳥|pájaro
+馬|caballo
+牛|vaca
+豚|cerdo
+羊|oveja
+鶏|gallina
+猿|mono
+熊|oso
+鹿|ciervo
+狐|zorro
+うさぎ|conejo
+ねずみ|ratón; rata
+象|elefante
+ライオン|león
+虎|tigre
+パンダ|panda
+蛇|serpiente
+かえる|rana
+亀|tortuga
+虫|insecto; bicho
+蚊|mosquito
+ハエ|mosca
+蜂|abeja
+蝶|mariposa
+ゴキブリ|cucaracha
+くも|araña
+ペット|mascota
+鳴く|hacer su sonido (animales)
+咲く|florecer
+枯れる|marchitarse
+散る|caer (pétalos)
+暑さ|calor
+寒さ|frío
+災害|desastre
+津波|tsunami
+洪水|inundación
+警報|alerta
+注意報|aviso
+エネルギー|energía
+資源|recursos
+ガラス|vidrio
+金属|metal
+鉄|hierro
+金|oro
+銀|plata
+プラスチック|plástico

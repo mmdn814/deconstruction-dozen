@@ -1,0 +1,143 @@
+行く|ir
+来る|venir
+帰る|volver a casa
+戻る|regresar
+着く|llegar
+通る|pasar por
+渡る|cruzar (una calle, un río)
+曲がる|girar
+進む|avanzar
+止まる|pararse
+泊まる|alojarse (una noche)
+乗る|subir (a un vehículo); montar
+降りる|bajar (de un vehículo) / descender
+乗り換える|hacer transbordo
+登る|escalar
+上がる|subir; elevarse
+下がる|bajar / retroceder
+上げる|levantar
+下げる|bajar (algo)
+飛ぶ|volar / saltar
+落ちる|caer
+落とす|dejar caer
+倒れる|caerse; desplomarse
+転ぶ|tropezar y caerse
+滑る|resbalar
+逃げる|huir
+追う|perseguir
+急ぐ|darse prisa
+迷う|perderse / dudar
+寄る|pasar por / acercarse
+通う|ir regularmente (a la escuela, al trabajo)
+向かう|dirigirse a
+出かける|salir
+迎える|recibir; ir a buscar
+見送る|despedir
+連れる|llevar (a alguien) consigo
+運ぶ|llevar; transportar
+動く|moverse
+動かす|mover (algo); manejar
+回る|girar; dar vueltas
+回す|girar (algo)
+移る|trasladarse; cambiar
+引っ越す|mudarse
+離れる|alejarse; separarse
+近づく|acercarse
+集まる|reunirse
+集める|reunir; coleccionar
+別れる|separarse; romper (una pareja)
+変わる|cambiar
+変える|cambiar (algo)
+代わる|sustituir
+増える|aumentar
+増やす|aumentar (algo)
+減る|disminuir
+減らす|reducir
+始まる|comenzar
+続く|continuar
+残る|quedar; permanecer
+残す|dejar (atrás)
+無くなる|acabarse; desaparecer
+無くす|perder (algo)
+消える|desaparecer / apagarse (una luz)
+現れる|aparecer
+生まれる|nacer
+死ぬ|morir
+亡くなる|fallecer
+生きる|vivir
+育つ|crecer
+起こる|ocurrir
+起こす|despertar (a alguien) / causar
+開く|abrirse
+閉まる|cerrarse
+開く|abrir (algo) / celebrar (una reunión)
+閉じる|cerrar (algo)
+付く|pegarse / encenderse (una luz)
+壊れる|romperse
+壊す|romper (algo)
+割れる|agrietarse; romperse
+割る|romper / dividir
+折れる|partirse
+折る|doblar / romper
+破れる|rasgarse
+切れる|cortarse / agotarse
+汚れる|ensuciarse
+濡れる|mojarse
+乾く|secarse
+冷える|enfriarse
+温まる|calentarse
+焼ける|asarse / broncearse
+沸く|hervir
+溶ける|derretirse
+凍る|congelarse
+燃える|arder
+曇る|nublarse
+晴れる|despejarse
+降る|caer (lluvia, nieve)
+止む|parar (la lluvia)
+吹く|soplar (el viento)
+光る|brillar
+鳴る|sonar
+揺れる|temblar; balancearse
+流れる|fluir
+流す|tirar de la cadena; dejar correr
+浮かぶ|flotar / venir a la mente
+沈む|hundirse
+伸びる|estirarse; crecer
+伸ばす|estirar (algo); alargar
+縮む|encogerse
+広がる|extenderse
+広げる|desplegar
+重なる|superponerse
+揃う|estar todo; estar completo
+足りる|ser suficiente
+余る|sobrar
+過ぎる|pasar / ser demasiado
+経つ|pasar (el tiempo)
+間違える|equivocarse
+間違う|estar equivocado
+合う|quedar bien; coincidir
+似る|parecerse
+違う|ser diferente; estar mal
+決まる|decidirse
+見つかる|encontrarse (ser hallado)
+見える|verse
+聞こえる|oírse
+分かれる|dividirse; bifurcarse
+込む|estar lleno de gente
+空く|quedar libre; desocuparse
+空く|vaciarse / tener hambre
+済む|terminarse
+片付く|quedar ordenado
+直る|arreglarse
+直す|arreglar / corregir
+治る|curarse
+治す|curar; tratar
+出来上がる|quedar terminado; estar listo
+届く|llegar (un envío) / alcanzar
+受ける|recibir / hacer (un examen)
+当たる|acertar / ganar (un premio)
+ぶつかる|chocar con
+触れる|tocar
+掛かる|tardar; costar (tiempo, dinero) / colgar
+要る|necesitar

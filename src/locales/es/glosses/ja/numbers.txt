@@ -1,0 +1,109 @@
+零|cero
+ゼロ|cero
+一|uno
+二|dos
+三|tres
+四|cuatro
+五|cinco
+六|seis
+七|siete
+八|ocho
+九|nueve
+十|diez
+十一|once
+十二|doce
+二十|veinte
+三十|treinta
+四十|cuarenta
+五十|cincuenta
+百|cien
+三百|trescientos
+六百|seiscientos
+八百|ochocientos
+千|mil
+三千|tres mil
+八千|ocho mil
+一万|diez mil
+十万|cien mil
+百万|un millón
+億|cien millones
+一つ|uno (cosa)
+二つ|dos (cosas)
+三つ|tres (cosas)
+四つ|cuatro (cosas)
+五つ|cinco (cosas)
+六つ|seis (cosas)
+七つ|siete (cosas)
+八つ|ocho (cosas)
+九つ|nueve (cosas)
+十|diez (cosas)
+一人|una persona
+二人|dos personas
+三人|tres personas
+何人|cuántas personas
+一個|uno (objeto pequeño)
+一枚|uno (cosa plana)
+一本|uno (cosa alargada; botella)
+一杯|una taza / lleno
+一冊|uno (libro)
+一台|uno (máquina, coche)
+一匹|uno (animal pequeño)
+一回|una vez
+一度|una vez / un grado
+一番|primero; el más
+一階|primera planta (planta baja)
+二階|segunda planta (primer piso)
+一円|un yen
+百円|100 yenes
+千円|1000 yenes
+一万円|10 000 yenes
+円|yen
+ドル|dólar
+元|yuan
+番号|número
+数|número; cantidad
+数字|cifra; número
+番|n.º … / el turno de alguien
+号|n.º … (edición, habitación)
+個|contador de objetos pequeños
+枚|contador de cosas planas
+冊|contador de libros
+台|contador de máquinas y coches
+匹|contador de animales pequeños
+人|contador de personas
+回|veces
+階|planta; piso
+歳|años (de edad)
+倍|veces (múltiplo)
+半|y media; mitad
+パーセント|por ciento
+キロ|kilo / kilómetro
+グラム|gramo
+メートル|metro
+センチ|centímetro
+リットル|litro
+ページ|página
+何個|cuántos (objetos pequeños)
+何枚|cuántos (cosas planas)
+何本|cuántos (cosas alargadas; botellas)
+何回|cuántas veces
+何階|qué planta
+何番|qué número
+何歳|cuántos años
+多い|muchos
+少ない|pocos
+たくさん|mucho
+少し|un poco
+ちょっと|un poco / un momento
+もっと|más
+全部で|en total
+両方|los dos
+最初|primero; principio
+最後|último
+次|siguiente
+一つ目|el primero
+二番目|el segundo
+合計|total
+計算|cálculo
+足す|sumar
+引く|restar / tirar de

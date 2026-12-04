@@ -1,0 +1,81 @@
+携帯|móvil
+携帯電話|teléfono móvil (forma completa)
+スマホ|smartphone
+スマートフォン|smartphone (forma completa)
+パソコン|ordenador
+ノートパソコン|portátil
+タブレット|tableta
+画面|pantalla
+キーボード|teclado
+マウス|ratón
+プリンター|impresora
+カメラ|cámara
+イヤホン|auriculares
+充電|carga (batería)
+バッテリー|batería
+電源|fuente de alimentación
+インターネット|internet
+ネット|la red; en línea
+Wi-Fi|wifi
+回線|línea; conexión
+通信|comunicación; datos
+電波|señal; cobertura
+圏外|sin cobertura
+サイト|sitio web
+ホームページ|página web
+アプリ|aplicación
+ソフト|programa (software)
+システム|sistema
+アカウント|cuenta
+パスワード|contraseña
+暗証番号|PIN
+ログイン|iniciar sesión
+登録|registro
+設定|ajustes
+検索|búsqueda
+入力|introducción de datos
+保存|guardar
+削除|borrar
+送信|enviar
+受信|recibir
+ダウンロード|descargar
+アップロード|subir
+インストール|instalar
+アップデート|actualizar
+再起動|reiniciar
+クリック|hacer clic
+タップ|tocar (la pantalla)
+メッセージ|mensaje
+メールアドレス|correo electrónico (dirección)
+電話番号|número de teléfono
+通話|llamada
+着信|llamada entrante
+留守番電話|buzón de voz
+通知|notificación
+動画|vídeo
+画像|imagen
+音声|audio; voz
+ビデオ|vídeo (grabación)
+SNS|redes sociales
+ライン|LINE (app de mensajería)
+投稿|publicación
+コメント|comentario
+フォロー|seguir
+ブログ|blog
+オンライン|en línea
+リンク|enlace
+QRコード|código QR
+ウイルス対策|antivirus
+エラー|error
+バグ|fallo informático
+容量|capacidad; almacenamiento
+機能|función
+操作|manejo; operación
+機械|máquina
+ロボット|robot
+AI|IA
+デジタル|digital
+料金プラン|plan de tarifa
+SIMカード|tarjeta SIM
+機種|modelo (de aparato)
+最新型|último modelo

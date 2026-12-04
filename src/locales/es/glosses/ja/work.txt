@@ -1,0 +1,147 @@
+仕事|trabajo
+職場|lugar de trabajo
+オフィス|oficina
+企業|empresa
+本社|sede central
+支店|sucursal
+部署|departamento
+営業|ventas
+人事|recursos humanos
+経理|contabilidad
+総務|asuntos generales
+社員|empleado
+正社員|empleado fijo
+アルバイト|trabajo a tiempo parcial
+バイト|curro a tiempo parcial (informal)
+パート|trabajador a tiempo parcial
+派遣|trabajo temporal (por agencia)
+上司|jefe
+部下|subordinado
+同僚|compañero de trabajo
+先輩|compañero veterano
+後輩|compañero más nuevo
+部長|jefe de departamento
+課長|jefe de sección
+係長|jefe de equipo
+担当|encargado de
+担当者|persona responsable
+新人|novato
+取引先|empresa cliente; socio comercial
+お客様|cliente (cortés)
+会議|reunión
+会議室|sala de reuniones
+打ち合わせ|reunión de trabajo
+ミーティング|reunión
+プレゼン|presentación
+資料|materiales; documentos
+書類|documentos; papeleo
+報告書|informe escrito
+企画|plan; proyecto
+計画|plan
+提案|propuesta
+報告|informe
+連絡|contacto
+相談|consulta
+確認|confirmación; comprobación
+指示|instrucciones
+依頼|encargo
+返事|respuesta
+返信|respuesta (mensaje)
+締め切り|fecha límite
+納期|fecha de entrega
+予算|presupuesto
+見積もり|presupuesto; cotización
+請求書|factura
+売上|ventas (facturación)
+利益|beneficio
+目標|objetivo
+成果|logros
+結果|resultado
+原因|causa
+問題|problema
+課題|tarea pendiente; reto
+対応|respuesta; gestión
+対策|medida
+改善|mejora
+進捗|avance
+状況|situación
+予定表|agenda
+スケジュール|horario
+出勤|ir a trabajar
+退勤|salir del trabajo
+通勤|ir y volver del trabajo
+残業|horas extra
+出張|viaje de negocios
+休暇|vacaciones; permiso
+有給|vacaciones pagadas
+早退|salir antes
+遅刻|llegar tarde
+欠勤|ausencia del trabajo
+在宅勤務|trabajo desde casa
+テレワーク|teletrabajo
+就職|conseguir trabajo
+転職|cambiar de trabajo
+退職|dejar el trabajo; jubilarse
+面接|entrevista
+履歴書|currículum
+採用|contratación
+研修|formación
+経験|experiencia
+能力|capacidad
+責任|responsabilidad
+役割|papel; función
+立場|posición; punto de vista
+ボーナス|paga extra
+時給|sueldo por hora
+月給|sueldo mensual
+交通費|ayuda para el transporte
+経費|gastos
+署名|firma
+印刷|impresión
+コピー|copia
+ファイル|archivo; carpeta
+データ|datos
+メール|correo electrónico
+添付|archivo adjunto
+件名|asunto (correo)
+宛先|destinatario
+電話|teléfono
+内線|extensión (teléfono)
+伝言|mensaje (recado)
+不在|ausente; no está
+外出中|fuera de la oficina
+会議中|en una reunión
+至急|urgente
+念のため|por si acaso
+お世話になっております|gracias por su apoyo (saludo en correos de empresa)
+よろしくお願いいたします|muchas gracias de antemano (muy cortés)
+申し訳ありません|lo siento mucho
+かしこまりました|por supuesto (a clientes)
+承知しました|entendido (cortés)
+お待たせしました|perdone la espera
+恐れ入ります|disculpe; muchas gracias (muy cortés)
+ご確認ください|por favor, compruébelo
+ご連絡ください|por favor, contácteme
+お手数ですが|perdone la molestia, pero
+少々|un poco; un momento
+弊社|nuestra empresa (humilde)
+御社|su empresa (cortés)
+契約社員|empleado con contrato temporal
+プロジェクト|proyecto
+チーム|equipo
+リーダー|líder
+マネージャー|gerente
+ビジネス|negocios
+産業|industria
+経済|economía
+貿易|comercio
+輸出|exportación
+輸入|importación
+生産|producción
+販売|venta
+開発|desarrollo
+技術|tecnología; técnica
+品質|calidad
+競争|competencia
+成功|éxito
+失敗|fracaso

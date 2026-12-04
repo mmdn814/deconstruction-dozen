@@ -1,0 +1,100 @@
+家族|familia
+両親|padres
+親|padre o madre; padres
+父|(mi) padre
+母|(mi) madre
+お父さん|papá / el padre (de alguien)
+お母さん|mamá / la madre (de alguien)
+兄|(mi) hermano mayor
+姉|(mi) hermana mayor
+弟|hermano menor
+妹|hermana menor
+お兄さん|hermano mayor (cortés)
+お姉さん|hermana mayor (cortés)
+兄弟|hermanos
+姉妹|hermanas
+祖父|(mi) abuelo
+祖母|(mi) abuela
+おじいさん|abuelo / señor mayor
+おばあさん|abuela / señora mayor
+おじさん|tío / señor de mediana edad
+おばさん|tía / señora de mediana edad
+夫|(mi) marido
+妻|(mi) esposa
+主人|marido / dueño
+奥さん|esposa (de alguien)
+夫婦|matrimonio (pareja)
+子供|niño
+息子|hijo
+娘|hija
+赤ちゃん|bebé
+孫|nieto
+いとこ|primo
+親戚|parientes
+男|hombre; varón
+女|mujer
+男の人|hombre
+女の人|mujer
+男の子|niño (chico)
+女の子|niña
+男性|varón (cortés)
+女性|mujer (cortés)
+大人|adulto
+若者|jóvenes
+お年寄り|persona mayor
+友達|amigo
+友人|amigo (formal)
+親友|mejor amigo
+恋人|novio; novia; pareja
+彼氏|novio
+知り合い|conocido
+仲間|compañero
+相手|la otra persona; pareja
+他人|los demás; desconocido
+外国人|extranjero
+日本人|japonés (persona)
+中国人|chino (persona)
+客|invitado; cliente
+お客さん|cliente; invitado (cortés)
+店員|dependiente
+先生|profesor / doctor
+学生|estudiante
+医者|médico
+看護師|enfermero
+警察官|policía
+駅員|empleado de la estación
+運転手|conductor
+会社員|oficinista
+社長|presidente de la empresa
+店長|encargado de la tienda
+大家|casero
+隣の人|la persona de al lado; vecino
+近所|vecindario
+名前|nombre
+苗字|apellido
+年齢|edad
+性別|sexo; género
+住所|dirección
+出身|origen; de dónde eres
+国|país
+国籍|nacionalidad
+独身|soltero
+結婚|matrimonio
+離婚|divorcio
+さん|señor / señora
+ちゃん|-chan (cariñoso)
+君|-kun (para chicos y menores)
+様|señor / señora (muy cortés)
+氏|señor (formal)
+方|personas (plural cortés)
+たち|sufijo de plural
+皆|todos
+全員|todos los miembros
+人々|gente
+人間|ser humano
+本人|la persona en cuestión
+お互い|mutuamente
+一人で|solo; por sí mismo
+二人で|los dos; juntos
+一緒に|juntos
+関係|relación

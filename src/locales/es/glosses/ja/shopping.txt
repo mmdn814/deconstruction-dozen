@@ -1,0 +1,109 @@
+買い物|compras
+店|tienda
+お店|tienda (cortés)
+スーパー|supermercado
+デパート|grandes almacenes
+商店街|calle comercial
+市場|mercado
+売り場|zona de venta; mostrador
+百円ショップ|tienda de 100 yenes
+薬局|farmacia
+ドラッグストア|droguería
+本屋|librería
+花屋|floristería
+パン屋|panadería
+八百屋|frutería
+肉屋|carnicería
+魚屋|pescadería
+電気屋|tienda de electrónica
+自動販売機|máquina expendedora
+値段|precio
+価格|precio (formal)
+料金|tarifa
+代金|importe (de la compra)
+税金|impuesto
+消費税|impuesto al consumo
+税込み|impuestos incluidos
+税抜き|sin impuestos
+免税|libre de impuestos
+無料|gratis
+有料|de pago
+割引|descuento
+半額|mitad de precio
+セール|rebajas
+特売|oferta especial
+お得|buen precio; ganga
+安売り|venta a precio rebajado
+値引き|rebaja del precio
+クーポン|cupón
+ポイント|puntos
+お金|dinero
+小銭|suelto; monedas
+お札|billete
+硬貨|moneda
+財布|cartera
+クレジットカード|tarjeta de crédito
+支払い|pago
+現金払い|pago en efectivo
+両替|cambio de divisas
+銀行|banco
+口座|cuenta bancaria
+通帳|libreta del banco
+貯金|ahorros
+給料|sueldo
+収入|ingresos
+借金|deuda
+節約|ahorro (de dinero)
+無駄遣い|derroche
+商品|producto; mercancía
+品物|artículo
+製品|producto (fabricado)
+新品|nuevo a estrenar
+中古|de segunda mano
+在庫|existencias
+売り切れ|agotado
+品切れ|sin existencias
+人気商品|producto popular
+限定|edición limitada
+見本|muestra
+サイズ|talla
+色|color
+種類|tipo
+形|forma
+大きさ|tamaño
+重さ|peso
+長さ|longitud
+試着|probarse ropa
+試着室|probador
+返品|devolución
+交換|cambio (de un artículo)
+保証|garantía
+包装|envoltorio
+プレゼント|regalo
+お土産|recuerdo (de viaje)
+贈り物|obsequio
+ギフト|regalo
+紙袋|bolsa de papel
+箱|caja
+かご|cesta
+カート|carrito
+エスカレーター|escalera mecánica
+エレベーター|ascensor
+入口|entrada
+出口|salida
+営業時間|horario de apertura
+開店|apertura (de una tienda)
+閉店|cierre (de una tienda)
+定休日|día de cierre semanal
+通販|venta por internet; por correo
+送料|gastos de envío
+配達|reparto
+宅配便|mensajería
+荷物|paquete / equipaje
+届け先|dirección de entrega
+着払い|contra reembolso (paga el destinatario)
+受け取り|recogida; recepción
+サービス|servicio / algo gratis
+安物|cosa barata
+高級|de lujo
+ブランド|marca

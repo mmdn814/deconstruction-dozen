@@ -1,0 +1,124 @@
+思う|pensar; creer
+考える|pensar en; considerar
+知る|saber; conocer
+分かる|entender
+信じる|creer
+疑う|dudar
+思い出す|recordar; acordarse
+気づく|darse cuenta
+気をつける|tener cuidado
+願う|desear
+望む|esperar; desear
+祈る|rezar
+期待する|esperar; tener ilusión
+想像する|imaginar
+理解する|comprender (formal)
+判断する|juzgar
+反対する|oponerse
+賛成する|estar de acuerdo
+比較する|comparar (formal)
+経験する|vivir una experiencia
+成功する|tener éxito
+失敗する|fracasar
+努力する|esforzarse
+頑張る|dar lo mejor de uno
+挑戦する|afrontar un reto
+諦める|rendirse
+伝える|transmitir; comunicar
+答える|responder
+尋ねる|preguntar
+訪ねる|visitar
+頼む|pedir un favor / pedir (comida)
+断る|rechazar
+謝る|pedir perdón
+許す|perdonar / permitir
+褒める|elogiar
+叱る|regañar
+誘う|invitar
+勧める|recomendar / aconsejar
+知らせる|avisar; informar
+約束する|prometer
+守る|cumplir (una promesa) / proteger
+破る|romper (una regla) / rasgar
+騙す|engañar
+話し合う|hablar de algo; discutir
+しゃべる|charlar
+叫ぶ|gritar
+黙る|callarse
+通じる|entenderse / conectar
+訳す|traducir
+翻訳する|traducir (textos)
+通訳する|interpretar (oral)
+発音する|pronunciar
+表す|expresar; mostrar
+示す|mostrar; indicar
+指す|señalar
+呼びかける|llamar a; hacer un llamamiento
+付き合う|salir con alguien / acompañar
+仲良くする|llevarse bien
+喧嘩する|pelearse; discutir
+いじめる|acosar
+笑わせる|hacer reír
+驚かす|sorprender
+感謝する|agradecer
+尊敬する|respetar
+遠慮する|contenerse / rechazar con cortesía
+応援する|animar; apoyar
+協力する|cooperar
+競争する|competir
+勝つ|ganar
+負ける|perder
+戦う|luchar
+選択する|elegir (formal)
+決定する|decidir (formal)
+計画する|planear
+予想する|prever
+予定する|programar
+希望する|desear; querer
+目指す|aspirar a
+進める|hacer avanzar
+中止する|cancelar
+変更する|cambiar (un plan)
+完成する|completar
+実行する|llevar a cabo
+解決する|resolver
+発見する|descubrir
+発表する|anunciar; presentar
+研究する|investigar (científicamente)
+調査する|investigar; examinar
+検討する|estudiar; examinar (una propuesta)
+提案する|proponer
+報告する|informar
+許可する|permitir
+禁止する|prohibir
+命令する|ordenar; mandar
+指示する|dar instrucciones
+依頼する|solicitar
+要求する|exigir
+主張する|afirmar; sostener
+議論する|debatir
+会話する|conversar
+表現する|expresar
+意味する|significar
+感動する|emocionarse
+満足する|quedar satisfecho
+後悔する|arrepentirse
+反省する|reflexionar (sobre los errores)
+迷惑する|sentirse molestado
+苦労する|pasarlo mal
+成長する|crecer; madurar
+生活する|vivir (el día a día)
+暮らす|vivir; arreglárselas
+過ごす|pasar (el tiempo)
+楽しむ|disfrutar
+味わう|saborear
+感心する|admirar
+注目する|fijarse en
+集中する|concentrarse
+確かめる|asegurarse
+認める|admitir; reconocer
+受け入れる|aceptar
+任せる|confiar (algo) a alguien
+役に立つ|ser útil
+気を使う|ser considerado; preocuparse por los demás
+やる|hacer (informal)

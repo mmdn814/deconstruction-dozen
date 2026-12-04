@@ -8,8 +8,10 @@ A free, open-source tool for **anyone learning a foreign language from zero**: s
 |---|---|
 | 中文 (Chinese) | English, Japanese, Spanish |
 | English | Japanese, Spanish |
-| 日本語 (Japanese) | coming soon |
-| Español (Spanish) | coming soon |
+| 日本語 (Japanese) | English, Spanish (Beta) |
+| Español (Spanish) | English, Japanese (Beta) |
+
+Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome.
 
 - Use it online: <https://mmdn814.github.io/deconstruction-dozen/> (on a phone, “Add to Home Screen” to use it like an app)
 - Anyone may adapt this repository into whatever they like. **The only requirements are credit and sharing it the same way**; see “License” below.
@@ -119,6 +121,7 @@ src/locales/en/
     langMap.js                Overview charts
     sentences.js              12 key sentences: literal gloss, translation, linking lines, traps; Build scenarios
     misc.js                   tense / expansion glosses, role-play personas, word theme names
+    ladder.js                 titles and tips of the 40 everyday-sentence lessons
   glosses/<target>/<theme>.txt  word glosses, one `word|gloss` per line, in the same order as the word list
 ```
 

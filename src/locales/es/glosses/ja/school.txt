@@ -1,0 +1,116 @@
+勉強|estudio
+学習|aprendizaje (formal)
+教育|educación
+小学校|escuela primaria
+中学校|escuela secundaria (primer ciclo)
+高校|instituto; bachillerato
+大学|universidad
+大学院|posgrado
+専門学校|escuela de formación profesional
+日本語学校|escuela de japonés
+幼稚園|guardería; parvulario
+保育園|guardería
+教室|aula
+授業|clase
+講義|conferencia; clase magistral
+クラス|clase (grupo)
+宿題|deberes
+試験|examen
+テスト|prueba
+受験|presentarse a un examen de acceso
+合格|aprobado
+不合格|suspenso
+成績|notas
+点|puntos
+満点|nota máxima
+質問|pregunta
+答え|respuesta
+問い|pregunta (escrita)
+練習|práctica
+復習|repaso
+予習|preparación de la clase
+暗記|memorización
+研究|investigación
+論文|tesis; artículo
+レポート|trabajo escrito
+発表|presentación
+卒業|graduación
+入学|ingreso en una escuela
+留学|estudiar en el extranjero
+留学生|estudiante internacional
+生徒|alumno
+大学生|estudiante universitario
+高校生|estudiante de bachillerato
+教師|profesor
+教授|catedrático
+同級生|compañero de clase
+クラスメート|compañero de clase
+学年|curso; año escolar
+学期|trimestre; semestre
+時間割|horario de clases
+出席|asistencia
+欠席|falta (ausencia)
+教科書|libro de texto
+参考書|libro de consulta
+辞書|diccionario
+本|libro
+小説|novela
+漫画|manga; cómic
+文|oración; frase
+文章|texto
+文法|gramática
+単語|palabra; vocabulario
+言葉|palabra; lenguaje
+言語|idioma (formal)
+意味|significado
+発音|pronunciación
+漢字|kanji
+ひらがな|hiragana
+カタカナ|katakana
+ローマ字|rōmaji (letras latinas)
+文字|letra; carácter
+字|letra; caligrafía
+読み方|cómo se lee
+書き方|cómo se escribe
+使い方|cómo se usa
+会話|conversación
+作文|redacción
+翻訳|traducción
+通訳|interpretación
+敬語|lenguaje honorífico
+方言|dialecto
+日本語|japonés (idioma)
+中国語|chino (idioma)
+英語|inglés
+外国語|lengua extranjera
+母語|lengua materna
+科目|asignatura
+数学|matemáticas
+国語|lengua (asignatura)
+理科|ciencias (asignatura)
+科学|ciencia
+歴史|historia
+地理|geografía
+社会|sociedad / ciencias sociales
+音楽|música
+美術|dibujo; arte
+体育|educación física
+文化|cultura
+知識|conocimiento
+常識|sentido común
+情報|información
+説明|explicación
+例|ejemplo
+内容|contenido
+方法|método
+理由|razón
+目的|objetivo
+基本|lo básico
+初級|nivel inicial
+中級|nivel intermedio
+上級|nivel avanzado
+レベル|nivel
+黒板|pizarra
+学費|matrícula
+奨学金|beca
+部活|actividades de club escolar

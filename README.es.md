@@ -8,8 +8,10 @@ Una herramienta gratuita y de código abierto para **cualquier persona que apren
 |---|---|
 | 中文 (chino) | inglés, japonés, español |
 | English (inglés) | japonés, español |
-| 日本語 (japonés) | próximamente |
-| Español | próximamente |
+| 日本語 (japonés) | inglés, español (Beta) |
+| Español | inglés, japonés (Beta) |
+
+Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones.
 
 - Úsala en línea: <https://mmdn814.github.io/deconstruction-dozen/> (en el móvil, «Añadir a pantalla de inicio» para usarla como una app)
 - Cualquiera puede adaptar este repositorio como quiera. **Los únicos requisitos son citar la fuente y compartirlo de la misma forma**; consulta «Licencia» más abajo.
@@ -119,6 +121,7 @@ src/locales/en/
     langMap.js                láminas de la vista general
     sentences.js              12 frases clave: traducción literal, traducción natural, líneas de unión, trampas; situaciones de «Construir»
     misc.js                   traducciones de tiempos y ampliaciones, personajes del juego de rol, nombres de temas de palabras
+    ladder.js                 títulos y notas de las 40 lecciones de frases cotidianas
   glosses/<idioma>/<tema>.txt   traducción de palabras, una `palabra|traducción` por línea, en el mismo orden que la lista
 ```
 

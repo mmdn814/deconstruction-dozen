@@ -1,0 +1,123 @@
+部屋|habitación
+アパート|piso (edificio pequeño)
+一戸建て|casa unifamiliar
+賃貸|alquiler
+不動産屋|inmobiliaria
+物件|inmueble (en alquiler o venta)
+間取り|distribución
+ワンルーム|estudio
+家賃|alquiler (mensual)
+敷金|fianza
+礼金|key money (pago no reembolsable)
+管理費|gastos de administración
+共益費|gastos de comunidad
+更新|renovación
+契約|contrato
+契約書|contrato escrito
+保証人|avalista
+入居|entrar a vivir
+退去|dejar el piso
+引っ越し|mudanza
+内見|visita a un piso
+築年数|antigüedad del edificio
+駅近|cerca de la estación
+日当たり|luz solar
+南向き|orientado al sur
+玄関|entrada (recibidor)
+リビング|salón
+寝室|dormitorio
+台所|cocina
+キッチン|cocina
+お風呂|baño (bañera)
+浴室|cuarto de baño (formal)
+シャワー|ducha
+洗面所|lavabo
+ベランダ|balcón
+押し入れ|armario empotrado (japonés)
+クローゼット|armario
+畳|tatami
+和室|habitación japonesa
+洋室|habitación occidental
+床|suelo
+壁|pared
+天井|techo
+屋根|tejado
+窓|ventana
+戸|puerta (corredera)
+鍵|llave / cerradura
+カーテン|cortina
+家具|muebles
+机|escritorio
+テーブル|mesa
+椅子|silla
+ソファ|sofá
+ベッド|cama
+布団|futón
+毛布|manta
+枕|almohada
+棚|estante
+本棚|estantería
+引き出し|cajón
+たんす|cómoda
+鏡|espejo
+時計|reloj
+電気|electricidad / luz
+電灯|luz eléctrica
+スイッチ|interruptor
+コンセント|enchufe
+電池|pila
+家電|electrodomésticos
+冷蔵庫|nevera
+電子レンジ|microondas
+炊飯器|arrocera
+洗濯機|lavadora
+掃除機|aspiradora
+エアコン|aire acondicionado
+暖房|calefacción
+冷房|refrigeración
+扇風機|ventilador
+ストーブ|estufa
+テレビ|televisión
+ドライヤー|secador
+アイロン|plancha
+ガス|gas
+水道|suministro de agua
+光熱費|gastos de luz, agua y gas
+電気代|factura de la luz
+水道代|factura del agua
+ガス代|factura del gas
+ごみ|basura
+ごみ箱|cubo de basura
+ごみ袋|bolsa de basura
+燃えるごみ|basura combustible
+燃えないごみ|basura no combustible
+資源ごみ|reciclables
+粗大ごみ|basura voluminosa
+分別|separación (de basura)
+収集日|día de recogida
+掃除|limpieza
+洗濯|colada
+洗濯物|ropa para lavar
+干す|tender
+畳む|doblar
+家事|tareas de casa
+留守|estar fuera de casa
+騒音|ruido
+隣人|vecino
+管理人|conserje
+郵便受け|buzón
+インターホン|interfono
+オートロック|portal con cierre automático
+合鍵|llave de repuesto
+水漏れ|fuga de agua
+故障|avería
+修理|reparación
+停電|apagón
+火事|incendio
+地震|terremoto
+避難|evacuación
+非常用|de emergencia
+生活|vida; vida diaria
+暮らし|modo de vida
+一人暮らし|vivir solo
+実家|casa de los padres

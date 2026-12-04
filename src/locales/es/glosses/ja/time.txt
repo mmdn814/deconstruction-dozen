@@ -1,0 +1,131 @@
+今|ahora
+今日|hoy
+明日|mañana
+昨日|ayer
+明後日|pasado mañana
+一昨日|anteayer
+毎日|todos los días
+今朝|esta mañana
+今晩|esta tarde-noche
+今夜|esta noche
+朝|mañana (parte del día)
+昼|mediodía / de día
+夕方|atardecer
+夜|noche
+晩|noche (tarde)
+夜中|medianoche
+午前|a. m.; por la mañana
+午後|p. m.; por la tarde
+毎朝|todas las mañanas
+毎晩|todas las noches
+今週|esta semana
+来週|la semana que viene
+先週|la semana pasada
+毎週|todas las semanas
+週末|fin de semana
+平日|día laborable
+今月|este mes
+来月|el mes que viene
+先月|el mes pasado
+毎月|todos los meses
+今年|este año
+来年|el año que viene
+去年|el año pasado
+毎年|todos los años
+月曜日|lunes
+火曜日|martes
+水曜日|miércoles
+木曜日|jueves
+金曜日|viernes
+土曜日|sábado
+日曜日|domingo
+何曜日|qué día de la semana
+一月|enero
+二月|febrero
+三月|marzo
+四月|abril
+五月|mayo
+六月|junio
+七月|julio
+八月|agosto
+九月|septiembre
+十月|octubre
+十一月|noviembre
+十二月|diciembre
+何月|qué mes
+一日|el día 1
+二日|el día 2 / dos días
+三日|el día 3 / tres días
+四日|el día 4 / cuatro días
+五日|el día 5 / cinco días
+六日|el día 6 / seis días
+七日|el día 7 / siete días
+八日|el día 8 / ocho días
+九日|el día 9 / nueve días
+十日|el día 10 / diez días
+二十日|el día 20
+何日|qué día / cuántos días
+一時|la una
+四時|las cuatro
+七時|las siete
+九時|las nueve
+何時|qué hora
+時|… en punto (hora)
+分|minuto
+秒|segundo
+時間|tiempo / hora
+一時間|una hora
+何分|cuántos minutos
+十分|diez minutos
+日|día / sol
+週|semana
+月|mes / luna
+年|año / edad
+週間|… semanas (duración)
+か月|… meses (duración)
+年間|… años (duración)
+春|primavera
+夏|verano
+秋|otoño
+冬|invierno
+季節|estación del año
+誕生日|cumpleaños
+休み|descanso / día libre
+休日|día libre; festivo
+祝日|día festivo
+夏休み|vacaciones de verano
+正月|Año Nuevo
+カレンダー|calendario
+予定|plan; agenda
+約束|promesa; cita
+時刻|hora (del día)
+日付|fecha
+最近|últimamente
+昔|hace mucho tiempo
+将来|el futuro (de uno)
+未来|el futuro
+過去|el pasado
+現在|el presente (formal)
+さっき|hace un momento
+今度|esta vez / la próxima vez
+この前|el otro día
+この間|hace poco; el otro día
+今から|a partir de ahora
+これから|de ahora en adelante
+後で|después; luego
+すぐ|enseguida
+もうすぐ|pronto
+やっと|por fin
+まだ|todavía / aún no
+もう|ya
+ずっと|todo el tiempo
+しばらく|un rato / mucho tiempo
+たまに|de vez en cuando
+時々|a veces
+よく|a menudo / bien
+いつでも|cuando quieras
+初めて|por primera vez
+早い|temprano
+遅い|tarde / lento
+間に合う|llegar a tiempo
+遅れる|llegar tarde; retrasarse

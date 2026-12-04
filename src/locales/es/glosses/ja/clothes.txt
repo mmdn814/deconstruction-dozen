@@ -1,0 +1,87 @@
+服|ropa
+洋服|ropa occidental
+着物|kimono
+浴衣|yukata (kimono de verano)
+制服|uniforme
+スーツ|traje
+シャツ|camisa
+Tシャツ|camiseta
+ワイシャツ|camisa de vestir
+ブラウス|blusa
+セーター|jersey
+パーカー|sudadera con capucha
+ジャケット|chaqueta
+コート|abrigo
+上着|prenda de abrigo
+下着|ropa interior
+パジャマ|pijama
+ズボン|pantalones
+パンツ|pantalones / calzoncillos
+ジーンズ|vaqueros
+スカート|falda
+ワンピース|vestido
+ドレス|vestido (de gala)
+水着|bañador
+靴|zapatos
+靴下|calcetines
+スニーカー|zapatillas deportivas
+サンダル|sandalias
+ブーツ|botas
+スリッパ|zapatillas de casa
+ハイヒール|tacones
+帽子|sombrero; gorra
+手袋|guantes
+マフラー|bufanda
+ネクタイ|corbata
+ベルト|cinturón
+指輪|anillo
+ネックレス|collar
+ピアス|pendientes
+腕時計|reloj de pulsera
+アクセサリー|complementos
+ポケット|bolsillo
+袖|manga
+襟|cuello (de la ropa)
+長袖|manga larga
+半袖|manga corta
+生地|tela
+綿|algodón
+絹|seda
+革|cuero
+ウール|lana
+柄|estampado
+無地|liso (sin estampado)
+デザイン|diseño
+ファッション|moda
+流行|tendencia
+似合う|quedar bien; sentar bien
+着替える|cambiarse de ropa
+赤|rojo
+青|azul
+白|blanco
+黒|negro
+黄色|amarillo
+緑|verde
+茶色|marrón
+紫|morado
+灰色|gris
+ピンク|rosa
+オレンジ|naranja
+グレー|gris (préstamo)
+ベージュ|beis
+金色|dorado
+銀色|plateado
+紺|azul marino
+水色|celeste
+赤い|rojo (adjetivo)
+青い|azul (adjetivo)
+白い|blanco (adjetivo)
+黒い|negro (adjetivo)
+黄色い|amarillo (adjetivo)
+茶色い|marrón (adjetivo)
+きつい|apretado / duro
+緩い|holgado
+だぶだぶ|muy ancho
+Sサイズ|talla S
+Mサイズ|talla M
+Lサイズ|talla L

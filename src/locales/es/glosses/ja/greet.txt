@@ -1,0 +1,79 @@
+こんにちは|hola; buenas tardes
+おはよう|buenos días
+おはようございます|buenos días (cortés)
+こんばんは|buenas tardes / buenas noches (saludo)
+おやすみ|buenas noches (al acostarse)
+おやすみなさい|buenas noches (cortés)
+さようなら|adiós
+じゃあね|hasta luego
+またね|hasta luego (entre amigos)
+また明日|hasta mañana
+ありがとう|gracias
+ありがとうございます|muchas gracias (cortés)
+どうも|gracias / hola (corto)
+どういたしまして|de nada
+すみません|perdón / disculpe
+ごめん|perdona (entre amigos)
+ごめんなさい|lo siento
+失礼します|con permiso (al entrar o salir)
+お願いします|por favor
+はい|sí / de acuerdo
+いいえ|no
+うん|sí (informal)
+ううん|no (informal)
+そうです|así es
+そうですか|¿ah, sí?
+そうですね|es verdad / a ver…
+違います|no es así / no
+分かりました|entendido
+分かりません|no entiendo
+知りません|no lo sé
+大丈夫です|está bien / no, gracias
+いいです|vale / no, gracias
+結構です|no, gracias / está bien así
+もちろん|claro
+なるほど|ya veo
+本当|de verdad; verdad
+初めまして|encantado
+よろしく|encantado (informal)
+よろしくお願いします|encantado; gracias de antemano (cortés)
+こちらこそ|igualmente
+お元気ですか|¿cómo está?
+元気です|estoy bien
+久しぶり|cuánto tiempo
+お久しぶりです|cuánto tiempo sin vernos (cortés)
+いただきます|se dice antes de comer («a comer»)
+ごちそうさま|se dice después de comer («estaba rico»)
+ごちそうさまでした|gracias por la comida (cortés)
+いってきます|me voy (al salir de casa)
+いってらっしゃい|que te vaya bien (a quien sale)
+ただいま|ya estoy en casa
+おかえり|bienvenido a casa
+おかえりなさい|bienvenido a casa (cortés)
+お邪魔します|con permiso (al entrar en casa ajena)
+いらっしゃいませ|bienvenido (en las tiendas)
+いらっしゃい|bienvenido
+お疲れ様|buen trabajo; gracias por el esfuerzo
+お疲れ様です|buen trabajo; gracias por el esfuerzo (cortés)
+お先に|me voy antes que tú
+お大事に|que te mejores
+おめでとう|felicidades
+おめでとうございます|felicidades (cortés)
+乾杯|salud (brindis)
+頑張って|ánimo; suerte
+頑張ります|haré lo mejor que pueda
+気をつけて|cuídate
+どうぞ|por favor; adelante
+どうぞよろしく|encantado de conocerte
+ちょっと待って|espera un momento
+少々お待ちください|espere un momento, por favor (cortés)
+もう一度|otra vez
+お願い|por favor; un favor
+助けて|¡socorro!
+もしもし|¿diga? (al teléfono)
+あのう|eh…, perdone (para empezar a hablar)
+ええと|eh… (pensando)
+さあ|vamos / quién sabe
+へえ|¿ah, sí? (sorpresa)
+やった|¡bien!
+残念|qué pena

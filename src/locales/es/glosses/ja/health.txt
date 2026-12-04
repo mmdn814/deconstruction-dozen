@@ -1,0 +1,91 @@
+病気|enfermedad
+風邪|resfriado
+熱|fiebre
+咳|tos
+鼻水|moqueo
+くしゃみ|estornudo
+頭痛|dolor de cabeza
+腹痛|dolor de estómago
+下痢|diarrea
+便秘|estreñimiento
+吐き気|náuseas
+めまい|mareo
+寒気|escalofríos
+痛み|dolor
+怪我|lesión
+傷|herida
+火傷|quemadura
+骨折|fractura
+虫歯|caries
+アレルギー|alergia
+花粉症|alergia al polen
+インフルエンザ|gripe
+ウイルス|virus
+感染|infección
+症状|síntomas
+具合|estado (cómo te encuentras)
+体調|estado físico
+調子|forma; estado
+体温|temperatura corporal
+体温計|termómetro
+血圧|tensión arterial
+診察|consulta médica
+検査|análisis; revisión
+注射|inyección
+手術|operación
+入院|hospitalización
+退院|alta del hospital
+治療|tratamiento
+予防|prevención
+ワクチン|vacuna
+薬|medicina
+風邪薬|medicina para el resfriado
+痛み止め|analgésico
+胃薬|medicina para el estómago
+解熱剤|antitérmico
+錠剤|pastilla
+粉薬|medicina en polvo
+塗り薬|pomada
+処方箋|receta
+副作用|efectos secundarios
+食後|después de las comidas
+食前|antes de las comidas
+一日三回|tres veces al día
+保険証|tarjeta del seguro médico
+健康保険|seguro médico
+診察券|tarjeta de paciente
+問診票|cuestionario médico
+待合室|sala de espera
+内科|medicina interna
+外科|cirugía (departamento)
+歯科|odontología
+歯医者|dentista
+眼科|oftalmología
+耳鼻科|otorrinolaringología
+皮膚科|dermatología
+小児科|pediatría
+産婦人科|ginecología y obstetricia
+整形外科|traumatología
+救急車|ambulancia
+救急|urgencias
+患者|paciente
+お見舞い|visita a un enfermo
+休養|reposo
+睡眠|sueño
+寝不足|falta de sueño
+疲れ|cansancio
+肩こり|hombros cargados
+腰痛|dolor de espalda (zona lumbar)
+妊娠|embarazo
+障害|discapacidad; obstáculo
+命|vida
+死|muerte
+がん|cáncer
+糖尿病|diabetes
+うつ病|depresión
+健康診断|chequeo médico
+吐く|vomitar
+腫れる|hincharse
+咳が出る|tener tos
+熱がある|tener fiebre
+気分が悪い|encontrarse mal

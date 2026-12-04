@@ -1,0 +1,107 @@
+コンビニ|tienda de conveniencia (konbini)
+居酒屋|izakaya (taberna japonesa)
+レストラン|restaurante
+食堂|comedor
+喫茶店|cafetería
+カフェ|cafetería
+ファミレス|restaurante familiar
+定食屋|restaurante de menú del día
+屋台|puesto de comida
+バー|bar
+メニュー|carta; menú
+注文|pedido
+お勧め|recomendación
+定食|menú del día
+セット|combo; menú
+単品|plato suelto
+大盛り|ración grande
+並盛り|ración normal
+小盛り|ración pequeña
+おかわり|otra ración; rellenar
+持ち帰り|para llevar
+テイクアウト|para llevar
+店内|para comer aquí
+席|asiento
+禁煙席|zona de no fumadores
+喫煙|fumar
+カウンター|barra
+個室|sala privada
+満席|lleno (no hay sitio)
+予約|reserva
+お会計|la cuenta (cortés)
+会計|cuenta / contabilidad
+割り勘|pagar a medias
+別々|por separado
+ご馳走|invitación; banquete
+おつり|cambio (dinero)
+レシート|tique
+領収書|factura; recibo oficial
+レジ|caja registradora
+袋|bolsa
+レジ袋|bolsa de plástico
+箸|palillos
+スプーン|cuchara
+フォーク|tenedor
+ナイフ|cuchillo
+ストロー|pajita
+お皿|plato
+茶碗|cuenco de arroz
+コップ|vaso
+グラス|copa; vaso
+おしぼり|toallita húmeda
+お冷|agua fría
+お通し|aperitivo de cortesía en el izakaya
+飲み放題|bebida libre
+食べ放題|comida libre (bufé)
+生ビール|cerveza de barril
+とりあえず|para empezar; de momento
+ハイボール|highball (whisky con soda)
+サワー|sour (cóctel de fruta)
+焼酎|shochu
+梅酒|licor de ciruela
+ウーロン茶|té oolong
+ソフトドリンク|refresco
+おつまみ|picoteo para acompañar la bebida
+枝豆|edamame
+焼き鳥|yakitori (brochetas de pollo)
+串|brocheta
+揚げ物|fritos
+漬物|encurtidos
+冷奴|tofu frío
+卵焼き|tortilla enrollada
+締め|plato final (para cerrar la comida)
+二次会|segunda ronda
+飲み会|quedada para beber
+温めますか|¿se lo caliento?
+ポイントカード|tarjeta de puntos
+電子マネー|dinero electrónico
+現金|efectivo
+カード|tarjeta
+払い|pago
+一括|pago único
+年齢確認|comprobación de edad
+肉まん|bollo de carne al vapor
+カップ麺|fideos de vaso
+ホットスナック|tentempiés calientes
+総菜|platos preparados
+飲料|bebidas (en etiquetas)
+缶|lata
+瓶|botella (de vidrio)
+ペットボトル|botella de plástico
+紙パック|brik
+雑誌|revista
+新聞|periódico
+たばこ|cigarrillos
+切手|sello (de correos)
+コピー機|fotocopiadora
+ATM|cajero automático
+トイレ|baño
+お手洗い|aseo (cortés)
+営業中|abierto
+準備中|preparando; cerrado
+二十四時間|24 horas
+ラストオーダー|último pedido
+辛口|picante / seco (bebidas)
+甘口|suave / dulce
+熱燗|sake caliente
+冷や|sake a temperatura ambiente

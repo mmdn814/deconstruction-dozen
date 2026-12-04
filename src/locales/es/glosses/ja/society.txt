@@ -1,0 +1,111 @@
+政治|política
+政府|gobierno
+法律|ley
+規則|reglamento; norma
+決まり|norma
+制度|sistema
+権利|derecho
+義務|deber
+選挙|elecciones
+首相|primer ministro
+大統領|presidente
+国民|ciudadanos (de un país)
+市民|ciudadanos (de una ciudad)
+人口|población
+平和|paz
+戦争|guerra
+事件|suceso; caso
+犯罪|delito
+泥棒|ladrón
+詐欺|estafa
+警察|policía
+裁判|juicio
+逮捕|detención
+被害|daños
+記事|artículo
+報道|noticia; reportaje
+放送|emisión
+話題|tema
+噂|rumor
+意見|opinión
+考え|idea; pensamiento
+事実|hecho
+真実|verdad
+嘘|mentira
+秘密|secreto
+影響|influencia
+変化|cambio
+発展|desarrollo
+増加|aumento
+減少|disminución
+物価|precios (coste de vida)
+景気|coyuntura económica
+円安|yen débil
+円高|yen fuerte
+株|acciones
+投資|inversión
+年金|pensión
+保険|seguro
+福祉|bienestar social
+少子化|descenso de la natalidad
+高齢化|envejecimiento de la población
+手続き|trámite; papeleo
+申請|solicitud
+申し込み|solicitud; inscripción
+申込書|formulario de solicitud
+届け|notificación (a una oficina)
+記入|rellenar (un formulario)
+提出|entrega
+証明書|certificado
+身分証明書|documento de identidad
+在留カード|tarjeta de residencia
+マイナンバー|My Number (número de identificación)
+住民票|certificado de empadronamiento
+転入届|notificación de alta (al mudarse)
+転出届|notificación de baja (al mudarse)
+国民健康保険|Seguro Nacional de Salud
+在留資格|estatus de residencia
+入国管理局|oficina de inmigración
+期限|plazo; caducidad
+有効|válido
+無効|no válido
+再発行|nueva expedición
+発行|expedir (un documento)
+本人確認|verificación de identidad
+個人情報|datos personales
+生年月日|fecha de nacimiento
+氏名|nombre completo
+連絡先|datos de contacto
+郵便番号|código postal
+郵便|correo postal
+書留|correo certificado
+速達|correo urgente
+不在票|aviso de entrega fallida
+再配達|nueva entrega
+振り込み|transferencia bancaria
+引き落とし|domiciliación
+手数料|comisión
+残高|saldo
+預金|depósito; ahorros
+送金|envío de dinero
+納税|pago de impuestos
+確定申告|declaración de la renta
+罰金|multa
+違反|infracción
+禁止|prohibición
+許可|permiso
+注意|precaución
+危険物|mercancías peligrosas
+立入禁止|prohibido el paso
+禁煙|prohibido fumar
+マナー|modales
+習慣|costumbre; hábito
+伝統|tradición
+宗教|religión
+ボランティア|voluntario
+団体|grupo; organización
+組織|organización
+会員|socio
+代表|representante
+世の中|el mundo; la sociedad
+時代|época

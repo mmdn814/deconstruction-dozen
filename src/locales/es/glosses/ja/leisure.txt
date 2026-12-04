@@ -1,0 +1,102 @@
+趣味|afición
+遊び|juego; diversión
+旅行|viaje
+観光|turismo
+旅|viaje (largo)
+海外旅行|viaje al extranjero
+日帰り|excursión de un día
+一泊|una noche de estancia
+宿泊|alojamiento
+チェックイン|registro de entrada (check-in)
+チェックアウト|salida del hotel (check-out)
+フロント|recepción
+シングル|habitación individual
+ダブル|habitación doble
+ツイン|habitación con dos camas
+朝食付き|desayuno incluido
+空室|habitación libre
+満室|completo (sin habitaciones)
+キャンセル|cancelación
+ツアー|visita guiada
+ガイド|guía
+ガイドブック|guía de viaje
+入場料|precio de entrada
+入場券|entrada
+チケット|entrada; billete
+記念|recuerdo; conmemoración
+記念写真|foto de recuerdo
+撮影|fotografía; rodaje
+撮影禁止|prohibido hacer fotos
+露天風呂|baño termal al aire libre
+祭り|fiesta popular
+花火|fuegos artificiales
+イベント|evento
+コンサート|concierto
+ライブ|concierto en directo
+映画|película
+ドラマ|serie de televisión
+アニメ|anime
+番組|programa de televisión
+ニュース|noticias
+ゲーム|juego
+歌|canción
+曲|melodía; pieza musical
+カラオケ|karaoke
+ダンス|baile
+ピアノ|piano
+ギター|guitarra
+楽器|instrumento musical
+読書|lectura
+絵画|pintura
+芸術|arte
+作品|obra (de arte)
+展覧会|exposición
+スポーツ|deporte
+運動|ejercicio
+試合|partido
+選手|jugador; deportista
+野球|béisbol
+サッカー|fútbol
+テニス|tenis
+バスケットボール|baloncesto
+バレーボール|voleibol
+卓球|tenis de mesa
+水泳|natación
+柔道|judo
+相撲|sumo
+マラソン|maratón
+ジョギング|footing
+ヨガ|yoga
+スキー|esquí
+登山|montañismo
+ハイキング|senderismo
+キャンプ|acampada
+釣り|pesca
+ドライブ|paseo en coche
+散歩|paseo
+デート|cita
+パーティー|fiesta
+休憩|descanso
+昼寝|siesta
+楽しみ|ilusión; algo que esperar
+思い出|recuerdo
+優勝|victoria; campeonato
+応援|ánimos (apoyo)
+ルール|regla
+ファン|fan
+人気者|persona popular
+俳優|actor
+歌手|cantante
+作家|escritor
+監督|director / entrenador
+主人公|protagonista
+物語|historia; relato
+話|conversación; historia
+冗談|broma
+茶道|ceremonia del té
+生け花|arreglo floral (ikebana)
+書道|caligrafía
+折り紙|papiroflexia
+将棋|shogi (ajedrez japonés)
+占い|adivinación
+宝くじ|lotería

@@ -1,0 +1,99 @@
+体|cuerpo
+頭|cabeza
+顔|cara
+目|ojo
+耳|oreja
+鼻|nariz
+口|boca
+歯|diente
+舌|lengua
+唇|labios
+髪|pelo
+首|cuello
+喉|garganta
+肩|hombro
+胸|pecho
+背中|espalda
+お腹|estómago; barriga
+腰|parte baja de la espalda; cadera
+腕|brazo
+手|mano
+指|dedo
+爪|uña
+足|pie; pierna
+膝|rodilla
+肌|piel
+骨|hueso
+血|sangre
+心臓|corazón (órgano)
+胃|estómago (órgano)
+声|voz
+汗|sudor
+涙|lágrimas
+息|aliento
+力|fuerza
+身長|estatura
+体重|peso
+心|corazón; mente
+気持ち|sentimiento
+気分|estado de ánimo
+気|espíritu; ánimo
+感じ|sensación; impresión
+元気|con energía; sano
+健康|salud
+疲れる|cansarse
+眠い|tener sueño
+痛い|doler; duele
+かゆい|picar; que pica
+苦しい|penoso; difícil de soportar
+嬉しい|contento; alegre
+楽しい|divertido
+悲しい|triste
+寂しい|solo; que se siente solo
+怖い|dar miedo; tener miedo
+恥ずかしい|avergonzado; tímido
+面白い|interesante; gracioso
+つまらない|aburrido
+好き|gustar
+大好き|encantar
+嫌い|no gustar
+嫌|no querer; desagradable
+幸せ|feliz; felicidad
+安心|alivio; tranquilidad
+心配|preocupación
+不安|inquieto
+緊張|nervios
+びっくり|sorprendido
+驚く|sorprenderse
+怒る|enfadarse
+笑う|reírse; sonreír
+泣く|llorar
+喜ぶ|alegrarse
+困る|tener un problema; no saber qué hacer
+悩む|preocuparse por algo
+感じる|sentir
+慣れる|acostumbrarse
+我慢|paciencia; aguantar
+興味|interés
+夢|sueño (deseo)
+希望|esperanza
+愛|amor
+恋|amor (romántico)
+気になる|preocupar; dar curiosidad
+気に入る|gustar; quedar contento con
+お腹が空く|tener hambre
+喉が渇く|tener sed
+太る|engordar
+痩せる|adelgazar
+若い|joven
+強い|fuerte
+弱い|débil
+背が高い|alto
+背が低い|bajo (de estatura)
+姿|figura; aspecto
+様子|estado; aspecto de las cosas
+性格|carácter
+笑顔|sonrisa
+ストレス|estrés
+リラックス|relajación
+ダイエット|dieta

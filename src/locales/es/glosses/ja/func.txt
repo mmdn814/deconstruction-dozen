@@ -1,0 +1,148 @@
+私|yo; me
+僕|yo; me (hombres)
+俺|yo; me (hombres, informal)
+あなた|tú; usted
+君|tú (a iguales o menores)
+彼|él
+彼女|ella / novia
+私たち|nosotros
+彼ら|ellos
+みんな|todos
+皆さん|todos (cortés)
+自分|uno mismo
+誰|quién
+誰か|alguien
+誰も|nadie (con negación)
+これ|esto
+それ|eso (cerca de ti)
+あれ|aquello (allá)
+どれ|cuál
+この|este …
+その|ese …
+あの|aquel …
+どの|qué … (cuál)
+ここ|aquí
+そこ|ahí
+あそこ|allí
+どこ|dónde
+どこか|en algún sitio
+こちら|por aquí / esta persona
+そちら|por ahí / de su parte
+あちら|por allí (lejos)
+どちら|por dónde / quién (cortés)
+こっち|por aquí (informal)
+そっち|por ahí (informal)
+あっち|por allí (informal)
+どっち|cuál (informal)
+こんな|este tipo de
+そんな|ese tipo de
+あんな|aquel tipo de
+どんな|qué tipo de
+こう|así (como esto)
+そう|así (como eso)
+ああ|así (como aquello)
+どう|cómo
+何|qué
+何か|algo
+何も|nada (con negación)
+何でも|cualquier cosa
+いつ|cuándo
+いつも|siempre
+いつか|algún día
+いくつ|cuántos / cuántos años
+いくら|cuánto (precio)
+どうして|por qué
+なぜ|por qué (formal)
+なんで|por qué (informal)
+どうやって|cómo (de qué manera)
+どのくらい|cuánto / cuánto tiempo
+は|partícula de tema (se lee «wa»)
+が|partícula de sujeto / pero
+を|partícula de objeto (se lee «o»)
+に|en / a / para (destino, hora, lugar)
+へ|hacia (dirección, se lee «e»)
+で|en (lugar de la acción) / con, por medio de
+と|y / con
+も|también
+の|de (posesión)
+か|partícula de pregunta
+ね|¿verdad? (busca acuerdo)
+よ|¿sabes? (énfasis)
+や|y (entre otros)
+から|desde / porque
+まで|hasta
+より|que (en comparaciones)
+だけ|solo
+しか|solo (con negación)
+など|etc.
+くらい|más o menos; unos
+ほど|grado / más o menos
+ながら|mientras (hace algo)
+ば|si (condición)
+でも|pero / incluso
+けど|pero (informal)
+けれども|sin embargo
+のに|aunque
+ので|porque
+だから|así que; por eso
+それで|entonces; y luego
+そして|y luego
+それから|y después / además
+しかし|sin embargo
+または|o
+それとも|o (en preguntas)
+もし|si
+たとえば|por ejemplo
+つまり|es decir
+ところで|por cierto
+では|bueno, entonces
+じゃあ|bueno, entonces (informal)
+です|es; soy; son (cortés)
+だ|es (llano)
+ます|terminación verbal cortés
+ません|terminación negativa cortés
+でした|era; fue (cortés)
+ました|terminación de pasado cortés
+ない|no / no hay
+ある|hay; tener (cosas)
+いる|hay; estar (personas, animales)
+する|hacer
+なる|convertirse en; volverse
+できる|poder; ser capaz de
+こと|cosa; asunto
+もの|cosa; objeto
+ところ|lugar / momento
+時|cuando; tiempo
+ため|para / por (causa)
+よう|como; parecido a
+はず|debería; se supone que
+つもり|intención; plan
+方|lado; dirección
+方|manera de hacer / persona (cortés)
+人|persona
+物|cosa; objeto
+事|cosa; asunto
+所|lugar
+中|dentro
+外|fuera
+上|arriba; encima
+下|abajo; debajo
+前|delante / antes
+後ろ|detrás
+後|después
+右|derecha
+左|izquierda
+隣|al lado; de al lado
+近く|cerca
+間|entre
+横|al lado; costado
+向こう|el otro lado; allá
+全部|todo
+全て|todo (formal)
+半分|mitad
+他|otro
+同じ|mismo
+別|aparte; diferente
+以上|o más; más de
+以下|o menos; menos de
+以外|excepto
