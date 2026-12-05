@@ -181,6 +181,9 @@ export const useContinuousPlayer = () => {
       } catch (e) {
         speakText(item.text, 0.95, 1.0, onAudioEnded, item.speechLang);
       }
+    } else if (item.type === 'word') {
+      // 没有预生成单词录音时不改用浏览器语音，也不请求在线词典。
+      onAudioEnded();
     } else {
       speakText(item.text, 0.95, 1.0, onAudioEnded, item.speechLang);
     }

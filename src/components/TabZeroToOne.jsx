@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Volume2, Mic, Play, Headphones, X } from 'lucide-react';
-import { LANGUAGE_CONFIG, playPurePhoneme, speakText, getWordAudioUrl, IPA_AUDIO_MAP, getIpaAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
+import { LANGUAGE_CONFIG, playPurePhoneme, speakText, speakWord, getWordAudioUrl, IPA_AUDIO_MAP, getIpaAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useI18n } from '../i18n/index.js';
 import { localizeData } from '../i18n/content.js';
@@ -163,7 +163,7 @@ export const TabZeroToOne = ({
     const side = Math.random() < 0.5 ? 1 : 2;
     const rawWord = cleanSpeakWord(side === 1 ? pair.w1 : pair.w2);
     setEarQuiz({ pairIdx: idx, targetSide: side, word: rawWord, guessed: null });
-    speakText(rawWord, 0.92, 1.0, null, langConfig.speechLang, getWordAudioUrl(rawWord, targetLang));
+    speakWord(rawWord, 0.92, 1.0, null, langConfig.speechLang);
   };
 
   const handleGuessEarQuiz = (side) => {
@@ -180,7 +180,7 @@ export const TabZeroToOne = ({
       wordStr: chosen,
       guessedIdx: null
     });
-    speakText(chosen, 0.92, 1.0, null, langConfig.speechLang, getWordAudioUrl(chosen, targetLang));
+    speakWord(chosen, 0.92, 1.0, null, langConfig.speechLang);
   };
 
   const playClusterChain = (wordsList) => {
@@ -189,9 +189,9 @@ export const TabZeroToOne = ({
       if (idx >= wordsList.length) return;
       const clean = cleanSpeakWord(wordsList[idx].w);
       idx += 1;
-      speakText(clean, 0.94, 1.0, () => {
+      speakWord(clean, 0.94, 1.0, () => {
         setTimeout(playNext, 420);
-      }, langConfig.speechLang, getWordAudioUrl(clean, targetLang));
+      }, langConfig.speechLang);
     };
     playNext();
   };
@@ -377,8 +377,7 @@ export const TabZeroToOne = ({
                           onClick={(e) => {
                             e.stopPropagation();
                             const sampleText = c.sample || singleSoundText;
-                            const wordAudio = getWordAudioUrl(sampleText, targetLang);
-                            speakText(sampleText, 0.95, 1.0, null, langConfig.speechLang, wordAudio);
+                            speakWord(sampleText, 0.95, 1.0, null, langConfig.speechLang);
                           }}
                           className="font-bold text-slate-800 hover:text-blue-600 flex items-center gap-1 text-left min-w-0 truncate"
                           title={t('zero.sampleTitle')}
@@ -399,8 +398,7 @@ export const TabZeroToOne = ({
                           onClick={(e) => {
                             e.stopPropagation();
                             const sampleText = c.sample || singleSoundText;
-                            const wordAudio = getWordAudioUrl(sampleText, targetLang);
-                            speakText(sampleText, 0.6, 1.0, null, langConfig.speechLang, wordAudio);
+                            speakWord(sampleText, 0.6, 1.0, null, langConfig.speechLang);
                           }}
                           className="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0"
                           title={t('zero.slowSampleTitle')}
@@ -495,8 +493,7 @@ export const TabZeroToOne = ({
                         <button
                           type="button"
                           onClick={() => {
-                            const wordAudio = getWordAudioUrl(cleanW1, targetLang);
-                            speakText(cleanW1, 0.95, 1.0, null, langConfig.speechLang, wordAudio);
+                            speakWord(cleanW1, 0.95, 1.0, null, langConfig.speechLang);
                           }}
                           className="text-left flex-1"
                         >
@@ -509,8 +506,7 @@ export const TabZeroToOne = ({
                         <button
                           type="button"
                           onClick={() => {
-                            const wordAudio = getWordAudioUrl(cleanW1, targetLang);
-                            speakText(cleanW1, 0.6, 1.0, null, langConfig.speechLang, wordAudio);
+                            speakWord(cleanW1, 0.6, 1.0, null, langConfig.speechLang);
                           }}
                           className="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0 ml-1"
                         >
@@ -527,8 +523,7 @@ export const TabZeroToOne = ({
                         <button
                           type="button"
                           onClick={() => {
-                            const wordAudio = getWordAudioUrl(cleanW2, targetLang);
-                            speakText(cleanW2, 0.95, 1.0, null, langConfig.speechLang, wordAudio);
+                            speakWord(cleanW2, 0.95, 1.0, null, langConfig.speechLang);
                           }}
                           className="text-left flex-1"
                         >
@@ -541,8 +536,7 @@ export const TabZeroToOne = ({
                         <button
                           type="button"
                           onClick={() => {
-                            const wordAudio = getWordAudioUrl(cleanW2, targetLang);
-                            speakText(cleanW2, 0.6, 1.0, null, langConfig.speechLang, wordAudio);
+                            speakWord(cleanW2, 0.6, 1.0, null, langConfig.speechLang);
                           }}
                           className="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0 ml-1"
                         >
@@ -590,7 +584,7 @@ export const TabZeroToOne = ({
                       <div className="flex items-center gap-1.5 flex-wrap">
                         <button
                           type="button"
-                          onClick={() => speakText(earQuiz.word, 0.92, 1.0, null, langConfig.speechLang, getWordAudioUrl(earQuiz.word, targetLang))}
+                          onClick={() => speakWord(earQuiz.word, 0.92, 1.0, null, langConfig.speechLang)}
                           className="bg-indigo-600 hover:bg-indigo-700 text-white px-2.5 py-1 rounded-lg font-bold text-[11px] flex items-center gap-1 shadow-2xs"
                         >
                           <Volume2 className="w-3.5 h-3.5" />
@@ -598,7 +592,7 @@ export const TabZeroToOne = ({
                         </button>
                         <button
                           type="button"
-                          onClick={() => speakText(earQuiz.word, 0.6, 1.0, null, langConfig.speechLang, getWordAudioUrl(earQuiz.word, targetLang))}
+                          onClick={() => speakWord(earQuiz.word, 0.6, 1.0, null, langConfig.speechLang)}
                           className="bg-amber-500 hover:bg-amber-600 text-white px-2 py-1 rounded-lg font-bold text-[11px]"
                         >
                           {t('common.slow')}
@@ -800,13 +794,12 @@ export const TabZeroToOne = ({
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-2">
                   {cluster.words.map((item, wIdx) => {
                     const cleanSpeak = cleanSpeakWord(item.w);
-                    const wordAudio = getWordAudioUrl(cleanSpeak, targetLang);
                     const isPlayingWord = player.isPlaying && player.currentItem?.id === `cluster-${idx}-${wIdx}`;
                     return (
                       <div
                         key={wIdx}
                         id={`cluster-${idx}-${wIdx}`}
-                        onClick={() => speakText(cleanSpeak, 0.95, 1.0, null, langConfig.speechLang, wordAudio)}
+                        onClick={() => speakWord(cleanSpeak, 0.95, 1.0, null, langConfig.speechLang)}
                         className={`rounded-xl p-2.5 cursor-pointer transition-all shadow-2xs flex flex-col justify-between ${
                           isPlayingWord
                             ? 'bg-blue-100 border-2 border-blue-600 ring-2 ring-blue-300'
@@ -819,7 +812,7 @@ export const TabZeroToOne = ({
                             type="button"
                             onClick={(e) => {
                               e.stopPropagation();
-                              speakText(cleanSpeak, 0.6, 1.0, null, langConfig.speechLang, wordAudio);
+                              speakWord(cleanSpeak, 0.6, 1.0, null, langConfig.speechLang);
                             }}
                             className="px-1.5 py-0.2 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200/80 text-[10px] font-bold shrink-0"
                           >
@@ -840,7 +833,7 @@ export const TabZeroToOne = ({
                       <div className="flex items-center gap-2">
                         <button
                           type="button"
-                          onClick={() => speakText(clusterQuiz.wordStr, 0.92, 1.0, null, langConfig.speechLang, getWordAudioUrl(clusterQuiz.wordStr, targetLang))}
+                          onClick={() => speakWord(clusterQuiz.wordStr, 0.92, 1.0, null, langConfig.speechLang)}
                           className="bg-indigo-600 text-white px-2.5 py-1 rounded-lg font-bold text-[11px] flex items-center gap-1"
                         >
                           <Volume2 className="w-3.5 h-3.5" />
@@ -848,7 +841,7 @@ export const TabZeroToOne = ({
                         </button>
                         <button
                           type="button"
-                          onClick={() => speakText(clusterQuiz.wordStr, 0.6, 1.0, null, langConfig.speechLang, getWordAudioUrl(clusterQuiz.wordStr, targetLang))}
+                          onClick={() => speakWord(clusterQuiz.wordStr, 0.6, 1.0, null, langConfig.speechLang)}
                           className="bg-amber-500 text-white px-2 py-1 rounded-lg font-bold text-[11px]"
                         >
                           {t('zero.slowListen')}
