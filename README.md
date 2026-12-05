@@ -52,9 +52,10 @@ The learning approach draws on these people and books:
 |---|---|---|
 | [Tatoeba](https://tatoeba.org) community recordings | Recordings marked “🎙️ Human” in everyday sentences, tenses and expansions | Each recording keeps its author’s license (CC BY, CC BY-NC, etc.); speakers and licenses are listed one by one in `public/audio/CREDITS-real-voices.txt` and shown on the page |
 | Tatoeba sentence data | Only used to find recordings that match a sentence exactly; not included in the repository | CC BY 2.0 FR |
-| 44 English IPA sounds (`public/audio/ipa/*_isolation.mp3`) | IPA sounds in the Sounds step | From a third-party open repository (see `scripts/fetch-oxford-ipa.sh`); original license to be confirmed, planned to be replaced |
+| Azure AI Speech neural voices | Word pronunciation (`public/audio/words/`) and the 45 IPA isolations (`public/audio/ipa/*_isolation.mp3`) | Pre-generated synthetic speech on the Free (F0) tier: en-US-JennyNeural (English words), ja-JP-NanamiNeural (Japanese words), es-ES-ElviraNeural (Spanish words and `rr`), en-GB-SoniaNeural (44 English IPA isolations). This repository does not license these files; see `LICENSE-CONTENT.md` |
 | Microsoft neural voices (generated with edge-tts) | Sentences without a human recording | Not open content; this repository does not license these files. Planned to be regenerated through Azure Speech |
-| Youdao dictionary online audio | Word pronunciation (streamed, not in the repository) | Third-party service, planned to be replaced with self-generated audio |
+
+Word recordings play from files in the repository. Sixteen Japanese particles and kana that already have a local clip keep using `KANA_AUDIO_MAP`. A word with no bundled recording does not play, and Youdao is not used.
 
 **Software**
 

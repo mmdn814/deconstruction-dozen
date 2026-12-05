@@ -231,11 +231,11 @@ export default {
   'about.open.link': 'Ver el código en GitHub',
   'about.audio.title': 'De dónde viene el audio',
   'about.audio.body':
-    'Las frases marcadas «🎙️ Voz real» son grabaciones de hablantes nativos de la comunidad Tatoeba, cada una con su autor y su licencia; el resto usa voces sintéticas, y la pronunciación de las palabras viene de un diccionario en línea. Los detalles de las licencias están en LICENSE-CONTENT.md, en el repositorio.',
+    'Las frases marcadas «🎙️ Voz real» son grabaciones de hablantes nativos de la comunidad Tatoeba, cada una con su autor y su licencia; el resto usa voces sintéticas. La pronunciación de las palabras y los aislamientos del AFI inglés son voces sintéticas generadas de antemano con Azure AI Speech (nivel gratuito F0). Una palabra sin grabación incluida no se reproduce. Los detalles de las licencias están en LICENSE-CONTENT.md, en el repositorio.',
   'about.audio.link': 'Créditos de las grabaciones reales',
   'about.privacy.title': 'Privacidad',
   'about.privacy.body':
-    'Este sitio es una página estática alojada en GitHub Pages, sin servidor propio ni analíticas; la pronunciación de las palabras se carga en línea desde el diccionario Youdao. Tu progreso, los textos que pegas y tu clave de API solo se guardan en el navegador de este dispositivo. Cuando te grabas, el reconocimiento de voz del navegador envía el audio a su fabricante (por ejemplo, Google o Apple) para convertirlo en texto; cuando usas las funciones de IA, el texto va directamente desde tu navegador al servicio de IA que elegiste en «Ajustes de API».',
+    'Este sitio es una página estática alojada en GitHub Pages, sin servidor propio ni analíticas. La pronunciación de las palabras usa archivos incluidos en el sitio. Tu progreso, los textos que pegas y tu clave de API solo se guardan en el navegador de este dispositivo. Cuando te grabas, el reconocimiento de voz del navegador envía el audio a su fabricante (por ejemplo, Google o Apple) para convertirlo en texto; cuando usas las funciones de IA, el texto va directamente desde tu navegador al servicio de IA que elegiste en «Ajustes de API».',
   'about.thanks.title': 'De dónde vienen los métodos',
   'about.thanks.body':
     'El método de las 12 frases de Tim Ferriss; la enseñanza graduada con imágenes de English Through Pictures, de I. A. Richards y Christine M. Gibson (aquí no se usa nada del libro; todas las frases y dibujos son originales); los sonidos primero y los pares mínimos de Fluent Forever, de Gabriel Wyner; y la construcción de frases por bloques de Michel Thomas.',
@@ -359,6 +359,7 @@ export default {
   'words.heading': 'Solo léelas en voz alta, sin memorizar',
   'words.readCount': 'Leídas',
   'words.intro': 'Pulsa una tarjeta para oír la palabra; las casillas de abajo muestran cómo se descompone al leerla, y el rojo es la parte acentuada. «▶ Descomponer» la lee casilla por casilla y luego entera. Empieza por las 36 palabras clave del nivel 0 y luego recorre los temas uno a uno.',
+  'words.noAudio': 'Esta palabra aún no tiene grabación, así que no se reproduce.',
   'words.inProgress': 'La lista de 3000 palabras de {lang} todavía se está preparando. El nivel 0 ya está listo; los demás temas se pueden desbloquear con IA.',
   'words.currentTheme': 'Tema actual:',
   'words.core': '⭐ Nivel 0 · palabras clave',

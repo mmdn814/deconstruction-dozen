@@ -64,7 +64,8 @@ const wordItems = (lang, themeId, native) => {
           audioUrl: getWordAudioUrl(clean, lang),
           speechLang
         };
-      });
+      })
+      .filter((item) => item.audioUrl);
   });
 };
 

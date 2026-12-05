@@ -1,4 +1,5 @@
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
+import wordAudioIndex from '../data/wordAudioIndex.json';
 
 // --- LocalStorage Keys & Helpers ---
 export const STORAGE_KEYS = {
@@ -56,7 +57,9 @@ export const setSpeechLang = (lang) => {
   currentSpeechLang = lang;
 };
 
-// --- Standard Oxford 44 IPA Pure Phoneme Audio Map (Local High-Fidelity MP3 Files) ---
+// 英语 44 个音标单音 + 西语 rr。文件是 Azure Neural TTS 预生成的
+// public/audio/ipa/*_isolation.mp3，不再从第三方仓库下载。
+
 export const IPA_AUDIO_MAP = {
   // 12 单元音 (Monophthongs)
   '/iː/': 'iː_isolation.mp3',
@@ -173,8 +176,7 @@ export const KANA_AUDIO_MAP = (() => {
   return map;
 })();
 
-// --- Play Pure IPA Phoneme Sound (Priority 1: Local Oxford Isolated Recording -> Priority 2: Studio Audio) ---
-// --- Standard Oxford 44 IPA Pure Phoneme & Kana Audio Resolver ---
+// 音标单音与假名：优先播放本地文件（英语/西语 rr 为 Azure 单音，日语假名为原有音素录音）。
 export const playPurePhoneme = (charKey, fallbackSoundText, lang = 'en-US', onEnd = null, fast = false, customAudioUrl = null) => {
   if (typeof window === 'undefined') {
     if (onEnd) onEnd();
@@ -228,7 +230,7 @@ export const playPurePhoneme = (charKey, fallbackSoundText, lang = 'en-US', onEn
       const audio = new Audio(audioUrl);
       currentActiveAudio = audio;
 
-      // 保持 100% 真实纯正人类原声（严禁人为加速导致失真、变调或变尖锐）
+      // 按原速播放，不人为加速
       audio.playbackRate = 1.0;
 
       let finished = false;
@@ -259,31 +261,38 @@ export const playPurePhoneme = (charKey, fallbackSoundText, lang = 'en-US', onEn
   }
 };
 
-// --- High-Fidelity Studio Word Audio Resolver (Dictionary Studio Recording / Neural Voice) ---
+// 与原先有道地址使用的清理规则一致：先在 '(' 或 '（' 处截断，再去掉 [.,!?;:"'~]。
+export const cleanWordAudioKey = (word) =>
+  String(word || '').split('(')[0].split('（')[0].replace(/[.,!?;:"'~]/g, '').trim();
+
+// 单词发音只使用仓库内的文件：
+// - 日语若命中 KANA_AUDIO_MAP（发音表里已有的假名/助词录音，这些没有另行生成），用那条；
+// - en / ja / es 再查预生成索引 public/audio/words/<lang>/；
+// - 没有文件则返回 null。不请求有道，也不把浏览器语音合成当作默认来源。
 export const getWordAudioUrl = (word, langCode = 'en') => {
-  const clean = String(word || '').split('(')[0].split('（')[0].replace(/[.,!?;:"'~]/g, '').trim();
+  const clean = cleanWordAudioKey(word);
   if (!clean) return null;
   const shortLang = (langCode || 'en').split('-')[0].toLowerCase();
 
-  // 1. 英语：官方纯正美式真人录音棚发音（标准美音真人原声，拒绝合成机械音）
-  if (shortLang === 'en') {
-    return `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&type=2`;
+  if (shortLang === 'ja' && KANA_AUDIO_MAP[clean]) {
+    return KANA_AUDIO_MAP[clean];
   }
 
-  // 2. 日语：假名优先返回本地高清神经网络录音，词汇返回官方真人母语发音
-  if (shortLang === 'ja') {
-    if (KANA_AUDIO_MAP[clean]) {
-      return KANA_AUDIO_MAP[clean];
-    }
-    return `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&le=jap`;
-  }
+  if (shortLang !== 'en' && shortLang !== 'ja' && shortLang !== 'es') return null;
+  const file = wordAudioIndex[shortLang]?.[clean];
+  if (!file) return null;
+  return resolveAudioUrl(`audio/words/${shortLang}/${file}`);
+};
 
-  // 3. 西班牙语：官方真人母语词汇原声发音
-  if (shortLang === 'es') {
-    return `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(clean)}&le=spa`;
+// 播放预生成的单词录音。没有文件时不播放，并立刻调用 onEnd，方便连读继续。
+export const speakWord = (word, rate = 1.0, pitch = 1.0, onEndCallback = null, langCode = null) => {
+  const url = getWordAudioUrl(word, langCode);
+  if (!url) {
+    if (onEndCallback) onEndCallback();
+    return false;
   }
-
-  return null;
+  speakText(word, rate, pitch, onEndCallback, langCode, url);
+  return true;
 };
 
 // --- Global Active Audio Player Reference (Prevents Audio Overlap) ---

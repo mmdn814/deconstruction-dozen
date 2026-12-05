@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Volume2 } from 'lucide-react';
-import { speakText, getWordAudioUrl, LANGUAGE_CONFIG } from '../lib/core.js';
+import { speakWord, getWordAudioUrl, LANGUAGE_CONFIG } from '../lib/core.js';
 import { baseWordDict } from '../data/sentences.js';
 import { useI18n } from '../i18n/index.js';
 import { wordDictFor } from '../i18n/content.js';
@@ -31,6 +31,7 @@ export const WordWithTooltip = ({
   const { t, native } = useI18n();
   const dict = wordDictFor(baseWordDict, native);
   const speechLang = LANGUAGE_CONFIG[targetLang]?.speechLang || 'en-US';
+  const wordAudio = getWordAudioUrl(word, targetLang);
   const cleanKey = String(word || '')
     .toLowerCase()
     .replace(/[.,?!¿¡"]/g, '')
@@ -60,8 +61,7 @@ export const WordWithTooltip = ({
       <span
         onClick={(e) => {
           e.stopPropagation();
-          const wordAudio = getWordAudioUrl(word, targetLang);
-          speakText(word, 0.95, 1.0, null, speechLang, wordAudio);
+          if (wordAudio) speakWord(word, 0.95, 1.0, null, speechLang);
         }}
         style={
           isHighlighted
@@ -72,7 +72,7 @@ export const WordWithTooltip = ({
               }
             : undefined
         }
-        className={`cursor-pointer px-1.5 py-0.5 rounded-md font-extrabold text-sm md:text-[15px] transition-all border ${
+        className={`${wordAudio ? 'cursor-pointer' : 'cursor-default'} px-1.5 py-0.5 rounded-md font-extrabold text-sm md:text-[15px] transition-all border ${
           isHighlighted
             ? 'shadow-2xs scale-105'
             : 'border-transparent text-slate-900 hover:bg-slate-100 hover:border-slate-300'
@@ -94,24 +94,26 @@ export const WordWithTooltip = ({
             <div className="flex items-center gap-1">
               <button
                 type="button"
+                disabled={!wordAudio}
+                title={wordAudio ? undefined : t('words.noAudio')}
                 onClick={(e) => {
                   e.stopPropagation();
-                  const wordAudio = getWordAudioUrl(word, targetLang);
-                  speakText(word, 0.95, 1.0, null, speechLang, wordAudio);
+                  if (wordAudio) speakWord(word, 0.95, 1.0, null, speechLang);
                 }}
-                className="px-1.5 py-0.5 rounded bg-blue-600 hover:bg-blue-500 text-[10px] font-bold flex items-center gap-0.5"
+                className="px-1.5 py-0.5 rounded bg-blue-600 hover:bg-blue-500 disabled:opacity-40 disabled:hover:bg-blue-600 text-[10px] font-bold flex items-center gap-0.5"
               >
                 <Volume2 className="w-2.5 h-2.5" />
                 <span>{t('dict.play')}</span>
               </button>
               <button
                 type="button"
+                disabled={!wordAudio}
+                title={wordAudio ? undefined : t('words.noAudio')}
                 onClick={(e) => {
                   e.stopPropagation();
-                  const wordAudio = getWordAudioUrl(word, targetLang);
-                  speakText(word, 0.6, 1.0, null, speechLang, wordAudio);
+                  if (wordAudio) speakWord(word, 0.6, 1.0, null, speechLang);
                 }}
-                className="px-1.5 py-0.5 rounded bg-amber-600 hover:bg-amber-500 text-[10px] font-bold"
+                className="px-1.5 py-0.5 rounded bg-amber-600 hover:bg-amber-500 disabled:opacity-40 disabled:hover:bg-amber-600 text-[10px] font-bold"
               >
                 🐢
               </button>

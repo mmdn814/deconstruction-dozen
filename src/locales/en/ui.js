@@ -231,11 +231,11 @@ export default {
   'about.open.link': 'View the source on GitHub',
   'about.audio.title': 'Where the audio comes from',
   'about.audio.body':
-    'Sentences marked “🎙️ Human” are recordings by native speakers from the Tatoeba community, each credited with its speaker and license; other sentences use synthetic voices, and word pronunciations come from an online dictionary. Full licensing details are in LICENSE-CONTENT.md in the repository.',
+    'Sentences marked “🎙️ Human” are recordings by native speakers from the Tatoeba community, each credited with its speaker and license; other sentences use synthetic voices. Word pronunciations and the English IPA isolations are pre-generated synthetic voices from Azure AI Speech (Free F0). A word with no bundled recording does not play. Full licensing details are in LICENSE-CONTENT.md in the repository.',
   'about.audio.link': 'Credits for human recordings',
   'about.privacy.title': 'Privacy',
   'about.privacy.body':
-    'This site is a static page hosted on GitHub Pages, with no backend of its own and no analytics; word pronunciations load from the Youdao dictionary online. Your progress, the texts you paste and your API key are saved only in this device’s browser. When you record yourself, the browser’s built-in speech recognition sends the audio to the browser vendor (such as Google or Apple) to turn it into text; when you use AI features, text goes straight from your browser to the AI service you chose in “API settings”.',
+    'This site is a static page hosted on GitHub Pages, with no backend of its own and no analytics. Word pronunciations are files included with the site. Your progress, the texts you paste and your API key are saved only in this device’s browser. When you record yourself, the browser’s built-in speech recognition sends the audio to the browser vendor (such as Google or Apple) to turn it into text; when you use AI features, text goes straight from your browser to the AI service you chose in “API settings”.',
   'about.thanks.title': 'Where the methods come from',
   'about.thanks.body':
     'Tim Ferriss’s 12-sentence deconstruction; the graded picture-based teaching of I. A. Richards and Christine M. Gibson’s English Through Pictures (no content from the book is used here; all sentences and pictures are original); the sounds-first approach and minimal pairs of Gabriel Wyner’s Fluent Forever; Michel Thomas’s building-block sentence assembly.',
@@ -359,6 +359,7 @@ export default {
   'words.heading': 'Just read them aloud, no memorizing',
   'words.readCount': 'Sounded out',
   'words.intro': 'Click a card to hear the word; the small boxes below show how it’s sounded out, red is the stressed part. “▶ Sound out” reads it box by box, then all together. Start with the 36 core words in Level 0, then sweep through the themes one by one.',
+  'words.noAudio': 'No recording for this word yet, so it does not play.',
   'words.inProgress': 'The 3,000-word list for {lang} is still being made. Level 0 is ready; other themes can be unlocked with AI.',
   'words.currentTheme': 'Current theme:',
   'words.core': '⭐ Level 0 · core words',
