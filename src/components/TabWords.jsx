@@ -18,6 +18,7 @@ import {
 import {
   LANGUAGE_CONFIG,
   speakText,
+  speakWord,
   playPurePhoneme,
   stopAllAudio,
   getWordAudioUrl,
@@ -132,6 +133,7 @@ export const TabWords = ({ targetLang }) => {
         themeId: CORE_THEME_ID,
         themeTitle: tr('words.coreShort'),
         pageIndex: Math.floor(idx / PAGE_SIZE),
+        type: 'word',
         text: clean,
         displayText: w.w,
         subText: w.r,
@@ -154,6 +156,7 @@ export const TabWords = ({ targetLang }) => {
           themeId: t.id,
           themeTitle: `${t.emoji} ${themeName(t)}`,
           pageIndex: Math.floor(idx / PAGE_SIZE),
+          type: 'word',
           text: clean,
           displayText: w.w,
           subText: w.r,
@@ -165,7 +168,7 @@ export const TabWords = ({ targetLang }) => {
       });
     });
 
-    return list;
+    return list.filter((item) => item.audioUrl);
   }, [coreWords, targetLang, langConfig.speechLang, getThemeWords, extraMap, extraKey, tr]);
 
   useEffect(() => {
@@ -199,8 +202,7 @@ export const TabWords = ({ targetLang }) => {
 
   const handleCard = (item) => {
     const wordText = cleanWord(item.w);
-    const wordAudio = getWordAudioUrl(wordText, targetLang);
-    speakText(wordText, 1.0, 1.0, null, langConfig.speechLang, wordAudio);
+    speakWord(wordText, 1.0, 1.0, null, langConfig.speechLang);
     markRead(item);
   };
 
@@ -268,7 +270,7 @@ export const TabWords = ({ targetLang }) => {
     );
   };
 
-  // 拼读：纯正真实音素自然逐个发音，短暂吸气停顿后，以真人原声录音饱满读出整个单词
+  // 拼读：逐个读音素或音节，停顿后再读整词的预生成录音。没有整词录音时，整词不播放。
   const spellOut = (item, units) => {
     stopAllAudio();
     const steps = units.map((u) => u.step).filter(Boolean);
@@ -278,8 +280,7 @@ export const TabWords = ({ targetLang }) => {
         // 音素念完后，留出 320ms 自然呼吸停顿（拼读心理学：从分解音素自然融合成整词）
         setTimeout(() => {
           const wordText = cleanWord(item.w);
-          const wordAudio = getWordAudioUrl(wordText, targetLang);
-          speakText(wordText, 1.0, 1.0, null, langConfig.speechLang, wordAudio);
+          speakWord(wordText, 1.0, 1.0, null, langConfig.speechLang);
         }, 320);
         markRead(item);
         return;
@@ -496,6 +497,7 @@ export const TabWords = ({ targetLang }) => {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-2">
           {pageWords.map((item) => {
             const done = !!readOfLang[wordId(item)];
+            const canHear = !!getWordAudioUrl(cleanWord(item.w), targetLang);
             const mora = unitsOf(item);
             const isCurrentActive = player.isPlaying && player.currentItem?.id === wordId(item);
             return (
@@ -525,6 +527,9 @@ export const TabWords = ({ targetLang }) => {
                   <div className="text-lg font-black text-slate-900 leading-tight pr-12 break-words">{item.w}</div>
                   {item.r && <div className="text-xs text-blue-700 font-semibold mt-0.5 break-words">{item.r}</div>}
                   <div className="text-xs text-slate-600 mt-0.5">{item.cn}</div>
+                  {!canHear && (
+                    <div className="text-[10px] font-bold text-slate-400 mt-0.5">{tr('words.noAudio')}</div>
+                  )}
                 </button>
                 {mora.length > 0 && (
                   <div className="flex flex-wrap items-stretch gap-0.5 mt-1.5 pt-1.5 border-t border-dashed border-slate-200">

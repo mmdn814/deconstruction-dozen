@@ -54,9 +54,10 @@ El método de aprendizaje se inspira en estas personas y libros:
 |---|---|---|
 | Grabaciones de la comunidad [Tatoeba](https://tatoeba.org) | Grabaciones marcadas «🎙️ Voz real» en frases cotidianas, tiempos y ampliaciones | Cada grabación conserva la licencia de su autor (CC BY, CC BY-NC, etc.); los hablantes y las licencias se listan uno a uno en `public/audio/CREDITS-real-voices.txt` y se muestran en la página |
 | Datos de frases de Tatoeba | Solo para encontrar grabaciones que coincidan exactamente con una frase; no se incluyen en el repositorio | CC BY 2.0 FR |
-| 44 sonidos del AFI del inglés (`public/audio/ipa/*_isolation.mp3`) | Sonidos del AFI en el paso de Sonidos | De un repositorio abierto de terceros (ver `scripts/fetch-oxford-ipa.sh`); licencia original pendiente de confirmar, se planea sustituirlos |
+| Voces neuronales de Azure AI Speech | Pronunciación de palabras (`public/audio/words/`) y 45 aislamientos (`public/audio/ipa/*_isolation.mp3`) | Voz sintética generada de antemano en el nivel gratuito F0: en-US-JennyNeural (palabras en inglés), ja-JP-NanamiNeural (palabras en japonés), es-ES-ElviraNeural (palabras en español y `rr`), en-GB-SoniaNeural (44 aislamientos del AFI inglés). Este repositorio no licencia estos archivos; véase `LICENSE-CONTENT.md` |
 | Voces neuronales de Microsoft (generadas con edge-tts) | Frases sin grabación real | No es contenido abierto; este repositorio no concede licencia sobre estos audios. Se planea regenerarlos con Azure Speech |
-| Audio en línea del diccionario Youdao | Pronunciación de palabras (en streaming, no está en el repositorio) | Servicio de terceros, se planea sustituirlo por audio propio |
+
+La pronunciación de las palabras sale de archivos del repositorio. Dieciséis partículas y kanas japonesas que ya tenían audio local siguen usando `KANA_AUDIO_MAP`. Una palabra sin grabación incluida no se reproduce, y Youdao ya no se usa.
 
 **Software**
 

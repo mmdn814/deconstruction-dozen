@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Volume2 } from 'lucide-react';
-import { speakText, playPurePhoneme, getWordAudioUrl, detectLang } from '../lib/core.js';
+import { speakText, speakWord, playPurePhoneme, detectLang } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useI18n } from '../i18n/index.js';
 import { localizeData } from '../i18n/content.js';
@@ -18,8 +18,12 @@ let slowMode = false;
 export const say = (text, rate = 0.85, langCode = null, audioUrl = null) => {
   const clean = String(text || '').replace(/[（(].*?[）)]/g, '').trim();
   const detectedLang = langCode || (detectLang(clean).split('-')[0]);
-  const wordAudio = audioUrl || getWordAudioUrl(clean, detectedLang);
-  return speakText(clean, slowMode ? 0.6 : rate, 1.0, null, detectedLang, wordAudio);
+  const playbackRate = slowMode ? 0.6 : rate;
+  // 句子等已有配套文件时照旧播放。没有配套文件的单词不改用在线词典或浏览器语音。
+  if (audioUrl) {
+    return speakText(clean, playbackRate, 1.0, null, detectedLang, audioUrl);
+  }
+  return speakWord(clean, playbackRate, 1.0, null, detectedLang);
 };
 
 export const SlowToggle = () => {

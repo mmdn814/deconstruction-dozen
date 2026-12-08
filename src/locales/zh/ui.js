@@ -231,11 +231,11 @@ export default {
   'about.open.link': '在 GitHub 上查看源码',
   'about.audio.title': '声音从哪里来',
   'about.audio.body':
-    '标着「🎙️ 真人」的句子是 Tatoeba 社区母语者的录音，每条都注明了录音者和授权；其余句子是合成语音，单词发音来自在线词典。完整的授权说明见仓库里的 LICENSE-CONTENT.md。',
+    '标着「🎙️ 真人」的句子是 Tatoeba 社区母语者的录音，每条都注明了录音者和授权；其余句子是合成语音。单词发音和英语音标单音是预先生成的 Azure AI Speech 合成语音（免费层 F0）。没有配套录音的单词不会播放。完整的授权说明见仓库里的 LICENSE-CONTENT.md。',
   'about.audio.link': '真人录音署名清单',
   'about.privacy.title': '隐私',
   'about.privacy.body':
-    '本网站是托管在 GitHub Pages 上的静态页面，没有自己的后台，也不做任何统计；单词发音会从有道词典在线加载。学习进度、你贴的短文和 API Key 只保存在你这台设备的浏览器里。录音跟读时，浏览器自带的语音识别会把录音发给浏览器厂商（如 Google、Apple）转成文字；使用 AI 功能时，文字会从你的浏览器直接发给你在「API 设置」里选择的 AI 服务。',
+    '本网站是托管在 GitHub Pages 上的静态页面，没有自己的后台，也不做任何统计。单词发音是网站自带的文件。学习进度、你贴的短文和 API Key 只保存在你这台设备的浏览器里。录音跟读时，浏览器自带的语音识别会把录音发给浏览器厂商（如 Google、Apple）转成文字；使用 AI 功能时，文字会从你的浏览器直接发给你在「API 设置」里选择的 AI 服务。',
   'about.thanks.title': '方法来源',
   'about.thanks.body':
     'Tim Ferriss 的 12 句解构法；I. A. Richards 与 Christine M. Gibson《English Through Pictures》的分级看图教学（本项目没有使用书中内容，句子和插图均为原创）；Gabriel Wyner《Fluent Forever》的发音先行与最小对立体；Michel Thomas 的积木式拼句。',
@@ -358,6 +358,7 @@ export default {
   'words.heading': '只求读出声，不用背',
   'words.readCount': '已拼读',
   'words.intro': '点卡片听整个词；下面一排小格是拼读过程，红色是重读，点「▶ 拼读」会一格一格读完再连起来。先过第 0 关的 36 个核心词砖，再按生活主题一舱一舱扫过去。',
+  'words.noAudio': '这个词还没有录音，点了也不会播放。',
   'words.inProgress': '{lang}的 3000 词库还在制作中，目前可以练第 0 关，其余主题可用 AI 解锁。',
   'words.currentTheme': '当前主题舱:',
   'words.core': '⭐ 第0关 核心词砖',

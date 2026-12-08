@@ -26,11 +26,34 @@ Files in `public/audio/ladder/` and `public/audio/drills/` that are marked as re
 
 The remaining `.mp3` files under `public/audio/` (`core/`, `map/`, `phonemes/`, `stages/`, `zerotoone/`, and files marked as synthesized in `ladder/` and `drills/`) were generated with Microsoft neural voices via edge-tts. This repository grants no rights to them; they are planned to be regenerated with the Azure Speech service.
 
-## 4. 英语音标单音 · English IPA phoneme recordings — 授权待确认 · license unclear
+单词发音（`public/audio/words/`）和音标单音（`public/audio/ipa/*_isolation.mp3`）不在本组，见第 4 节。
+Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_isolation.mp3` are not part of this group; see section 4.
 
-`public/audio/ipa/*_isolation.mp3` 来自第三方开源仓库（`scripts/fetch-oxford-ipa.sh` 中的来源），原始授权尚未确认，不在本仓库授权范围内，计划替换为授权明确的录音。
+## 4. 单词发音与音标单音 · Word pronunciation and IPA isolations — Azure AI Speech 合成语音 · synthetic
 
-`public/audio/ipa/*_isolation.mp3` were downloaded from a third-party repository (see `scripts/fetch-oxford-ipa.sh`). Their original license is unconfirmed; they are not licensed by this repository and are planned to be replaced.
+`public/audio/words/en/`、`public/audio/words/ja/`、`public/audio/words/es/` 里的单词录音，以及 `public/audio/ipa/*_isolation.mp3`（44 个英语音标单音和西语 `rr_isolation.mp3`），是用 Microsoft Azure AI Speech 的预置神经网络语音预先生成的静态文件。网站直接播放这些文件，不再从有道词典在线拉单词发音。
+
+The word recordings in `public/audio/words/en/`, `public/audio/words/ja/` and `public/audio/words/es/`, and the files `public/audio/ipa/*_isolation.mp3` (44 English IPA isolations plus Spanish `rr_isolation.mp3`), were pre-generated with Microsoft Azure AI Speech prebuilt neural voices. The site serves those static files. Word pronunciation is no longer streamed from Youdao Dictionary.
+
+使用的语音 · Voices used:
+
+- 英语单词 · English words: `en-US-JennyNeural`
+- 日语单词 · Japanese words: `ja-JP-NanamiNeural`
+- 西语单词和 `rr_isolation.mp3` · Spanish words and `rr_isolation.mp3`: `es-ES-ElviraNeural`
+- 44 个英语音标单音 · 44 English IPA isolations: `en-GB-SoniaNeural`
+
+这些文件是在 Azure Speech 的免费层（F0）生成的。[微软产品条款](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA)（Microsoft Azure → Foundry Tools and Content Safety → Text-to-Speech (TTS) Services → TTS Service output use rights）写明：“For Customers of the paid tier TTS Service only, Customer may use the audio output of prebuilt neural voices generated using the TTS Service, including for commercial purposes.” 该条款把预置神经网络语音输出的使用权（包括商用）限定在付费层 TTS 客户，没有写明免费层（F0）享有同样的权利。本仓库不把这些录音纳入 AGPL-3.0 或 CC BY-SA 4.0，也不声称上述付费层条款适用于这些 F0 文件。
+
+These files were generated on the Azure Speech Free (F0) tier. The [Microsoft Product Terms](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA) (Microsoft Azure → Foundry Tools and Content Safety → Text-to-Speech (TTS) Services → TTS Service output use rights) state: “For Customers of the paid tier TTS Service only, Customer may use the audio output of prebuilt neural voices generated using the TTS Service, including for commercial purposes.” That grant is limited to customers of the paid TTS tier and does not state an equivalent grant for the Free (F0) tier. This repository does not license these recordings under AGPL-3.0 or CC BY-SA 4.0, and does not claim that the paid-tier grant applies to these F0 files.
+
+微软的 [文字转语音透明度说明](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/text-to-speech/transparency-note) 要求向使用者说明这些声音是合成的。应用内「关于」页已如此说明。
+Microsoft’s [text to speech transparency note](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/speech-service/text-to-speech/transparency-note) requires telling users that these voices are synthetic. The in-app About page says so.
+
+原先的 44 个英语单音来自第三方仓库 `xiaozhah/phoneme_audio`（由已删除的 `scripts/fetch-oxford-ipa.sh` 下载），原始授权没有确认，现已替换。`rr_isolation.mp3` 原先没有记载来源，一并替换。
+The previous 44 English isolations came from the third-party repository `xiaozhah/phoneme_audio` (downloaded by `scripts/fetch-oxford-ipa.sh`, which has been removed). Their original license was unconfirmed; those files have been replaced. `rr_isolation.mp3` had no documented source and was replaced as well.
+
+日语词表里有 16 个假名/助词没有单独生成单词录音，因为发音表里已经有本地文件：`ああ`、`か`、`が`、`だ`、`で`、`と`、`に`、`ね`、`の`、`は`、`ば`、`へ`、`も`、`や`、`よ`、`を`。它们仍通过 `KANA_AUDIO_MAP` 播放 `public/audio/phonemes/ja/` 中的原有录音。没有预生成文件、也不在这张表里的词（例如使用者或 AI 后来加上的词）不播放，也不会再去请求有道。
+Sixteen Japanese kana and particles in the word lists were not given a separate word recording, because the sound chart already has a local file: `ああ`, `か`, `が`, `だ`, `で`, `と`, `に`, `ね`, `の`, `は`, `ば`, `へ`, `も`, `や`, `よ`, `を`. They still play through `KANA_AUDIO_MAP` from the existing files in `public/audio/phonemes/ja/`. A word with no pre-generated file and no entry in that map (for example a word added later by a person or by AI) does not play, and the app does not request it from Youdao.
 
 ## 5. 参考的书籍 · Books referenced
 
@@ -40,5 +63,5 @@ The graded picture-based approach of *English Through Pictures* by I. A. Richard
 
 ## 6. 外部服务 · External services
 
-单词发音目前直接播放有道词典的在线音频，这些音频不在本仓库中，也不在本仓库授权范围内。
-Word pronunciation currently streams audio from Youdao Dictionary online; that audio is not part of, or licensed by, this repository.
+单词发音不再使用有道词典或其他在线词典。没有配套录音的词不会播放。见第 4 节。
+Word pronunciation no longer uses Youdao Dictionary or any other online dictionary. A word with no bundled recording does not play. See section 4.
