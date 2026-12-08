@@ -60,8 +60,28 @@ const ExplainCard = ({ card, native }) => {
             return (
               <button key={i} type="button" onClick={() => playJa(ex.word, url)} className="text-left rounded-lg bg-indigo-50/60 border border-indigo-100 px-2.5 py-1.5 flex items-center gap-2">
                 <Volume2 className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
-                <span className="text-base font-black text-slate-900">{ex.word}</span>
-                {ex.kana && <span className="text-xs text-slate-500">{ex.kana}</span>}
+                {ex.ruby ? (
+                  // 振假名只标在汉字上，后面的平假名词尾不标
+                  <span className="text-base font-black text-slate-900">
+                    {ex.ruby.map(([base, reading], ri) =>
+                      reading ? (
+                        <ruby key={ri}>
+                          {base}
+                          <rt className="text-[10px] font-bold text-rose-600">{reading}</rt>
+                        </ruby>
+                      ) : (
+                        <span key={ri}>{base}</span>
+                      )
+                    )}
+                  </span>
+                ) : ex.kana ? (
+                  <ruby className="text-base font-black text-slate-900">
+                    {ex.word}
+                    <rt className="text-[10px] font-bold text-rose-600">{ex.kana}</rt>
+                  </ruby>
+                ) : (
+                  <span className="text-base font-black text-slate-900">{ex.word}</span>
+                )}
                 <span className="text-xs text-slate-600">· {localized(ex.gloss, native)}</span>
               </button>
             );

@@ -33,7 +33,7 @@ export const JA_BOARD_1 = {
       title: L('认识日语', 'Meet Japanese', 'Conoce el japonés'),
       // 学完你能……：每条目标对应一张讲解卡，考试每条目标出 2 题
       objectives: [
-        { id: 'scripts', text: L('说出日语三套文字各写什么', 'Say what each of the three scripts is used for', 'Decir para qué sirve cada una de las tres escrituras') },
+        { id: 'scripts', text: L('说出三套文字各用在哪里：汉字表意思，平假名写语法、写没有汉字的词、给汉字标读音，片假名写外来语', 'Say where each script is used: kanji for meaning; hiragana for grammar, words without kanji and readings above kanji; katakana for borrowed words', 'Decir dónde se usa cada escritura: kanji para el significado; hiragana para la gramática, palabras sin kanji y la lectura sobre los kanji; katakana para palabras extranjeras') },
         { id: 'order', text: L('知道日语的动词放在句子最后', 'Know that the verb goes at the end of the sentence', 'Saber que el verbo va al final de la frase') },
         { id: 'particles', text: L('认出助词 は、を，并知道它们怎么读', 'Recognise the particles は and を and how they are read', 'Reconocer las partículas は y を y cómo se leen') },
         { id: 'beats', text: L('知道一个假名一拍，听出多一拍和少一拍', 'Know that each kana is one beat, and hear an extra beat', 'Saber que cada kana es un tiempo y oír un tiempo de más') }
@@ -43,14 +43,15 @@ export const JA_BOARD_1 = {
           obj: 'scripts',
           title: L('三套文字，各管一件事', 'Three scripts, each with its own job', 'Tres escrituras, cada una con su función'),
           body: L(
-            '日语同时用三套文字：平假名（あいう）写语法小零件和日语自己的词；片假名（アイウ）写外来语，比如 コーヒー（咖啡）；汉字（日本、私）表示意思。一句话里三种经常一起出现。我们先学平假名，因为每句话都离不开它。',
-            'Japanese uses three scripts at once. Hiragana (あいう) writes the small grammar pieces and native words; katakana (アイウ) writes words borrowed from other languages, like コーヒー (coffee); kanji (日本, 私) carry meaning. All three often appear in one sentence. We start with hiragana, because every sentence needs it.',
-            'El japonés usa tres escrituras a la vez. El hiragana (あいう) escribe las piezas gramaticales y las palabras propias; el katakana (アイウ) escribe palabras extranjeras, como コーヒー (café); los kanji (日本, 私) llevan el significado. Las tres aparecen a menudo en la misma frase. Empezamos por el hiragana, porque toda frase lo necesita.'
+            '日语同时用三套文字。汉字（山、食、高）写词的主体，表示意思。平假名（あいう）有三个用处：① 写语法部分，比如助词 は、を 和词尾（食べ「る」、高「い」）；② 写没有汉字或不常用汉字的词，比如 ありがとう、これ；③ 在汉字上方标读音，叫「振假名」，比如 日本 上面标 にほん。片假名（アイウ）主要写外来语，比如 コーヒー（咖啡）。我们先学平假名，因为每句话都离不开它，而且学会了就能读出汉字上标的读音。',
+            'Japanese uses three scripts together. Kanji (山, 食, 高) write the core of words and carry meaning. Hiragana (あいう) has three jobs: (1) grammar parts, such as the particles は and を and word endings (食べ「る」, 高「い」); (2) words with no kanji or no common kanji, such as ありがとう and これ; (3) small readings written above kanji, called furigana, such as にほん above 日本. Katakana (アイウ) mainly writes borrowed words, like コーヒー (coffee). We start with hiragana: every sentence needs it, and once you know it you can read the furigana above kanji.',
+            'El japonés usa tres escrituras juntas. Los kanji (山, 食, 高) escriben el núcleo de las palabras y llevan el significado. El hiragana (あいう) tiene tres usos: (1) las partes gramaticales, como las partículas は y を y las terminaciones (食べ「る」, 高「い」); (2) palabras sin kanji o con kanji poco usado, como ありがとう y これ; (3) la lectura pequeña escrita encima de los kanji, llamada furigana, como にほん sobre 日本. El katakana (アイウ) sirve sobre todo para palabras extranjeras, como コーヒー (café). Empezamos por el hiragana: toda frase lo necesita y, al saberlo, puedes leer el furigana de los kanji.'
           ),
           examples: [
-            { word: 'わたし', gloss: L('我（平假名）', 'I; me (hiragana)', 'yo (hiragana)') },
-            { word: 'コーヒー', gloss: L('咖啡（片假名）', 'coffee (katakana)', 'café (katakana)') },
-            { word: '日本', kana: 'にほん', gloss: L('日本（汉字）', 'Japan (kanji)', 'Japón (kanji)') }
+            { word: '山', ruby: [['山', 'やま']], gloss: L('山（汉字写意思，上面可以标读音 やま）', 'mountain (kanji for the meaning; furigana やま can go above it)', 'montaña (kanji para el significado; encima puede ir la lectura やま)') },
+            { word: '高い', ruby: [['高', 'たか'], ['い']], gloss: L('高的（汉字 高 + 平假名词尾 い）', 'tall; expensive (kanji 高 + hiragana ending い)', 'alto; caro (kanji 高 + terminación en hiragana い)') },
+            { word: 'ありがとう', gloss: L('谢谢（没有常用汉字，用平假名写）', 'thank you (no common kanji, so hiragana)', 'gracias (sin kanji habitual, en hiragana)') },
+            { word: 'コーヒー', gloss: L('咖啡（外来语，用片假名）', 'coffee (borrowed word, katakana)', 'café (palabra extranjera, katakana)') }
           ]
         },
         {
@@ -93,6 +94,9 @@ export const JA_BOARD_1 = {
         { obj: 'scripts', q: L('外来语（比如「咖啡」）一般用哪种文字写？', 'Which script is used for borrowed words like "coffee"?', '¿Qué escritura se usa para palabras extranjeras como «café»?'), options: [L('平假名', 'hiragana', 'hiragana'), L('片假名', 'katakana', 'katakana'), L('汉字', 'kanji', 'kanji')], answer: 1 },
         { obj: 'scripts', q: L('汉字在日语里主要用来表示什么？', 'What do kanji mainly carry in Japanese?', '¿Qué expresan principalmente los kanji en japonés?'), options: [L('意思', 'meaning', 'el significado'), L('拍子', 'rhythm', 'el ritmo'), L('外来语', 'borrowed words', 'palabras extranjeras')], answer: 0 },
         { obj: 'scripts', q: L('语法小零件（比如助词）用哪种文字写？', 'Which script writes the small grammar pieces (like particles)?', '¿Qué escritura se usa para las piezas gramaticales (como las partículas)?'), options: [L('平假名', 'hiragana', 'hiragana'), L('片假名', 'katakana', 'katakana'), L('汉字', 'kanji', 'kanji')], answer: 0 },
+        { obj: 'scripts', q: L('汉字上方标读音的小字（振假名）一般用哪种文字？', 'Which script is used for the small readings above kanji (furigana)?', '¿Qué escritura se usa para la lectura pequeña encima de los kanji (furigana)?'), options: [L('平假名', 'hiragana', 'hiragana'), L('片假名', 'katakana', 'katakana'), L('汉字', 'kanji', 'kanji')], answer: 0 },
+        { obj: 'scripts', q: L('「ありがとう」这种没有常用汉字的词，一般用哪种文字写？', 'A word with no common kanji, like ありがとう, is usually written in…', 'Una palabra sin kanji habitual, como ありがとう, se suele escribir en…'), options: [L('平假名', 'hiragana', 'hiragana'), L('片假名', 'katakana', 'katakana'), L('汉字', 'kanji', 'kanji')], answer: 0 },
+        { obj: 'scripts', q: L('「高い」里的「い」是什么？', 'In 高い, what is the い?', 'En 高い, ¿qué es la い?'), options: [L('用平假名写的词尾', 'a word ending written in hiragana', 'una terminación escrita en hiragana'), L('外来语', 'a borrowed word', 'una palabra extranjera'), L('另一个汉字', 'another kanji', 'otro kanji')], answer: 0 },
         { obj: 'order', q: L('日语句子的动词一般放在哪里？', 'Where does the verb usually go in a Japanese sentence?', '¿Dónde suele ir el verbo en una frase japonesa?'), options: [L('开头', 'at the start', 'al principio'), L('中间', 'in the middle', 'en medio'), L('最后', 'at the end', 'al final')], answer: 2 },
         { obj: 'order', q: L('「我把苹果给约翰」按日语的顺序是？', 'In Japanese order, "I give John the apple" is…', 'En orden japonés, «le doy la manzana a John» es…'), options: [L('我 · 给 · 约翰 · 苹果', 'I · give · John · apple', 'yo · doy · a John · manzana'), L('我 · 约翰 · 苹果 · 给', 'I · John · apple · give', 'yo · a John · manzana · doy'), L('给 · 我 · 约翰 · 苹果', 'give · I · John · apple', 'doy · yo · a John · manzana')], answer: 1 },
         { obj: 'order', q: L('「私は ジョンに リンゴを あげます」里，哪个是动词「给」？', 'In 私は ジョンに リンゴを あげます, which word is the verb "give"?', 'En 私は ジョンに リンゴを あげます, ¿qué palabra es el verbo «dar»?'), options: ['私は', 'ジョンに', 'リンゴを', 'あげます'], answer: 'あげます' },
