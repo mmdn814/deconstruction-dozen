@@ -14,10 +14,12 @@ const speakOnly = (w) => String(w || '').replace(/\s*[(（].*?[)）]\s*/g, '').t
 /** 听音快打：易混音对 + 同音词族，每题 2～3 个选项 */
 export const buildListenRounds = (lang, rng, n) => {
   const z = zeroToOneDataByLang[lang] || {};
+  // 只用有录音文件的词（没有录音的词不播放，也就没法出听力题）
+  const playable = (ws) => ws.filter((w) => getWordAudioUrl(speakOnly(w), lang));
   const pool = [
-    ...(z.minimalPairs || []).map((p) => [p.w1, p.w2]),
-    ...(z.soundClusters || []).map((c) => (c.words || []).map((x) => x.w)).filter((ws) => ws.length >= 3)
-  ];
+    ...(z.minimalPairs || []).map((p) => playable([p.w1, p.w2])),
+    ...(z.soundClusters || []).map((c) => playable((c.words || []).map((x) => x.w)))
+  ].filter((ws) => ws.length >= 2);
   const picked = shuffle(pool, rng).slice(0, n);
   while (picked.length < n && pool.length) picked.push(pool[Math.floor(rng() * pool.length)]);
   return picked.map((group) => {
@@ -83,9 +85,10 @@ export const ListenGame = ({ lang, rounds, timer = 0, onDone }) => {
   const round = rounds[idx];
 
   const play = useCallback(
-    (w, rate = 0.92) => {
+    (w, rate = 1.0) => {
       const s = speakOnly(w);
-      speakText(s, rate, 1.0, null, speechLang, getWordAudioUrl(s, lang));
+      const url = getWordAudioUrl(s, lang);
+      if (url) speakText(s, rate, 1.0, null, speechLang, url);
     },
     [speechLang, lang]
   );

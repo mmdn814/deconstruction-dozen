@@ -60,9 +60,14 @@ const StudyCard = ({ item, lang, mode, onGrade }) => {
   const { t } = useI18n();
   const [revealed, setRevealed] = useState(mode === 'learn');
   const speechLang = LANGUAGE_CONFIG[lang]?.speechLang;
+  // 单词只播放预生成的录音，没有录音就不播放；句子没有录音时用设备朗读（页面上标为「合成」）
+  const silent = item.kind === 'word' && !item.audioUrl;
   const play = useCallback(
-    (rate = 0.95) => speakText(item.speak, rate, 1.0, null, speechLang, rate < 0.9 ? null : item.audioUrl),
-    [item, speechLang]
+    (rate = 1.0) => {
+      if (silent) return;
+      speakText(item.speak, rate, 1.0, null, speechLang, item.audioUrl);
+    },
+    [item, speechLang, silent]
   );
   useEffect(() => {
     setRevealed(mode === 'learn');
@@ -75,14 +80,18 @@ const StudyCard = ({ item, lang, mode, onGrade }) => {
       <div className="min-h-[72px] flex items-center justify-center">
         <ReadingText text={item.text} lang={lang} kana={item.kana} size={item.kind === 'word' ? 'lg' : 'md'} className="justify-center" />
       </div>
-      <div className="flex justify-center gap-2 my-3">
-        <button type="button" onClick={() => play()} className="p-2 rounded-lg bg-indigo-50 text-indigo-700" aria-label={t('dict.play')}>
-          <Volume2 className="w-4 h-4" />
-        </button>
-        <button type="button" onClick={() => play(0.6)} className="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">
-          {t('common.slow')}
-        </button>
-      </div>
+      {silent ? (
+        <p className="text-[11px] font-bold text-slate-400 my-3">{t('words.noAudio')}</p>
+      ) : (
+        <div className="flex justify-center gap-2 my-3">
+          <button type="button" onClick={() => play()} className="p-2 rounded-lg bg-indigo-50 text-indigo-700" aria-label={t('dict.play')}>
+            <Volume2 className="w-4 h-4" />
+          </button>
+          <button type="button" onClick={() => play(0.65)} className="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">
+            {t('common.slow')}
+          </button>
+        </div>
+      )}
       {revealed ? (
         <p className="text-base font-bold text-slate-700 min-h-[1.5rem]">{item.gloss}</p>
       ) : (
@@ -152,7 +161,7 @@ const SpeakStep = ({ lang, native, coreId, onShadow, onDone }) => {
   if (!item) return null;
   const text = coreText(item, lang);
   const gloss = coreFor(item, lang, native).cn;
-  const play = (rate = 0.95) => speakText(text, rate, 1.0, null, speechLang, rate < 0.9 ? null : `/audio/core/${lang}/core_${item.id}.mp3`);
+  const play = (rate = 1.0) => speakText(text, rate, 1.0, null, speechLang, `/audio/core/${lang}/core_${item.id}.mp3`);
   return (
     <div className="text-center py-2">
       <p className="text-[11px] font-bold text-indigo-600 mb-2">{t('detail.label', { id: item.id })}</p>
@@ -163,7 +172,7 @@ const SpeakStep = ({ lang, native, coreId, onShadow, onDone }) => {
         <button type="button" onClick={() => play()} className="p-2 rounded-lg bg-indigo-50 text-indigo-700" aria-label={t('dict.play')}>
           <Volume2 className="w-4 h-4" />
         </button>
-        <button type="button" onClick={() => play(0.6)} className="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">
+        <button type="button" onClick={() => play(0.65)} className="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">
           {t('common.slow')}
         </button>
       </div>
@@ -354,7 +363,8 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
       ...wordSeq(lang).slice(Math.max(0, ls.wordPtr - size.words), ls.wordPtr),
       ...sentSeq().slice(Math.max(0, ls.sentPtr - size.sentences), ls.sentPtr)
     ];
-    const items = ids.map((id) => resolveItem(id, lang, native)).filter(Boolean);
+    // 没有录音的单词跳过（和单词页一样不播放）
+    const items = ids.map((id) => resolveItem(id, lang, native)).filter((it) => it && (it.kind !== 'word' || it.audioUrl));
     if (!items.length) return;
     const token = (playRef.current += 1);
     setPlaying(true);
