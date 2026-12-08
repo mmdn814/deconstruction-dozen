@@ -8,7 +8,8 @@ import {
   Settings,
   KeyRound,
   Headphones,
-  Info
+  Info,
+  CalendarCheck
 } from 'lucide-react';
 
 import {
@@ -20,6 +21,7 @@ import {
 } from './lib/core.js';
 
 import { TabMap } from './components/TabMap.jsx';
+import { TabToday } from './components/TabToday.jsx';
 import { TabZeroToOne } from './components/TabZeroToOne.jsx';
 import { TabWords } from './components/TabWords.jsx';
 import { TabSentences } from './components/TabSentences.jsx';
@@ -39,7 +41,7 @@ const NATIVE_KEY = 'dd_native_v1';
 // --- Main App Component ---
 export default function App() {
   const [targetLang, setTargetLang] = useState(() => loadFromStorage(STORAGE_KEYS.LANG, 'en'));
-  const [activeTab, setActiveTab] = useState('map');
+  const [activeTab, setActiveTab] = useState('today');
 
   const [readCounts, setReadCounts] = useState(() => loadFromStorage(STORAGE_KEYS.PROGRESS, {}));
 
@@ -104,6 +106,7 @@ export default function App() {
   };
 
   const tabs = [
+    { id: 'today', label: t('nav.today'), icon: CalendarCheck },
     { id: 'map', label: t('nav.map'), icon: MapIcon },
     { id: 'zero', label: t('nav.zero'), icon: Volume2 },
     { id: 'words', label: t('nav.words'), icon: Layers },
@@ -239,6 +242,7 @@ export default function App() {
 
         {/* Main Content Container */}
         <main className="bg-white rounded-2xl shadow-xs border border-stone-200/90 p-2.5 md:p-4">
+          {activeTab === 'today' && <TabToday targetLang={targetLang} onNavigate={setActiveTab} onShadow={handleIncrementReadCount} />}
           {activeTab === 'map' && <TabMap targetLang={targetLang} onNavigate={setActiveTab} />}
           {activeTab === 'zero' && (
             <TabZeroToOne

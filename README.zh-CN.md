@@ -18,6 +18,8 @@
 
 ## 学习路径
 
+📅 **今日**（首页）：每天自动安排 5–20 分钟的一课：间隔复习（FSRS 算法）学过的内容 → 新单词 → 新句子 → 小游戏（🎧 听音快打或 🧩 拼句竞速）→ 跟读一句金句。另外有连续天数（每周一张请假卡）、每学完一天点亮一站的旅行地图和明信片、全世界同一组题的每日挑战（可以分享）、日历提醒，以及学习记录的导出 / 导入。所有数据只存在你的浏览器里。
+
 0. 🗺️ 概览（语言地图）：五张挂图看清一门语言的全貌（发音、句子怎么搭、时态、小零件、助词或介词），看完按顺序进入下面四步
 1. 🗣️ 发音：全景发音表、混淆音对决、词组串串烧
 2. 🧱 单词：3000 个常用词；每张词卡带拼读过程（日语按拍、英语按音素、西语按音节）
@@ -64,6 +66,7 @@
 | [Vite](https://vite.dev) 与 @vitejs/plugin-react | 开发与构建 | MIT |
 | [Tailwind CSS](https://tailwindcss.com) | 样式 | MIT |
 | [Lucide](https://lucide.dev)（lucide-react） | 图标 | ISC |
+| [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) | 间隔复习排程（FSRS 算法） | MIT |
 | [oxlint](https://oxc.rs) | 代码检查 | MIT |
 | [edge-tts](https://github.com/rany2/edge-tts) | 生成合成语音（脚本） | LGPL-3.0 |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | 校验合成语音（脚本） | MIT |

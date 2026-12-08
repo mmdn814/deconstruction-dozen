@@ -18,6 +18,8 @@ Beta languages are complete but have not yet been reviewed by native speakers; c
 
 ## Learning path
 
+📅 **Today** (the home page): a 5–20 minute lesson picked for you every day: spaced review (FSRS) of what you learned → new words → new sentences → a mini-game (🎧 Quick ears or 🧩 Sentence race) → shadow one key sentence. Plus a streak with one rest day per week, a travel map that lights up one stop per day (with a postcard), a daily challenge that is the same for everyone and can be shared, a calendar reminder, and export/import of your progress. Everything stays in your browser.
+
 0. 🗺️ Overview (language map): five charts showing the whole language at a glance (sounds, how sentences are built, tenses, small building blocks, particles or prepositions), then on to the four steps below
 1. 🗣️ Sounds: full sound chart, look-alike sound duels, word family chains
 2. 🧱 Words: 3,000 common words; every card shows how the word is sounded out (Japanese by mora, English by phoneme, Spanish by syllable)
@@ -64,6 +66,7 @@ The learning approach draws on these people and books:
 | [Vite](https://vite.dev) and @vitejs/plugin-react | Development and build | MIT |
 | [Tailwind CSS](https://tailwindcss.com) | Styling | MIT |
 | [Lucide](https://lucide.dev) (lucide-react) | Icons | ISC |
+| [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) | Spaced review scheduling (FSRS) | MIT |
 | [oxlint](https://oxc.rs) | Linting | MIT |
 | [edge-tts](https://github.com/rany2/edge-tts) | Generating synthetic speech (scripts) | LGPL-3.0 |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Checking synthetic speech (scripts) | MIT |

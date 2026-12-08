@@ -18,6 +18,8 @@ Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes
 
 ## Ruta de aprendizaje
 
+📅 **Hoy** (la página de inicio): cada día te prepara una lección de 5 a 20 minutos: repaso espaciado (FSRS) de lo aprendido → palabras nuevas → frases nuevas → un minijuego (🎧 Oído rápido o 🧩 Carrera de frases) → repetir una frase clave. Además: racha de días (con un día de descanso por semana), un mapa de viaje que ilumina una parada por día (con postal), un reto diario igual para todos que se puede compartir, recordatorio en el calendario y exportar / importar tu progreso. Todo se guarda solo en tu navegador.
+
 0. 🗺️ Vista general (mapa del idioma): cinco láminas para ver el idioma completo de un vistazo (sonidos, cómo se forman las frases, tiempos verbales, piezas pequeñas, partículas o preposiciones); después, los cuatro pasos siguientes
 1. 🗣️ Sonidos: tabla completa de sonidos, duelos de sonidos parecidos, cadenas de familias de palabras
 2. 🧱 Palabras: 3000 palabras frecuentes; cada tarjeta muestra cómo se descompone al leerla (japonés por moras, inglés por fonemas, español por sílabas)
@@ -64,6 +66,7 @@ El método de aprendizaje se inspira en estas personas y libros:
 | [Vite](https://vite.dev) y @vitejs/plugin-react | Desarrollo y compilación | MIT |
 | [Tailwind CSS](https://tailwindcss.com) | Estilos | MIT |
 | [Lucide](https://lucide.dev) (lucide-react) | Iconos | ISC |
+| [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs) | Programación del repaso espaciado (FSRS) | MIT |
 | [oxlint](https://oxc.rs) | Revisión de código | MIT |
 | [edge-tts](https://github.com/rany2/edge-tts) | Generar voz sintética (scripts) | LGPL-3.0 |
 | [faster-whisper](https://github.com/SYSTRAN/faster-whisper) | Verificar la voz sintética (scripts) | MIT |
