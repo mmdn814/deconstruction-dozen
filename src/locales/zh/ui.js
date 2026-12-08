@@ -551,5 +551,21 @@ export default {
   "board.failBody": "答对 {score}/{total}，需要 {pass} 题。退回第 {n} 格，复习后再来挑战。",
   "board.failFirst": "答对 {score}/{total}，需要 {pass} 题。再学一遍这一课，再来挑战。",
   "board.retreatAnim": "✈️ 后退一格",
-  "board.done": "🏆 恭喜走完这张棋盘！"
+  "board.done": "🏆 恭喜走完这张棋盘！",
+  "board.objectives": "🎯 学完这一课，你能：",
+  "board.cardOf": "第 {n} / {total} 点",
+  "board.checkNow": "当场练 2 题 →",
+  "board.quickCheck": "✏️ 当场小练：刚讲的内容",
+  "board.lessonWords": "📒 本课单词（{n} 个）：点一下听，考试只考这些词",
+  "board.wordsNote": "这些词都只用你已经学过的假名，所以你已经能读出来了。",
+  "board.practiceDone": "练习完成！接下来是复习和考试。",
+  "board.examScope": "📋 考试范围（只考这一课教过的）：",
+  "board.qCount": "（{n} 题）",
+  "board.q.pickReading": "这个数字怎么读？",
+  "board.obj.listen": "听到 {kana} 时，能选出是哪个假名",
+  "board.obj.read": "看到 {kana} 时，能说出读音",
+  "board.obj.words": "读懂本课的 {n} 个单词",
+  "board.obj.listenAll": "听音选出学过的 {n} 个平假名",
+  "board.obj.readAll": "说出学过的 {n} 个平假名的读音",
+  "board.obj.wordsAll": "读懂前面几课学过的 {n} 个单词"
 };

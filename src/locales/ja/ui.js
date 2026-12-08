@@ -552,5 +552,21 @@ export default {
   "board.failBody": "{score}/{total} 問正解（合格は {pass} 問）。{n} マス目に戻って復習し、もう一度挑戦しましょう。",
   "board.failFirst": "{score}/{total} 問正解（合格は {pass} 問）。このレッスンをもう一度学んで、再挑戦しましょう。",
   "board.retreatAnim": "✈️ 1 マス戻る",
-  "board.done": "🏆 このすごろくをクリアしました！"
+  "board.done": "🏆 このすごろくをクリアしました！",
+  "board.objectives": "🎯 このレッスンで、できるようになること：",
+  "board.cardOf": "ポイント {n} / {total}",
+  "board.checkNow": "その場で 2 問 →",
+  "board.quickCheck": "✏️ その場で確認：今学んだこと",
+  "board.lessonWords": "📒 このレッスンの単語（{n} 個）：タップして聞こう。テストに出るのはこの単語だけ",
+  "board.wordsNote": "どの単語も学んだかなだけでできているので、もう読めます。",
+  "board.practiceDone": "練習おわり！次は復習とテストです。",
+  "board.examScope": "📋 テストの範囲（このレッスンで学んだことだけ）：",
+  "board.qCount": "（{n} 問）",
+  "board.q.pickReading": "この数字の読み方は？",
+  "board.obj.listen": "{kana} を聞いて、どのかなか選べる",
+  "board.obj.read": "{kana} を見て、読み方が言える",
+  "board.obj.words": "このレッスンの単語 {n} 個が読めて意味がわかる",
+  "board.obj.listenAll": "学んだひらがな {n} 個を聞き分けられる",
+  "board.obj.readAll": "学んだひらがな {n} 個の読み方が言える",
+  "board.obj.wordsAll": "これまでのレッスンの単語 {n} 個が読めて意味がわかる"
 };

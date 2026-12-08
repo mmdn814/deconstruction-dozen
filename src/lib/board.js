@@ -66,69 +66,181 @@ export const readableWords = (learned, fresh, native, limit = 8) => {
 };
 
 // ---------- 出题 ----------
-// 题目格式：{ kind, prompt?, audio?, show?, options: [显示文字], answer: 下标 }
+// 原则：只考教过的。每格先算出「本课教了什么」（目标 + 固定的单词清单），练习和考试都只从这里出题。
+// 题目格式：{ kind, obj, prompt?, audio?, speak?, show?, options: [显示文字], answer: 下标 }
 const pickOptions = (answer, pool, n, rng) => {
-  const others = shuffle(pool.filter((x) => x !== answer), rng).slice(0, n - 1);
+  const others = shuffle([...new Set(pool)].filter((x) => x !== answer), rng).slice(0, n - 1);
   const options = shuffle([answer, ...others], rng);
   return { options, answer: options.indexOf(answer) };
 };
 
-/** 听音选假名 */
-const qListenKana = (ch, pool, rng) => ({ kind: 'listenKana', audio: kanaAudio(ch), speak: ch, ...pickOptions(ch, pool, 4, rng) });
-/** 看假名选读音 */
-const qKanaRomaji = (ch, pool, rng) => {
-  const r = kanaRomaji(ch);
-  const { options, answer } = pickOptions(r, [...new Set(pool.map(kanaRomaji))], 4, rng);
-  return { kind: 'kanaRomaji', show: ch, options, answer };
-};
-/** 听词选词（假名） */
-const qListenWord = (w, words, rng) => ({
-  kind: 'listenWord',
+const qListenKana = (ch, pool, rng) => ({ kind: 'listenKana', obj: 'listen', audio: kanaAudio(ch), speak: ch, ...pickOptions(ch, pool, 4, rng) });
+const qKanaRomaji = (ch, pool, rng) => ({ kind: 'kanaRomaji', obj: 'read', show: ch, ...pickOptions(kanaRomaji(ch), pool.map(kanaRomaji), 4, rng) });
+const qListenWord = (w, words, rng, obj = 'words') => ({ kind: 'listenWord', obj, audio: w.audioUrl, speak: w.kana, ...pickOptions(w.kana, words.map((x) => x.kana), 4, rng) });
+const qWordMeaning = (w, words, rng, obj = 'words') => ({
+  kind: 'wordMeaning',
+  obj,
+  show: w.kana,
   audio: w.audioUrl,
   speak: w.kana,
-  ...pickOptions(w.kana, words.map((x) => x.kana), 4, rng)
+  ...pickOptions(w.gloss, words.map((x) => x.gloss).filter(Boolean), 4, rng)
 });
-/** 看词选意思 */
-const qWordMeaning = (w, words, rng) => {
-  const glosses = words.map((x) => x.gloss).filter(Boolean);
-  return { kind: 'wordMeaning', show: w.kana, audio: w.audioUrl, speak: w.kana, ...pickOptions(w.gloss, glosses, 4, rng) };
-};
 
-/** 假名课的练习题：只练本课新假名 */
-export const kanaPracticeQuestions = (learned, fresh, rng, n = 8) => {
-  const pool = [...learned].filter((c) => kanaAudio(c));
-  const targets = shuffle([...fresh, ...fresh], rng).slice(0, n);
-  return targets.map((ch, i) => (i % 2 === 0 ? qListenKana(ch, pool, rng) : qKanaRomaji(ch, pool, rng)));
-};
-
-/** 假名课 / 检查站的考试 */
-export const kanaExamQuestions = (learned, fresh, native, rng, n = 10) => {
-  const pool = [...learned].filter((c) => kanaAudio(c));
-  const focus = fresh || learned;
-  const words = readableWords(learned, fresh, native, 40);
-  const qs = [];
-  const kanaTargets = shuffle([...focus, ...focus, ...pool], rng);
-  const wordCount = words.length >= 4 ? Math.round(n * 0.3) : 0;
-  for (let i = 0; i < n - wordCount; i += 1) {
-    const ch = kanaTargets[i % kanaTargets.length];
-    qs.push(i % 3 === 2 ? qKanaRomaji(ch, pool, rng) : qListenKana(ch, pool, rng));
+/** 本格固定教的单词（假名课：只用已学假名能读的 8 个词；寒暄课：数据里写好的词） */
+export const lessonWords = (board, index, native) => {
+  const sq = board.squares[index];
+  if (sq.type === 'kana') {
+    const { all, fresh } = learnedKana(board, index);
+    return readableWords(all, fresh, native, 8);
   }
+  if (sq.type === 'vocab') {
+    return Object.entries(sq.groups).flatMap(([obj, list]) =>
+      list.map((x) => ({
+        id: `v:${x.w}`,
+        obj,
+        word: x.w,
+        kana: x.kana || x.w,
+        romaji: kanaToRomaji(x.kana || x.w),
+        gloss: localized(x.gloss, native) || String(x.gloss),
+        audioUrl: getWordAudioUrl(x.w, 'ja')
+      }))
+    );
+  }
+  return [];
+};
+/** 到第 index 格为止教过的全部假名课单词（检查站只考这些） */
+export const taughtWords = (board, index, native) => {
+  const seen = new Set();
+  const out = [];
+  board.squares.slice(0, index + 1).forEach((sq, i) => {
+    if (sq.type !== 'kana') return;
+    lessonWords(board, i, native).forEach((w) => {
+      if (!seen.has(w.kana)) {
+        seen.add(w.kana);
+        out.push(w);
+      }
+    });
+  });
+  return out;
+};
+
+/** 学完你能……：每格的学习目标（考试按目标出题） */
+export const objectivesFor = (board, index, native, t) => {
+  const sq = board.squares[index];
+  if (sq.objectives) return sq.objectives.map((o) => ({ id: o.id, text: localized(o.text, native) }));
+  const { all, fresh } = learnedKana(board, index);
+  if (sq.type === 'kana') {
+    return [
+      { id: 'listen', text: t('board.obj.listen', { kana: fresh }) },
+      { id: 'read', text: t('board.obj.read', { kana: fresh }) },
+      { id: 'words', text: t('board.obj.words', { n: lessonWords(board, index, native).length }) }
+    ];
+  }
+  if (sq.type === 'checkpoint') {
+    return [
+      { id: 'listen', text: t('board.obj.listenAll', { n: all.length }) },
+      { id: 'read', text: t('board.obj.readAll', { n: all.length }) },
+      { id: 'words', text: t('board.obj.wordsAll', { n: taughtWords(board, index, native).length }) }
+    ];
+  }
+  return [];
+};
+
+// 第 1 格这类「概念题」：题库里每题标明属于哪条目标
+const conceptQ = (q, native, rng) => {
+  const options = q.options.map((o) => localized(o, native) || String(o));
+  const answerIdx = typeof q.answer === 'number' ? q.answer : q.options.indexOf(q.answer);
+  const order = shuffle(options.map((_, i) => i), rng);
+  const base = { obj: q.obj, prompt: localized(q.q, native), options: order.map((i) => options[i]), answer: order.indexOf(answerIdx) };
+  if (q.listen) return { ...base, kind: 'listenWord', audio: getWordAudioUrl(q.listen, 'ja'), speak: q.listen };
+  return { ...base, kind: 'concept' };
+};
+
+// 寒暄课：听音选词、看词选意思；数字课：听音选数字、看数字选读法
+const vocabQ = (w, words, rng, i) => {
+  if (w.obj === 'numbers') {
+    return i % 2 === 0
+      ? { kind: 'listenWord', obj: w.obj, audio: w.audioUrl, speak: w.kana, ...pickOptions(w.gloss, words.map((x) => x.gloss), 4, rng) }
+      : { kind: 'pickReading', obj: w.obj, show: w.gloss, ...pickOptions(`${w.kana}（${w.romaji}）`, words.map((x) => `${x.kana}（${x.romaji}）`), 4, rng) };
+  }
+  return i % 2 === 0 ? qListenWord(w, words, rng, w.obj) : qWordMeaning(w, words, rng, w.obj);
+};
+
+/** 讲完一张卡后的当场小练（2 题，只练这张卡讲的内容） */
+export const cardCheckQuestions = (board, index, cardIdx, native, rng) => {
+  const sq = board.squares[index];
+  const card = sq.cards?.[cardIdx];
+  if (sq.type === 'intro') return shuffle(sq.quiz.filter((q) => q.obj === card?.obj), rng).slice(0, 2).map((q) => conceptQ(q, native, rng));
+  if (sq.type === 'vocab') {
+    const group = lessonWords(board, index, native).filter((w) => w.obj === card?.obj);
+    return shuffle(group, rng).slice(0, 2).map((w, i) => vocabQ(w, group, rng, i));
+  }
+  if (sq.type === 'kana') {
+    const { all, fresh } = learnedKana(board, index);
+    return shuffle([...fresh], rng).slice(0, 2).map((ch) => qListenKana(ch, [...fresh].length >= 4 ? [...fresh] : [...all], rng));
+  }
+  return [];
+};
+
+/** 练习（不计分）：题型和考试一样，范围也一样 */
+export const practiceQuestions = (board, index, native, rng) => {
+  const sq = board.squares[index];
+  if (sq.type === 'intro') return shuffle(sq.quiz, rng).slice(0, 6).map((q) => conceptQ(q, native, rng));
+  if (sq.type === 'vocab') {
+    const words = lessonWords(board, index, native);
+    return shuffle(words, rng).slice(0, 8).map((w, i) => vocabQ(w, words.filter((x) => x.obj === w.obj), rng, i));
+  }
+  const { all, fresh } = learnedKana(board, index);
+  const focus = sq.type === 'kana' ? fresh : all;
+  const pool = [...all].filter((c) => kanaAudio(c));
+  const words = sq.type === 'kana' ? lessonWords(board, index, native) : taughtWords(board, index, native);
+  const qs = shuffle([...focus], rng)
+    .slice(0, 6)
+    .map((ch, i) => (i % 2 === 0 ? qListenKana(ch, pool, rng) : qKanaRomaji(ch, pool, rng)));
   shuffle(words, rng)
-    .slice(0, wordCount)
-    .forEach((w, i) => qs.push(i % 2 === 0 ? qListenWord(w, words, rng) : qWordMeaning(w, words, rng)));
+    .slice(0, 2)
+    .forEach((w, i) => qs.push(i === 0 ? qListenWord(w, words, rng) : qWordMeaning(w, words, rng)));
+  return qs;
+};
+
+/** 考试：按目标出题，每条目标固定题数，只考教过的 */
+export const examQuestions = (board, index, native, rng) => {
+  const sq = board.squares[index];
+  if (sq.type === 'intro') {
+    const per = sq.perObjective || 2;
+    return shuffle(
+      sq.objectives.flatMap((o) => shuffle(sq.quiz.filter((q) => q.obj === o.id), rng).slice(0, per).map((q) => conceptQ(q, native, rng))),
+      rng
+    );
+  }
+  if (sq.type === 'vocab') {
+    const per = sq.perObjective || 4;
+    const words = lessonWords(board, index, native);
+    return shuffle(
+      sq.objectives.flatMap((o) => {
+        const group = words.filter((w) => w.obj === o.id);
+        return shuffle(group, rng).slice(0, per).map((w, i) => vocabQ(w, group, rng, i));
+      }),
+      rng
+    );
+  }
+  const { all, fresh } = learnedKana(board, index);
+  const isCheck = sq.type === 'checkpoint';
+  const focus = isCheck ? all : fresh;
+  const pool = [...all].filter((c) => kanaAudio(c));
+  const counts = isCheck ? { listen: 6, read: 5, words: 4 } : { listen: 4, read: 3, words: 3 };
+  const listenTargets = shuffle([...focus], rng).slice(0, counts.listen);
+  const readTargets = shuffle([...focus], rng).slice(0, counts.read);
+  const words = isCheck ? taughtWords(board, index, native) : lessonWords(board, index, native);
+  const qs = [
+    ...listenTargets.map((ch) => qListenKana(ch, pool, rng)),
+    ...readTargets.map((ch) => qKanaRomaji(ch, pool, rng)),
+    ...shuffle(words, rng)
+      .slice(0, counts.words)
+      .map((w, i) => (i % 2 === 0 ? qListenWord(w, words, rng) : qWordMeaning(w, words, rng)))
+  ];
   return shuffle(qs, rng);
 };
-
-/** 概念题（第 1 格）：从题库里抽 */
-export const conceptQuestions = (square, native, rng) =>
-  shuffle(square.quiz, rng)
-    .slice(0, square.quizSize || square.quiz.length)
-    .map((q) => {
-      const options = q.options.map((o) => localized(o, native) || String(o));
-      const answerIdx = typeof q.answer === 'number' ? q.answer : q.options.indexOf(q.answer);
-      const order = shuffle(options.map((o, i) => i), rng);
-      return { kind: 'concept', prompt: localized(q.q, native), options: order.map((i) => options[i]), answer: order.indexOf(answerIdx) };
-    });
 
 export const passMark = (total, rate = 0.8) => Math.ceil(total * rate - 1e-9);
 

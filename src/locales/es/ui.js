@@ -552,5 +552,21 @@ export default {
   "board.failBody": "{score}/{total} correctas, necesitabas {pass}. Vuelves a la casilla {n}: repásala e inténtalo otra vez.",
   "board.failFirst": "{score}/{total} correctas, necesitabas {pass}. Repite esta lección y vuelve a intentarlo.",
   "board.retreatAnim": "✈️ Una casilla atrás",
-  "board.done": "🏆 ¡Has terminado este tablero!"
+  "board.done": "🏆 ¡Has terminado este tablero!",
+  "board.objectives": "🎯 Al terminar esta lección podrás:",
+  "board.cardOf": "Punto {n} de {total}",
+  "board.checkNow": "Comprobación rápida: 2 preguntas →",
+  "board.quickCheck": "✏️ Comprobación rápida de lo que acabas de aprender",
+  "board.lessonWords": "📒 Palabras de esta lección ({n}): tócalas para oírlas. El examen solo usa estas palabras",
+  "board.wordsNote": "Estas palabras solo usan kana que ya conoces, así que ya puedes leerlas.",
+  "board.practiceDone": "¡Práctica terminada! Ahora, repaso y examen.",
+  "board.examScope": "📋 Qué entra en el examen (solo lo de esta lección):",
+  "board.qCount": "({n} preguntas)",
+  "board.q.pickReading": "¿Cómo se dice este número?",
+  "board.obj.listen": "Elegir el kana correcto al oír {kana}",
+  "board.obj.read": "Decir la lectura de {kana} al verlos",
+  "board.obj.words": "Leer y entender las {n} palabras de esta lección",
+  "board.obj.listenAll": "Reconocer de oído los {n} hiragana aprendidos",
+  "board.obj.readAll": "Decir la lectura de los {n} hiragana aprendidos",
+  "board.obj.wordsAll": "Leer y entender las {n} palabras de las lecciones anteriores"
 };

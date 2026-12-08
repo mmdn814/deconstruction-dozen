@@ -552,5 +552,21 @@ export default {
   "board.failBody": "{score}/{total} correct, {pass} needed. Back to square {n}: review it, then try again.",
   "board.failFirst": "{score}/{total} correct, {pass} needed. Go through this lesson again and retry.",
   "board.retreatAnim": "✈️ Back one square",
-  "board.done": "🏆 You finished this board!"
+  "board.done": "🏆 You finished this board!",
+  "board.objectives": "🎯 After this lesson you can:",
+  "board.cardOf": "Point {n} of {total}",
+  "board.checkNow": "Quick check: 2 questions →",
+  "board.quickCheck": "✏️ Quick check on what you just learned",
+  "board.lessonWords": "📒 This lesson's words ({n}): tap to hear. The test only uses these words",
+  "board.wordsNote": "These words only use kana you have already learned, so you can already read them.",
+  "board.practiceDone": "Practice done! Next: review and the test.",
+  "board.examScope": "📋 What the test covers (only what this lesson taught):",
+  "board.qCount": "({n} questions)",
+  "board.q.pickReading": "How do you say this number?",
+  "board.obj.listen": "Pick the right kana when you hear {kana}",
+  "board.obj.read": "Say the reading of {kana} when you see it",
+  "board.obj.words": "Read and understand this lesson's {n} words",
+  "board.obj.listenAll": "Pick any of the {n} hiragana you learned by ear",
+  "board.obj.readAll": "Say the reading of the {n} hiragana you learned",
+  "board.obj.wordsAll": "Read and understand the {n} words from earlier lessons"
 };

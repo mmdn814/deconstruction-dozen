@@ -14,10 +14,11 @@ import {
   learnedKana,
   kanaRomaji,
   kanaAudio,
-  readableWords,
-  kanaPracticeQuestions,
-  kanaExamQuestions,
-  conceptQuestions,
+  lessonWords,
+  objectivesFor,
+  cardCheckQuestions,
+  practiceQuestions,
+  examQuestions,
   passMark,
   boardState
 } from '../lib/board.js';
@@ -101,8 +102,7 @@ const QuizRunner = ({ questions, scored, onDone }) => {
   if (!q) return null;
   const done = picked !== null;
   const ok = done && picked === q.answer;
-  const prompt =
-    q.kind === 'concept' ? q.prompt : t(`board.q.${q.kind}`);
+  const prompt = q.prompt || t(`board.q.${q.kind}`);
   const pick = (idx) => {
     if (done) return;
     setPicked(idx);
@@ -177,13 +177,42 @@ const QuizRunner = ({ questions, scored, onDone }) => {
   );
 };
 
-// ---------- 一格的完整流程 ----------
+// ---------- 学完你能…… ----------
+const Objectives = ({ items, title }) => (
+  <div className="rounded-xl bg-indigo-50/70 border border-indigo-100 p-3 mb-3">
+    <p className="text-xs font-black text-indigo-700 mb-1">{title}</p>
+    <ol className="list-decimal pl-5 text-sm text-slate-700 space-y-0.5">
+      {items.map((o) => (
+        <li key={o.id}>{o.text}</li>
+      ))}
+    </ol>
+  </div>
+);
+
+/** 本课单词：点一下听 */
+const WordList = ({ words }) => (
+  <div className="grid grid-cols-2 gap-2">
+    {words.map((w) => (
+      <button key={w.id} type="button" onClick={() => playJa(w.kana, w.audioUrl)} className="rounded-xl border border-slate-200 p-2 text-left">
+        <span className="block text-lg font-black text-slate-900">{w.kana}</span>
+        <span className="block text-[11px] text-slate-500">
+          {w.romaji ? `${w.romaji} · ` : ''}
+          {w.word !== w.kana ? `${w.word} · ` : ''}
+          {w.gloss}
+        </span>
+      </button>
+    ))}
+  </div>
+);
+
+// ---------- 一格的完整流程：讲（一张卡 + 当场 2 题）→ 本课单词 → 练 → 复习 → 考 ----------
 const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, onExit }) => {
   const { t } = useI18n();
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
   const rng = useMemo(() => seededRng(`${board.id}|${index}|${Date.now()}`), [board.id, index]);
-  const words = useMemo(() => (sq.type === 'kana' || sq.type === 'checkpoint' ? readableWords(learned, fresh, native, 6) : []), [sq, learned, fresh, native]);
+  const objectives = useMemo(() => objectivesFor(board, index, native, t), [board, index, native, t]);
+  const words = useMemo(() => lessonWords(board, index, native), [board, index, native]);
   const reviewIds = useMemo(() => dueIds(cards).slice(0, 15), [cards]);
   const steps = useMemo(() => {
     const s = [];
@@ -194,20 +223,32 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
     return s;
   }, [review, reviewIds.length]);
   const [si, setSi] = useState(0);
-  const [practiceDone, setPracticeDone] = useState(false);
-  const [examQs, setExamQs] = useState(null);
   const step = steps[si];
   const next = () => setSi((x) => Math.min(x + 1, steps.length - 1));
 
-  const practiceQs = useMemo(() => {
-    if (sq.type === 'intro') return conceptQuestions({ ...sq, quizSize: 4 }, native, rng);
-    if (sq.type === 'kana') return kanaPracticeQuestions(learned, fresh, rng, 8);
-    return kanaPracticeQuestions(learned, learned, rng, 8);
-  }, [sq, native, rng, learned, fresh]);
-  const startExam = () => {
-    if (sq.type === 'intro') setExamQs(conceptQuestions(sq, native, rng));
-    else setExamQs(kanaExamQuestions(learned, sq.type === 'kana' ? fresh : '', native, rng, sq.quizSize || 10));
+  // 讲：一张卡一张卡来，每张后面当场 2 题
+  const lessonCards = sq.cards || [];
+  const [ci, setCi] = useState(0);
+  const [checking, setChecking] = useState(false);
+  const checkQs = useMemo(() => cardCheckQuestions(board, index, ci, native, rng), [board, index, ci, native, rng]);
+  const showWordsPage = words.length > 0 && sq.type !== 'vocab';
+  const afterCard = () => {
+    if (ci + 1 < lessonCards.length) {
+      setCi(ci + 1);
+      setChecking(false);
+    } else if (showWordsPage) {
+      setCi(lessonCards.length);
+      setChecking(false);
+    } else next();
   };
+  const card = lessonCards[ci];
+  const cardWords = sq.type === 'vocab' && card ? words.filter((w) => w.obj === card.obj) : [];
+
+  const [practiceQs] = useState(() => practiceQuestions(board, index, native, rng));
+  const [practiceDone, setPracticeDone] = useState(false);
+  const [examQs, setExamQs] = useState(null);
+  const examPreview = useMemo(() => examQuestions(board, index, native, rng), [board, index, native, rng]);
+  const countByObj = examPreview.reduce((m, q) => ({ ...m, [q.obj]: (m[q.obj] || 0) + 1 }), {});
 
   return (
     <div className="max-w-xl mx-auto">
@@ -230,55 +271,71 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
       <div className="rounded-2xl border border-slate-200 p-3 md:p-4 bg-white">
         {step === 'explain' && (
           <div>
-            {(sq.cards || []).map((c, i) => (
-              <ExplainCard key={i} card={c} native={native} />
-            ))}
-            {fresh && (
-              <div className="mb-3">
-                <p className="text-xs font-bold text-slate-600 mb-1.5">{t('board.tapAll')}</p>
-                <KanaTiles kana={fresh} />
+            {ci === 0 && !checking && objectives.length > 0 && <Objectives items={objectives} title={t('board.objectives')} />}
+            {card && !checking && (
+              <>
+                {lessonCards.length > 1 && <p className="text-[11px] font-bold text-slate-400 mb-1">{t('board.cardOf', { n: ci + 1, total: lessonCards.length })}</p>}
+                <ExplainCard card={card} native={native} />
+                {fresh && sq.type === 'kana' && (
+                  <div className="mb-3">
+                    <p className="text-xs font-bold text-slate-600 mb-1.5">{t('board.tapAll')}</p>
+                    <KanaTiles kana={fresh} />
+                  </div>
+                )}
+                {sq.type === 'checkpoint' && <KanaTiles kana={learned} big={false} />}
+                {cardWords.length > 0 && (
+                  <div className="mb-3">
+                    <WordList words={cardWords} />
+                  </div>
+                )}
+                <div className="flex justify-end mt-3">
+                  <button type="button" onClick={() => (checkQs.length ? setChecking(true) : afterCard())} className={`${btn} bg-slate-900 text-white`}>
+                    {checkQs.length ? t('board.checkNow') : t('board.next')}
+                  </button>
+                </div>
+              </>
+            )}
+            {card && checking && (
+              <div>
+                <p className="text-xs font-black text-violet-700 mb-2">{t('board.quickCheck')}</p>
+                <QuizRunner key={`check-${ci}`} questions={checkQs} scored={false} onDone={afterCard} />
               </div>
             )}
-            {sq.type === 'checkpoint' && <KanaTiles kana={learned} big={false} />}
-            <div className="flex justify-end mt-3">
-              <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
-                {t('board.next')}
-              </button>
-            </div>
+            {!card && showWordsPage && (
+              <div>
+                <p className="text-sm font-bold text-slate-800 mb-2">{t('board.lessonWords', { n: words.length })}</p>
+                <WordList words={words} />
+                <p className="text-[11px] text-slate-500 mt-2">{t('board.wordsNote')}</p>
+                <div className="flex justify-end mt-3">
+                  <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
+                    {t('board.next')}
+                  </button>
+                </div>
+              </div>
+            )}
           </div>
         )}
         {step === 'practice' && (
           <div>
+            {review && objectives.length > 0 && <Objectives items={objectives} title={t('board.objectives')} />}
             {review && fresh && (
               <div className="mb-3">
                 <KanaTiles kana={fresh} />
               </div>
             )}
+            {review && words.length > 0 && (
+              <div className="mb-3">
+                <WordList words={words} />
+              </div>
+            )}
             {!practiceDone ? (
               <QuizRunner questions={practiceQs} scored={false} onDone={() => setPracticeDone(true)} />
             ) : (
-              <div>
-                {words.length > 0 && (
-                  <>
-                    <p className="text-sm font-bold text-slate-800 mb-2">{t('board.wordsTitle')}</p>
-                    <div className="grid grid-cols-2 gap-2 mb-3">
-                      {words.map((w) => (
-                        <button key={w.id} type="button" onClick={() => playJa(w.kana, w.audioUrl)} className="rounded-xl border border-slate-200 p-2 text-left">
-                          <span className="block text-lg font-black text-slate-900">{w.kana}</span>
-                          <span className="block text-[11px] text-slate-500">
-                            {w.word !== w.kana ? `${w.word} · ` : ''}
-                            {w.gloss}
-                          </span>
-                        </button>
-                      ))}
-                    </div>
-                  </>
-                )}
-                <div className="flex justify-end">
-                  <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
-                    {t('board.next')}
-                  </button>
-                </div>
+              <div className="text-center py-2">
+                <p className="text-sm font-bold text-slate-700">{t('board.practiceDone')}</p>
+                <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white mt-3`}>
+                  {t('board.next')}
+                </button>
               </div>
             )}
           </div>
@@ -289,14 +346,20 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
             <QuizRunner
               questions={examQs}
               scored
-              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.map((w) => w.id), fresh })}
+              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh })}
             />
           ) : (
-            <div className="text-center py-3">
-              <p className="text-sm font-bold text-slate-800">
-                {t('board.examIntro', { n: sq.type === 'intro' ? sq.quizSize : sq.quizSize || 10, pass: passMark(sq.type === 'intro' ? sq.quizSize : sq.quizSize || 10, board.passRate) })}
-              </p>
-              <button type="button" onClick={startExam} className={`${btn} bg-indigo-600 text-white mt-3`}>
+            <div className="py-2">
+              <p className="text-sm font-black text-slate-800 mb-2">{t('board.examScope')}</p>
+              <ul className="text-sm text-slate-700 space-y-1 mb-3">
+                {objectives.map((o) => (
+                  <li key={o.id}>
+                    • {o.text} <span className="text-xs font-bold text-slate-500">{t('board.qCount', { n: countByObj[o.id] || 0 })}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-sm font-bold text-slate-800">{t('board.examIntro', { n: examPreview.length, pass: passMark(examPreview.length, board.passRate) })}</p>
+              <button type="button" onClick={() => setExamQs(examPreview)} className={`${btn} bg-indigo-600 text-white mt-3`}>
                 {t('board.examStart')}
               </button>
             </div>
