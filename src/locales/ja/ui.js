@@ -535,7 +535,7 @@ export default {
   "board.step.practice": "練習",
   "board.step.review": "復習",
   "board.step.exam": "テスト",
-  "board.tapAll": "かなを 1 つずつタップして、音と読み方を確かめましょう：",
+  "board.tapAll": "タップして音を確かめましょう。左がひらがな、右がカタカナで、読み方は同じです。下の行はもとになった漢字です：",
   "board.next": "次へ →",
   "board.practiceTitle": "練習（採点なし）",
   "board.wordsTitle": "学んだかなで、もうこれらの単語が読めます。タップして聞いてみましょう：",
@@ -566,7 +566,12 @@ export default {
   "board.obj.listen": "{kana} を聞いて、どのかなか選べる",
   "board.obj.read": "{kana} を見て、読み方が言える",
   "board.obj.words": "このレッスンの単語 {n} 個が読めて意味がわかる",
-  "board.obj.listenAll": "学んだひらがな {n} 個を聞き分けられる",
-  "board.obj.readAll": "学んだひらがな {n} 個の読み方が言える",
-  "board.obj.wordsAll": "これまでのレッスンの単語 {n} 個が読めて意味がわかる"
+  "board.obj.listenAll": "学んだかな {n} 個（ひらがな・カタカナ）を聞き分けられる",
+  "board.obj.readAll": "学んだかな {n} 組の読み方が言える",
+  "board.obj.wordsAll": "これまでのレッスンの単語 {n} 個が読めて意味がわかる",
+  "board.q.pairToHira": "このカタカナに対応するひらがなは？",
+  "board.q.pairToKata": "このひらがなに対応するカタカナは？",
+  "board.obj.pairAll": "学んだひらがな {n} 個とカタカナを対応させられる",
+  "board.obj.pair": "{kana} のひらがなとカタカナを対応させられる",
+  "board.originHint": "かなは漢字からできました。ひらがなは漢字の草書、カタカナは漢字の一部から"
 };

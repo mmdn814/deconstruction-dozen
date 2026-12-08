@@ -14,6 +14,7 @@ import {
   learnedKana,
   kanaRomaji,
   kanaAudio,
+  toKata,
   lessonWords,
   objectivesFor,
   cardCheckQuestions,
@@ -22,6 +23,7 @@ import {
   passMark,
   boardState
 } from '../lib/board.js';
+import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
 
 const btn = 'px-4 py-2 rounded-xl text-sm font-bold transition-all';
 const ZONE_STYLE = {
@@ -93,17 +95,32 @@ const ExplainCard = ({ card, native }) => {
   );
 };
 
-/** 假名格：点每个假名听一听 */
-const KanaTiles = ({ kana, big = true }) => (
-  <div className={`grid gap-1.5 ${big ? 'grid-cols-5' : 'grid-cols-8 sm:grid-cols-10'}`}>
-    {[...kana].map((ch) => (
-      <button key={ch} type="button" onClick={() => playJa(ch, kanaAudio(ch))} className={`rounded-xl border border-sky-200 bg-white flex flex-col items-center justify-center ${big ? 'py-2.5' : 'py-1.5'} active:scale-95`}>
-        <span className={big ? 'text-3xl font-black text-slate-900' : 'text-lg font-black text-slate-900'}>{ch}</span>
-        <span className="text-[11px] font-bold text-sky-700">{kanaRomaji(ch)}</span>
-      </button>
-    ))}
-  </div>
-);
+/** 假名格：点每个假名听一听。大格子显示 平假名 + 片假名 + 罗马字 + 字源 */
+const KanaTiles = ({ kana, big = true }) => {
+  const { t } = useI18n();
+  return (
+    <div className={`grid gap-1.5 ${big ? 'grid-cols-3 sm:grid-cols-5' : 'grid-cols-6 sm:grid-cols-8'}`}>
+      {[...kana].map((ch) => {
+        const [oh, ok] = KANA_ORIGINS[ch] || [];
+        return (
+          <button key={ch} type="button" onClick={() => playJa(ch, kanaAudio(ch))} className={`rounded-xl border border-sky-200 bg-white flex flex-col items-center justify-center ${big ? 'py-2.5' : 'py-1.5'} active:scale-95`}>
+            <span className={big ? 'text-3xl font-black text-slate-900' : 'text-lg font-black text-slate-900'}>
+              {ch}
+              <span className={`${big ? 'text-2xl' : 'text-base'} text-indigo-700 ml-1`}>{toKata(ch)}</span>
+            </span>
+            <span className="text-[11px] font-bold text-sky-700">{kanaRomaji(ch)}</span>
+            {big && oh && (
+              <span className="text-[10px] text-slate-500 mt-0.5" title={t('board.originHint')}>
+                {oh}→{ch}
+                {ok ? ` · ${ok}→${toKata(ch)}` : ''}
+              </span>
+            )}
+          </button>
+        );
+      })}
+    </div>
+  );
+};
 
 // ---------- 练 / 考：选择题 ----------
 const QuizRunner = ({ questions, scored, onDone }) => {
@@ -366,7 +383,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
             <QuizRunner
               questions={examQs}
               scored
-              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh })}
+              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh: fresh + toKata(fresh) })}
             />
           ) : (
             <div className="py-2">

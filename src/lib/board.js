@@ -10,6 +10,10 @@ const wordFiles = import.meta.glob('../data/words/ja/*.txt', { query: '?raw', im
 
 export const HIRAGANA = 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん';
 const isHira = (s) => /^[ぁ-ん]+$/.test(s);
+const isKata = (s) => /^[ァ-ン]+$/.test(s);
+/** 平假名 → 片假名（同一个读音，码位差 0x60） */
+export const toKata = (s) => String(s || '').replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60));
+export const toHiraKana = (s) => String(s || '').replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
 
 /** 到第 index 格（含）为止学过的假名，以及这一格新学的假名 */
 export const learnedKana = (board, index) => {
@@ -39,30 +43,36 @@ const jaWords = () => {
     const raw = wordFiles[`../data/words/ja/${t.id}.txt`];
     return raw ? parseWordFile(raw).map((x, i) => ({ ...x, theme: t.id, idx: i })) : [];
   })
-    .map((x) => ({ ...x, kana: isHira(x.w) ? x.w : isHira(x.r) ? x.r : '' }))
+    .map((x) => {
+      if (isKata(x.w)) return { ...x, kana: x.w, kata: true };
+      return { ...x, kana: isHira(x.w) ? x.w : isHira(x.r) ? x.r : '' };
+    })
     .filter((x) => x.kana && getWordAudioUrl(x.w, 'ja'));
   return jaWordsCache;
 };
-export const readableWords = (learned, fresh, native, limit = 8) => {
+export const readableWords = (learned, fresh, native, limit = 8, kataMax = 2) => {
   const seen = new Set();
   const list = jaWords().filter((x) => {
     if (seen.has(x.kana)) return false;
-    if (![...x.kana].every((c) => learned.includes(c))) return false;
+    if (![...toHiraKana(x.kana)].every((c) => learned.includes(c))) return false;
     seen.add(x.kana);
     return true;
   });
-  const score = (x) => (fresh && [...x.kana].some((c) => fresh.includes(c)) ? 0 : 1) * 10 + x.kana.length;
-  return list
-    .sort((a, b) => score(a) - score(b))
-    .slice(0, limit)
-    .map((x) => {
-      let gloss = x.cn;
-      if (native !== 'zh') {
-        const g = wordGlossesFor(native, 'ja', x.theme);
-        gloss = g ? g(x.w, x.idx) : '';
-      }
-      return { id: `w:${x.theme}:${x.idx}`, word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja') };
-    });
+  // 优先：含本课新假名的 > 2～3 拍的实词 > 单个假名（多半是助词）
+  const len = (x) => (x.kana.length === 1 ? 5 : x.kana.length);
+  const score = (x) => (fresh && [...toHiraKana(x.kana)].some((c) => fresh.includes(c)) ? 0 : 1) * 10 + len(x);
+  const sorted = list.sort((a, b) => score(a) - score(b) || (a.kana < b.kana ? -1 : 1));
+  // 片假名词最多 kataMax 个，其余是平假名词
+  const kata = sorted.filter((x) => x.kata).slice(0, kataMax);
+  const hira = sorted.filter((x) => !x.kata).slice(0, limit - kata.length);
+  return [...hira, ...kata].map((x) => {
+    let gloss = x.cn;
+    if (native !== 'zh') {
+      const g = wordGlossesFor(native, 'ja', x.theme);
+      gloss = g ? g(x.w, x.idx) : '';
+    }
+    return { id: `w:${x.theme}:${x.idx}`, word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja') };
+  });
 };
 
 // ---------- 出题 ----------
@@ -74,8 +84,23 @@ const pickOptions = (answer, pool, n, rng) => {
   return { options, answer: options.indexOf(answer) };
 };
 
-const qListenKana = (ch, pool, rng) => ({ kind: 'listenKana', obj: 'listen', audio: kanaAudio(ch), speak: ch, ...pickOptions(ch, pool, 4, rng) });
-const qKanaRomaji = (ch, pool, rng) => ({ kind: 'kanaRomaji', obj: 'read', show: ch, ...pickOptions(kanaRomaji(ch), pool.map(kanaRomaji), 4, rng) });
+// 假名题：每题随机用平假名或片假名出（同一题里选项用同一套）
+const script = (ch, rng) => (rng() < 0.5 ? ch : toKata(ch));
+const qListenKana = (ch, pool, rng) => {
+  const kata = rng() < 0.5;
+  const f = (c) => (kata ? toKata(c) : c);
+  // を 和 お 读音一样，听音题里不能同时出现
+  const same = (c) => c !== ch && kanaRomaji(c) === kanaRomaji(ch);
+  return { kind: 'listenKana', obj: 'listen', audio: kanaAudio(ch), speak: ch, ...pickOptions(f(ch), pool.filter((c) => !same(c)).map(f), 4, rng) };
+};
+const qKanaRomaji = (ch, pool, rng) => ({ kind: 'kanaRomaji', obj: 'read', show: script(ch, rng), ...pickOptions(kanaRomaji(ch), pool.map(kanaRomaji), 4, rng) });
+// 平假名 ↔ 片假名配对：看一个，选同音的另一个
+const qPairKana = (ch, pool, rng) => {
+  const toK = rng() < 0.5;
+  const show = toK ? ch : toKata(ch);
+  const f = (c) => (toK ? toKata(c) : c);
+  return { kind: toK ? 'pairToKata' : 'pairToHira', obj: 'pair', show, audio: kanaAudio(ch), speak: ch, ...pickOptions(f(ch), pool.map(f), 4, rng) };
+};
 const qListenWord = (w, words, rng, obj = 'words') => ({ kind: 'listenWord', obj, audio: w.audioUrl, speak: w.kana, ...pickOptions(w.kana, words.map((x) => x.kana), 4, rng) });
 const qWordMeaning = (w, words, rng, obj = 'words') => ({
   kind: 'wordMeaning',
@@ -131,8 +156,9 @@ export const objectivesFor = (board, index, native, t) => {
   const { all, fresh } = learnedKana(board, index);
   if (sq.type === 'kana') {
     return [
-      { id: 'listen', text: t('board.obj.listen', { kana: fresh }) },
-      { id: 'read', text: t('board.obj.read', { kana: fresh }) },
+      { id: 'listen', text: t('board.obj.listen', { kana: `${fresh} / ${toKata(fresh)}` }) },
+      { id: 'read', text: t('board.obj.read', { kana: `${fresh} / ${toKata(fresh)}` }) },
+      { id: 'pair', text: t('board.obj.pair', { kana: fresh }) },
       { id: 'words', text: t('board.obj.words', { n: lessonWords(board, index, native).length }) }
     ];
   }
@@ -140,6 +166,7 @@ export const objectivesFor = (board, index, native, t) => {
     return [
       { id: 'listen', text: t('board.obj.listenAll', { n: all.length }) },
       { id: 'read', text: t('board.obj.readAll', { n: all.length }) },
+      { id: 'pair', text: t('board.obj.pairAll', { n: all.length }) },
       { id: 'words', text: t('board.obj.wordsAll', { n: taughtWords(board, index, native).length }) }
     ];
   }
@@ -177,7 +204,8 @@ export const cardCheckQuestions = (board, index, cardIdx, native, rng) => {
   }
   if (sq.type === 'kana') {
     const { all, fresh } = learnedKana(board, index);
-    return shuffle([...fresh], rng).slice(0, 2).map((ch) => qListenKana(ch, [...fresh].length >= 4 ? [...fresh] : [...all], rng));
+    const pool = [...fresh].length >= 4 ? [...fresh] : [...all];
+    return shuffle([...fresh], rng).slice(0, 2).map((ch, i) => (i === 0 ? qListenKana(ch, pool, rng) : qPairKana(ch, pool, rng)));
   }
   return [];
 };
@@ -196,7 +224,7 @@ export const practiceQuestions = (board, index, native, rng) => {
   const words = sq.type === 'kana' ? lessonWords(board, index, native) : taughtWords(board, index, native);
   const qs = shuffle([...focus], rng)
     .slice(0, 6)
-    .map((ch, i) => (i % 2 === 0 ? qListenKana(ch, pool, rng) : qKanaRomaji(ch, pool, rng)));
+    .map((ch, i) => [qListenKana, qKanaRomaji, qPairKana][i % 3](ch, pool, rng));
   shuffle(words, rng)
     .slice(0, 2)
     .forEach((w, i) => qs.push(i === 0 ? qListenWord(w, words, rng) : qWordMeaning(w, words, rng)));
@@ -228,13 +256,15 @@ export const examQuestions = (board, index, native, rng) => {
   const isCheck = sq.type === 'checkpoint';
   const focus = isCheck ? all : fresh;
   const pool = [...all].filter((c) => kanaAudio(c));
-  const counts = isCheck ? { listen: 6, read: 5, words: 4 } : { listen: 4, read: 3, words: 3 };
+  const counts = isCheck ? { listen: 5, read: 4, pair: 3, words: 3 } : { listen: 3, read: 3, pair: 2, words: 2 };
   const listenTargets = shuffle([...focus], rng).slice(0, counts.listen);
   const readTargets = shuffle([...focus], rng).slice(0, counts.read);
+  const pairTargets = shuffle([...focus], rng).slice(0, counts.pair);
   const words = isCheck ? taughtWords(board, index, native) : lessonWords(board, index, native);
   const qs = [
     ...listenTargets.map((ch) => qListenKana(ch, pool, rng)),
     ...readTargets.map((ch) => qKanaRomaji(ch, pool, rng)),
+    ...pairTargets.map((ch) => qPairKana(ch, pool, rng)),
     ...shuffle(words, rng)
       .slice(0, counts.words)
       .map((w, i) => (i % 2 === 0 ? qListenWord(w, words, rng) : qWordMeaning(w, words, rng)))

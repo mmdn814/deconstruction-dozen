@@ -534,7 +534,7 @@ export default {
   "board.step.practice": "练",
   "board.step.review": "复习",
   "board.step.exam": "考试",
-  "board.tapAll": "点每个假名，听一听、看读音：",
+  "board.tapAll": "点每个格子听一听：左边平假名，右边片假名，读音一样。下面一行是它们来自哪个汉字（字源）：",
   "board.next": "下一步 →",
   "board.practiceTitle": "练习（不计分）",
   "board.wordsTitle": "用学过的假名，你已经能读这些词了，点一点听一听：",
@@ -565,7 +565,12 @@ export default {
   "board.obj.listen": "听到 {kana} 时，能选出是哪个假名",
   "board.obj.read": "看到 {kana} 时，能说出读音",
   "board.obj.words": "读懂本课的 {n} 个单词",
-  "board.obj.listenAll": "听音选出学过的 {n} 个平假名",
-  "board.obj.readAll": "说出学过的 {n} 个平假名的读音",
-  "board.obj.wordsAll": "读懂前面几课学过的 {n} 个单词"
+  "board.obj.listenAll": "听音选出学过的 {n} 个假名（平假名或片假名）",
+  "board.obj.readAll": "说出学过的 {n} 对假名的读音",
+  "board.obj.wordsAll": "读懂前面几课学过的 {n} 个单词",
+  "board.q.pairToHira": "这个片假名对应哪个平假名？",
+  "board.q.pairToKata": "这个平假名对应哪个片假名？",
+  "board.obj.pairAll": "把学过的 {n} 个平假名和片假名一一配对",
+  "board.obj.pair": "看到 {kana} 里的平假名，能找到对应的片假名，反过来也行",
+  "board.originHint": "假名是从汉字变来的：平假名来自汉字草书，片假名取汉字的一部分"
 };

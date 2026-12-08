@@ -22,10 +22,10 @@ export const JA_BOARD_1 = {
   passRate: 0.8,
   zones: [
     { from: 1, to: 1, color: 'violet', name: L('认识日语', 'Meet Japanese', 'Conoce el japonés') },
-    { from: 2, to: 12, color: 'sky', name: L('平假名与寒暄', 'Hiragana and greetings', 'Hiragana y saludos') },
-    { from: 13, to: 15, color: 'emerald', name: L('片假名', 'Katakana', 'Katakana') },
-    { from: 16, to: 18, color: 'amber', name: L('第一批词与人称', 'First words and pronouns', 'Primeras palabras y pronombres') },
-    { from: 19, to: 30, color: 'rose', name: L('第一批骨架句', 'First sentence skeletons', 'Primeros esqueletos de frase') }
+    { from: 2, to: 12, color: 'sky', name: L('五十音（平假名 + 片假名）', 'All kana (hiragana + katakana)', 'Todos los kana (hiragana + katakana)') },
+    { from: 13, to: 17, color: 'emerald', name: L('寒暄与特殊音', 'Greetings and special sounds', 'Saludos y sonidos especiales') },
+    { from: 18, to: 19, color: 'amber', name: L('第一批词与人称', 'First words and pronouns', 'Primeras palabras y pronombres') },
+    { from: 20, to: 30, color: 'rose', name: L('第一批骨架句', 'First sentence skeletons', 'Primeros esqueletos de frase') }
   ],
   squares: [
     {
@@ -34,6 +34,8 @@ export const JA_BOARD_1 = {
       // 学完你能……：每条目标对应一张讲解卡，考试每条目标出 2 题
       objectives: [
         { id: 'scripts', text: L('说出三套文字各用在哪里：汉字表意思，平假名写语法、写没有汉字的词、给汉字标读音，片假名写外来语', 'Say where each script is used: kanji for meaning; hiragana for grammar, words without kanji and readings above kanji; katakana for borrowed words', 'Decir dónde se usa cada escritura: kanji para el significado; hiragana para la gramática, palabras sin kanji y la lectura sobre los kanji; katakana para palabras extranjeras') },
+        { id: 'romaji', text: L('知道罗马字的两个用处：标读音、用电脑和手机打日语', 'Know the two jobs of romaji: showing readings and typing Japanese', 'Saber los dos usos del rōmaji: mostrar la lectura y escribir japonés en el teclado') },
+        { id: 'kinds', text: L('说出片假名的三个用处，以及日语汉字的三种情况', 'Name the three uses of katakana and the three kinds of kanji', 'Nombrar los tres usos del katakana y los tres tipos de kanji') },
         { id: 'order', text: L('知道日语的动词放在句子最后', 'Know that the verb goes at the end of the sentence', 'Saber que el verbo va al final de la frase') },
         { id: 'particles', text: L('认出助词 は、を，并知道它们怎么读', 'Recognise the particles は and を and how they are read', 'Reconocer las partículas は y を y cómo se leen') },
         { id: 'beats', text: L('知道一个假名一拍，听出多一拍和少一拍', 'Know that each kana is one beat, and hear an extra beat', 'Saber que cada kana es un tiempo y oír un tiempo de más') }
@@ -43,15 +45,33 @@ export const JA_BOARD_1 = {
           obj: 'scripts',
           title: L('三套文字，各管一件事', 'Three scripts, each with its own job', 'Tres escrituras, cada una con su función'),
           body: L(
-            '日语同时用三套文字。汉字（山、食、高）写词的主体，表示意思。平假名（あいう）有三个用处：① 写语法部分，比如助词 は、を 和词尾（食べ「る」、高「い」）；② 写没有汉字或不常用汉字的词，比如 ありがとう、これ；③ 在汉字上方标读音，叫「振假名」，比如 日本 上面标 にほん。片假名（アイウ）主要写外来语，比如 コーヒー（咖啡）。我们先学平假名，因为每句话都离不开它，而且学会了就能读出汉字上标的读音。',
-            'Japanese uses three scripts together. Kanji (山, 食, 高) write the core of words and carry meaning. Hiragana (あいう) has three jobs: (1) grammar parts, such as the particles は and を and word endings (食べ「る」, 高「い」); (2) words with no kanji or no common kanji, such as ありがとう and これ; (3) small readings written above kanji, called furigana, such as にほん above 日本. Katakana (アイウ) mainly writes borrowed words, like コーヒー (coffee). We start with hiragana: every sentence needs it, and once you know it you can read the furigana above kanji.',
-            'El japonés usa tres escrituras juntas. Los kanji (山, 食, 高) escriben el núcleo de las palabras y llevan el significado. El hiragana (あいう) tiene tres usos: (1) las partes gramaticales, como las partículas は y を y las terminaciones (食べ「る」, 高「い」); (2) palabras sin kanji o con kanji poco usado, como ありがとう y これ; (3) la lectura pequeña escrita encima de los kanji, llamada furigana, como にほん sobre 日本. El katakana (アイウ) sirve sobre todo para palabras extranjeras, como コーヒー (café). Empezamos por el hiragana: toda frase lo necesita y, al saberlo, puedes leer el furigana de los kanji.'
+            '日语同时用三套文字。汉字（山、食、高）写词的主体，表示意思。平假名（あいう）有三个用处：① 写语法部分，比如助词 は、を 和词尾（食べ「る」、高「い」）；② 写没有汉字或不常用汉字的词，比如 ありがとう、これ；③ 在汉字上方标读音，叫「振假名」，比如 日本 上面标 にほん。片假名（アイウ）主要写外来语，比如 コーヒー（咖啡）。这 30 天里，平假名和片假名一起学，一天一行：它们读音完全一样，只是写法不同。',
+            'Japanese uses three scripts together. Kanji (山, 食, 高) write the core of words and carry meaning. Hiragana (あいう) has three jobs: (1) grammar parts, such as the particles は and を and word endings (食べ「る」, 高「い」); (2) words with no kanji or no common kanji, such as ありがとう and これ; (3) small readings written above kanji, called furigana, such as にほん above 日本. Katakana (アイウ) mainly writes borrowed words, like コーヒー (coffee). On this board you learn hiragana and katakana together, one row a day: they sound exactly the same and only look different.',
+            'El japonés usa tres escrituras juntas. Los kanji (山, 食, 高) escriben el núcleo de las palabras y llevan el significado. El hiragana (あいう) tiene tres usos: (1) las partes gramaticales, como las partículas は y を y las terminaciones (食べ「る」, 高「い」); (2) palabras sin kanji o con kanji poco usado, como ありがとう y これ; (3) la lectura pequeña escrita encima de los kanji, llamada furigana, como にほん sobre 日本. El katakana (アイウ) sirve sobre todo para palabras extranjeras, como コーヒー (café). En este tablero aprendes hiragana y katakana juntos, una fila al día: suenan exactamente igual y solo se escriben distinto.'
           ),
           examples: [
             { word: '山', ruby: [['山', 'やま']], gloss: L('山（汉字写意思，上面可以标读音 やま）', 'mountain (kanji for the meaning; furigana やま can go above it)', 'montaña (kanji para el significado; encima puede ir la lectura やま)') },
             { word: '高い', ruby: [['高', 'たか'], ['い']], gloss: L('高的（汉字 高 + 平假名词尾 い）', 'tall; expensive (kanji 高 + hiragana ending い)', 'alto; caro (kanji 高 + terminación en hiragana い)') },
             { word: 'ありがとう', gloss: L('谢谢（没有常用汉字，用平假名写）', 'thank you (no common kanji, so hiragana)', 'gracias (sin kanji habitual, en hiragana)') },
             { word: 'コーヒー', gloss: L('咖啡（外来语，用片假名）', 'coffee (borrowed word, katakana)', 'café (palabra extranjera, katakana)') }
+          ]
+        },
+        {
+          obj: 'romaji',
+          title: L('罗马字：用拉丁字母写读音', 'Romaji: readings in Latin letters', 'Rōmaji: la lectura con letras latinas'),
+          body: L('罗马字就是用拉丁字母写日语的读音，比如 か 写成 ka，さくら 写成 sakura。它有两个用处：① 标读音，像拼音一样帮你记住怎么读；② 打字：在电脑和手机上输入 ka，就会出来 か，再按空格还能变成汉字。罗马字只是辅助，日本人平时不用它写句子，所以我们每个假名都会配罗马字，但目标是直接认假名。', 'Romaji writes Japanese sounds in Latin letters: か is ka, さくら is sakura. It has two jobs: (1) showing the reading, a bit like a pronunciation guide; (2) typing: on a computer or phone you type "ka" and get か, then press space to turn it into kanji. Romaji is only a helper: Japanese people do not write sentences in it. We show romaji with every kana, but the goal is to read the kana directly.', 'El rōmaji escribe los sonidos del japonés con letras latinas: か es ka, さくら es sakura. Tiene dos usos: (1) mostrar la lectura, como una guía de pronunciación; (2) escribir en el teclado: en el ordenador o el móvil escribes «ka» y sale か, y con la barra espaciadora se convierte en kanji. El rōmaji solo es una ayuda: los japoneses no escriben frases con él. Mostramos el rōmaji con cada kana, pero el objetivo es leer los kana directamente.'),
+          examples: [
+            { word: 'さくら', gloss: L('sakura：樱花', 'sakura: cherry blossom', 'sakura: flor de cerezo') }
+          ]
+        },
+        {
+          obj: 'kinds',
+          title: L('片假名的三个用处 · 汉字的三种情况', 'Three uses of katakana, three kinds of kanji', 'Tres usos del katakana, tres tipos de kanji'),
+          body: L('片假名有三个用处：① 写外来语，比如 コーヒー（咖啡）；② 写拟声词，比如 ワンワン（汪汪）；③ 强调，像中文加粗一样，比如把「不行」写成 ダメ。日语汉字有三种情况：① 和中文一样，比如 山、人；② 和中文繁体一样，比如 書（书）、車（车）；③ 日本自己造的字（国字），比如 込、畑（旱田），中文里没有。所以会中文的人看日语汉字能猜对很多意思，但读音要重新学。', 'Katakana has three uses: (1) borrowed words, like コーヒー (coffee); (2) sound words, like ワンワン (woof woof); (3) emphasis, a bit like bold text, for example writing "no way" as ダメ. Kanji come in three kinds: (1) the same as in Chinese, like 山 (mountain) and 人 (person); (2) the same as traditional Chinese, like 書 (book) and 車 (car); (3) characters made in Japan, like 畑 (dry field), which Chinese does not have. If you know Chinese characters you can guess many meanings, but the readings are new.', 'El katakana tiene tres usos: (1) palabras extranjeras, como コーヒー (café); (2) onomatopeyas, como ワンワン (guau guau); (3) énfasis, como poner algo en negrita, por ejemplo «¡ni hablar!» escrito ダメ. Los kanji son de tres tipos: (1) iguales que en chino, como 山 (montaña) y 人 (persona); (2) iguales que en chino tradicional, como 書 (libro) y 車 (coche); (3) caracteres creados en Japón, como 畑 (campo de cultivo seco), que no existen en chino. Quien sabe chino adivina muchos significados, pero las lecturas son nuevas.'),
+          examples: [
+            { word: 'コーヒー', gloss: L('咖啡（外来语）', 'coffee (borrowed word)', 'café (palabra extranjera)') },
+            { word: 'ワンワン', gloss: L('汪汪（拟声词）', 'woof woof (sound word)', 'guau guau (onomatopeya)') },
+            { word: 'ダメ', gloss: L('不行！（强调）', 'no way! (emphasis)', '¡ni hablar! (énfasis)') }
           ]
         },
         {
@@ -97,6 +117,13 @@ export const JA_BOARD_1 = {
         { obj: 'scripts', q: L('汉字上方标读音的小字（振假名）一般用哪种文字？', 'Which script is used for the small readings above kanji (furigana)?', '¿Qué escritura se usa para la lectura pequeña encima de los kanji (furigana)?'), options: [L('平假名', 'hiragana', 'hiragana'), L('片假名', 'katakana', 'katakana'), L('汉字', 'kanji', 'kanji')], answer: 0 },
         { obj: 'scripts', q: L('「ありがとう」这种没有常用汉字的词，一般用哪种文字写？', 'A word with no common kanji, like ありがとう, is usually written in…', 'Una palabra sin kanji habitual, como ありがとう, se suele escribir en…'), options: [L('平假名', 'hiragana', 'hiragana'), L('片假名', 'katakana', 'katakana'), L('汉字', 'kanji', 'kanji')], answer: 0 },
         { obj: 'scripts', q: L('「高い」里的「い」是什么？', 'In 高い, what is the い?', 'En 高い, ¿qué es la い?'), options: [L('用平假名写的词尾', 'a word ending written in hiragana', 'una terminación escrita en hiragana'), L('外来语', 'a borrowed word', 'una palabra extranjera'), L('另一个汉字', 'another kanji', 'otro kanji')], answer: 0 },
+        { obj: 'romaji', q: L('「ka」这种用拉丁字母写的读音叫什么？', 'What is "ka", a reading written in Latin letters, called?', '¿Cómo se llama «ka», una lectura escrita con letras latinas?'), options: [L('罗马字', 'romaji', 'rōmaji'), L('片假名', 'katakana', 'katakana'), L('振假名', 'furigana', 'furigana')], answer: 0 },
+        { obj: 'romaji', q: L('在手机上输入 ka，会出来哪个假名？', 'You type "ka" on your phone. Which kana appears?', 'Escribes «ka» en el móvil. ¿Qué kana aparece?'), options: ['か', 'さ', 'た', 'な'], answer: 'か' },
+        { obj: 'romaji', q: L('日本人平时用罗马字写句子吗？', 'Do Japanese people normally write sentences in romaji?', '¿Los japoneses escriben frases en rōmaji normalmente?'), options: [L('不用，罗马字只是辅助', 'no, romaji is only a helper', 'no, el rōmaji solo es una ayuda'), L('用，大部分句子都是', 'yes, most sentences', 'sí, casi todas las frases')], answer: 0 },
+        { obj: 'kinds', q: L('「ワンワン」（汪汪）这种拟声词一般用哪种文字？', 'Sound words like ワンワン (woof woof) are usually written in…', 'Las onomatopeyas como ワンワン (guau guau) se suelen escribir en…'), options: [L('片假名', 'katakana', 'katakana'), L('平假名', 'hiragana', 'hiragana'), L('汉字', 'kanji', 'kanji')], answer: 0 },
+        { obj: 'kinds', q: L('下面哪一个不是片假名的用处？', 'Which of these is NOT a use of katakana?', '¿Cuál de estos NO es un uso del katakana?'), options: [L('给汉字标读音', 'readings above kanji', 'la lectura sobre los kanji'), L('外来语', 'borrowed words', 'palabras extranjeras'), L('拟声词', 'sound words', 'onomatopeyas'), L('强调', 'emphasis', 'énfasis')], answer: 0 },
+        { obj: 'kinds', q: L('「畑」（旱田）这种字属于哪一类？', 'A character like 畑 (dry field) is…', 'Un carácter como 畑 (campo seco) es…'), options: [L('日本自己造的字', 'made in Japan', 'creado en Japón'), L('和中文一样的字', 'the same as in Chinese', 'igual que en chino'), L('片假名', 'katakana', 'katakana')], answer: 0 },
+        { obj: 'kinds', q: L('会中文的人看日语汉字，通常怎么样？', 'If you know Chinese characters, what usually happens with Japanese kanji?', 'Si sabes caracteres chinos, ¿qué suele pasar con los kanji japoneses?'), options: [L('能猜出不少意思，但读音要重新学', 'you can guess many meanings, but must learn the readings', 'adivinas muchos significados, pero debes aprender las lecturas'), L('读音和中文完全一样', 'the readings are the same as Chinese', 'las lecturas son iguales que en chino'), L('完全看不懂', 'you understand nothing', 'no entiendes nada')], answer: 0 },
         { obj: 'order', q: L('日语句子的动词一般放在哪里？', 'Where does the verb usually go in a Japanese sentence?', '¿Dónde suele ir el verbo en una frase japonesa?'), options: [L('开头', 'at the start', 'al principio'), L('中间', 'in the middle', 'en medio'), L('最后', 'at the end', 'al final')], answer: 2 },
         { obj: 'order', q: L('「我把苹果给约翰」按日语的顺序是？', 'In Japanese order, "I give John the apple" is…', 'En orden japonés, «le doy la manzana a John» es…'), options: [L('我 · 给 · 约翰 · 苹果', 'I · give · John · apple', 'yo · doy · a John · manzana'), L('我 · 约翰 · 苹果 · 给', 'I · John · apple · give', 'yo · a John · manzana · doy'), L('给 · 我 · 约翰 · 苹果', 'give · I · John · apple', 'doy · yo · a John · manzana')], answer: 1 },
         { obj: 'order', q: L('「私は ジョンに リンゴを あげます」里，哪个是动词「给」？', 'In 私は ジョンに リンゴを あげます, which word is the verb "give"?', 'En 私は ジョンに リンゴを あげます, ¿qué palabra es el verbo «dar»?'), options: ['私は', 'ジョンに', 'リンゴを', 'あげます'], answer: 'あげます' },
@@ -114,88 +141,163 @@ export const JA_BOARD_1 = {
     {
       type: 'kana',
       kana: 'あいうえお',
-      title: L('五个元音 あいうえお', 'The five vowels あいうえお', 'Las cinco vocales あいうえお'),
+      title: L('あ行 · ア行', 'The あ row (ア)', 'Fila あ (ア)'),
       cards: [
         {
-          title: L('只有 5 个元音', 'Only 5 vowels', 'Solo 5 vocales'),
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
           body: L(
-            'あ a、い i、う u、え e、お o。每个音都短而清楚，嘴型不要滑动。后面所有假名都是「辅音 + 这 5 个元音」。う 的嘴唇放松，不要像中文「乌」那样噘起来。',
-            'あ a, い i, う u, え e, お o. Each is short and pure, with no glide. Every other kana is "consonant + one of these 5 vowels". For う keep your lips relaxed, not rounded.',
-            'あ a, い i, う u, え e, お o. Son cortas y puras, casi iguales que las vocales españolas. Todos los demás kana son «consonante + una de estas 5 vocales». En う, labios relajados, sin redondear.'
+            '5 个元音，和拼音的 a i u e o 很像，但要更短、更轻。う 不嘟嘴，嘴唇放松；お 嘴唇圆一点，但不要滑动。总口诀：口型小、发音轻、语速快。平假名和片假名读音完全一样，就像英文字母的小写和大写。',
+            'The 5 vowels: short and light. For う keep your lips relaxed, not rounded; お is round but does not glide. Rule of thumb: small mouth, light sound, quick. Hiragana and katakana sound exactly the same, like lower- and upper-case letters.',
+            'Las 5 vocales, casi iguales que las españolas, pero más cortas y suaves. En う no redondees los labios; お es redonda pero sin deslizarse. Regla: boca pequeña, sonido suave, rápido. El hiragana y el katakana suenan exactamente igual, como minúsculas y mayúsculas.'
           )
         }
       ]
     },
     {
       type: 'kana',
-      kana: 'かきくけこさしすせそ',
-      title: L('か行 · さ行', 'The か and さ rows', 'Filas か y さ'),
+      kana: 'かきくけこ',
+      title: L('か行 · カ行', 'The か row (カ)', 'Fila か (カ)'),
       cards: [
         {
-          title: L('k 和 s + 元音', 'k and s + vowel', 'k y s + vocal'),
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
           body: L(
-            'か行 = k + 元音：か き く け こ。さ行 = s + 元音，但 し 读 shi（不是 si）。す 的 u 常常很轻，几乎听不见。',
-            'The か row is k + vowel: か き く け こ. The さ row is s + vowel, but し is "shi" (not "si"). The u in す is often very light.',
-            'La fila か es k + vocal: か き く け こ. La fila さ es s + vocal, pero し se lee «shi» (no «si»). La u de す suele ser muy suave.'
+            'k + 元音。く 不嘟嘴；こ 是短促的 ko，不要读成拖长的“抠”。カ、コ 这样的片假名长得像简单的汉字，要当成读音来读。',
+            'k + vowel. Keep your lips relaxed for く; こ is a short "ko". Some katakana look like simple kanji (カ, コ): read them as sounds.',
+            'k + vocal. く con labios relajados; こ es una «ko» corta. Algunos katakana parecen kanji sencillos (カ, コ): léelos como sonidos.'
           )
         }
       ]
     },
     {
       type: 'kana',
-      kana: 'たちつてとなにぬねの',
-      title: L('た行 · な行', 'The た and な rows', 'Filas た y な'),
+      kana: 'さしすせそ',
+      title: L('さ行 · サ行', 'The さ row (サ)', 'Fila さ (サ)'),
       cards: [
         {
-          title: L('t 和 n + 元音', 't and n + vowel', 't y n + vocal'),
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
           body: L(
-            'た行 = t + 元音，但有两个例外：ち 读 chi，つ 读 tsu（像英语 cats 的结尾）。な行 = n + 元音，很规则。の 也是最常用的助词「的」。',
-            'The た row is t + vowel, with two exceptions: ち is "chi" and つ is "tsu" (like the end of "cats"). The な row is n + vowel, fully regular. の is also the very common particle "\'s / of".',
-            'La fila た es t + vocal, con dos excepciones: ち se lee «chi» y つ «tsu» (como en «tsunami»). La fila な es n + vocal, totalmente regular. の también es la partícula «de», muy frecuente.'
+            's + 元音，但有特殊音：し 读 shi（接近“西”）；す 是平舌的 su，结尾的 u 常常很轻；せ 读 se。',
+            's + vowel, with one special sound: し is "shi". In す the u is often almost silent; せ is "se".',
+            's + vocal, con un sonido especial: し se lee «shi». En す la u casi no se oye; せ es «se».'
           )
         }
       ]
     },
     {
       type: 'kana',
-      kana: 'はひふへほまみむめも',
-      title: L('は行 · ま行', 'The は and ま rows', 'Filas は y ま'),
+      kana: 'たちつてと',
+      title: L('た行 · タ行', 'The た row (タ)', 'Fila た (タ)'),
       cards: [
         {
-          title: L('h 和 m + 元音', 'h and m + vowel', 'h y m + vocal'),
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
           body: L(
-            'は行 = h + 元音，但 ふ 读 fu：嘴唇轻轻吹气，牙齿不碰嘴唇。还要记住：は 当助词时读 wa，へ 当助词时读 e。ま行 = m + 元音，很规则。',
-            'The は row is h + vowel, but ふ is "fu": blow gently through your lips, teeth not touching. Remember: as particles, は is read "wa" and へ is read "e". The ま row is m + vowel, fully regular.',
-            'La fila は es h suave (como una «j» muy débil) + vocal, pero ふ se lee «fu»: sopla suave con los labios, sin dientes. Recuerda: como partículas, は se lee «wa» y へ se lee «e». La fila ま es m + vocal, regular.'
+            't + 元音，但有两个特殊音：ち 读 chi（接近“七”），つ 读 tsu（平舌的“刺”再带一点 u）。',
+            't + vowel, with two special sounds: ち is "chi" and つ is "tsu" (like the end of "cats").',
+            't + vocal, con dos sonidos especiales: ち se lee «chi» y つ «tsu» (como en «tsunami»).'
           )
         }
       ]
     },
     {
       type: 'kana',
-      kana: 'やゆよらりるれろわをん',
-      title: L('や行 · ら行 · わ · を · ん', 'や, ら, わ, を and ん', 'や, ら, わ, を y ん'),
+      kana: 'なにぬねの',
+      title: L('な行 · ナ行', 'The な row (ナ)', 'Fila な (ナ)'),
       cards: [
         {
-          title: L('最后 11 个平假名', 'The last 11 hiragana', 'Los últimos 11 hiragana'),
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
           body: L(
-            'や行只有 や ゆ よ 三个。ら行的 r 是舌尖在上齿龈轻轻一弹，介于 l 和 d 之间，不要卷舌。わ行只剩 わ 和 を，を 只当助词用，读 o。ん 是独立的一拍鼻音，不能和前面的音连成一拍。',
-            'The や row has only や ゆ よ. The ら row "r" is a quick tap of the tongue behind the teeth, between l and d; do not curl your tongue. Only わ and を remain in the わ row; を is only used as a particle and read "o". ん is a nasal sound that takes a full beat of its own.',
-            'La fila や solo tiene や ゆ よ. La «r» de la fila ら es un toque rápido de la lengua, como la r suave de «pero». De la fila わ solo quedan わ y を; を solo se usa como partícula y se lee «o». ん es una nasal que ocupa un tiempo entero ella sola.'
+            'n + 元音，很规整，没有特殊音。の 也是最常用的助词「的」。',
+            'n + vowel, fully regular. の is also the very common particle meaning "of".',
+            'n + vocal, totalmente regular. の también es la partícula «de», muy frecuente.'
           )
         }
       ]
     },
     {
       type: 'checkpoint',
-      title: L('🏁 平假名检查站', '🏁 Hiragana checkpoint', '🏁 Control de hiragana'),
+      title: L('🏁 检查站：前五行', '🏁 Checkpoint: the first five rows', '🏁 Control: las cinco primeras filas'),
       cards: [
         {
-          title: L('46 个平假名大检查', 'All 46 hiragana', 'Los 46 hiragana'),
+          title: L('前五行大检查', 'The first five rows', 'Las cinco primeras filas'),
           body: L(
-            '考到目前为止学过的全部平假名：听音选假名、看假名选读音、听词选词。答对 80% 才能进入下一区（浊音）。考不过会退回上一格，复习后再来。',
-            'A test of every hiragana so far: pick the kana you hear, pick the reading of a kana, pick the word you hear. Get 80% right to move on to voiced sounds. If not, you go back one square to review and try again.',
-            'Un examen de todos los hiragana hasta ahora: elige el kana que oyes, la lectura de un kana y la palabra que oyes. Acierta el 80 % para pasar a los sonidos sonoros. Si no, vuelves una casilla para repasar e intentarlo otra vez.'
+            '考到目前为止学过的 25 对假名（平假名 + 片假名）：听音选假名、看假名说读音、平假名和片假名配对，以及学过的单词。答对 80% 才能继续；考不过会退回上一格复习。',
+            'A test of the 25 kana pairs so far (hiragana + katakana): pick the kana you hear, say the reading, match hiragana with katakana, and the words you learned. 80% to move on; otherwise you go back one square to review.',
+            'Un examen de los 25 pares de kana hasta ahora (hiragana + katakana): elige el kana que oyes, di la lectura, empareja hiragana con katakana y las palabras aprendidas. 80 % para seguir; si no, vuelves una casilla para repasar.'
+          )
+        }
+      ],
+      quizSize: 15
+    },
+    {
+      type: 'kana',
+      kana: 'はひふへほ',
+      title: L('は行 · ハ行', 'The は row (ハ)', 'Fila は (ハ)'),
+      cards: [
+        {
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
+          body: L(
+            'h + 元音，但有特殊音：ふ 读 fu，上牙不要碰下唇，只是轻轻吹气。へ 的平假名和片假名几乎一模一样。还要记住：は 当助词读 wa，へ 当助词读 e。',
+            'h + vowel, with one special sound: ふ is "fu": blow gently, teeth not touching your lip. へ looks almost the same in hiragana and katakana. Remember: as particles, は is read "wa" and へ is read "e".',
+            'h suave + vocal, con un sonido especial: ふ se lee «fu»: sopla suave, sin que los dientes toquen el labio. へ es casi igual en hiragana y en katakana. Recuerda: como partículas, は se lee «wa» y へ se lee «e».'
+          )
+        }
+      ]
+    },
+    {
+      type: 'kana',
+      kana: 'まみむめも',
+      title: L('ま行 · マ行', 'The ま row (マ)', 'Fila ま (マ)'),
+      cards: [
+        {
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
+          body: L(
+            'm + 元音，很规整。む 不嘟嘴。',
+            'm + vowel, fully regular. Keep your lips relaxed for む.',
+            'm + vocal, totalmente regular. En む, labios relajados.'
+          )
+        }
+      ]
+    },
+    {
+      type: 'kana',
+      kana: 'やゆよらりるれろ',
+      title: L('や行 · ら行', 'The や and ら rows', 'Filas や y ら'),
+      cards: [
+        {
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
+          body: L(
+            'や行只有 や ゆ よ 三个。ら行打字时输入 r，但不是卷舌音：舌尖在上齿龈轻轻一弹，听起来介于 l 和 d 之间。',
+            'The や row has only や ゆ よ. The ら row is typed with "r", but it is not a curled r: the tongue taps once behind the teeth, somewhere between l and d.',
+            'La fila や solo tiene や ゆ よ. La fila ら se escribe con «r» al teclear y suena como la r suave de «pero»: un toque rápido de la lengua.'
+          )
+        }
+      ]
+    },
+    {
+      type: 'kana',
+      kana: 'わをん',
+      title: L('わ · を · ん（和长得像的片假名）', 'わ, を, ん (and look-alike katakana)', 'わ, を, ん (y katakana parecidos)'),
+      cards: [
+        {
+          title: L('发音要点', 'How to say them', 'Cómo se pronuncian'),
+          body: L(
+            'わ行只剩 わ 和 を：を 只当助词用，读 o，打字时输入 wo。ん 闭着嘴发“嗯”，独立占一拍。注意几组长得像的片假名：シ（shi）和 ツ（tsu），ソ（so）和 ン（n）。分辨方法：シ、ン 的最后一笔从下往上挑，ツ、ソ 从上往下撇。',
+            'Only わ and を remain in the わ row: を is only used as a particle, read "o" and typed "wo". ん is a hummed "n" that takes a full beat. Watch the look-alike katakana: シ (shi) vs ツ (tsu), and ソ (so) vs ン (n). In シ and ン the last stroke goes up from the bottom; in ツ and ソ it comes down from the top.',
+            'De la fila わ solo quedan わ y を: を solo se usa como partícula, se lee «o» y se teclea «wo». ん es una «n» nasal que ocupa un tiempo entero. Ojo con los katakana parecidos: シ (shi) y ツ (tsu), ソ (so) y ン (n). En シ y ン el último trazo sube desde abajo; en ツ y ソ baja desde arriba.'
+          )
+        }
+      ]
+    },
+    {
+      type: 'checkpoint',
+      title: L('🏁 五十音检查站', '🏁 Full kana checkpoint', '🏁 Control de todos los kana'),
+      cards: [
+        {
+          title: L('46 对假名全检查', 'All 46 kana pairs', 'Los 46 pares de kana'),
+          body: L(
+            '考全部 46 个平假名和 46 个片假名：听音选假名、看假名说读音、平片配对，以及学过的单词。答对 80% 才能进入下一区。',
+            'A test of all 46 hiragana and 46 katakana: pick what you hear, say the reading, match the pairs, and the words you learned. 80% to enter the next zone.',
+            'Un examen de los 46 hiragana y los 46 katakana: elige lo que oyes, di la lectura, empareja y las palabras aprendidas. 80 % para pasar a la siguiente zona.'
           )
         }
       ],
@@ -258,25 +360,20 @@ export const JA_BOARD_1 = {
     },
     { type: 'coming', title: L('浊音 · 半浊音', 'Voiced sounds', 'Sonidos sonoros') },
     { type: 'coming', title: L('拗音', 'Combined sounds', 'Sonidos combinados') },
-    { type: 'coming', title: L('小っ · 长音', 'Small っ and long vowels', 'La っ pequeña y vocales largas') },
-    { type: 'coming', title: L('🏁 平假名全检查', '🏁 Full hiragana check', '🏁 Control completo de hiragana') },
-    { type: 'coming', title: L('片假名（上）', 'Katakana (1)', 'Katakana (1)') },
-    { type: 'coming', title: L('片假名（下）· 外来语', 'Katakana (2) and borrowed words', 'Katakana (2) y palabras extranjeras') },
+    { type: 'coming', title: L('ん · っ · 长音规则', 'ん, っ and long vowels', 'ん, っ y vocales largas') },
     { type: 'coming', title: L('🏁 假名大检查', '🏁 Kana checkpoint', '🏁 Control de kana') },
     { type: 'coming', title: L('第一批词：人与物', 'First words: people and things', 'Primeras palabras: personas y cosas') },
-    { type: 'coming', title: L('第一批词：动作', 'First words: actions', 'Primeras palabras: acciones') },
     { type: 'coming', title: L('人称代词总表', 'The pronoun table', 'La tabla de pronombres') },
     { type: 'coming', title: L('骨架 1：A は B です（拆解 · 替换 · 代词）', 'Skeleton 1: A は B です (parts, swaps, pronouns)', 'Esqueleto 1: A は B です (partes, cambios, pronombres)') },
-    { type: 'coming', title: L('骨架 1：时态 · 扩句 · 考试', 'Skeleton 1: tenses, expansion, test', 'Esqueleto 1: tiempos, ampliación, examen') },
+    { type: 'coming', title: L('骨架 1：否定 · 时态 · 扩句 · 考试', 'Skeleton 1: negatives, tenses, expansion, test', 'Esqueleto 1: negación, tiempos, ampliación, examen') },
+    { type: 'coming', title: L('骨架 7：疑问 か 和回答（拆解 · 替换 · 代词）', 'Skeleton 7: questions with か and answers', 'Esqueleto 7: preguntas con か y respuestas') },
+    { type: 'coming', title: L('骨架 7：时态 · 扩句 · 考试', 'Skeleton 7: tenses, expansion, test', 'Esqueleto 7: tiempos, ampliación, examen') },
     { type: 'coming', title: L('骨架 2：の（拆解 · 替换 · 代词）', 'Skeleton 2: の (parts, swaps, pronouns)', 'Esqueleto 2: の (partes, cambios, pronombres)') },
     { type: 'coming', title: L('骨架 2：时态 · 扩句 · 考试', 'Skeleton 2: tenses, expansion, test', 'Esqueleto 2: tiempos, ampliación, examen') },
     { type: 'coming', title: L('🏁 检查站：名词句', '🏁 Checkpoint: noun sentences', '🏁 Control: frases nominales') },
-    { type: 'coming', title: L('骨架 7：疑问 か（拆解 · 替换 · 代词）', 'Skeleton 7: questions with か', 'Esqueleto 7: preguntas con か') },
-    { type: 'coming', title: L('骨架 7：时态 · 扩句 · 考试', 'Skeleton 7: tenses, expansion, test', 'Esqueleto 7: tiempos, ampliación, examen') },
+    { type: 'coming', title: L('自我介绍：さん · ね · で', 'Introducing yourself: さん, ね, で', 'Presentarse: さん, ね, で') },
     { type: 'coming', title: L('骨架 8：形容词过去（拆解 · 替换 · 代词）', 'Skeleton 8: adjectives in the past', 'Esqueleto 8: adjetivos en pasado') },
     { type: 'coming', title: L('骨架 8：时态 · 扩句 · 考试', 'Skeleton 8: tenses, expansion, test', 'Esqueleto 8: tiempos, ampliación, examen') },
-    { type: 'coming', title: L('自我介绍', 'Introducing yourself', 'Presentarse') },
-    { type: 'coming', title: L('🏁 总复习', '🏁 Big review', '🏁 Gran repaso') },
-    { type: 'coming', title: L('🏆 棋盘①毕业考试', '🏆 Board 1 final test', '🏆 Examen final del tablero 1') }
+    { type: 'coming', title: L('🏆 棋盘①毕业考试', '🏆 Board 1 final test', '🏆 Examen final del tablero 1') },
   ]
 };

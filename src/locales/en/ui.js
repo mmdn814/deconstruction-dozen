@@ -535,7 +535,7 @@ export default {
   "board.step.practice": "Practice",
   "board.step.review": "Review",
   "board.step.exam": "Test",
-  "board.tapAll": "Tap each kana to hear it and see its reading:",
+  "board.tapAll": "Tap each tile to hear it: hiragana on the left, katakana on the right, same sound. The line below shows the kanji each one came from:",
   "board.next": "Next →",
   "board.practiceTitle": "Practice (not scored)",
   "board.wordsTitle": "With the kana you know, you can already read these words. Tap to hear them:",
@@ -566,7 +566,12 @@ export default {
   "board.obj.listen": "Pick the right kana when you hear {kana}",
   "board.obj.read": "Say the reading of {kana} when you see it",
   "board.obj.words": "Read and understand this lesson's {n} words",
-  "board.obj.listenAll": "Pick any of the {n} hiragana you learned by ear",
-  "board.obj.readAll": "Say the reading of the {n} hiragana you learned",
-  "board.obj.wordsAll": "Read and understand the {n} words from earlier lessons"
+  "board.obj.listenAll": "Pick any of the {n} kana you learned by ear (hiragana or katakana)",
+  "board.obj.readAll": "Say the reading of the {n} kana pairs you learned",
+  "board.obj.wordsAll": "Read and understand the {n} words from earlier lessons",
+  "board.q.pairToHira": "Which hiragana matches this katakana?",
+  "board.q.pairToKata": "Which katakana matches this hiragana?",
+  "board.obj.pairAll": "Match all {n} hiragana you learned with their katakana",
+  "board.obj.pair": "Match each hiragana in {kana} with its katakana, and back",
+  "board.originHint": "Kana come from kanji: hiragana from cursive kanji, katakana from a part of a kanji"
 };
