@@ -1,7 +1,8 @@
 // 每日学习：学习计划、间隔复习（FSRS）、连续天数、每日挑战、日历提醒、备份。
 // 所有数据只存在本机浏览器（localStorage 的 dd_study_v1），不需要账号和服务器。
 import { fsrs, createEmptyCard, Rating, TypeConvert, generatorParameters } from 'ts-fsrs';
-import { loadFromStorage, saveToStorage, getWordAudioUrl, STORAGE_KEYS } from './core.js';
+import { loadFromStorage, saveToStorage, getWordAudioUrl, STORAGE_KEYS, KANA_AUDIO_MAP } from './core.js';
+import { kanaToRomaji } from './readingAid.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { parseWordFile, WORD_THEMES } from '../data/wordThemes.js';
 import { LADDER_LESSONS, getLadderAudio } from '../data/ladder/index.js';
@@ -101,6 +102,11 @@ export const resolveItem = (id, lang, native) => {
     const w = cleanWord(x.w);
     const kana = lang === 'ja' ? x.r : '';
     return { id, kind: 'word', text: w, kana, gloss, speak: lang === 'ja' && x.r ? x.r : w, audioUrl: getWordAudioUrl(w, lang) };
+  }
+  if (kind === 'k') {
+    // 假名卡（飞行棋里学过的假名）
+    const romaji = a === 'を' ? 'o' : a === 'ん' ? 'n' : kanaToRomaji(a) || a;
+    return { id, kind: 'word', text: a, kana: '', gloss: romaji, speak: a, audioUrl: KANA_AUDIO_MAP[a] || null };
   }
   if (kind === 's') {
     const s = sentByKey[a];

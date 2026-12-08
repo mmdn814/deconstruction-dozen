@@ -5,6 +5,12 @@ import { Volume2, Settings2, X, Flame, Share2 } from 'lucide-react';
 import { LANGUAGE_CONFIG, speakText, stopAllAudio } from '../lib/core.js';
 import { ReadingText } from './ReadingText.jsx';
 import { ListenGame, BuilderGame, buildListenRounds, buildBuilderRounds } from './StudyGames.jsx';
+import { CardDeck } from './StudyCards.jsx';
+import { BoardView } from './BoardView.jsx';
+import { JA_BOARD_1 } from '../data/boards/ja1.js';
+
+// 有棋盘（按计划学）的语言；其他语言暂时用每日一课
+const BOARDS = { ja: JA_BOARD_1 };
 import { sentencesByLang } from '../data/sentences.js';
 import { coreFor } from '../i18n/content.js';
 import { coreText } from './TabDeconstruction.jsx';
@@ -53,103 +59,6 @@ const shareText = async (text) => {
   } catch {
     return 'failed';
   }
-};
-
-// ---------- 一张学习卡（复习 / 新学） ----------
-const StudyCard = ({ item, lang, mode, onGrade }) => {
-  const { t } = useI18n();
-  const [revealed, setRevealed] = useState(mode === 'learn');
-  const speechLang = LANGUAGE_CONFIG[lang]?.speechLang;
-  // 单词只播放预生成的录音，没有录音就不播放；句子没有录音时用设备朗读（页面上标为「合成」）
-  const silent = item.kind === 'word' && !item.audioUrl;
-  const play = useCallback(
-    (rate = 1.0) => {
-      if (silent) return;
-      speakText(item.speak, rate, 1.0, null, speechLang, item.audioUrl);
-    },
-    [item, speechLang, silent]
-  );
-  useEffect(() => {
-    setRevealed(mode === 'learn');
-    const id = setTimeout(() => play(), 200);
-    return () => clearTimeout(id);
-  }, [item, mode, play]);
-
-  return (
-    <div className="text-center py-2">
-      <div className="min-h-[72px] flex items-center justify-center">
-        <ReadingText text={item.text} lang={lang} kana={item.kana} size={item.kind === 'word' ? 'lg' : 'md'} className="justify-center" />
-      </div>
-      {silent ? (
-        <p className="text-[11px] font-bold text-slate-400 my-3">{t('words.noAudio')}</p>
-      ) : (
-        <div className="flex justify-center gap-2 my-3">
-          <button type="button" onClick={() => play()} className="p-2 rounded-lg bg-indigo-50 text-indigo-700" aria-label={t('dict.play')}>
-            <Volume2 className="w-4 h-4" />
-          </button>
-          <button type="button" onClick={() => play(0.65)} className="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">
-            {t('common.slow')}
-          </button>
-        </div>
-      )}
-      {revealed ? (
-        <p className="text-base font-bold text-slate-700 min-h-[1.5rem]">{item.gloss}</p>
-      ) : (
-        <button type="button" onClick={() => setRevealed(true)} className={`${btn} bg-slate-100 text-slate-700`}>
-          {t('today.showMeaning')}
-        </button>
-      )}
-      <div className="mt-4 flex justify-center gap-2">
-        {mode === 'learn' ? (
-          <button type="button" onClick={() => onGrade(GRADES.good)} className={`${btn} bg-slate-900 text-white`}>
-            {t('today.gotIt')}
-          </button>
-        ) : (
-          revealed && (
-            <>
-              <button type="button" onClick={() => onGrade(GRADES.again)} className={`${btn} bg-rose-50 text-rose-700 border border-rose-200`}>
-                {t('today.grade.again')}
-              </button>
-              <button type="button" onClick={() => onGrade(GRADES.hard)} className={`${btn} bg-amber-50 text-amber-700 border border-amber-200`}>
-                {t('today.grade.hard')}
-              </button>
-              <button type="button" onClick={() => onGrade(GRADES.good)} className={`${btn} bg-emerald-600 text-white`}>
-                {t('today.grade.good')}
-              </button>
-            </>
-          )
-        )}
-      </div>
-    </div>
-  );
-};
-
-// ---------- 一串卡片 ----------
-const CardDeck = ({ ids, lang, native, mode, onGrade, onDone }) => {
-  const items = useMemo(() => ids.map((id) => resolveItem(id, lang, native)).filter(Boolean), [ids, lang, native]);
-  const [i, setI] = useState(0);
-  useEffect(() => {
-    if (!items.length) onDone();
-  }, [items.length, onDone]);
-  if (!items[i]) return null;
-  return (
-    <div>
-      <div className="h-1 rounded bg-slate-100 mb-3 overflow-hidden">
-        <div className="h-full bg-indigo-400 transition-all" style={{ width: `${(i / items.length) * 100}%` }} />
-      </div>
-      <StudyCard
-        key={items[i].id}
-        item={items[i]}
-        lang={lang}
-        mode={mode}
-        onGrade={(g) => {
-          onGrade(items[i].id, g);
-          if (i + 1 >= items.length) onDone();
-          else setI(i + 1);
-        }}
-      />
-    </div>
-  );
 };
 
 // ---------- 开口跟读：一句 12 金句 ----------
@@ -248,6 +157,7 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
   const [postcard, setPostcard] = useState(null);
   const [toast, setToast] = useState('');
   const [playing, setPlaying] = useState(false);
+  const [boardRunning, setBoardRunning] = useState(false);
   const playRef = useRef(0);
 
   const today = dateKey();
@@ -260,6 +170,7 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
   const nextStop = travelStop(lang, ls.day);
   const travel = TRAVEL[lang] || TRAVEL.en;
   const langName = t(`lang.${lang}`);
+  const board = BOARDS[lang];
 
   const showToast = (msg) => {
     setToast(msg);
@@ -347,6 +258,7 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
         return { ...s, checkins: addCheckin(s, 'light'), langs: { ...s.langs, [lang]: { ...l, wordPtr: l.wordPtr + r.words } } };
       });
       setJustDone('mini');
+      if (BOARDS[lang]) showToast(t('today.doneMini'));
     }
   };
 
@@ -485,7 +397,10 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
           <div>
             <span className="text-[10px] font-black bg-indigo-600 text-white px-2 py-0.5 rounded-md">{t('today.badge')}</span>
             <h2 className="text-lg font-black text-slate-900 mt-1.5">
-              {travel.flag} {t('today.dayStop', { n: ls.day + 1, stop: `${nextStop.emoji} ${nextStop.name}` })}
+              {travel.flag}{' '}
+              {board
+                ? t('board.headline', { n: Math.min((study.boards?.[board.id]?.pos || 0) + 1, board.squares.length), total: board.squares.length })
+                : t('today.dayStop', { n: ls.day + 1, stop: `${nextStop.emoji} ${nextStop.name}` })}
             </h2>
             <p className="text-[11px] text-slate-500 mt-0.5">
               {t('today.totalDays', { n: totalDays(study.checkins) })} · {leaveLeftThisWeek ? t('today.leaveLeft') : t('today.leaveUsed')}
@@ -559,8 +474,26 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
         </div>
       )}
 
+      {/* 日语：飞行棋（按计划学） */}
+      {!onboarding && board && (
+        <>
+          <BoardView
+            board={board}
+            study={study}
+            setStudy={setStudy}
+            native={native}
+            onCheckin={() => setStudy((s) => ({ ...s, checkins: addCheckin(s, 'full') }))}
+            onPostcard={setPostcard}
+            onRunningChange={setBoardRunning}
+          />
+          {!boardRunning && <button type="button" onClick={startMini} className="text-xs font-bold text-slate-500 underline">
+            {t('today.mini')}
+          </button>}
+        </>
+      )}
+
       {/* 今天的一课 */}
-      {!onboarding && (
+      {!onboarding && !board && (
         <div className="rounded-2xl border border-slate-200 p-3 md:p-4">
           {justDone || doneFull || doneMini ? (
             <div className="text-center py-2">
@@ -602,7 +535,7 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
       )}
 
       {/* 今日挑战 */}
-      {!onboarding && (
+      {!onboarding && !boardRunning && (
         <div className="rounded-2xl border border-amber-200 bg-amber-50/40 p-3 md:p-4">
           <p className="text-sm font-black text-slate-800">{t('today.challengeTitle')}</p>
           <p className="text-xs text-slate-600 mt-0.5 mb-2">{t('today.challengeDesc')}</p>
@@ -628,6 +561,7 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
       )}
 
       {/* 旅行地图 */}
+      {!board && (
       <div className="rounded-2xl border border-slate-200 p-3 md:p-4">
         <p className="text-sm font-black text-slate-800">{t('today.mapTitle')}</p>
         <p className="text-xs text-slate-600 mt-0.5 mb-3">{t('today.mapDesc')}</p>
@@ -656,6 +590,7 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
           })}
         </div>
       </div>
+      )}
 
       {/* 明信片 */}
       {postcard && (
