@@ -589,5 +589,9 @@ export default {
   "blocks.role.comp": "Complement · what/how",
   "blocks.role.attr": "Modifier · whose",
   "blocks.role.aux": "Mood · can/want/must",
-  "blocks.role.time": "Time · when"
+  "blocks.role.time": "Time · when",
+  "blocks.role.place": "Place · where",
+  "blocks.role.adv": "Adverb · how",
+  "blocks.role.clause": "Clause · why / if / when",
+  "blocks.hint.mods": "Underlined words inside a block are modifiers; their colour shows their job."
 };

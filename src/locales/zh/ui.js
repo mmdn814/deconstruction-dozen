@@ -588,5 +588,9 @@ export default {
   "blocks.role.comp": "表语 · 是什么/怎样",
   "blocks.role.attr": "定语 · 谁的",
   "blocks.role.aux": "情态 · 能/想/要",
-  "blocks.role.time": "时间 · 什么时候"
+  "blocks.role.time": "时间 · 什么时候",
+  "blocks.role.place": "地点 · 在哪",
+  "blocks.role.adv": "状语 · 怎样",
+  "blocks.role.clause": "从句 · 为什么/如果/之前",
+  "blocks.hint.mods": "带下划线的小字是块里的修饰成分，颜色表示它的作用。"
 };

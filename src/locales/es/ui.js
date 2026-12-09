@@ -589,5 +589,9 @@ export default {
   "blocks.role.comp": "Atributo · qué/cómo es",
   "blocks.role.attr": "Complemento · de quién",
   "blocks.role.aux": "Modal · poder/querer/deber",
-  "blocks.role.time": "Tiempo · cuándo"
+  "blocks.role.time": "Tiempo · cuándo",
+  "blocks.role.place": "Lugar · dónde",
+  "blocks.role.adv": "Adverbio · cómo",
+  "blocks.role.clause": "Oración · por qué / si / cuándo",
+  "blocks.hint.mods": "Las palabras subrayadas dentro de un bloque son modificadores; su color indica su función."
 };

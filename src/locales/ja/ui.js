@@ -589,5 +589,9 @@ export default {
   "blocks.role.comp": "補語・なに／どんな",
   "blocks.role.attr": "修飾語・だれの",
   "blocks.role.aux": "助動詞・〜たい／できる",
-  "blocks.role.time": "時間・いつ"
+  "blocks.role.time": "時間・いつ",
+  "blocks.role.place": "場所・どこで",
+  "blocks.role.adv": "副詞・どのように",
+  "blocks.role.clause": "節・なぜ／もし／いつ",
+  "blocks.hint.mods": "ブロックの中の下線つきの語は修飾語で、色が役割を示します。"
 };

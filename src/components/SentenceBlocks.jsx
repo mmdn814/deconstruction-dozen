@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import { useI18n, localized } from '../i18n/index.js';
 import { blocksFor } from '../data/sentenceBlocks.js';
+import { parseMarkup } from '../data/expandBlocks.js';
 
 export const ROLE_STYLE = {
   topic: { box: 'bg-violet-100 border-violet-300', label: 'text-violet-700', text: 'text-violet-800' },
@@ -14,10 +15,29 @@ export const ROLE_STYLE = {
   comp: { box: 'bg-pink-100 border-pink-300', label: 'text-pink-700', text: 'text-pink-700' },
   attr: { box: 'bg-lime-100 border-lime-300', label: 'text-lime-700', text: 'text-lime-700' },
   aux: { box: 'bg-orange-100 border-orange-300', label: 'text-orange-700', text: 'text-orange-700' },
-  time: { box: 'bg-teal-100 border-teal-300', label: 'text-teal-700', text: 'text-teal-700' }
+  time: { box: 'bg-teal-100 border-teal-300', label: 'text-teal-700', text: 'text-teal-700' },
+  place: { box: 'bg-indigo-100 border-indigo-300', label: 'text-indigo-700', text: 'text-indigo-700' },
+  adv: { box: 'bg-fuchsia-100 border-fuchsia-300', label: 'text-fuchsia-700', text: 'text-fuchsia-700' },
+  clause: { box: 'bg-slate-100 border-slate-300', label: 'text-slate-600', text: 'text-slate-600' }
 };
 
 const BlockText = ({ block }) => {
+  // 标记写法：{文字:角色} 修饰成分，[文字] 助词
+  if (block.m) {
+    return parseMarkup(block.m).map((seg, i) =>
+      seg.particle ? (
+        <span key={i} className="text-rose-600 underline decoration-2 underline-offset-4">
+          {seg.t}
+        </span>
+      ) : seg.role && seg.role !== block.r ? (
+        <span key={i} className={`${ROLE_STYLE[seg.role]?.text} underline decoration-2 underline-offset-4`}>
+          {seg.t}
+        </span>
+      ) : (
+        <React.Fragment key={i}>{seg.t}</React.Fragment>
+      )
+    );
+  }
   if (block.parts) {
     return block.parts.map(([txt, role], i) => (
       <span key={i} className={i > 0 ? `${ROLE_STYLE[role]?.text} underline decoration-2 underline-offset-4` : ''}>
@@ -110,11 +130,11 @@ export const ViewToggle = ({ view, onChange }) => {
 };
 
 /** 色块说明：颜色的意思 + 这门语言要注意的标记 */
-export const BlocksHint = ({ lang }) => {
+export const BlocksHint = ({ lang, extra }) => {
   const { t } = useI18n();
   return (
     <p className="text-[11px] text-stone-500 leading-relaxed">
-      {t('blocks.hint')} {t(`blocks.hint.${lang}`)}
+      {t('blocks.hint')} {t(`blocks.hint.${lang}`)} {extra ? t(`blocks.hint.${extra}`) : ''}
     </p>
   );
 };

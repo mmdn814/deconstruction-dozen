@@ -12,6 +12,8 @@ import { ReadingText } from './ReadingText.jsx';
 import { useI18n, localized } from '../i18n/index.js';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
+import { SentenceBlocks, useSentenceView, ViewToggle, BlocksHint } from './SentenceBlocks.jsx';
+import { expandBlocksFor } from '../data/expandBlocks.js';
 
 const TABS = ['break', 'tense', 'expand', 'build'];
 
@@ -22,25 +24,29 @@ const FORM_STYLE = [
 ];
 
 // 一行练习句：注音 + 常速 / 慢速 + 中文
-const DrillLine = ({ row, lang, speechLang, showZh, active, badge }) => {
+const DrillLine = ({ row, lang, speechLang, showZh, active, badge, blocks = null }) => {
   const { t, native } = useI18n();
   const audio = getDrillAudio(row.key);
   const speak = (rate) => speakText(row.text, rate, 1.0, null, speechLang, audio?.url);
   return (
     <div
       id={`drill-${row.key}`}
-      className={`flex items-start gap-2 px-2.5 py-2 rounded-lg border transition-all ${
+      className={`flex items-start gap-2 px-2.5 py-2 rounded-lg border transition-all ${blocks ? 'flex-wrap sm:flex-nowrap' : ''} ${
         active ? 'border-blue-500 ring-2 ring-blue-300 bg-blue-50/30' : 'border-slate-200 bg-white'
       }`}
     >
       {badge}
-      <div className="flex-1 min-w-0 space-y-1">
-        <button type="button" onClick={() => speak(0.95)} className="text-left block">
-          <ReadingText text={row.text} lang={lang} kana={row.kana} size="md" />
-        </button>
+      <div className={`flex-1 min-w-0 space-y-1 ${blocks ? 'basis-full order-last sm:basis-auto sm:order-none' : ''}`}>
+        {blocks ? (
+          <SentenceBlocks lang={lang} blocks={blocks} />
+        ) : (
+          <button type="button" onClick={() => speak(0.95)} className="text-left block">
+            <ReadingText text={row.text} lang={lang} kana={row.kana} size="md" />
+          </button>
+        )}
         {showZh && <div className="text-[11.5px] text-slate-600">{localized(row.zh, native)}</div>}
       </div>
-      <div className="flex items-center gap-1 shrink-0">
+      <div className="flex items-center gap-1 shrink-0 ml-auto">
         <button
           type="button"
           onClick={() => speak(0.95)}
@@ -79,6 +85,7 @@ export const CoreSentenceDetail = ({
   const [showZh, setShowZh] = useState(true);
   const [expanded, setExpanded] = useState(true);
   const player = useContinuousPlayer();
+  const [view, setView] = useSentenceView();
 
   const text = coreText(item, targetLang);
   const readCount = getReadCount ? getReadCount(text) : 0;
@@ -277,6 +284,16 @@ export const CoreSentenceDetail = ({
             </p>
             {playButtons}
           </div>
+          {expandBlocksFor(targetLang, item.id, 0) && (
+            <div className="flex flex-wrap items-center gap-2">
+              <ViewToggle view={view} onChange={setView} />
+              {view === 'blocks' && (
+                <div className="flex-1 min-w-[200px]">
+                  <BlocksHint lang={targetLang} extra="mods" />
+                </div>
+              )}
+            </div>
+          )}
           <div className="space-y-1.5">
             {drills.expand.map((row, i) => (
               <DrillLine
@@ -286,12 +303,13 @@ export const CoreSentenceDetail = ({
                 speechLang={langConfig.speechLang}
                 showZh={showZh}
                 active={activeKey === row.key}
+                blocks={view === 'blocks' ? expandBlocksFor(targetLang, item.id, i) : null}
                 badge={
-                  <div className="flex flex-col items-center shrink-0 mt-0.5 w-16">
+                  <div className="flex sm:flex-col items-center gap-1 sm:gap-0 shrink-0 mt-0.5 sm:w-16">
                     <span className="w-5 h-5 rounded-full bg-indigo-600 text-white text-[10px] font-black flex items-center justify-center">
                       {i + 1}
                     </span>
-                    <span className="text-[9.5px] font-bold text-indigo-700 text-center leading-tight mt-0.5">{localized(row.label, native)}</span>
+                    <span className="text-[9.5px] font-bold text-indigo-700 text-center leading-tight sm:mt-0.5">{localized(row.label, native)}</span>
                   </div>
                 }
               />
