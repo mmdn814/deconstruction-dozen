@@ -277,3 +277,61 @@ export const passMark = (total, rate = 0.8) => Math.ceil(total * rate - 1e-9);
 // ---------- 进度 ----------
 // study.boards[boardId] = { pos: 当前格（0 开始）, passed: {格: 最好成绩}, review: 当前格是否为复习版, history: [...] }
 export const boardState = (study, boardId) => study.boards?.[boardId] || { pos: 0, passed: {}, review: false, history: [] };
+
+// ---------- 五十音页：自选范围的练习 ----------
+// 长得像的假名：同一组里互相做干扰项
+export const LOOKALIKES = [
+  ['ぬ', 'め'], ['ね', 'れ', 'わ'], ['は', 'ほ'], ['る', 'ろ'], ['さ', 'ち'], ['き', 'さ'], ['い', 'り'], ['あ', 'お'], ['ま', 'も'], ['こ', 'に'],
+  ['シ', 'ツ'], ['ソ', 'ン'], ['ク', 'タ', 'ケ'], ['ウ', 'ワ', 'フ'], ['コ', 'ユ'], ['チ', 'テ'], ['ノ', 'メ'], ['マ', 'ア'], ['ス', 'ヌ'], ['ル', 'レ'], ['シ', 'ミ']
+];
+/** 在选中的假名（平假名写法）范围内能用的「长得像」组 */
+export const lookalikeGroups = (chars) => LOOKALIKES.filter((g) => g.every((c) => chars.includes(toHiraKana(c))));
+
+/**
+ * chars: 平假名字符串；script: 'hira' | 'kata' | 'both'；mode: 'mix' | 'look'
+ * 每题带 ch（平假名写法），答完可以给复习卡打分。
+ */
+export const kanaPracticeQuestions = (chars, rng, n = 10, { script = 'both', mode = 'mix' } = {}) => {
+  const list = [...chars];
+  if (!list.length) return [];
+  if (mode === 'look') {
+    const groups = lookalikeGroups(chars);
+    if (!groups.length) return [];
+    return Array.from({ length: n }, () => {
+      const g = groups[Math.floor(rng() * groups.length)];
+      const ans = g[Math.floor(rng() * g.length)];
+      const opts = shuffle([...g], rng);
+      return { kind: 'listenKana', obj: 'look', prompt: null, look: true, ch: toHiraKana(ans), audio: kanaAudio(toHiraKana(ans)), speak: toHiraKana(ans), options: opts, answer: opts.indexOf(ans) };
+    });
+  }
+  const fix = (s) => (script === 'hira' ? toHiraKana(s) : script === 'kata' ? toKata(s) : s);
+  const builders = script === 'both' ? [qListenKana, qKanaRomaji, qPairKana] : [qListenKana, qKanaRomaji];
+  const pool = list.length >= 4 ? list : [...new Set([...list, ...HIRAGANA.slice(0, 10)])];
+  const targets = [];
+  while (targets.length < n) targets.push(...shuffle(list, rng));
+  return targets.slice(0, n).map((ch, i) => {
+    const q = builders[i % builders.length](ch, pool, rng);
+    const out = { ...q, ch };
+    if (q.kind === 'listenKana') out.options = q.options.map(fix);
+    if (q.kind === 'kanaRomaji') out.show = fix(q.show);
+    return out;
+  });
+};
+
+/** 例词：含这个假名、有录音的短词（片假名就找片假名词） */
+export const kanaExampleWords = (ch, native, n = 3) => {
+  const kata = /[ァ-ン]/.test(ch);
+  const seen = new Set();
+  return jaWords()
+    .filter((x) => !!x.kata === kata && x.kana.includes(ch) && x.kana.length <= 4 && !seen.has(x.kana) && seen.add(x.kana))
+    .sort((a, b) => a.kana.length - b.kana.length || (a.kana < b.kana ? -1 : 1))
+    .slice(0, n)
+    .map((x) => {
+      let gloss = x.cn;
+      if (native !== 'zh') {
+        const g = wordGlossesFor(native, 'ja', x.theme);
+        gloss = g ? g(x.w, x.idx) : '';
+      }
+      return { word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja') };
+    });
+};

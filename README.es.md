@@ -54,6 +54,7 @@ El método de aprendizaje se inspira en estas personas y libros:
 |---|---|---|
 | Grabaciones de la comunidad [Tatoeba](https://tatoeba.org) | Grabaciones marcadas «🎙️ Voz real» en frases cotidianas, tiempos y ampliaciones | Cada grabación conserva la licencia de su autor (CC BY, CC BY-NC, etc.); los hablantes y las licencias se listan uno a uno en `public/audio/CREDITS-real-voices.txt` y se muestran en la página |
 | Datos de frases de Tatoeba | Solo para encontrar grabaciones que coincidan exactamente con una frase; no se incluyen en el repositorio | CC BY 2.0 FR |
+| [KanjiVG](https://kanjivg.tagaini.net), de Ulrich Apel | Orden de trazos de los kana, calco y revisión de la escritura (`src/data/kanaStrokes.js`, solo los trazados) | CC BY-SA 3.0 |
 | Voces neuronales de Azure AI Speech | Pronunciación de palabras (`public/audio/words/`) y 45 aislamientos (`public/audio/ipa/*_isolation.mp3`) | Voz sintética generada de antemano en el nivel gratuito F0: en-US-JennyNeural (palabras en inglés), ja-JP-NanamiNeural (palabras en japonés), es-ES-ElviraNeural (palabras en español y `rr`), en-GB-SoniaNeural (44 aislamientos del AFI inglés). Este repositorio no licencia estos archivos; véase `LICENSE-CONTENT.md` |
 | Voces neuronales de Microsoft (generadas con edge-tts) | Frases sin grabación real | No es contenido abierto; este repositorio no concede licencia sobre estos audios. Se planea regenerarlos con Azure Speech |
 

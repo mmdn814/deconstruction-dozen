@@ -54,6 +54,7 @@
 |---|---|---|
 | [Tatoeba](https://tatoeba.org) 社区录音 | 常用句子、变时态和扩句中标「🎙️ 真人」的录音 | 每条录音保留原作者的授权（CC BY、CC BY-NC 等），录音者和授权逐条列在 `public/audio/CREDITS-real-voices.txt`，页面上也会显示 |
 | Tatoeba 句库数据 | 只用于查找和句子完全一致的录音，不包含在仓库里 | CC BY 2.0 FR |
+| [KanjiVG](https://kanjivg.tagaini.net)（Ulrich Apel） | 五十音的笔顺动画、描红和手写检查（`src/data/kanaStrokes.js`，只取了路径数据） | CC BY-SA 3.0 |
 | Azure AI Speech 神经网络语音 | 单词发音（`public/audio/words/`）和 45 个音标单音（`public/audio/ipa/*_isolation.mp3`） | 在免费层 F0 预先生成的合成语音：英语单词 en-US-JennyNeural，日语单词 ja-JP-NanamiNeural，西语单词和 `rr` 为 es-ES-ElviraNeural，44 个英语音标为 en-GB-SoniaNeural。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
 | 微软神经网络语音（通过 edge-tts 生成） | 没有真人录音的句子 | 不属于开源内容，本仓库不对这些音频授权，计划改用 Azure 语音服务正式生成 |
 

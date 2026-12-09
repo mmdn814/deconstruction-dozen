@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo } from 'react';
+import { KanaStudio } from './KanaStudio.jsx';
 import { Volume2, Mic, Play, Headphones, X } from 'lucide-react';
 import { LANGUAGE_CONFIG, playPurePhoneme, speakText, speakWord, getWordAudioUrl, IPA_AUDIO_MAP, getIpaAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
@@ -152,6 +153,10 @@ export const TabZeroToOne = ({
   }, [subStage, activePhoneticCatIdx, targetLang]);
 
   useEffect(() => {
+    if (targetLang !== 'ja' && subStage === 'kana') setSubStage('decoder');
+  }, [targetLang, subStage]);
+
+  useEffect(() => {
     setEarQuiz(null);
     setActivePairPractice(null);
     setClusterQuiz(null);
@@ -220,7 +225,8 @@ export const TabZeroToOne = ({
             {[
               { id: 'decoder', label: t('zero.tab.decoder') },
               { id: 'pairs', label: t('zero.tab.pairs', { n: data.minimalPairs.length }) },
-              { id: 'clusters', label: t('zero.tab.clusters', { n: data.soundClusters.length }) }
+              { id: 'clusters', label: t('zero.tab.clusters', { n: data.soundClusters.length }) },
+              ...(targetLang === 'ja' ? [{ id: 'kana', label: t('kana.tab') }] : [])
             ].map((tab) => (
               <button
                 key={tab.id}
@@ -238,7 +244,7 @@ export const TabZeroToOne = ({
           </div>
 
           {/* 两个直接连读按钮：磨耳朵 (1.2s) vs 跟读留白 (3.0s) */}
-          <div className="flex items-center gap-1.5 shrink-0">
+          <div className={`flex items-center gap-1.5 shrink-0 ${subStage === 'kana' ? 'hidden' : ''}`}>
             <button
               type="button"
               onClick={() => player.startOrToggle(currentPlaylist, 0, 'listen')}
@@ -277,6 +283,8 @@ export const TabZeroToOne = ({
           </div>
         </div>
       </div>
+
+      {subStage === 'kana' && targetLang === 'ja' && <KanaStudio />}
 
       {/* Sub-stage 1: Complete Phonetic System Chart + 4 Reading Rules */}
       {subStage === 'decoder' && (

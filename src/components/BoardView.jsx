@@ -24,6 +24,7 @@ import {
   boardState
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
+import { KanaDetailModal } from './KanaStudio.jsx';
 
 const btn = 'px-4 py-2 rounded-xl text-sm font-bold transition-all';
 const ZONE_STYLE = {
@@ -33,7 +34,7 @@ const ZONE_STYLE = {
   amber: 'bg-amber-50 border-amber-200',
   rose: 'bg-rose-50 border-rose-200'
 };
-const playJa = (text, url, rate = 1.0) => {
+export const playJa = (text, url, rate = 1.0) => {
   if (url) speakText(text, rate, 1.0, null, 'ja-JP', url);
 };
 const zoneOf = (board, n) => board.zones.find((z) => n >= z.from && n <= z.to) || board.zones[0];
@@ -123,7 +124,7 @@ const KanaTiles = ({ kana, big = true }) => {
 };
 
 // ---------- 练 / 考：选择题 ----------
-const QuizRunner = ({ questions, scored, onDone }) => {
+export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
   const { t } = useI18n();
   const [i, setI] = useState(0);
   const [picked, setPicked] = useState(null);
@@ -139,10 +140,11 @@ const QuizRunner = ({ questions, scored, onDone }) => {
   if (!q) return null;
   const done = picked !== null;
   const ok = done && picked === q.answer;
-  const prompt = q.prompt || t(`board.q.${q.kind}`);
+  const prompt = q.prompt || t(q.look ? 'kana.q.look' : `board.q.${q.kind}`);
   const pick = (idx) => {
     if (done) return;
     setPicked(idx);
+    onAnswer?.(q, idx === q.answer);
     if (idx === q.answer) setCorrect((c) => c + 1);
     else if (q.audio) setTimeout(() => playJa(q.speak, q.audio), 250);
   };
@@ -153,7 +155,7 @@ const QuizRunner = ({ questions, scored, onDone }) => {
       setPicked(null);
     }
   };
-  const bigOptions = q.kind === 'listenKana';
+  const bigOptions = q.kind === 'listenKana' || q.kind === 'pairToKata' || q.kind === 'pairToHira';
   return (
     <div>
       <div className="flex items-center justify-between mb-2 text-[11px] font-bold text-slate-500">
@@ -247,6 +249,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
   const { t } = useI18n();
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
+  const [writing, setWriting] = useState(null);
   const rng = useMemo(() => seededRng(`${board.id}|${index}|${Date.now()}`), [board.id, index]);
   const objectives = useMemo(() => objectivesFor(board, index, native, t), [board, index, native, t]);
   const words = useMemo(() => lessonWords(board, index, native), [board, index, native]);
@@ -289,6 +292,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
 
   return (
     <div className="max-w-xl mx-auto">
+      {writing && <KanaDetailModal ch={writing} onClose={() => setWriting(null)} onGrade={onGrade} />}
       <div className="flex items-center justify-between mb-3">
         <div className="flex gap-1 flex-wrap items-center">
           <span className="text-xs font-black text-slate-700 mr-1">
@@ -317,6 +321,14 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
                   <div className="mb-3">
                     <p className="text-xs font-bold text-slate-600 mb-1.5">{t('board.tapAll')}</p>
                     <KanaTiles kana={fresh} />
+                    <div className="flex flex-wrap items-center gap-1 mt-2">
+                      <span className="text-[11px] font-bold text-slate-600 mr-1">{t('kana.writeThese')}</span>
+                      {[...fresh, ...toKata(fresh)].map((c) => (
+                        <button key={c} type="button" onClick={() => setWriting(c)} className="w-8 h-8 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-black" data-write-kana={c}>
+                          {c}
+                        </button>
+                      ))}
+                    </div>
                   </div>
                 )}
                 {sq.type === 'checkpoint' && <KanaTiles kana={learned} big={false} />}

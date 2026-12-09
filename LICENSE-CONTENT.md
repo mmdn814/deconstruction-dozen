@@ -14,6 +14,10 @@ The following original content is licensed under [CC BY-SA 4.0](https://creative
 - 小人图（`src/data/pictures.jsx` 中的 SVG）· the stick-figure illustrations
 - 图标（`public/icon.svg` 及生成的 PNG）· the app icon
 
+例外：`src/data/kanaStrokes.js` 里的假名笔顺路径来自 [KanjiVG](https://kanjivg.tagaini.net)，Copyright (C) 2009-2011 Ulrich Apel，按 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) 授权（该授权允许改编作品按更高版本的 CC BY-SA 发布）。
+
+Exception: the kana stroke paths in `src/data/kanaStrokes.js` come from [KanjiVG](https://kanjivg.tagaini.net), Copyright (C) 2009-2011 Ulrich Apel, licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) (which allows adaptations under later versions of CC BY-SA).
+
 ## 2. 真人录音 · Native-speaker recordings — 各自的原授权 · per-recording licenses
 
 `public/audio/ladder/` 和 `public/audio/drills/` 中标记为真人录音的文件来自 [Tatoeba](https://tatoeba.org) 社区录音者，每条录音保留原作者的授权（多为 CC BY 或 CC BY-NC 系列）。录音者、授权和原始链接逐条列在 `public/audio/CREDITS-real-voices.txt`，并显示在页面上。**其中带 NC 的录音禁止商用**，如需商用请用 `python3 scripts/sentence-audio.py --no-nc` 重新生成。

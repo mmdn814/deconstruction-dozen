@@ -54,6 +54,7 @@ The learning approach draws on these people and books:
 |---|---|---|
 | [Tatoeba](https://tatoeba.org) community recordings | Recordings marked “🎙️ Human” in everyday sentences, tenses and expansions | Each recording keeps its author’s license (CC BY, CC BY-NC, etc.); speakers and licenses are listed one by one in `public/audio/CREDITS-real-voices.txt` and shown on the page |
 | Tatoeba sentence data | Only used to find recordings that match a sentence exactly; not included in the repository | CC BY 2.0 FR |
+| [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel | Kana stroke order, tracing and handwriting checks (`src/data/kanaStrokes.js`, path data only) | CC BY-SA 3.0 |
 | Azure AI Speech neural voices | Word pronunciation (`public/audio/words/`) and the 45 IPA isolations (`public/audio/ipa/*_isolation.mp3`) | Pre-generated synthetic speech on the Free (F0) tier: en-US-JennyNeural (English words), ja-JP-NanamiNeural (Japanese words), es-ES-ElviraNeural (Spanish words and `rr`), en-GB-SoniaNeural (44 English IPA isolations). This repository does not license these files; see `LICENSE-CONTENT.md` |
 | Microsoft neural voices (generated with edge-tts) | Sentences without a human recording | Not open content; this repository does not license these files. Planned to be regenerated through Azure Speech |
 
