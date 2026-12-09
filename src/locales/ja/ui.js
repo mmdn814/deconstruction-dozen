@@ -600,7 +600,7 @@ export default {
   "kana.hira": "ひらがな",
   "kana.kata": "カタカナ",
   "kana.both": "両方",
-  "kana.chartIntro": "かなをタップ：音を聞き、書き順を見て、なぞり書き 3 回、自分で 1 回書きましょう。",
+  "kana.chartIntro": "1 マスは同じ音のひらがなとカタカナです。タップして音と両方の書き順を確かめ、両方をなぞり書き 3 回、自分で 1 回書きましょう。",
   "kana.progress": "学習済み {learned} / {total}、習得 {mastered}。",
   "kana.status.0": "未学習",
   "kana.status.1": "学習済み",
@@ -633,5 +633,7 @@ export default {
   "kana.writeThese": "✍️ 書いてみよう：",
   "kana.listen": "聞く",
   "kana.bothChart": "両方",
-  "kana.switchTo": "{c} に切り替え"
+  "kana.switchTo": "{c} に切り替え",
+  "kana.strokeOrderPair": "書き順（ひらがな・カタカナ）",
+  "kana.strokes": "{n} 画"
 };

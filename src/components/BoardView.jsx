@@ -323,9 +323,10 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
                     <KanaTiles kana={fresh} />
                     <div className="flex flex-wrap items-center gap-1 mt-2">
                       <span className="text-[11px] font-bold text-slate-600 mr-1">{t('kana.writeThese')}</span>
-                      {[...fresh, ...toKata(fresh)].map((c) => (
-                        <button key={c} type="button" onClick={() => setWriting(c)} className="w-8 h-8 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-black" data-write-kana={c}>
+                      {[...fresh].map((c) => (
+                        <button key={c} type="button" onClick={() => setWriting(c)} className="px-2 h-8 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-black" data-write-kana={c}>
                           {c}
+                          {toKata(c)}
                         </button>
                       ))}
                     </div>

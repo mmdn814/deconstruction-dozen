@@ -600,7 +600,7 @@ export default {
   "kana.hira": "Hiragana",
   "kana.kata": "Katakana",
   "kana.both": "Ambos",
-  "kana.chartIntro": "Toca un kana para oírlo y ver el orden de los trazos; luego cálcalo 3 veces y escríbelo una vez tú solo.",
+  "kana.chartIntro": "Cada casilla es un sonido en hiragana y katakana. Tócala para oírlo y ver los dos órdenes de trazos; luego calca los dos 3 veces y escríbelos una vez tú solo.",
   "kana.progress": "Aprendidos {learned} de {total}, dominados {mastered}.",
   "kana.status.0": "Sin aprender",
   "kana.status.1": "Aprendido",
@@ -633,5 +633,7 @@ export default {
   "kana.writeThese": "✍️ Escríbelos:",
   "kana.listen": "Escuchar",
   "kana.bothChart": "Ambos",
-  "kana.switchTo": "Cambiar a {c}"
+  "kana.switchTo": "Cambiar a {c}",
+  "kana.strokeOrderPair": "Orden de trazos (hiragana · katakana)",
+  "kana.strokes": "{n} trazos"
 };

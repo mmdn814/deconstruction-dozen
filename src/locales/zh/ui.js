@@ -599,7 +599,7 @@ export default {
   "kana.hira": "平假名",
   "kana.kata": "片假名",
   "kana.both": "两种都要",
-  "kana.chartIntro": "点一个假名：听读音、看笔顺，再描红 3 遍、自己写 1 遍。",
+  "kana.chartIntro": "每一格是同一个音的平假名和片假名。点一下：听读音、看两种笔顺，再把两种一起描红 3 遍、自己写 1 遍。",
   "kana.progress": "已学 {learned} / {total}，已掌握 {mastered}。",
   "kana.status.0": "没学过",
   "kana.status.1": "学过",
@@ -632,5 +632,7 @@ export default {
   "kana.writeThese": "✍️ 写一写：",
   "kana.listen": "听一听",
   "kana.bothChart": "两种一起",
-  "kana.switchTo": "切换到 {c}"
+  "kana.switchTo": "切换到 {c}",
+  "kana.strokeOrderPair": "笔顺（平假名 · 片假名）",
+  "kana.strokes": "{n} 画"
 };

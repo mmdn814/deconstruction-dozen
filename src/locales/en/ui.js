@@ -600,7 +600,7 @@ export default {
   "kana.hira": "Hiragana",
   "kana.kata": "Katakana",
   "kana.both": "Both",
-  "kana.chartIntro": "Tap a kana to hear it and see its stroke order, then trace it 3 times and write it once on your own.",
+  "kana.chartIntro": "Each cell is one sound in hiragana and katakana. Tap it to hear it and see both stroke orders, then trace both 3 times and write both once on your own.",
   "kana.progress": "Learned {learned} of {total}, mastered {mastered}.",
   "kana.status.0": "Not yet",
   "kana.status.1": "Learned",
@@ -633,5 +633,7 @@ export default {
   "kana.writeThese": "✍️ Write them:",
   "kana.listen": "Listen",
   "kana.bothChart": "Both",
-  "kana.switchTo": "Switch to {c}"
+  "kana.switchTo": "Switch to {c}",
+  "kana.strokeOrderPair": "Stroke order (hiragana · katakana)",
+  "kana.strokes": "{n} strokes"
 };

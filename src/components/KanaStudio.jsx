@@ -259,56 +259,62 @@ export const WritePad = ({ ch, guide = true, tol = 15, size = 240, onDone }) => 
   );
 };
 
-// ---------- 一个假名的详情：读音、字源、笔顺、例词，然后 描红 ×3 → 自己写 ----------
+// ---------- 一组假名的详情（平假名 + 片假名一起）：读音、字源、笔顺、例词，然后 描红 ×3 → 自己写 ----------
+// 每一轮左边写平假名、右边写片假名，两个都写完才进入下一轮。
 const TRACE_TIMES = 3;
-export const KanaDetail = ({ ch, onClose, onProgress, onSwitch }) => {
+export const KanaDetail = ({ ch, onClose, onProgress }) => {
   const { t, native } = useI18n();
   const hira = toHiraKana(ch);
-  const isKata = ch !== hira;
-  const other = isKata ? hira : toKata(ch);
+  const kata = toKata(hira);
   const [oh, ok] = KANA_ORIGINS[hira] || [];
-  const origin = isKata ? ok : oh;
-  const words = useMemo(() => kanaExampleWords(ch, native, 3), [ch, native]);
+  const words = useMemo(() => [...kanaExampleWords(hira, native, 2), ...kanaExampleWords(kata, native, 2)], [hira, kata, native]);
   const [round, setRound] = useState(0); // 0..TRACE_TIMES-1 描红，TRACE_TIMES 自己写，TRACE_TIMES+1 完成
   const [padKey, setPadKey] = useState(0);
+  const [doneNow, setDoneNow] = useState({});
   const [totalMiss, setTotalMiss] = useState(0);
   useEffect(() => {
     setRound(0);
     setTotalMiss(0);
+    setDoneNow({});
     playJa(hira, kanaAudio(hira));
-  }, [ch, hira]);
-  const finishRound = ({ misses }) => {
-    const tm = totalMiss + misses;
-    setTotalMiss(tm);
-    setTimeout(() => {
-      if (round + 1 > TRACE_TIMES) {
-        setRound(TRACE_TIMES + 1);
-        onProgress?.(ch, misses === 0 ? 'wrote' : 'wroteWithHelp');
-      } else {
-        setRound(round + 1);
-        setPadKey((k) => k + 1);
-      }
-    }, 450);
-  };
+  }, [hira]);
   const free = round === TRACE_TIMES;
+  const finishOne = (c) => ({ misses }) => {
+    setTotalMiss((m) => m + misses);
+    if (free) onProgress?.(c, misses === 0 ? 'wrote' : 'wroteWithHelp');
+    setDoneNow((d) => {
+      const next = { ...d, [c]: true };
+      if (next[hira] && next[kata]) {
+        setTimeout(() => {
+          setRound((r) => r + 1);
+          setDoneNow({});
+          setPadKey((k) => k + 1);
+        }, 450);
+      }
+      return next;
+    });
+  };
+  const restart = () => {
+    setRound(0);
+    setTotalMiss(0);
+    setDoneNow({});
+    setPadKey((k) => k + 1);
+  };
   return (
     <div className="fixed inset-0 z-50 bg-slate-900/40 flex items-end sm:items-center justify-center p-0 sm:p-4" onClick={onClose}>
-      <div className="bg-white w-full sm:max-w-lg rounded-t-2xl sm:rounded-2xl p-4 max-h-[92vh] overflow-y-auto" onClick={(e) => e.stopPropagation()} data-kana-detail={ch}>
+      <div className="bg-white w-full sm:max-w-xl rounded-t-2xl sm:rounded-2xl p-4 max-h-[92vh] overflow-y-auto" onClick={(e) => e.stopPropagation()} data-kana-detail={hira}>
         <div className="flex items-start justify-between">
           <div className="flex items-end gap-3">
-            <span className="text-6xl font-black text-slate-900 leading-none">{ch}</span>
-            <button
-              type="button"
-              onClick={() => onSwitch?.(other)}
-              className="text-3xl font-black text-indigo-600 leading-none rounded-lg border border-indigo-200 bg-indigo-50 px-1.5 py-1"
-              title={t('kana.switchTo', { c: other })}
-              data-kana-switch={other}
-            >
-              {other}
-            </button>
+            <span className="text-6xl font-black text-slate-900 leading-none">{hira}</span>
+            <span className="text-6xl font-black text-indigo-600 leading-none">{kata}</span>
             <div className="pb-1">
               <div className="text-lg font-black text-sky-700">{kanaRomaji(hira)}</div>
-              {origin && <div className="text-[11px] text-slate-500">{t('kana.origin', { k: origin, c: ch })}</div>}
+              {oh && (
+                <div className="text-[11px] text-slate-500 leading-tight">
+                  {t('kana.origin', { k: oh, c: hira })}
+                  {ok ? ` · ${ok} → ${kata}` : ''}
+                </div>
+              )}
             </div>
           </div>
           <button type="button" onClick={onClose} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
@@ -324,28 +330,32 @@ export const KanaDetail = ({ ch, onClose, onProgress, onSwitch }) => {
           </button>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-3">
-          <div>
-            <p className="text-xs font-black text-slate-700 mb-1">{t('kana.strokeOrder', { n: (KANA_STROKES[ch] || []).length })}</p>
-            <StrokeAnim ch={ch} />
-          </div>
-          <div>
-            <p className="text-xs font-black text-slate-700 mb-1">{t('kana.examples')}</p>
-            {words.length ? (
-              <div className="space-y-1">
-                {words.map((w) => (
-                  <button key={w.kana} type="button" onClick={() => playJa(w.kana, w.audioUrl)} className="w-full text-left rounded-lg border border-slate-200 px-2 py-1">
-                    <span className="font-black text-slate-900">{w.kana}</span>
-                    {w.word !== w.kana && <span className="text-xs text-slate-500 ml-1">{w.word}</span>}
-                    <span className="block text-[11px] text-slate-600">{w.gloss}</span>
-                  </button>
-                ))}
-              </div>
-            ) : (
-              <p className="text-[11px] text-slate-400">{t('kana.noExamples')}</p>
-            )}
-          </div>
+        <p className="text-xs font-black text-slate-700 mt-3 mb-1">{t('kana.strokeOrderPair')}</p>
+        <div className="grid grid-cols-2 gap-2">
+          {[hira, kata].map((c) => (
+            <div key={c} className="flex flex-col items-center">
+              <span className="text-[11px] font-bold text-slate-500">
+                {c} · {t('kana.strokes', { n: (KANA_STROKES[c] || []).length })}
+              </span>
+              <StrokeAnim ch={c} size={130} />
+            </div>
+          ))}
         </div>
+
+        <p className="text-xs font-black text-slate-700 mt-3 mb-1">{t('kana.examples')}</p>
+        {words.length ? (
+          <div className="grid grid-cols-2 gap-1.5">
+            {words.map((w) => (
+              <button key={w.kana} type="button" onClick={() => playJa(w.kana, w.audioUrl)} className="text-left rounded-lg border border-slate-200 px-2 py-1">
+                <span className="font-black text-slate-900">{w.kana}</span>
+                {w.word !== w.kana && <span className="text-xs text-slate-500 ml-1">{w.word}</span>}
+                <span className="block text-[11px] text-slate-600 leading-tight">{w.gloss}</span>
+              </button>
+            ))}
+          </div>
+        ) : (
+          <p className="text-[11px] text-slate-400">{t('kana.noExamples')}</p>
+        )}
 
         <div className="mt-4 rounded-xl border border-slate-200 p-3">
           <div className="flex items-center justify-between mb-2">
@@ -359,19 +369,17 @@ export const KanaDetail = ({ ch, onClose, onProgress, onSwitch }) => {
             </div>
           </div>
           {round <= TRACE_TIMES ? (
-            <WritePad key={padKey} ch={ch} guide={!free} tol={free ? 20 : 15} onDone={finishRound} />
+            <div className="grid grid-cols-2 gap-2">
+              {[hira, kata].map((c) => (
+                <div key={`${c}-${padKey}`} className={doneNow[c] ? 'opacity-60 pointer-events-none' : ''}>
+                  <WritePad ch={c} guide={!free} tol={free ? 20 : 15} size={150} onDone={finishOne(c)} />
+                </div>
+              ))}
+            </div>
           ) : (
             <div className="text-center py-3">
               <p className="text-sm font-bold text-emerald-700">{totalMiss === 0 ? t('kana.write.perfect') : t('kana.write.doneMiss', { n: totalMiss })}</p>
-              <button
-                type="button"
-                onClick={() => {
-                  setRound(0);
-                  setTotalMiss(0);
-                  setPadKey((k) => k + 1);
-                }}
-                className={`${btn} bg-slate-100 text-slate-700 mt-2`}
-              >
+              <button type="button" onClick={restart} className={`${btn} bg-slate-100 text-slate-700 mt-2`}>
                 {t('kana.write.again')}
               </button>
             </div>
@@ -384,20 +392,16 @@ export const KanaDetail = ({ ch, onClose, onProgress, onSwitch }) => {
 };
 
 /** 在棋盘里打开假名详情：复习卡用棋盘自己的打分（onGrade），写字次数另存 */
-export const KanaDetailModal = ({ ch, onClose, onGrade }) => {
-  const [cur, setCur] = useState(ch);
-  return (
-    <KanaDetail
-      ch={cur}
-      onClose={onClose}
-      onSwitch={setCur}
-      onProgress={(c, how) => {
-        addWrite(c);
-        onGrade?.(`k:${c}`, how === 'wrote' ? GRADES.good : GRADES.hard);
-      }}
-    />
-  );
-};
+export const KanaDetailModal = ({ ch, onClose, onGrade }) => (
+  <KanaDetail
+    ch={ch}
+    onClose={onClose}
+    onProgress={(c, how) => {
+      addWrite(c);
+      onGrade?.(`k:${c}`, how === 'wrote' ? GRADES.good : GRADES.hard);
+    }}
+  />
+);
 
 // ---------- 页面 ----------
 const STATUS_STYLE = ['border-slate-200 bg-white', 'border-sky-300 bg-sky-50', 'border-emerald-400 bg-emerald-50'];
@@ -406,15 +410,12 @@ export const KanaStudio = () => {
   const { t } = useI18n();
   const [study, update] = useStudy();
   const [writes, setWrites] = useState(loadWrites);
-  const [script, setScript] = useState('both');
   const [view, setView] = useState('chart');
   const [open, setOpen] = useState(null);
-  const conv = (c) => (script === 'kata' ? toKata(c) : c);
 
-  const all = script === 'both' ? [...HIRAGANA, ...toKata(HIRAGANA)] : [...HIRAGANA].map(conv);
+  const all = [...HIRAGANA, ...toKata(HIRAGANA)];
   // 两种一起看时：两种都掌握才算掌握，学过任何一种就算学过
   const cellStatus = (c) => {
-    if (script !== 'both') return kanaStatus(study, conv(c), writes);
     const h = kanaStatus(study, c, writes);
     const k = kanaStatus(study, toKata(c), writes);
     return h === 2 && k === 2 ? 2 : h || k ? 1 : 0;
@@ -429,7 +430,6 @@ export const KanaStudio = () => {
 
   // 练习
   const [rows, setRows] = useState(['a', 'ka']);
-  const [pScript, setPScript] = useState('both');
   const [pMode, setPMode] = useState('mix');
   const [quiz, setQuiz] = useState(null);
   const [result, setResult] = useState(null);
@@ -440,7 +440,7 @@ export const KanaStudio = () => {
   const start = () => {
     const rng = seededRng(`kana|${chosen}|${Date.now()}`);
     setResult(null);
-    setQuiz(kanaPracticeQuestions(chosen, rng, 10, { script: pScript, mode: pMode === 'look' && lookOk ? 'look' : 'mix' }));
+    setQuiz(kanaPracticeQuestions(chosen, rng, 10, { script: 'both', mode: pMode === 'look' && lookOk ? 'look' : 'mix' }));
   };
   const onAnswer = (q, ok) => {
     // 题目里出现的是哪种写法，就给那张卡打分（配对题两种都算）
@@ -465,19 +465,6 @@ export const KanaStudio = () => {
             </button>
           ))}
         </div>
-        {view === 'chart' && (
-          <div className="inline-flex rounded-xl bg-stone-100 p-0.5 border border-stone-200">
-            {[
-              ['both', t('kana.bothChart')],
-              ['hira', t('kana.hira')],
-              ['kata', t('kana.kata')]
-            ].map(([id, label]) => (
-              <button key={id} type="button" onClick={() => setScript(id)} className={`px-3 py-1 rounded-lg text-xs font-bold ${script === id ? 'bg-indigo-600 text-white shadow-xs' : 'text-stone-600'}`}>
-                {label}
-              </button>
-            ))}
-          </div>
-        )}
       </div>
 
       {view === 'chart' && (
@@ -504,13 +491,13 @@ export const KanaStudio = () => {
                     <button
                       key={i}
                       type="button"
-                      onClick={() => setOpen(conv(c))}
+                      onClick={() => setOpen(c)}
                       className={`rounded-xl border-2 py-2 flex flex-col items-center active:scale-95 ${STATUS_STYLE[cellStatus(c)]}`}
-                      data-kana-cell={conv(c)}
+                      data-kana-cell={c}
                     >
                       <span className="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">
-                        {conv(c)}
-                        {script === 'both' && <span className="text-lg sm:text-2xl text-indigo-600 ml-0.5">{toKata(c)}</span>}
+                        {c}
+                        <span className="text-lg sm:text-2xl text-indigo-600 ml-0.5">{toKata(c)}</span>
                       </span>
                       <span className="text-[11px] font-bold text-sky-700">{kanaRomaji(c)}</span>
                     </button>
@@ -551,20 +538,6 @@ export const KanaStudio = () => {
             </div>
           </div>
           <div className="flex flex-wrap gap-4">
-            <div>
-              <p className="text-xs font-black text-slate-700 mb-1.5">{t('kana.pick.script')}</p>
-              <div className="inline-flex rounded-xl bg-stone-100 p-0.5 border border-stone-200">
-                {[
-                  ['hira', t('kana.hira')],
-                  ['kata', t('kana.kata')],
-                  ['both', t('kana.both')]
-                ].map(([id, label]) => (
-                  <button key={id} type="button" onClick={() => setPScript(id)} className={`px-2.5 py-1 rounded-lg text-xs font-bold ${pScript === id ? 'bg-white text-stone-900 shadow-xs' : 'text-stone-600'}`}>
-                    {label}
-                  </button>
-                ))}
-              </div>
-            </div>
             <div>
               <p className="text-xs font-black text-slate-700 mb-1.5">{t('kana.pick.mode')}</p>
               <div className="inline-flex rounded-xl bg-stone-100 p-0.5 border border-stone-200">
@@ -607,7 +580,7 @@ export const KanaStudio = () => {
       )}
 
       <p className="text-[10.5px] text-slate-400">{t('kana.credit')}</p>
-      {open && <KanaDetail ch={open} onClose={() => setOpen(null)} onProgress={onProgress} onSwitch={setOpen} />}
+      {open && <KanaDetail ch={open} onClose={() => setOpen(null)} onProgress={onProgress} />}
     </div>
   );
 };

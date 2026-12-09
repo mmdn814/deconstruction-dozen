@@ -324,7 +324,7 @@ export const kanaExampleWords = (ch, native, n = 3) => {
   const seen = new Set();
   return jaWords()
     .filter((x) => !!x.kata === kata && x.kana.includes(ch) && x.kana.length <= 4 && !seen.has(x.kana) && seen.add(x.kana))
-    .sort((a, b) => a.kana.length - b.kana.length || (a.kana < b.kana ? -1 : 1))
+    .sort((a, b) => (a.kana.length === 1 ? 9 : a.kana.length) - (b.kana.length === 1 ? 9 : b.kana.length) || (a.kana < b.kana ? -1 : 1))
     .slice(0, n)
     .map((x) => {
       let gloss = x.cn;
