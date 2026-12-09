@@ -1,9 +1,14 @@
 // 色块句子：每个意群一个色块，上面写角色，中间是原文（日语上方加罗马字），下面是母语意思。
 // 同一个角色在三种语言里颜色相同，方便比较语序。
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { Volume2 } from 'lucide-react';
 import { useI18n, localized } from '../i18n/index.js';
 import { blocksFor } from '../data/sentenceBlocks.js';
-import { parseMarkup } from '../data/expandBlocks.js';
+import { parseMarkup, plainOf } from '../data/expandBlocks.js';
+import { ROLE_NOTES, PARTICLE_NOTES, particleKey } from '../data/blockNotes.js';
+import { baseWordDict } from '../data/sentences.js';
+import { wordDictFor } from '../i18n/content.js';
+import { getWordAudioUrl, speakText, LANGUAGE_CONFIG } from '../lib/core.js';
 
 export const ROLE_STYLE = {
   topic: { box: 'bg-violet-100 border-violet-300', label: 'text-violet-700', text: 'text-violet-800' },
@@ -57,18 +62,165 @@ const BlockText = ({ block }) => {
   return block.t;
 };
 
+const plainText = (bl) => (bl.m ? plainOf(bl.m) : bl.t);
+const particlesOf = (bl) => {
+  if (bl.m) return parseMarkup(bl.m).filter((x) => x.particle).map((x) => particleKey(x.t));
+  return bl.p ? [particleKey(bl.p)] : [];
+};
+const clean = (s) => String(s || '').replace(/[.,?!¿¡。、？！]/g, '').trim();
+/** 有录音才播：整块 → 去掉助词 → 最后一个词 */
+const audioFor = (bl, lang) => {
+  const text = clean(plainText(bl));
+  const tries = [text];
+  const ps = particlesOf(bl);
+  if (ps.length && text.endsWith(ps[ps.length - 1])) tries.push(text.slice(0, -ps[ps.length - 1].length));
+  if (/\s/.test(text)) tries.push(text.split(/\s+/).pop());
+  // 片假名写的词，词库里可能是平假名（リンゴ → りんご）
+  tries.slice().forEach((w) => /[ァ-ン]/.test(w) && tries.push(w.replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))));
+  for (const w of tries) {
+    const url = w && getWordAudioUrl(w, lang);
+    if (url) return { w, url };
+  }
+  return null;
+};
+
+/** 悬停 / 点一下出现的讲解框 */
+const BlockTip = ({ bl, lang, anchor, onClose, onHold, onRelease }) => {
+  const { t, native } = useI18n();
+  const ref = useRef(null);
+  const [pos, setPos] = useState({ left: 0, top: 0 });
+  const st = ROLE_STYLE[bl.r] || ROLE_STYLE.subj;
+  const dict = wordDictFor(baseWordDict, native);
+  const text = plainText(bl);
+  // 词典里的详细释义：日语按整块查，英语 / 西语按单词查
+  const entries =
+    lang === 'ja'
+      ? [[text, dict[text] || dict[clean(text)]]].filter(([, v]) => v)
+      : clean(text)
+          .split(/\s+/)
+          .map((w) => [w, dict[w] || dict[w.toLowerCase()]])
+          .filter(([, v]) => v);
+  const parts = particlesOf(bl).filter((k) => PARTICLE_NOTES[k]);
+  const audio = audioFor(bl, lang);
+  const speech = LANGUAGE_CONFIG[lang]?.speechLang;
+  useEffect(() => {
+    const r = anchor.getBoundingClientRect();
+    const w = Math.min(300, window.innerWidth - 16);
+    const left = Math.max(8, Math.min(r.left, window.innerWidth - w - 8));
+    const h = ref.current?.offsetHeight || 160;
+    const above = r.top - h - 8;
+    setPos({ left, top: above > 8 ? above : r.bottom + 8, width: w });
+  }, [anchor]);
+  useEffect(() => {
+    const close = () => onClose();
+    window.addEventListener('scroll', close, true);
+    return () => window.removeEventListener('scroll', close, true);
+  }, [onClose]);
+  return (
+    <div
+      ref={ref}
+      className="fixed z-50 rounded-xl bg-slate-900 text-white shadow-xl p-3 text-left"
+      style={{ left: pos.left, top: pos.top, width: pos.width }}
+      onMouseDown={(e) => e.stopPropagation()}
+      onTouchStart={(e) => e.stopPropagation()}
+      onPointerEnter={onHold}
+      onPointerLeave={onRelease}
+      data-block-tip
+    >
+      <div className="flex items-start justify-between gap-2">
+        <div>
+          <div className="text-base font-black">{text}</div>
+          {bl.rd && <div className="text-xs font-mono text-amber-300">{bl.rd}</div>}
+        </div>
+        {audio && (
+          <div className="flex gap-1 shrink-0">
+            <button type="button" onClick={() => speakText(audio.w, 1, 1, null, speech, audio.url)} className="px-2 py-1 rounded-md bg-blue-600 text-[11px] font-bold inline-flex items-center gap-1">
+              <Volume2 className="w-3 h-3" /> {t('blocks.tip.play')}
+            </button>
+            <button type="button" onClick={() => speakText(audio.w, 0.65, 1, null, speech, audio.url)} className="px-1.5 py-1 rounded-md bg-amber-600 text-[11px]">
+              🐢
+            </button>
+          </div>
+        )}
+      </div>
+      <div className="border-t border-white/15 mt-2 pt-2 space-y-1.5 text-[12px] leading-relaxed">
+        <p>
+          <span className={`inline-block px-1.5 rounded bg-white text-[10.5px] font-black mr-1 ${st.label}`}>{t(`blocks.role.${bl.r}`)}</span>
+          {localized(ROLE_NOTES[bl.r], native)}
+        </p>
+        {bl.ghost && <p className="text-slate-300">{t('blocks.tip.ghost')}</p>}
+        <p className="text-slate-200">
+          {t('blocks.tip.means')}
+          {localized(bl.g, native)}
+        </p>
+        {parts.map((k) => (
+          <p key={k} className="text-rose-200">
+            {localized(PARTICLE_NOTES[k], native)}
+          </p>
+        ))}
+        {entries.map(([w, v]) => (
+          <p key={w}>
+            <span className="font-bold">{w}</span>{' '}
+            {v.pos && <span className="inline-block px-1 rounded bg-sky-800 text-sky-100 text-[10.5px] mr-1">{v.pos}</span>}
+            <span className="text-slate-200">{v.meaning}</span>
+          </p>
+        ))}
+      </div>
+    </div>
+  );
+};
+
 export const SentenceBlocks = ({ lang, id, blocks: given }) => {
   const { t, native } = useI18n();
   const blocks = given || blocksFor(lang, id);
+  const [tip, setTip] = useState(null); // { i, el, pinned }
+  const hoverTimer = useRef(null);
+  const closeTimer = useRef(null);
+  // 鼠标离开色块后稍等再关：可以把鼠标移到讲解框上点「发音」，也不怕指针抖动
+  const hold = () => clearTimeout(closeTimer.current);
+  const release = () => {
+    clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setTip((cur) => (cur?.pinned ? cur : null)), 220);
+  };
+  useEffect(() => {
+    if (!tip?.pinned) return undefined;
+    const close = () => setTip(null);
+    document.addEventListener('mousedown', close);
+    document.addEventListener('touchstart', close);
+    return () => {
+      document.removeEventListener('mousedown', close);
+      document.removeEventListener('touchstart', close);
+    };
+  }, [tip?.pinned]);
   if (!blocks) return null;
   return (
     <div className="flex flex-wrap gap-1.5" data-blocks={lang}>
       {blocks.map((bl, i) => {
         const st = ROLE_STYLE[bl.r] || ROLE_STYLE.subj;
         return (
-          <div
+          <button
+            type="button"
             key={i}
-            className={`rounded-lg border px-2 py-1 min-w-[3.5rem] flex flex-col items-center text-center ${bl.ghost ? 'border-dashed bg-white border-violet-300' : st.box}`}
+            onPointerEnter={(e) => {
+              if (e.pointerType !== 'mouse' || tip?.pinned) return;
+              const el = e.currentTarget;
+              hold();
+              clearTimeout(hoverTimer.current);
+              hoverTimer.current = setTimeout(() => setTip((cur) => (cur?.i === i ? cur : { i, el, pinned: false })), 120);
+            }}
+            onPointerLeave={(e) => {
+              if (e.pointerType !== 'mouse') return;
+              clearTimeout(hoverTimer.current);
+              release();
+            }}
+            onMouseDown={(e) => e.stopPropagation()}
+            onTouchStart={(e) => e.stopPropagation()}
+            onClick={(e) => {
+              const el = e.currentTarget;
+              setTip((cur) => (cur?.i === i && cur.pinned ? null : { i, el, pinned: true }));
+            }}
+            className={`rounded-lg border px-2 py-1 min-w-[3.5rem] flex flex-col items-center text-center cursor-help hover:shadow-md transition-shadow ${bl.ghost ? 'border-dashed bg-white border-violet-300' : st.box} ${tip?.i === i ? 'ring-2 ring-slate-400' : ''}`}
+            data-block-i={i}
           >
             <span className={`text-[9.5px] font-black tracking-wide whitespace-nowrap ${st.label}`}>{t(`blocks.role.${bl.r}`)}</span>
             {bl.rd && <span className="text-[10.5px] text-slate-500 leading-tight">{bl.rd}</span>}
@@ -76,9 +228,10 @@ export const SentenceBlocks = ({ lang, id, blocks: given }) => {
               <BlockText block={bl} />
             </span>
             <span className="text-[10.5px] text-slate-600 leading-tight max-w-[11rem]">{localized(bl.g, native)}</span>
-          </div>
+          </button>
         );
       })}
+      {tip && blocks[tip.i] && <BlockTip key={tip.i} bl={blocks[tip.i]} lang={lang} anchor={tip.el} onClose={() => setTip(null)} onHold={hold} onRelease={() => !tip.pinned && release()} />}
     </div>
   );
 };

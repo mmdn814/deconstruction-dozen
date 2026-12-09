@@ -575,7 +575,7 @@ export default {
   "board.originHint": "假名是从汉字变来的：平假名来自汉字草书，片假名取汉字的一部分",
   "blocks.view.blocks": "🧱 色块",
   "blocks.view.lines": "〰️ 连线",
-  "blocks.hint": "颜色相同 = 作用相同。换一种语言比一比，同一个意思排在哪里。",
+  "blocks.hint": "颜色相同 = 作用相同。鼠标放到色块上（手机上点一下）可以看详细讲解。换一种语言比一比，同一个意思排在哪里。",
   "blocks.hint.ja": "红色下划线是助词：它告诉你前面那个词在句子里是什么角色。",
   "blocks.hint.es": "虚线框是西语省略掉的主语：动词词尾已经说明了是谁。下划线是合在同一个词里的其他成分。",
   "blocks.hint.en": "下划线是合在同一个词里的另一个成分，比如 I'm = I + am。",
@@ -634,5 +634,8 @@ export default {
   "kana.bothChart": "两种一起",
   "kana.switchTo": "切换到 {c}",
   "kana.strokeOrderPair": "笔顺（平假名 · 片假名）",
-  "kana.strokes": "{n} 画"
+  "kana.strokes": "{n} 画",
+  "blocks.tip.play": "发音",
+  "blocks.tip.ghost": "这是句子里省略掉的成分，原文里看不到。",
+  "blocks.tip.means": "意思："
 };

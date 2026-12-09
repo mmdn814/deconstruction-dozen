@@ -576,7 +576,7 @@ export default {
   "board.originHint": "Los kana vienen de los kanji: el hiragana de kanji en cursiva, el katakana de una parte de un kanji",
   "blocks.view.blocks": "🧱 Bloques",
   "blocks.view.lines": "〰️ Líneas",
-  "blocks.hint": "Mismo color = misma función. Cambia de idioma para ver dónde va cada parte.",
+  "blocks.hint": "Mismo color = misma función. Pasa el ratón por un bloque (o tócalo en el móvil) para ver la explicación. Cambia de idioma para ver dónde va cada parte.",
   "blocks.hint.ja": "El subrayado rojo marca una partícula: indica la función de la palabra anterior.",
   "blocks.hint.es": "El recuadro discontinuo es el sujeto que el español omite: la terminación del verbo ya dice quién. Lo subrayado son otras piezas unidas en la misma palabra.",
   "blocks.hint.en": "Lo subrayado es otra pieza unida en la misma palabra, como I'm = I + am.",
@@ -635,5 +635,8 @@ export default {
   "kana.bothChart": "Ambos",
   "kana.switchTo": "Cambiar a {c}",
   "kana.strokeOrderPair": "Orden de trazos (hiragana · katakana)",
-  "kana.strokes": "{n} trazos"
+  "kana.strokes": "{n} trazos",
+  "blocks.tip.play": "Oír",
+  "blocks.tip.ghost": "Esta parte se omite en la frase, así que no aparece en el original.",
+  "blocks.tip.means": "Significa: "
 };

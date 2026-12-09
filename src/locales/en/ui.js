@@ -576,7 +576,7 @@ export default {
   "board.originHint": "Kana come from kanji: hiragana from cursive kanji, katakana from a part of a kanji",
   "blocks.view.blocks": "🧱 Blocks",
   "blocks.view.lines": "〰️ Lines",
-  "blocks.hint": "Same colour = same job. Switch languages to see where each part goes.",
+  "blocks.hint": "Same colour = same job. Hover over a block (or tap it on a phone) for details. Switch languages to see where each part goes.",
   "blocks.hint.ja": "The red underline marks a particle: it tells you the job of the word before it.",
   "blocks.hint.es": "A dashed box is a subject Spanish leaves out: the verb ending already says who. Underlined parts are other pieces joined into the same word.",
   "blocks.hint.en": "Underlined parts are another piece joined into the same word, like I'm = I + am.",
@@ -635,5 +635,8 @@ export default {
   "kana.bothChart": "Both",
   "kana.switchTo": "Switch to {c}",
   "kana.strokeOrderPair": "Stroke order (hiragana · katakana)",
-  "kana.strokes": "{n} strokes"
+  "kana.strokes": "{n} strokes",
+  "blocks.tip.play": "Play",
+  "blocks.tip.ghost": "This part is left out of the sentence, so you do not see it in the original.",
+  "blocks.tip.means": "Means: "
 };

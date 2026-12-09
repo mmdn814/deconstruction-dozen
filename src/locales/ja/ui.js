@@ -576,7 +576,7 @@ export default {
   "board.originHint": "かなは漢字からできました。ひらがなは漢字の草書、カタカナは漢字の一部から",
   "blocks.view.blocks": "🧱 ブロック",
   "blocks.view.lines": "〰️ 線",
-  "blocks.hint": "同じ色 = 同じ役割。言語を切り替えて、語順の違いを比べてみましょう。",
+  "blocks.hint": "同じ色 = 同じ役割。ブロックにマウスを重ねる（スマホではタップ）と詳しい説明が出ます。言語を切り替えて、語順の違いを比べてみましょう。",
   "blocks.hint.ja": "赤い下線は助詞です。前の語の役割を示します。",
   "blocks.hint.es": "点線の枠はスペイン語で省略された主語です。動詞の語尾がだれかを示しています。下線は同じ語にくっついた別の要素です。",
   "blocks.hint.en": "下線は同じ語にくっついた別の要素です。例：I'm = I + am。",
@@ -635,5 +635,8 @@ export default {
   "kana.bothChart": "両方",
   "kana.switchTo": "{c} に切り替え",
   "kana.strokeOrderPair": "書き順（ひらがな・カタカナ）",
-  "kana.strokes": "{n} 画"
+  "kana.strokes": "{n} 画",
+  "blocks.tip.play": "発音",
+  "blocks.tip.ghost": "文の中で省略されている部分で、原文には出てきません。",
+  "blocks.tip.means": "意味："
 };
