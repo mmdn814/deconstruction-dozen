@@ -631,5 +631,7 @@ export default {
   "kana.write.note": "This only roughly checks each stroke’s position, shape and direction; it is not full handwriting recognition.",
   "kana.q.look": "Listen. Which one is it? (They look alike.)",
   "kana.writeThese": "✍️ Write them:",
-  "kana.listen": "Listen"
+  "kana.listen": "Listen",
+  "kana.bothChart": "Both",
+  "kana.switchTo": "Switch to {c}"
 };

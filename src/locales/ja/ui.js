@@ -631,5 +631,7 @@ export default {
   "kana.write.note": "各画の位置・形・向きをおおまかに確かめるだけで、正確な手書き認識ではありません。",
   "kana.q.look": "聞いて選びましょう（似ている字です）",
   "kana.writeThese": "✍️ 書いてみよう：",
-  "kana.listen": "聞く"
+  "kana.listen": "聞く",
+  "kana.bothChart": "両方",
+  "kana.switchTo": "{c} に切り替え"
 };

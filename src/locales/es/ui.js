@@ -631,5 +631,7 @@ export default {
   "kana.write.note": "Solo revisa por encima la posición, la forma y la dirección de cada trazo; no es un reconocimiento de escritura completo.",
   "kana.q.look": "Escucha. ¿Cuál es? (Se parecen.)",
   "kana.writeThese": "✍️ Escríbelos:",
-  "kana.listen": "Escuchar"
+  "kana.listen": "Escuchar",
+  "kana.bothChart": "Ambos",
+  "kana.switchTo": "Cambiar a {c}"
 };

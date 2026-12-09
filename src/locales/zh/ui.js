@@ -630,5 +630,7 @@ export default {
   "kana.write.note": "只粗略检查每一笔的位置、形状和方向，不是精确的手写识别。",
   "kana.q.look": "听一听，是哪一个？（这几个长得很像）",
   "kana.writeThese": "✍️ 写一写：",
-  "kana.listen": "听一听"
+  "kana.listen": "听一听",
+  "kana.bothChart": "两种一起",
+  "kana.switchTo": "切换到 {c}"
 };
