@@ -573,5 +573,21 @@ export default {
   "board.q.pairToKata": "このひらがなに対応するカタカナは？",
   "board.obj.pairAll": "学んだひらがな {n} 個とカタカナを対応させられる",
   "board.obj.pair": "{kana} のひらがなとカタカナを対応させられる",
-  "board.originHint": "かなは漢字からできました。ひらがなは漢字の草書、カタカナは漢字の一部から"
+  "board.originHint": "かなは漢字からできました。ひらがなは漢字の草書、カタカナは漢字の一部から",
+  "blocks.view.blocks": "🧱 ブロック",
+  "blocks.view.lines": "〰️ 線",
+  "blocks.hint": "同じ色 = 同じ役割。言語を切り替えて、語順の違いを比べてみましょう。",
+  "blocks.hint.ja": "赤い下線は助詞です。前の語の役割を示します。",
+  "blocks.hint.es": "点線の枠はスペイン語で省略された主語です。動詞の語尾がだれかを示しています。下線は同じ語にくっついた別の要素です。",
+  "blocks.hint.en": "下線は同じ語にくっついた別の要素です。例：I'm = I + am。",
+  "blocks.role.topic": "主題・〜は",
+  "blocks.role.subj": "主語・だれが",
+  "blocks.role.verb": "動詞・どうする",
+  "blocks.role.be": "繋辞・です／だ",
+  "blocks.role.obj": "目的語・なにを",
+  "blocks.role.recv": "間接目的語・だれに",
+  "blocks.role.comp": "補語・なに／どんな",
+  "blocks.role.attr": "修飾語・だれの",
+  "blocks.role.aux": "助動詞・〜たい／できる",
+  "blocks.role.time": "時間・いつ"
 };

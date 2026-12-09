@@ -573,5 +573,21 @@ export default {
   "board.q.pairToKata": "¿Qué katakana corresponde a este hiragana?",
   "board.obj.pairAll": "Emparejar los {n} hiragana aprendidos con su katakana",
   "board.obj.pair": "Emparejar cada hiragana de {kana} con su katakana, y al revés",
-  "board.originHint": "Los kana vienen de los kanji: el hiragana de kanji en cursiva, el katakana de una parte de un kanji"
+  "board.originHint": "Los kana vienen de los kanji: el hiragana de kanji en cursiva, el katakana de una parte de un kanji",
+  "blocks.view.blocks": "🧱 Bloques",
+  "blocks.view.lines": "〰️ Líneas",
+  "blocks.hint": "Mismo color = misma función. Cambia de idioma para ver dónde va cada parte.",
+  "blocks.hint.ja": "El subrayado rojo marca una partícula: indica la función de la palabra anterior.",
+  "blocks.hint.es": "El recuadro discontinuo es el sujeto que el español omite: la terminación del verbo ya dice quién. Lo subrayado son otras piezas unidas en la misma palabra.",
+  "blocks.hint.en": "Lo subrayado es otra pieza unida en la misma palabra, como I'm = I + am.",
+  "blocks.role.topic": "Tema · de qué se habla",
+  "blocks.role.subj": "Sujeto · quién",
+  "blocks.role.verb": "Verbo · acción",
+  "blocks.role.be": "Verbo copulativo · ser",
+  "blocks.role.obj": "Objeto directo · qué",
+  "blocks.role.recv": "Objeto indirecto · a quién",
+  "blocks.role.comp": "Atributo · qué/cómo es",
+  "blocks.role.attr": "Complemento · de quién",
+  "blocks.role.aux": "Modal · poder/querer/deber",
+  "blocks.role.time": "Tiempo · cuándo"
 };

@@ -572,5 +572,21 @@ export default {
   "board.q.pairToKata": "这个平假名对应哪个片假名？",
   "board.obj.pairAll": "把学过的 {n} 个平假名和片假名一一配对",
   "board.obj.pair": "看到 {kana} 里的平假名，能找到对应的片假名，反过来也行",
-  "board.originHint": "假名是从汉字变来的：平假名来自汉字草书，片假名取汉字的一部分"
+  "board.originHint": "假名是从汉字变来的：平假名来自汉字草书，片假名取汉字的一部分",
+  "blocks.view.blocks": "🧱 色块",
+  "blocks.view.lines": "〰️ 连线",
+  "blocks.hint": "颜色相同 = 作用相同。换一种语言比一比，同一个意思排在哪里。",
+  "blocks.hint.ja": "红色下划线是助词：它告诉你前面那个词在句子里是什么角色。",
+  "blocks.hint.es": "虚线框是西语省略掉的主语：动词词尾已经说明了是谁。下划线是合在同一个词里的其他成分。",
+  "blocks.hint.en": "下划线是合在同一个词里的另一个成分，比如 I'm = I + am。",
+  "blocks.role.topic": "主题 · 说谁",
+  "blocks.role.subj": "主语 · 谁",
+  "blocks.role.verb": "动词 · 做什么",
+  "blocks.role.be": "系动词 · 是",
+  "blocks.role.obj": "宾语 · 对什么",
+  "blocks.role.recv": "间接宾语 · 给谁",
+  "blocks.role.comp": "表语 · 是什么/怎样",
+  "blocks.role.attr": "定语 · 谁的",
+  "blocks.role.aux": "情态 · 能/想/要",
+  "blocks.role.time": "时间 · 什么时候"
 };

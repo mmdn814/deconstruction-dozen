@@ -8,6 +8,8 @@ import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { CoreSentenceDetail } from './CoreSentenceDetail.jsx';
 import { useI18n } from '../i18n/index.js';
 import { coreFor } from '../i18n/content.js';
+import { SentenceBlocks, useSentenceView, ViewToggle, BlocksHint } from './SentenceBlocks.jsx';
+import { blocksFor } from '../data/sentenceBlocks.js';
 
 export const MASTERY_TARGET = 20;
 export const coreText = (item, lang) => (lang === 'ja' ? item.en.join('') : item.en.join(' '));
@@ -45,8 +47,10 @@ const PracticeRow = ({ readCount, onOpen }) => {
 };
 
 // 一张 12 金句拆解卡片（彩色连线、悬停释义、常速/慢速、避坑与职场演进）
-export const DeconstructionCard = ({ item: rawItem, targetLang, isExpanded, onToggle, isCurrentActive = false, footer = null }) => {
+export const DeconstructionCard = ({ item: rawItem, targetLang, isExpanded, onToggle, isCurrentActive = false, footer = null, showHint = false }) => {
   const { t, native } = useI18n();
+  const [view, setView] = useSentenceView();
+  const hasBlocks = !!blocksFor(targetLang, rawItem.id);
   const item = coreView(rawItem, native, targetLang);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
   const fullCoreSentence = targetLang === 'ja' ? item.en.join('') : item.en.join(' ');
@@ -73,7 +77,7 @@ export const DeconstructionCard = ({ item: rawItem, targetLang, isExpanded, onTo
         <div className="flex-1 min-w-0">
           <div className="flex items-center justify-between gap-2 mb-1">
             <span className="text-[10.5px] font-semibold text-stone-400 truncate">
-              {t('dec.hover')}
+              {hasBlocks && view === 'blocks' ? '' : t('dec.hover')}
             </span>
             <div className="flex items-center gap-1 shrink-0">
               <button
@@ -95,13 +99,26 @@ export const DeconstructionCard = ({ item: rawItem, targetLang, isExpanded, onTo
             </div>
           </div>
 
-          <MiniSentenceVisualizer
-            en={item.en}
-            lit={item.lit}
-            nat={item.nat}
-            mapping={item.mapping}
-            targetLang={targetLang}
-          />
+          {hasBlocks && (
+            <div className="mb-1.5">
+              <ViewToggle view={view} onChange={setView} />
+            </div>
+          )}
+          {hasBlocks && view === 'blocks' ? (
+            <div className="space-y-1.5">
+              <SentenceBlocks lang={targetLang} id={item.id} />
+              <p className="text-xs text-stone-600">= {item.cn}</p>
+              {showHint && <BlocksHint lang={targetLang} />}
+            </div>
+          ) : (
+            <MiniSentenceVisualizer
+              en={item.en}
+              lit={item.lit}
+              nat={item.nat}
+              mapping={item.mapping}
+              targetLang={targetLang}
+            />
+          )}
         </div>
       </div>
 
@@ -231,6 +248,7 @@ export const TabDeconstruction = ({ targetLang, getReadCount, onIncrementReadCou
 
   return (
     <div className="space-y-3">
+      <BlocksHint lang={targetLang} />
       {/* Top Controller Bar */}
       <div className="bg-stone-50/80 border border-stone-200/90 rounded-xl p-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 shadow-2xs">
         <div className="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5">

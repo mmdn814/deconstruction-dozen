@@ -217,6 +217,7 @@ export const CoreSentenceDetail = ({
       {tab === 'break' && (
         <div className="space-y-3">
           <DeconstructionCard
+            showHint
             item={item}
             targetLang={targetLang}
             isExpanded={expanded}

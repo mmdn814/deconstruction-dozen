@@ -573,5 +573,21 @@ export default {
   "board.q.pairToKata": "Which katakana matches this hiragana?",
   "board.obj.pairAll": "Match all {n} hiragana you learned with their katakana",
   "board.obj.pair": "Match each hiragana in {kana} with its katakana, and back",
-  "board.originHint": "Kana come from kanji: hiragana from cursive kanji, katakana from a part of a kanji"
+  "board.originHint": "Kana come from kanji: hiragana from cursive kanji, katakana from a part of a kanji",
+  "blocks.view.blocks": "🧱 Blocks",
+  "blocks.view.lines": "〰️ Lines",
+  "blocks.hint": "Same colour = same job. Switch languages to see where each part goes.",
+  "blocks.hint.ja": "The red underline marks a particle: it tells you the job of the word before it.",
+  "blocks.hint.es": "A dashed box is a subject Spanish leaves out: the verb ending already says who. Underlined parts are other pieces joined into the same word.",
+  "blocks.hint.en": "Underlined parts are another piece joined into the same word, like I'm = I + am.",
+  "blocks.role.topic": "Topic · who/what",
+  "blocks.role.subj": "Subject · who",
+  "blocks.role.verb": "Verb · action",
+  "blocks.role.be": "Linking verb · is",
+  "blocks.role.obj": "Object · what",
+  "blocks.role.recv": "Indirect object · to whom",
+  "blocks.role.comp": "Complement · what/how",
+  "blocks.role.attr": "Modifier · whose",
+  "blocks.role.aux": "Mood · can/want/must",
+  "blocks.role.time": "Time · when"
 };
