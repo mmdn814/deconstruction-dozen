@@ -695,5 +695,11 @@ export default {
   "typing.right": "✅ Correct!",
   "typing.next": "Next (Enter) →",
   "typing.note": "This works like a Japanese IME: romaji becomes kana, then kanji. The rules match the Japanese keyboards on computers and phones, so you can switch to a real one afterwards.",
-  "typing.kanaOnly": "All-kana is readable, but this word is usually written in kanji. Try again."
+  "typing.kanaOnly": "All-kana is readable, but this word is usually written in kanji. Try again.",
+  "board.revisitTag": "Revisit",
+  "board.revisitHint": "tap to revisit",
+  "board.revisitNote": "✅ Tap a passed square to revisit it: see the lesson again, practise, or retake the test. It never changes your progress.",
+  "board.revisitExam": "This is a revisit: you will not move back whatever the score; a better score updates your best for this square.",
+  "board.revisitDone": "Square {n} revisited",
+  "board.revisitBody": "This time {score} of {total}; your best for this square is {best}. Your progress is unchanged."
 };

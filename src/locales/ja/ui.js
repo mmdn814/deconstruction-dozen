@@ -695,5 +695,11 @@ export default {
   "typing.right": "✅ 正解！",
   "typing.next": "次へ（Enter）→",
   "typing.note": "日本語入力（IME）と同じしくみです。ローマ字がかなになり、漢字に変換されます。パソコンやスマホの日本語入力と同じルールです。",
-  "typing.kanaOnly": "かなだけでも読めますが、ふつうは漢字で書きます。もう一度選びましょう。"
+  "typing.kanaOnly": "かなだけでも読めますが、ふつうは漢字で書きます。もう一度選びましょう。",
+  "board.revisitTag": "見直し",
+  "board.revisitHint": "タップで見直し",
+  "board.revisitNote": "✅ クリア済みのマスはタップで見直せます。説明・練習をもう一度、テストの再挑戦もでき、進み具合には影響しません。",
+  "board.revisitExam": "見直し中です。点数にかかわらず戻りません。よい点なら最高点が更新されます。",
+  "board.revisitDone": "{n} マス目の見直し完了",
+  "board.revisitBody": "今回は {total} 問中 {score} 問正解、このマスの最高点は {best}。進み具合は変わりません。"
 };

@@ -409,7 +409,7 @@ const Workshop = ({ sq, native, rng, onDone }) => {
 };
 
 // ---------- 一格的完整流程：讲（一张卡 + 当场 2 题）→ 本课单词 → 练 → 复习 → 考 ----------
-const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, onExit, onAnswer }) => {
+const SquareLesson = ({ board, index, review, revisit = false, native, cards, onGrade, onFinish, onExit, onAnswer }) => {
   const { t } = useI18n();
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
@@ -422,10 +422,11 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
     const s = [];
     if (!review) s.push('explain');
     s.push('practice');
-    if (reviewIds.length) s.push('review');
+    // 回看已经过关的格子时不插入每日复习
+    if (reviewIds.length && !revisit) s.push('review');
     s.push('exam');
     return s;
-  }, [review, reviewIds.length]);
+  }, [review, revisit, reviewIds.length]);
   const [si, setSi] = useState(0);
   const step = steps[si];
   const next = () => setSi((x) => Math.min(x + 1, steps.length - 1));
@@ -468,6 +469,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
             </span>
           ))}
           {review && <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-amber-100 text-amber-700">{t('board.reviewTag')}</span>}
+          {revisit && <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-sky-100 text-sky-700">{t('board.revisitTag')}</span>}
         </div>
         <button type="button" onClick={onExit} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
           <X className="w-4 h-4" />
@@ -575,6 +577,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
                 ))}
               </ul>
               <p className="text-sm font-bold text-slate-800">{t('board.examIntro', { n: examPreview.length, pass: passMark(examPreview.length, board.passRate) })}</p>
+              {revisit && <p className="text-xs text-sky-700 mt-1">{t('board.revisitExam')}</p>}
               <button type="button" onClick={() => setExamQs(examPreview)} className={`${btn} bg-indigo-600 text-white mt-3`}>
                 {t('board.examStart')}
               </button>
@@ -636,6 +639,8 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
   };
   const [result, setResult] = useState(null);
   const [chapter, setChapter] = useState(null);
+  // 回看：正在看的已过关格子（null 表示在学当前格）
+  const [viewIdx, setViewIdx] = useState(null);
   const sq = board.squares[bs.pos];
   // 一章学完：这一区里所有（不是「制作中」的）格子都过关了
   const zoneDone = (z) => zoneSquares(board, z).every(({ i }) => bs.passed?.[i]);
@@ -667,6 +672,20 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
       }),
     [setStudy, board.lang]
   );
+
+  // 回看结束：只更新最好成绩，不前进也不退格
+  const finishRevisit = ({ score, total }) => {
+    const from = viewIdx;
+    setRunning(false);
+    setViewIdx(null);
+    saveBoard((b) => ({
+      ...b,
+      passed: { ...b.passed, [from]: Math.max(score, b.passed?.[from] || 0) },
+      history: [...(b.history || []).slice(-50), { square: from, score, total, passed: score >= passMark(total, board.passRate), revisit: true, date: dateKey() }]
+    }));
+    onCheckin?.();
+    setResult({ revisit: true, score, total, from, best: Math.max(score, bs.passed?.[from] || 0) });
+  };
 
   const finish = ({ score, total, learnedWords, fresh }) => {
     setRunning(false);
@@ -722,6 +741,36 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     setRunning(true);
   };
 
+  if (running && viewIdx !== null) {
+    return (
+      <SquareLesson
+        key={`view-${viewIdx}`}
+        board={board}
+        index={viewIdx}
+        review={false}
+        revisit
+        native={native}
+        cards={cards}
+        onGrade={grade}
+        onFinish={finishRevisit}
+        onAnswer={onAnswer}
+        onExit={() => {
+          setRunning(false);
+          setViewIdx(null);
+        }}
+      />
+    );
+  }
+  const openSquare = (i) => {
+    setResult(null);
+    if (i === bs.pos) {
+      setRunning(true);
+      return;
+    }
+    setViewIdx(i);
+    setRunning(true);
+  };
+
   if (running && sq) {
     return (
       <SquareLesson
@@ -742,7 +791,13 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     <div className="space-y-3">
       <div className="rounded-2xl border border-slate-200 p-3 md:p-4">
         <p className="text-[11px] font-bold text-slate-500">{localized(board.title, native)}</p>
-        {result && (
+        {result?.revisit && (
+          <div className="mt-2 mb-3 rounded-xl p-3 border bg-sky-50 border-sky-200" data-revisit-result>
+            <p className="text-base font-black text-sky-700">{t('board.revisitDone', { n: result.from + 1 })}</p>
+            <p className="text-sm text-slate-700 mt-0.5">{t('board.revisitBody', { score: result.score, total: result.total, best: result.best })}</p>
+          </div>
+        )}
+        {result && !result.revisit && (
           <div className={`mt-2 mb-3 rounded-xl p-3 border ${result.passed ? 'bg-emerald-50 border-emerald-200' : 'bg-amber-50 border-amber-200'}`}>
             <p className={`text-base font-black ${result.passed ? 'text-emerald-700' : 'text-amber-700'}`}>{result.passed ? t('board.passTitle') : t('board.failTitle')}</p>
             <p className="text-sm text-slate-700 mt-0.5">
@@ -814,22 +869,30 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
             const z = zoneOf(board, i + 1);
             const passed = Boolean(bs.passed?.[i]);
             const here = i === bs.pos;
+            // 过关的格子可以点开回看；当前格点一下就开始学；还没到的格子不能点
+            const open = (passed || here) && s.type !== 'coming' && i < board.squares.length;
             return (
-              <div
+              <button
+                type="button"
                 key={i}
-                title={localized(s.title, native)}
-                className={`relative aspect-square rounded-xl border flex flex-col items-center justify-center text-center p-0.5 ${ZONE_STYLE[z.color]} ${here ? 'ring-2 ring-indigo-500' : ''} ${!passed && !here ? 'opacity-60' : ''}`}
+                disabled={!open}
+                onClick={() => open && openSquare(i)}
+                title={localized(s.title, native) + (passed && !here ? ` · ${t('board.revisitHint')}` : '')}
+                aria-label={`${t('board.square', { n: i + 1 })} · ${localized(s.title, native)}`}
+                data-square={i + 1}
+                className={`relative aspect-square rounded-xl border flex flex-col items-center justify-center text-center p-0.5 ${ZONE_STYLE[z.color]} ${here ? 'ring-2 ring-indigo-500' : ''} ${!passed && !here ? 'opacity-60 cursor-default' : 'cursor-pointer hover:shadow-md hover:-translate-y-0.5 transition-all'}`}
               >
                 <span className={`text-lg md:text-xl ${passed || here ? '' : 'grayscale'}`}>{/🏆/.test(localized(s.title, native)) ? '🏆' : s.type === 'checkpoint' || /🏁/.test(localized(s.title, native)) ? '🏁' : stops[i]?.[0]}</span>
                 <span className="text-[9px] leading-tight text-slate-500 font-bold">{i + 1}</span>
                 {passed && <span className="absolute top-0.5 right-1 text-[10px]">✅</span>}
                 {here && <span className="absolute -top-2 -left-1 text-base">✈️</span>}
                 {s.type === 'coming' && !here && <span className="absolute bottom-0.5 right-1 text-[9px]">🔒</span>}
-              </div>
+              </button>
             );
           })}
         </div>
         <p className="text-[11px] text-slate-500 mt-2">{t('board.rule', { pct: Math.round(board.passRate * 100) })}</p>
+        <p className="text-[11px] text-slate-500">{t('board.revisitNote')}</p>
       </div>
     </div>
   );

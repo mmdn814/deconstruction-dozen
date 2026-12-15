@@ -695,5 +695,11 @@ export default {
   "typing.right": "✅ ¡Correcto!",
   "typing.next": "Siguiente (Intro) →",
   "typing.note": "Funciona como un teclado japonés: el rōmaji se convierte en kana y luego en kanji. Las reglas son las mismas que en los ordenadores y móviles, así que luego podrás usar uno de verdad.",
-  "typing.kanaOnly": "Solo en kana se entiende, pero esta palabra se suele escribir en kanji. Inténtalo otra vez."
+  "typing.kanaOnly": "Solo en kana se entiende, pero esta palabra se suele escribir en kanji. Inténtalo otra vez.",
+  "board.revisitTag": "Repaso",
+  "board.revisitHint": "toca para repasar",
+  "board.revisitNote": "✅ Toca una casilla superada para repasarla: vuelve a ver la lección, practica o repite el examen. No cambia tu progreso.",
+  "board.revisitExam": "Es un repaso: no retrocedes con ninguna nota; si mejoras, se actualiza tu mejor nota de esta casilla.",
+  "board.revisitDone": "Casilla {n} repasada",
+  "board.revisitBody": "Esta vez {score} de {total}; tu mejor nota en esta casilla es {best}. Tu progreso no cambia."
 };

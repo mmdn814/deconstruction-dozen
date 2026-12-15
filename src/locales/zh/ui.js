@@ -694,5 +694,11 @@ export default {
   "typing.right": "✅ 打对了！",
   "typing.next": "下一个（回车）→",
   "typing.note": "这里模拟日文输入法：打罗马字变成假名，再转换成汉字。规则和电脑、手机上的日文输入法一样，学会了就能直接用真的输入法打日语。",
-  "typing.kanaOnly": "只用假名写也能看懂，但这个词一般写成汉字。再选一次。"
+  "typing.kanaOnly": "只用假名写也能看懂，但这个词一般写成汉字。再选一次。",
+  "board.revisitTag": "回看",
+  "board.revisitHint": "点击回看",
+  "board.revisitNote": "✅ 已过关的格子可以点开回看：讲解、练习都能再看一遍，也可以重考，成绩不影响进度。",
+  "board.revisitExam": "这是回看：考多少分都不会退格，考得更好会更新这一格的最好成绩。",
+  "board.revisitDone": "第 {n} 格回看完成",
+  "board.revisitBody": "这次答对 {score} / {total}，这一格的最好成绩是 {best}。进度不变。"
 };
