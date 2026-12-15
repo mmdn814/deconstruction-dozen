@@ -9,6 +9,7 @@ import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
 import { HIRAGANA, toKata, toHiraKana, kanaRomaji, kanaAudio, kanaPracticeQuestions, kanaExampleWords, lookalikeGroups } from '../lib/board.js';
 import { loadStudy, saveStudy, gradeCard, GRADES, seededRng } from '../lib/study.js';
 import { QuizRunner, playJa } from './BoardView.jsx';
+import { TypingTrainer } from './TypingTrainer.jsx';
 
 // 五十音表的行（空位用 null）
 export const KANA_ROWS = [
@@ -403,6 +404,10 @@ export const KanaDetailModal = ({ ch, onClose, onGrade }) => (
   />
 );
 
+// 浊音 · 半浊音 和 拗音（有录音的 27 个）
+const DAKUON_ROWS = ['がぎぐげご', 'ざじずぜぞ', 'だぢづでど', 'ばびぶべぼ', 'ぱぴぷぺぽ'];
+const YOON = ['きゃ', 'きゅ', 'きょ', 'しゃ', 'しゅ', 'しょ', 'ちゃ', 'ちゅ', 'ちょ', 'にゃ', 'にゅ', 'にょ', 'ひゃ', 'ひゅ', 'ひょ', 'みゃ', 'みゅ', 'みょ', 'りゃ', 'りゅ', 'りょ', 'ぎゃ', 'ぎゅ', 'ぎょ', 'じゃ', 'じゅ', 'じょ'];
+
 // ---------- 页面 ----------
 const STATUS_STYLE = ['border-slate-200 bg-white', 'border-sky-300 bg-sky-50', 'border-emerald-400 bg-emerald-50'];
 
@@ -458,7 +463,8 @@ export const KanaStudio = () => {
         <div className="inline-flex rounded-xl bg-stone-100 p-0.5 border border-stone-200">
           {[
             ['chart', t('kana.view.chart')],
-            ['practice', t('kana.view.practice')]
+            ['practice', t('kana.view.practice')],
+            ['type', t('kana.view.type')]
           ].map(([id, label]) => (
             <button key={id} type="button" onClick={() => setView(id)} className={`px-3 py-1 rounded-lg text-xs font-bold ${view === id ? 'bg-slate-900 text-white shadow-xs' : 'text-stone-600'}`}>
               {label}
@@ -506,6 +512,34 @@ export const KanaStudio = () => {
                   )
                 )}
               </div>
+            ))}
+          </div>
+          <p className="text-xs font-black text-slate-700 pt-2">{t('kana.dakuonTitle')}</p>
+          <div className="space-y-1.5 max-w-xl">
+            {DAKUON_ROWS.map((row) => (
+              <div key={row} className="grid grid-cols-5 gap-1.5">
+                {[...row].map((c) => (
+                  <button key={c} type="button" onClick={() => setOpen(c)} className={`rounded-xl border-2 py-1.5 flex flex-col items-center active:scale-95 ${STATUS_STYLE[cellStatus(c)]}`} data-kana-cell={c}>
+                    <span className="text-xl sm:text-2xl font-black text-slate-900 leading-tight">
+                      {c}
+                      <span className="text-base sm:text-xl text-indigo-600 ml-0.5">{toKata(c)}</span>
+                    </span>
+                    <span className="text-[11px] font-bold text-sky-700">{kanaRomaji(c)}</span>
+                  </button>
+                ))}
+              </div>
+            ))}
+          </div>
+          <p className="text-xs font-black text-slate-700 pt-2">{t('kana.youonTitle')}</p>
+          <div className="grid grid-cols-3 gap-1.5 max-w-xl">
+            {YOON.map((c) => (
+              <button key={c} type="button" onClick={() => playJa(c, kanaAudio(c))} className={`rounded-xl border-2 py-1.5 flex flex-col items-center active:scale-95 ${STATUS_STYLE[cellStatus(c)]}`} data-yoon={c}>
+                <span className="text-lg sm:text-xl font-black text-slate-900 leading-tight">
+                  {c}
+                  <span className="text-sm sm:text-lg text-indigo-600 ml-1">{toKata(c)}</span>
+                </span>
+                <span className="text-[11px] font-bold text-sky-700">{kanaRomaji(c)}</span>
+              </button>
             ))}
           </div>
         </>
@@ -578,6 +612,8 @@ export const KanaStudio = () => {
           />
         </div>
       )}
+
+      {view === 'type' && <TypingTrainer />}
 
       <p className="text-[10.5px] text-slate-400">{t('kana.credit')}</p>
       {open && <KanaDetail ch={open} onClose={() => setOpen(null)} onProgress={onProgress} />}

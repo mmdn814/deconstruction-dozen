@@ -18,13 +18,13 @@ Beta languages are complete but have not yet been reviewed by native speakers; c
 
 ## Learning path
 
-📅 **Today** (the home page): a 5–20 minute lesson picked for you every day: spaced review (FSRS) of what you learned → new words → new sentences → a mini-game (🎧 Quick ears or 🧩 Sentence race) → shadow one key sentence. Plus a streak with one rest day per week, a travel map that lights up one stop per day (with a postcard), a daily challenge that is the same for everyone and can be shared, a calendar reminder, and export/import of your progress. Everything stays in your browser.
+📅 **Today** (the home page): a 5–20 minute lesson picked for you every day: spaced review (FSRS) of what you learned → new words → new sentences → a mini-game (🎧 Quick ears or 🧩 Sentence race) → shadow one key sentence. Plus a streak with one rest day per week, a travel map that lights up one stop per day (with a postcard), a daily challenge that is the same for everyone and can be shared, a calendar reminder, and export/import of your progress. Everything stays in your browser. For Japanese, Today is a 30-square board game instead: one lesson a day (explain → practice → review → test), 80% to move forward or you go back one square. It covers all kana, first words, pronouns, four sentence skeletons (build at least 5 different sentences each) and a final test, with a chapter review after each zone that brings back the questions you got wrong.
 
 0. 🗺️ Overview (language map): five charts showing the whole language at a glance (sounds, how sentences are built, tenses, small building blocks, particles or prepositions), then on to the four steps below
-1. 🗣️ Sounds: full sound chart, look-alike sound duels, word family chains
+1. 🗣️ Sounds: full sound chart, look-alike sound duels, word family chains; for Japanese also a ✍️ Kana page (hiragana and katakana together: stroke order, tracing and handwriting checks, practice, and ⌨️ typing with a Japanese IME, from romaji to kanji conversion)
 2. 🧱 Words: 3,000 common words; every card shows how the word is sounded out (Japanese by mora, English by phoneme, Spanish by syllable)
 3. 🔑 Sentences
-   - **12 key sentences** (Tim Ferriss’s Deconstruction Dozen, the reason this project exists): colored lines break down each sentence; every sentence can be practiced further with “Tenses”, “Expand” and “Build”, and counts as mastered after 20 shadowing reps
+   - **12 key sentences** (Tim Ferriss’s Deconstruction Dozen, the reason this project exists): colour blocks show each phrase and its role (same colour = same job in every language; hover or tap a block for details), with the old line view one tap away; every sentence can be practiced further with “Tenses”, “Expand” and “Build”, and counts as mastered after 20 shadowing reps
    - Everyday sentences: 40 lessons, 400 original graded sentences; some lessons start with a stick-figure warm-up
    - Role-play: talk with an AI character
 4. 📝 Reading: paste a short text (or upload a .txt) and shadow it sentence by sentence, record yourself for feedback, and answer AI questions
