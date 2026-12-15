@@ -55,7 +55,7 @@ API キーがなくても最初から最後まで学べます。AI は追加の�
 | [Tatoeba](https://tatoeba.org) コミュニティの録音 | よく使う文、時制と拡張の「🎙️ 肉声」マークの録音 | 録音ごとに作者のライセンス（CC BY、CC BY-NC など）を保持。録音者とライセンスは `public/audio/CREDITS-real-voices.txt` に 1 件ずつ記載し、ページにも表示します |
 | Tatoeba の例文データ | 文と完全に一致する録音を探すためだけに使用。リポジトリには含みません | CC BY 2.0 FR |
 | [KanjiVG](https://kanjivg.tagaini.net)（Ulrich Apel） | 五十音の書き順アニメーション、なぞり書き、手書きチェック（`src/data/kanaStrokes.js`、パスのデータのみ） | CC BY-SA 3.0 |
-| Azure AI Speech のニューラル音声 | 単語の発音（`public/audio/words/`）と発音記号 45 音（`public/audio/ipa/*_isolation.mp3`） | 無料枠 F0 であらかじめ生成した合成音声。英単語は en-US-JennyNeural、日本語の単語は ja-JP-NanamiNeural、スペイン語の単語と `rr` は es-ES-ElviraNeural、英語の発音記号 44 音は en-GB-SoniaNeural。このリポジトリはこれらのファイルをライセンスしません。詳細は `LICENSE-CONTENT.md` |
+| Azure AI Speech のニューラル音声 | 単語の発音（`public/audio/words/`）と発音記号 45 音（`public/audio/ipa/*_isolation.mp3`） | 無料枠 F0 であらかじめ生成した合成音声。英単語は en-US-JennyNeural、日本語の単語は ja-JP-NanamiNeural（漢字を含む 2330 語は、漢字だけだと読みを誤ることがあったため、同じ声で edge-tts を使い、かなの読みから作り直しています）、スペイン語の単語と `rr` は es-ES-ElviraNeural、英語の発音記号 44 音は en-GB-SoniaNeural。このリポジトリはこれらのファイルをライセンスしません。詳細は `LICENSE-CONTENT.md` |
 | Microsoft のニューラル音声（edge-tts で生成） | 肉声の録音がない文 | オープンなコンテンツではなく、このリポジトリはこれらの音声のライセンスを与えません。Azure Speech で正式に生成し直す予定 |
 
 単語の録音はリポジトリ内のファイルを再生します。もともとローカル録音がある日本語の助詞・仮名 16 語は、これまでどおり `KANA_AUDIO_MAP` を使います。録音がない単語は再生せず、有道も使いません。

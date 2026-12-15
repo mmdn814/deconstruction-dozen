@@ -44,6 +44,10 @@ The word recordings in `public/audio/words/en/`, `public/audio/words/ja/` and `p
 - 英语单词 · English words: `en-US-JennyNeural`
 - 日语单词 · Japanese words: `ja-JP-NanamiNeural`
 - 西语单词和 `rr_isolation.mp3` · Spanish words and `rr_isolation.mp3`: `es-ES-ElviraNeural`
+
+日语单词里写法带汉字的 2330 个（比如 車、人、今）后来改为按词表里的假名读音（くるま、ひと、いま）用 edge-tts 的 `ja-JP-NanamiNeural` 重新生成，文件名不变：只给汉字时，合成引擎常常选错读音（車 读成 しゃ）。这些文件和第 3 节的合成语音一样，本项目不对它们授予任何权利。
+
+The 2,330 Japanese words written with kanji (such as 車, 人, 今) were later regenerated from their kana reading in the word lists (くるま, ひと, いま) with the `ja-JP-NanamiNeural` voice via edge-tts, keeping the same file names: given only the kanji, the synthesizer often picked the wrong reading (車 read as しゃ). Like the speech in section 3, this repository grants no rights to these files.
 - 44 个英语音标单音 · 44 English IPA isolations: `en-GB-SoniaNeural`
 
 这些文件是在 Azure Speech 的免费层（F0）生成的。[微软产品条款](https://www.microsoft.com/licensing/terms/productoffering/MicrosoftAzure/MCA)（Microsoft Azure → Foundry Tools and Content Safety → Text-to-Speech (TTS) Services → TTS Service output use rights）写明：“For Customers of the paid tier TTS Service only, Customer may use the audio output of prebuilt neural voices generated using the TTS Service, including for commercial purposes.” 该条款把预置神经网络语音输出的使用权（包括商用）限定在付费层 TTS 客户，没有写明免费层（F0）享有同样的权利。本仓库不把这些录音纳入 AGPL-3.0 或 CC BY-SA 4.0，也不声称上述付费层条款适用于这些 F0 文件。
