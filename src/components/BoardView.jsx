@@ -9,7 +9,7 @@ import { sentencesByLang } from '../data/sentences.js';
 import { coreText } from './TabDeconstruction.jsx';
 import { useI18n, localized } from '../i18n/index.js';
 import { TRAVEL, travelStop } from '../data/travel.js';
-import { dueIds, gradeCard, GRADES, seededRng, dateKey } from '../lib/study.js';
+import { dueIds, gradeCard, GRADES, seededRng, dateKey, shuffle } from '../lib/study.js';
 import {
   learnedKana,
   kanaRomaji,
@@ -21,10 +21,19 @@ import {
   practiceQuestions,
   examQuestions,
   passMark,
-  boardState
+  boardState,
+  chapterQuestions,
+  zoneSquares,
+  addWrong,
+  removeWrong
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
+import { KANA_STROKES } from '../data/kanaStrokes.js';
+import { SKELETONS, stripRuby } from '../data/boards/skeletons.js';
+import { SKELETON_RULES } from '../data/boards/ja1.js';
 import { KanaDetailModal } from './KanaStudio.jsx';
+import { RubyText } from './RubyText.jsx';
+import { SentenceBlocks } from './SentenceBlocks.jsx';
 
 const btn = 'px-4 py-2 rounded-xl text-sm font-bold transition-all';
 const ZONE_STYLE = {
@@ -40,7 +49,8 @@ export const playJa = (text, url, rate = 1.0) => {
 const zoneOf = (board, n) => board.zones.find((z) => n >= z.from && n <= z.to) || board.zones[0];
 
 // ---------- 讲 ----------
-const ExplainCard = ({ card, native }) => {
+const ExplainCard = ({ card, native, skel }) => {
+  card = skel ? { ...card, skel } : card;
   const { t } = useI18n();
   return (
     <div className="rounded-xl border border-slate-200 p-3 mb-3 bg-white">
@@ -91,7 +101,40 @@ const ExplainCard = ({ card, native }) => {
           })}
         </div>
       )}
+      {card.blocksOf?.length > 0 && <SkelExamples list={card.blocksOf} skel={card.skel} native={native} />}
+      {card.sentences?.length > 0 && (
+        <div className="mt-2 flex flex-col gap-1.5">
+          {card.sentences.map((x, i) => (
+            <div key={i} className="rounded-lg bg-indigo-50/60 border border-indigo-100 px-2.5 py-1.5">
+              <span className="text-lg font-black text-slate-900 leading-loose">
+                <RubyText text={x.ja} />
+              </span>
+              <span className="block text-xs text-slate-600">{localized(x.g, native)}</span>
+            </div>
+          ))}
+        </div>
+      )}
       {!card.examples?.length && <span className="sr-only">{t('board.step.explain')}</span>}
+    </div>
+  );
+};
+
+// 骨架课讲解卡里的例句：用色块显示
+const comboOf = (def, ids) => Object.fromEntries(Object.entries(ids).map(([k, id]) => [k, def.slots[k].find((f) => f.id === id)]));
+const SkelExamples = ({ list, skel, native }) => {
+  const def = SKELETONS[skel];
+  if (!def) return null;
+  return (
+    <div className="mt-2 space-y-2">
+      {list.map((x, i) => {
+        const r = def.make(comboOf(def, x.c), x.form);
+        return (
+          <div key={i}>
+            <SentenceBlocks lang="ja" blocks={r.blocks} />
+            <p className="text-xs text-slate-600 mt-1">= {localized(r.meaning, native)}</p>
+          </div>
+        );
+      })}
     </div>
   );
 };
@@ -140,7 +183,10 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
   if (!q) return null;
   const done = picked !== null;
   const ok = done && picked === q.answer;
-  const prompt = q.prompt || t(q.look ? 'kana.q.look' : `board.q.${q.kind}`);
+  // 题目里的变量：以 @ 开头的是另一个界面文字的 key（比如角色名）
+  const vars = Object.fromEntries(Object.entries(q.vars || {}).map(([k, v]) => [k, String(v).startsWith('@') ? t(String(v).slice(1)) : v]));
+  const prompt = q.prompt || t(q.look ? 'kana.q.look' : `board.q.${q.kind}`, vars);
+  const longShow = stripRuby(q.show || '').length > 6;
   const pick = (idx) => {
     if (done) return;
     setPicked(idx);
@@ -168,7 +214,9 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
       <p className="text-sm font-bold text-slate-800 mb-2">{prompt}</p>
       {q.show && (
         <div className="flex items-center justify-center gap-2 my-3">
-          <span className="text-4xl font-black text-slate-900">{q.show}</span>
+          <span className={`${longShow ? 'text-xl sm:text-2xl leading-loose' : 'text-4xl'} font-black text-slate-900 text-center`}>
+            <RubyText text={q.show} />
+          </span>
           {q.audio && q.kind === 'wordMeaning' && (
             <button type="button" onClick={() => playJa(q.speak, q.audio)} className="p-2 rounded-lg bg-indigo-50 text-indigo-700" aria-label={t('dict.play')}>
               <Volume2 className="w-4 h-4" />
@@ -196,8 +244,8 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
                 ? 'bg-rose-50 border-rose-300 text-rose-700'
                 : 'bg-white border-slate-200 opacity-60';
           return (
-            <button key={idx} type="button" data-answer={idx === q.answer ? '1' : undefined} onClick={() => pick(idx)} className={`rounded-xl border-2 px-2 ${bigOptions ? 'py-3 text-2xl' : 'py-2.5 text-base'} font-black transition-all ${style}`}>
-              {opt}
+            <button key={idx} type="button" data-answer={idx === q.answer ? '1' : undefined} onClick={() => pick(idx)} className={`rounded-xl border-2 px-2 ${bigOptions ? 'py-3 text-2xl' : 'py-2.5 text-base leading-loose'} font-black transition-all ${style}`}>
+              <RubyText text={opt} />
             </button>
           );
         })}
@@ -205,7 +253,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
       {done && (
         <div className="mt-3 flex items-center justify-between gap-2">
           <span className={`text-sm font-bold ${ok ? 'text-emerald-700' : 'text-rose-600'}`}>
-            {ok ? t('game.correct') : t('board.answerWas', { a: q.options[q.answer] })}
+            {ok ? t('game.correct') : t('board.answerWas', { a: stripRuby(q.options[q.answer]) })}
           </span>
           <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
             {i + 1 >= questions.length ? t('game.finish') : t('game.next')}
@@ -244,8 +292,124 @@ const WordList = ({ words }) => (
   </div>
 );
 
+// ---------- 换词造句：看意思，按顺序点积木拼句子；至少造对 N 个不同的句子 ----------
+const Workshop = ({ sq, native, rng, onDone }) => {
+  const { t } = useI18n();
+  const def = SKELETONS[sq.skel];
+  const forms = def.forms[sq.part];
+  const need = SKELETON_RULES.minSubstitutions;
+  const [built, setBuilt] = useState([]);
+  const make = (done) => {
+    for (let k = 0; k < 40; k++) {
+      const c = def.combo(rng);
+      const form = forms[Math.floor(rng() * forms.length)];
+      const x = def.make(c, form);
+      if (!done.includes(x.ja) || k === 39) {
+        const tl = def.tiles(c, form, rng);
+        const pool = shuffle(
+          [...tl.answer, ...tl.extra].map((text, id) => ({ text, id })),
+          rng
+        );
+        return { x, answer: tl.answer, pool };
+      }
+    }
+    return null;
+  };
+  const [cur, setCur] = useState(() => make([]));
+  const [picked, setPicked] = useState([]);
+  const [state, setState] = useState('build'); // build | right | wrong | reveal
+  const [tries, setTries] = useState(0);
+  const text = (ids) => ids.map((id) => cur.pool.find((p) => p.id === id).text).join('');
+  const check = () => {
+    if (text(picked) === cur.answer.join('')) {
+      setState('right');
+      setBuilt((b) => (b.includes(cur.x.ja) ? b : [...b, cur.x.ja]));
+    } else {
+      setTries((n) => n + 1);
+      setState(tries + 1 >= 2 ? 'reveal' : 'wrong');
+    }
+  };
+  const nextOne = () => {
+    setCur(make(built));
+    setPicked([]);
+    setTries(0);
+    setState('build');
+  };
+  const doneCount = built.length;
+  return (
+    <div data-workshop>
+      <div className="flex items-center justify-between mb-2">
+        <p className="text-sm font-black text-slate-900">{t('board.workshop.title')}</p>
+        <span className={`text-xs font-black px-2 py-0.5 rounded-full ${doneCount >= need ? 'bg-emerald-100 text-emerald-700' : 'bg-indigo-50 text-indigo-700'}`}>
+          {t('board.workshop.progress', { n: doneCount, need })}
+        </span>
+      </div>
+      <p className="text-[11.5px] text-slate-600 mb-2">{t('board.workshop.intro', { n: need, p: def.pattern })}</p>
+      <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 mb-2">
+        <p className="text-[11px] font-bold text-amber-700">{t('board.workshop.say')}</p>
+        <p className="text-base font-black text-slate-900">{localized(cur.x.meaning, native)}</p>
+      </div>
+      <div className={`min-h-[3.25rem] rounded-xl border-2 border-dashed p-2 flex flex-wrap gap-1.5 items-center ${state === 'wrong' ? 'border-rose-300 bg-rose-50' : state === 'right' ? 'border-emerald-300 bg-emerald-50' : 'border-slate-300'}`} data-workshop-answer>
+        {picked.map((id) => (
+          <button key={id} type="button" disabled={state === 'right' || state === 'reveal'} onClick={() => { setPicked((p) => p.filter((x) => x !== id)); setState('build'); }} className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-lg font-black leading-loose">
+            <RubyText text={cur.pool.find((p) => p.id === id).text} rtClass="text-[0.5em] font-bold text-indigo-100" />
+          </button>
+        ))}
+        {!picked.length && <span className="text-xs text-slate-400">{t('board.workshop.empty')}</span>}
+      </div>
+      {state !== 'right' && state !== 'reveal' && (
+        <div className="flex flex-wrap gap-1.5 mt-2" data-workshop-pool>
+          {cur.pool
+            .filter((p) => !picked.includes(p.id))
+            .map((p) => (
+              <button key={p.id} type="button" onClick={() => { setPicked((x) => [...x, p.id]); setState('build'); }} className="px-2.5 py-1 rounded-lg border-2 border-slate-200 bg-white text-lg font-black leading-loose hover:border-indigo-400" data-tile={p.text} data-pos={p.id < cur.answer.length ? p.id : undefined}>
+                <RubyText text={p.text} />
+              </button>
+            ))}
+        </div>
+      )}
+      {state === 'wrong' && <p className="text-sm font-bold text-rose-600 mt-2">{t('board.workshop.wrong')}</p>}
+      {(state === 'right' || state === 'reveal') && (
+        <div className="mt-3">
+          <p className={`text-sm font-black mb-1 ${state === 'right' ? 'text-emerald-700' : 'text-amber-700'}`}>{state === 'right' ? t('board.workshop.right') : t('board.workshop.reveal')}</p>
+          <SentenceBlocks lang="ja" blocks={cur.x.blocks} />
+        </div>
+      )}
+      <div className="flex flex-wrap justify-end gap-2 mt-3">
+        {state !== 'right' && state !== 'reveal' && (
+          <button type="button" disabled={picked.length !== cur.answer.length} onClick={check} className={`${btn} bg-slate-900 text-white disabled:opacity-40`}>
+            {t('board.workshop.check')}
+          </button>
+        )}
+        {(state === 'right' || state === 'reveal') && (
+          <button type="button" onClick={nextOne} className={`${btn} ${doneCount >= need ? 'bg-slate-100 text-slate-700' : 'bg-slate-900 text-white'}`}>
+            {doneCount >= need ? t('board.workshop.more') : t('board.workshop.next')}
+          </button>
+        )}
+        {doneCount >= need && (
+          <button type="button" onClick={onDone} className={`${btn} bg-indigo-600 text-white`}>
+            {t('board.workshop.done')}
+          </button>
+        )}
+      </div>
+      {built.length > 0 && (
+        <div className="mt-3 border-t border-slate-100 pt-2">
+          <p className="text-[11px] font-bold text-slate-500 mb-1">{t('board.workshop.list')}</p>
+          <ol className="list-decimal pl-5 text-sm text-slate-700">
+            {built.map((b) => (
+              <li key={b} className="leading-loose">
+                <RubyText text={b} />
+              </li>
+            ))}
+          </ol>
+        </div>
+      )}
+    </div>
+  );
+};
+
 // ---------- 一格的完整流程：讲（一张卡 + 当场 2 题）→ 本课单词 → 练 → 复习 → 考 ----------
-const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, onExit }) => {
+const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, onExit, onAnswer }) => {
   const { t } = useI18n();
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
@@ -271,18 +435,18 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
   const [ci, setCi] = useState(0);
   const [checking, setChecking] = useState(false);
   const checkQs = useMemo(() => cardCheckQuestions(board, index, ci, native, rng), [board, index, ci, native, rng]);
-  const showWordsPage = words.length > 0 && sq.type !== 'vocab';
+  // 讲完卡片后的额外页面：本课单词、换词造句
+  const pages = [...(words.length > 0 && !sq.groups ? ['words'] : []), ...(sq.type === 'skeleton' ? ['workshop'] : [])];
+  const page = ci >= lessonCards.length ? pages[ci - lessonCards.length] : null;
   const afterCard = () => {
-    if (ci + 1 < lessonCards.length) {
+    if (ci + 1 < lessonCards.length + pages.length) {
       setCi(ci + 1);
-      setChecking(false);
-    } else if (showWordsPage) {
-      setCi(lessonCards.length);
       setChecking(false);
     } else next();
   };
+  const answerHook = (q, ok) => onAnswer?.(index, q, ok);
   const card = lessonCards[ci];
-  const cardWords = sq.type === 'vocab' && card ? words.filter((w) => w.obj === card.obj) : [];
+  const cardWords = sq.groups && card ? words.filter((w) => w.obj === card.obj) : [];
 
   const [practiceQs] = useState(() => practiceQuestions(board, index, native, rng));
   const [practiceDone, setPracticeDone] = useState(false);
@@ -316,14 +480,14 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
             {card && !checking && (
               <>
                 {lessonCards.length > 1 && <p className="text-[11px] font-bold text-slate-400 mb-1">{t('board.cardOf', { n: ci + 1, total: lessonCards.length })}</p>}
-                <ExplainCard card={card} native={native} />
-                {fresh && sq.type === 'kana' && (
+                <ExplainCard card={card} native={native} skel={sq.skel} />
+                {fresh.length > 0 && sq.type === 'kana' && (
                   <div className="mb-3">
                     <p className="text-xs font-bold text-slate-600 mb-1.5">{t('board.tapAll')}</p>
                     <KanaTiles kana={fresh} />
-                    <div className="flex flex-wrap items-center gap-1 mt-2">
+                    <div className={`flex flex-wrap items-center gap-1 mt-2 ${fresh.some((c) => KANA_STROKES[c]) ? '' : 'hidden'}`}>
                       <span className="text-[11px] font-bold text-slate-600 mr-1">{t('kana.writeThese')}</span>
-                      {[...fresh].map((c) => (
+                      {fresh.filter((c) => KANA_STROKES[c]).map((c) => (
                         <button key={c} type="button" onClick={() => setWriting(c)} className="px-2 h-8 rounded-lg border border-indigo-200 bg-indigo-50 text-indigo-800 font-black" data-write-kana={c}>
                           {c}
                           {toKata(c)}
@@ -348,16 +512,17 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
             {card && checking && (
               <div>
                 <p className="text-xs font-black text-violet-700 mb-2">{t('board.quickCheck')}</p>
-                <QuizRunner key={`check-${ci}`} questions={checkQs} scored={false} onDone={afterCard} />
+                <QuizRunner key={`check-${ci}`} questions={checkQs} scored={false} onDone={afterCard} onAnswer={answerHook} />
               </div>
             )}
-            {!card && showWordsPage && (
+            {page === 'workshop' && <Workshop sq={sq} native={native} rng={rng} onDone={afterCard} />}
+            {page === 'words' && (
               <div>
                 <p className="text-sm font-bold text-slate-800 mb-2">{t('board.lessonWords', { n: words.length })}</p>
                 <WordList words={words} />
                 <p className="text-[11px] text-slate-500 mt-2">{t('board.wordsNote')}</p>
                 <div className="flex justify-end mt-3">
-                  <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
+                  <button type="button" onClick={afterCard} className={`${btn} bg-slate-900 text-white`}>
                     {t('board.next')}
                   </button>
                 </div>
@@ -368,7 +533,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
         {step === 'practice' && (
           <div>
             {review && objectives.length > 0 && <Objectives items={objectives} title={t('board.objectives')} />}
-            {review && fresh && (
+            {review && fresh.length > 0 && (
               <div className="mb-3">
                 <KanaTiles kana={fresh} />
               </div>
@@ -379,7 +544,7 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
               </div>
             )}
             {!practiceDone ? (
-              <QuizRunner questions={practiceQs} scored={false} onDone={() => setPracticeDone(true)} />
+              <QuizRunner questions={practiceQs} scored={false} onDone={() => setPracticeDone(true)} onAnswer={answerHook} />
             ) : (
               <div className="text-center py-2">
                 <p className="text-sm font-bold text-slate-700">{t('board.practiceDone')}</p>
@@ -396,7 +561,8 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
             <QuizRunner
               questions={examQs}
               scored
-              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh: fresh + toKata(fresh) })}
+              onAnswer={answerHook}
+              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh: [...fresh, ...fresh.map(toKata)] })}
             />
           ) : (
             <div className="py-2">
@@ -419,6 +585,46 @@ const SquareLesson = ({ board, index, review, native, cards, onGrade, onFinish, 
   );
 };
 
+// ---------- 章节复习：把一章（一个区）各格的题放在一起再做一遍，错题先出 ----------
+const ChapterReview = ({ board, zone, native, wrong, onAnswer, onDone, onExit }) => {
+  const { t } = useI18n();
+  const [qs] = useState(() => chapterQuestions(board, zone, native, seededRng(`${board.id}|ch|${zone.from}|${Date.now()}`), wrong));
+  const [score, setScore] = useState(null);
+  return (
+    <div className="max-w-xl mx-auto" data-chapter-review={zone.from}>
+      <div className="flex items-center justify-between mb-3">
+        <p className="text-sm font-black text-slate-800">{t('board.chapter.title', { name: localized(zone.name, native) })}</p>
+        <button type="button" onClick={onExit} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
+          <X className="w-4 h-4" />
+        </button>
+      </div>
+      <div className="rounded-2xl border border-slate-200 p-3 md:p-4 bg-white">
+        {score === null ? (
+          <>
+            <p className="text-[11.5px] text-slate-600 mb-3">{t('board.chapter.intro')}</p>
+            <QuizRunner
+              questions={qs}
+              scored={false}
+              onAnswer={(q, ok) => onAnswer(q.sq, q, ok)}
+              onDone={(n) => {
+                setScore(n);
+                onDone?.();
+              }}
+            />
+          </>
+        ) : (
+          <div className="text-center py-3">
+            <p className="text-base font-black text-emerald-700">{t('board.chapter.done', { n: score, total: qs.length })}</p>
+            <button type="button" onClick={onExit} className={`${btn} bg-slate-900 text-white mt-3`}>
+              {t('board.chapter.back')}
+            </button>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
 // ---------- 棋盘主页 ----------
 export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcard, onRunningChange }) => {
   const { t } = useI18n();
@@ -429,7 +635,20 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     onRunningChange?.(v);
   };
   const [result, setResult] = useState(null);
+  const [chapter, setChapter] = useState(null);
   const sq = board.squares[bs.pos];
+  // 一章学完：这一区里所有（不是「制作中」的）格子都过关了
+  const zoneDone = (z) => zoneSquares(board, z).every(({ i }) => bs.passed?.[i]);
+  const wrongIn = (z) => {
+    const idx = zoneSquares(board, z).map(({ i }) => i);
+    return (bs.wrong || []).filter((w) => idx.includes(w.sq)).length;
+  };
+  // 答题时记错题：答错就记下，复习时答对就划掉
+  const onAnswer = useCallback(
+    (sqIdx, q, ok) => saveBoard((b) => ({ ...b, wrong: ok ? removeWrong(b.wrong, q) : addWrong(b.wrong, sqIdx, q) })),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    []
+  );
   const zone = zoneOf(board, bs.pos + 1);
   const finished = bs.pos >= board.squares.length;
   const cards = study.langs?.[board.lang]?.cards || {};
@@ -456,7 +675,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     const from = bs.pos;
     // 学过的假名和词进入复习
     if (passed) {
-      [...(fresh || '')].forEach((ch) => {
+      (fresh || []).forEach((ch) => {
         if (!cards[`k:${ch}`]) grade(`k:${ch}`, GRADES.good);
       });
       (learnedWords || []).forEach((id) => {
@@ -472,11 +691,35 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
       history: [...(b.history || []).slice(-50), { square: from, score, total, passed, date: dateKey() }]
     }));
     onCheckin?.();
-    setResult({ passed, score, total, need, from, to });
+    // 这一格是一章的最后一格：提示做章节复习
+    const z = zoneOf(board, from + 1);
+    setResult({ passed, score, total, need, from, to, chapterEnd: passed && z.to === from + 1 ? z : null });
     if (passed && !bs.passed?.[from]) {
       const stop = travelStop(board.lang, from);
       setTimeout(() => onPostcard?.({ ...stop, day: from + 1, date: dateKey(), fresh: true }), 300);
     }
+  };
+
+  if (running && chapter) {
+    return (
+      <ChapterReview
+        board={board}
+        zone={chapter}
+        native={native}
+        wrong={bs.wrong || []}
+        onAnswer={onAnswer}
+        onDone={() => onCheckin?.()}
+        onExit={() => {
+          setChapter(null);
+          setRunning(false);
+        }}
+      />
+    );
+  }
+  const openChapter = (z) => {
+    setResult(null);
+    setChapter(z);
+    setRunning(true);
   };
 
   if (running && sq) {
@@ -489,6 +732,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
         cards={cards}
         onGrade={grade}
         onFinish={finish}
+        onAnswer={onAnswer}
         onExit={() => setRunning(false)}
       />
     );
@@ -509,6 +753,14 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
                   : t('board.failBody', { score: result.score, total: result.total, pass: result.need, n: result.to + 1 })}
             </p>
             {!result.passed && result.from > 0 && <p className="text-xs font-bold text-amber-700 mt-1 animate-pulse">{t('board.retreatAnim')}</p>}
+            {result.chapterEnd && (
+              <div className="mt-2">
+                <p className="text-sm text-slate-700">{t('board.chapter.suggest')}</p>
+                <button type="button" onClick={() => openChapter(result.chapterEnd)} className={`${btn} bg-indigo-600 text-white mt-2`} data-open-chapter={result.chapterEnd.from}>
+                  {t('board.chapter.button')} · {localized(result.chapterEnd.name, native)}
+                </button>
+              </div>
+            )}
           </div>
         )}
         {finished ? (
@@ -548,6 +800,12 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
             <span key={z.from} className="inline-flex items-center gap-1 text-[10.5px] font-bold text-slate-600">
               <span className={`w-3 h-3 rounded border ${ZONE_STYLE[z.color]}`} />
               {localized(z.name, native)}
+              {zoneDone(z) && (
+                <button type="button" onClick={() => openChapter(z)} className="ml-0.5 px-1.5 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-700" data-chapter={z.from}>
+                  📚 {t('board.chapter.short')}
+                  {wrongIn(z) > 0 ? ` · ${t('board.chapter.wrong', { n: wrongIn(z) })}` : ''}
+                </button>
+              )}
             </span>
           ))}
         </div>

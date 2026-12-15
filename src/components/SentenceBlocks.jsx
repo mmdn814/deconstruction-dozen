@@ -9,6 +9,8 @@ import { ROLE_NOTES, PARTICLE_NOTES, particleKey } from '../data/blockNotes.js';
 import { baseWordDict } from '../data/sentences.js';
 import { wordDictFor } from '../i18n/content.js';
 import { getWordAudioUrl, speakText, LANGUAGE_CONFIG } from '../lib/core.js';
+import { RubyText } from './RubyText.jsx';
+import { stripRuby } from '../data/boards/skeletons.js';
 
 export const ROLE_STYLE = {
   topic: { box: 'bg-violet-100 border-violet-300', label: 'text-violet-700', text: 'text-violet-800' },
@@ -32,14 +34,16 @@ const BlockText = ({ block }) => {
     return parseMarkup(block.m).map((seg, i) =>
       seg.particle ? (
         <span key={i} className="text-rose-600 underline decoration-2 underline-offset-4">
-          {seg.t}
+          <RubyText text={seg.t} />
         </span>
       ) : seg.role && seg.role !== block.r ? (
         <span key={i} className={`${ROLE_STYLE[seg.role]?.text} underline decoration-2 underline-offset-4`}>
-          {seg.t}
+          <RubyText text={seg.t} />
         </span>
       ) : (
-        <React.Fragment key={i}>{seg.t}</React.Fragment>
+        <React.Fragment key={i}>
+          <RubyText text={seg.t} />
+        </React.Fragment>
       )
     );
   }
@@ -62,7 +66,7 @@ const BlockText = ({ block }) => {
   return block.t;
 };
 
-const plainText = (bl) => (bl.m ? plainOf(bl.m) : bl.t);
+const plainText = (bl) => stripRuby(bl.m ? plainOf(bl.m) : bl.t);
 const particlesOf = (bl) => {
   if (bl.m) return parseMarkup(bl.m).filter((x) => x.particle).map((x) => particleKey(x.t));
   return bl.p ? [particleKey(bl.p)] : [];
