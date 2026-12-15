@@ -376,15 +376,15 @@ export const JA_BOARD_1 = {
     },
     {
       type: 'kana',
-      kana: ['きゃ', 'きゅ', 'きょ', 'しゃ', 'しゅ', 'しょ', 'ちゃ', 'ちゅ', 'ちょ', 'にゃ', 'にゅ', 'にょ', 'ひゃ', 'ひゅ', 'ひょ', 'みゃ', 'みゅ', 'みょ', 'りゃ', 'りゅ', 'りょ', 'ぎゃ', 'ぎゅ', 'ぎょ', 'じゃ', 'じゅ', 'じょ'],
+      kana: ['きゃ', 'きゅ', 'きょ', 'しゃ', 'しゅ', 'しょ', 'ちゃ', 'ちゅ', 'ちょ', 'にゃ', 'にゅ', 'にょ', 'ひゃ', 'ひゅ', 'ひょ', 'みゃ', 'みゅ', 'みょ', 'りゃ', 'りゅ', 'りょ', 'ぎゃ', 'ぎゅ', 'ぎょ', 'じゃ', 'じゅ', 'じょ', 'びゃ', 'びゅ', 'びょ', 'ぴゃ', 'ぴゅ', 'ぴょ'],
       title: L('拗音：小ゃ ゅ ょ', 'Combined sounds: small ゃ ゅ ょ', 'Sonidos combinados: ゃ ゅ ょ pequeñas'),
       cards: [
         {
           title: L('两个字，一拍', 'Two letters, one beat', 'Dos letras, un tiempo'),
           body: L(
-            'い段的假名（き し ち に ひ み り ぎ じ び ぴ）后面跟一个写得小小的 ゃ ゅ ょ，两个字合成一个音、只占一拍：き + ゃ = きゃ（kya）。一定要写小：きや 是两拍（ki-ya），きゃ 是一拍。片假名一样：キャ、シュ、チョ。びゃ 和 ぴゃ 两行也是这样拼，这一格先练最常用的 27 个。',
-            'A kana from the i-column (き し ち に ひ み り ぎ じ び ぴ) followed by a small ゃ ゅ ょ makes one sound and takes one beat: き + ゃ = きゃ (kya). Write it small: きや is two beats (ki-ya), きゃ is one. Katakana is the same: キャ, シュ, チョ. The びゃ and ぴゃ rows work the same way; this square practises the 27 most common ones.',
-            'Un kana de la columna i (き し ち に ひ み り ぎ じ び ぴ) seguido de ゃ ゅ ょ pequeñas forma un solo sonido y ocupa un tiempo: き + ゃ = きゃ (kya). Escríbela pequeña: きや son dos tiempos (ki-ya), きゃ es uno. En katakana igual: キャ, シュ, チョ. Las filas びゃ y ぴゃ funcionan igual; aquí practicamos las 27 más comunes.'
+            'い段的假名（き し ち に ひ み り ぎ じ び ぴ）后面跟一个写得小小的 ゃ ゅ ょ，两个字合成一个音、只占一拍：き + ゃ = きゃ（kya）。一定要写小：きや 是两拍（ki-ya），きゃ 是一拍。片假名一样：キャ、シュ、チョ。一共 33 个，这一格全部练到。',
+            'A kana from the i-column (き し ち に ひ み り ぎ じ び ぴ) followed by a small ゃ ゅ ょ makes one sound and takes one beat: き + ゃ = きゃ (kya). Write it small: きや is two beats (ki-ya), きゃ is one. Katakana is the same: キャ, シュ, チョ. There are 33 in all, and this square practises every one.',
+            'Un kana de la columna i (き し ち に ひ み り ぎ じ び ぴ) seguido de ゃ ゅ ょ pequeñas forma un solo sonido y ocupa un tiempo: き + ゃ = きゃ (kya). Escríbela pequeña: きや son dos tiempos (ki-ya), きゃ es uno. En katakana igual: キャ, シュ, チョ. Son 33 en total y en esta casilla se practican todas.'
           )
         }
       ]

@@ -173,6 +173,17 @@ export const KANA_AUDIO_MAP = (() => {
       });
     });
   });
+  // 拗音：发音表里一行只有一条录音（「きゃ / きゅ / きょ」共用 きゃ），这里给 33 个拗音各配一条自己的录音，
+  // 平假名和片假名都用（audio/phonemes/ja/yoon/kyu.mp3 等）
+  const rows = { き: 'ky', し: 'sh', ち: 'ch', に: 'ny', ひ: 'hy', み: 'my', り: 'ry', ぎ: 'gy', じ: 'j', び: 'by', ぴ: 'py' };
+  Object.entries(rows).forEach(([k, r]) => {
+    [['ゃ', 'a'], ['ゅ', 'u'], ['ょ', 'o']].forEach(([small, v]) => {
+      const url = resolveAudioUrl(`audio/phonemes/ja/yoon/${r}${v}.mp3`);
+      const hira = k + small;
+      map[hira] = url;
+      map[hira.replace(/[ぁ-ゖ]/g, (c) => String.fromCharCode(c.charCodeAt(0) + 0x60))] = url;
+    });
+  });
   return map;
 })();
 
