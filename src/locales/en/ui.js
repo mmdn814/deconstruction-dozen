@@ -701,5 +701,11 @@ export default {
   "board.revisitNote": "✅ Tap a passed square to revisit it: see the lesson again, practise, or retake the test. It never changes your progress.",
   "board.revisitExam": "This is a revisit: you will not move back whatever the score; a better score updates your best for this square.",
   "board.revisitDone": "Square {n} revisited",
-  "board.revisitBody": "This time {score} of {total}; your best for this square is {best}. Your progress is unchanged."
+  "board.revisitBody": "This time {score} of {total}; your best for this square is {best}. Your progress is unchanged.",
+  "board.obj.wordsCheck": "Hear and read the {n} words from the earlier lessons",
+  "board.obj.tense.name": "Name the tense of a sentence: {list}",
+  "board.obj.tense.build": "From the meaning, pick the sentence in the right tense",
+  "board.obj.tense.listen": "Listen and pick the tense you hear",
+  "board.obj.finalTense": "Tenses of the 12 key sentences",
+  "board.q.whichTense": "Which tense is this sentence?"
 };

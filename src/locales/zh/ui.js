@@ -700,5 +700,11 @@ export default {
   "board.revisitNote": "✅ 已过关的格子可以点开回看：讲解、练习都能再看一遍，也可以重考，成绩不影响进度。",
   "board.revisitExam": "这是回看：考多少分都不会退格，考得更好会更新这一格的最好成绩。",
   "board.revisitDone": "第 {n} 格回看完成",
-  "board.revisitBody": "这次答对 {score} / {total}，这一格的最好成绩是 {best}。进度不变。"
+  "board.revisitBody": "这次答对 {score} / {total}，这一格的最好成绩是 {best}。进度不变。",
+  "board.obj.wordsCheck": "听懂、读懂前面几课学过的 {n} 个词",
+  "board.obj.tense.name": "看句子说出时态：{list}",
+  "board.obj.tense.build": "看意思，在几种时态里选出对的句子",
+  "board.obj.tense.listen": "听句子，选出听到的那一种时态",
+  "board.obj.finalTense": "12 金句的时态",
+  "board.q.whichTense": "这句是什么时态？"
 };

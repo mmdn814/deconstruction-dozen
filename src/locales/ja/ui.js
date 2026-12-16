@@ -701,5 +701,11 @@ export default {
   "board.revisitNote": "✅ クリア済みのマスはタップで見直せます。説明・練習をもう一度、テストの再挑戦もでき、進み具合には影響しません。",
   "board.revisitExam": "見直し中です。点数にかかわらず戻りません。よい点なら最高点が更新されます。",
   "board.revisitDone": "{n} マス目の見直し完了",
-  "board.revisitBody": "今回は {total} 問中 {score} 問正解、このマスの最高点は {best}。進み具合は変わりません。"
+  "board.revisitBody": "今回は {total} 問中 {score} 問正解、このマスの最高点は {best}。進み具合は変わりません。",
+  "board.obj.wordsCheck": "これまでのレッスンの {n} 語を聞いて読める",
+  "board.obj.tense.name": "文を見て時制を答える：{list}",
+  "board.obj.tense.build": "意味を見て、正しい時制の文を選ぶ",
+  "board.obj.tense.listen": "文を聞いて、聞こえた時制の文を選ぶ",
+  "board.obj.finalTense": "12 の基本文の時制",
+  "board.q.whichTense": "この文の時制は？"
 };

@@ -1,13 +1,50 @@
 // 飞行棋棋盘：进度、出题、判分。题目全部自动判分，不需要 AI。
-import { KANA_AUDIO_MAP, getWordAudioUrl } from './core.js';
+import { KANA_AUDIO_MAP, getWordAudioUrl, resolveAudioUrl } from './core.js';
 import { parseWordFile, WORD_THEMES } from '../data/wordThemes.js';
 import { kanaToRomaji } from './readingAid.js';
-import { wordGlossesFor } from '../i18n/content.js';
+import { wordGlossesFor, drillsFor } from '../i18n/content.js';
+import { getDrillAudio } from '../data/drillAudio.js';
 import { localized } from '../i18n/index.js';
 import { shuffle } from './study.js';
-import { SKELETONS, FORM_NAMES, answerOptions } from '../data/boards/skeletons.js';
+import { SKELETONS as JA_SKELETONS, FORM_NAMES, answerOptions } from '../data/boards/skeletons.js';
+import { EN_SKELETONS } from '../data/boards/enSkeletons.js';
 
-const wordFiles = import.meta.glob('../data/words/ja/*.txt', { query: '?raw', import: 'default', eager: true });
+// 所有棋盘的骨架句（日语 s1…、英语 en1…）
+export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS };
+
+const allWordFiles = import.meta.glob('../data/words/*/*.txt', { query: '?raw', import: 'default', eager: true });
+const wordFiles = Object.fromEntries(Object.entries(allWordFiles).filter(([k]) => k.includes('/words/ja/')));
+// 各语言词库：单词 → { 主题, 行号, 读音, 中文 }（单词课按这个取读音、释义、录音和复习卡 id）
+const wordIndexCache = {};
+const wordIndex = (lang) => {
+  if (wordIndexCache[lang]) return wordIndexCache[lang];
+  const map = new Map();
+  WORD_THEMES.forEach((t) => {
+    const raw = allWordFiles[`../data/words/${lang}/${t.id}.txt`];
+    if (!raw) return;
+    parseWordFile(raw).forEach((x, idx) => {
+      if (!map.has(x.w)) map.set(x.w, { theme: t.id, idx, r: x.r, cn: x.cn });
+    });
+  });
+  return (wordIndexCache[lang] = map);
+};
+/** 一个单词课里的词：写了 gloss 就用写的，否则从词库按母语取释义；audio 可以直接指定录音文件 */
+const vocabItem = (lang, x, native, obj) => {
+  const info = wordIndex(lang).get(x.w);
+  let gloss = x.gloss ? localized(x.gloss, native) || String(x.gloss) : '';
+  if (!gloss && info) gloss = native === 'zh' ? info.cn : wordGlossesFor(native, lang, info.theme)?.(x.w, info.idx) || info.cn;
+  const kana = x.kana || x.w;
+  return {
+    id: info && !x.audio ? `w:${info.theme}:${info.idx}` : `v:${x.w}`,
+    ...(obj ? { obj } : {}),
+    word: x.w,
+    kana,
+    romaji: lang === 'ja' ? kanaToRomaji(kana) : x.ipa || info?.r || '',
+    gloss,
+    audioUrl: x.audio ? resolveAudioUrl(x.audio) : getWordAudioUrl(x.w, lang),
+    alts: x.alts || null
+  };
+};
 
 export const HIRAGANA = 'あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん';
 const isHira = (s) => /^[ぁ-ん]+$/.test(s);
@@ -126,37 +163,17 @@ export const lessonWords = (board, index, native) => {
     const { chars, fresh } = learnedKana(board, index);
     return readableWords(chars, fresh, native, 8);
   }
-  if (sq.words) {
-    return sq.words.map((x) => ({
-      id: `v:${x.w}`,
-      word: x.w,
-      kana: x.kana || x.w,
-      romaji: kanaToRomaji(x.kana || x.w),
-      gloss: localized(x.gloss, native) || String(x.gloss),
-      audioUrl: getWordAudioUrl(x.w, 'ja')
-    }));
-  }
-  if (sq.groups) {
-    return Object.entries(sq.groups).flatMap(([obj, list]) =>
-      list.map((x) => ({
-        id: `v:${x.w}`,
-        obj,
-        word: x.w,
-        kana: x.kana || x.w,
-        romaji: kanaToRomaji(x.kana || x.w),
-        gloss: localized(x.gloss, native) || String(x.gloss),
-        audioUrl: getWordAudioUrl(x.w, 'ja'),
-        alts: x.alts || null
-      }))
-    );
-  }
+  const lang = board.lang || 'ja';
+  if (sq.words) return sq.words.map((x) => vocabItem(lang, x, native));
+  if (sq.groups) return Object.entries(sq.groups).flatMap(([obj, list]) => list.map((x) => vocabItem(lang, x, native, obj)));
   return [];
 };
 /** 到第 index 格为止教过的全部假名课单词（检查站只考这些） */
-export const taughtWords = (board, index, native, withVocab = false) => {
+export const taughtWords = (board, index, native, withVocab = false, from = 0) => {
   const seen = new Set();
   const out = [];
   board.squares.slice(0, index + 1).forEach((sq, i) => {
+    if (i < from) return;
     if (sq.type !== 'kana' && !(withVocab && sq.groups)) return;
     lessonWords(board, i, native).forEach((w) => {
       if (!seen.has(w.kana)) {
@@ -184,7 +201,20 @@ export const objectivesFor = (board, index, native, t) => {
     }));
   }
   if (sq.type === 'checkpoint' && sq.scope === 'skeleton') return [{ id: 'skel', text: t('board.obj.skelAll') }];
-  if (sq.type === 'final') return [{ id: 'kana', text: t('board.obj.finalKana') }, { id: 'words', text: t('board.obj.finalWords') }, { id: 'skel', text: t('board.obj.finalSkel') }];
+  if (sq.type === 'checkpoint' && sq.scope === 'words') return [{ id: 'words', text: t('board.obj.wordsCheck', { n: taughtWords(board, index, native, true, sq.from || 0).length }) }];
+  if (sq.type === 'tense') {
+    const names = tenseNames(sq, native).join(' · ');
+    return ['name', 'build', 'listen'].map((id) => ({ id, text: t(`board.obj.tense.${id}`, { list: names }) }));
+  }
+  if (sq.type === 'final') {
+    const hasKana = board.squares.some((x) => x.type === 'kana');
+    return [
+      ...(hasKana ? [{ id: 'kana', text: t('board.obj.finalKana') }] : []),
+      { id: 'words', text: t('board.obj.finalWords') },
+      { id: 'skel', text: t('board.obj.finalSkel') },
+      ...(board.squares.some((x) => x.type === 'tense') ? [{ id: 'tense', text: t('board.obj.finalTense') }] : [])
+    ];
+  }
   if (sq.type === 'kana') {
     return [
       { id: 'listen', text: t('board.obj.listen', { kana: `${fh} / ${fk}` }) },
@@ -205,12 +235,12 @@ export const objectivesFor = (board, index, native, t) => {
 };
 
 // 第 1 格这类「概念题」：题库里每题标明属于哪条目标
-const conceptQ = (q, native, rng) => {
+const conceptQ = (q, native, rng, lang = 'ja') => {
   const options = q.options.map((o) => localized(o, native) || String(o));
   const answerIdx = typeof q.answer === 'number' ? q.answer : q.options.indexOf(q.answer);
   const order = shuffle(options.map((_, i) => i), rng);
   const base = { obj: q.obj, prompt: localized(q.q, native), show: q.show ? localized(q.show, native) : undefined, options: order.map((i) => options[i]), answer: order.indexOf(answerIdx) };
-  if (q.listen) return { ...base, kind: 'listenWord', audio: getWordAudioUrl(q.listen, 'ja'), speak: q.listen };
+  if (q.listen) return { ...base, kind: 'listenWord', audio: getWordAudioUrl(q.listen, lang), speak: q.listen };
   return { ...base, kind: 'concept' };
 };
 
@@ -231,14 +261,15 @@ const vocabQ = (w, words, rng, i) => {
 // ---------- 骨架课出题（句子由 skeletons.js 生成，全部只用教过的词） ----------
 const glossOf = (f, native) => {
   if (!f) return '';
+  if (f.label) return localized(f.label, native);
   if (native === 'zh') return f.zh;
   const v = f[native];
-  if (typeof v === 'string') return v;
-  if (Array.isArray(v)) return v[0];
-  return v?.s || f.zh;
+  if (typeof v === 'string') return v || f.t || f.zh;
+  if (Array.isArray(v)) return v.join('').trim();
+  return v?.s || f.t || f.zh;
 };
 const blockText = (b) => b.m.replace(/\[([^\]]+)\]/g, '$1');
-const ROLE_ASK = ['topic', 'comp', 'attr', 'be'];
+const ROLE_ASK = ['topic', 'subj', 'comp', 'attr', 'be', 'verb', 'obj', 'recv'];
 const skelGen = {
   parts: (def, part, native, rng) => {
     const c = def.combo(rng);
@@ -279,7 +310,7 @@ const skelGen = {
     for (let k = 0; k < 50 && def.pronounIds && !def.pronounIds.includes(c[slot].id); k++) c = def.combo(rng);
     let fillers = def.slots[slot].filter((f) => !def.pronounIds || def.pronounIds.includes(f.id));
     // 换上去的词要能和句子里其他词搭配（骨架 8：主题和形容词）
-    fillers = fillers.filter((f) => !f.adj || f.adj.includes(c.B.id));
+    fillers = fillers.filter((f) => (!f.adj || f.adj.includes(c.B.id)) && (!def.allowSwap || def.allowSwap(c, f)));
     const others = fillers.filter((f) => f.id !== c[slot].id);
     const to = others[Math.floor(rng() * others.length)];
     const form = def.forms[part][0];
@@ -295,7 +326,7 @@ const skelGen = {
     const c = def.combo(rng);
     const yes = rng() < 0.5;
     const x = def.make(c, 'q');
-    const { correct, wrong } = answerOptions(c, yes, rng);
+    const { correct, wrong } = (def.answerOptions || answerOptions)(c, yes, rng);
     const opts = shuffle([correct, ...wrong], rng);
     return { kind: yes ? 'answerYes' : 'answerNo', obj: 'answer', show: x.ja, options: opts, answer: opts.indexOf(correct) };
   },
@@ -323,6 +354,55 @@ const skelObjQ = (sq, obj, native, rng, i = 0) => {
 };
 const skelObjIds = (sq) => (sq.part === 'A' ? ['parts', 'build', 'pron', ...(SKELETONS[sq.skel].answers ? ['answer'] : [])] : ['forms', 'expand', 'build']);
 
+// ---------- 时态课：用 12 金句的「变时态」数据出题（英语棋盘） ----------
+// sq.tenses：这一格考哪几种时态；题目只从这几种里出
+const tenseItems = (sq, native, lang = 'en') => {
+  const out = [];
+  for (let id = 1; id <= 12; id++) {
+    const d = drillsFor(lang, id, native);
+    d.tenses.forEach((g) => {
+      if (!sq.tenses.includes(g.tense)) return;
+      g.rows.forEach((r, fi) => out.push({ id, tense: g.tense, label: localized(g.label, native), form: fi, text: r.text, mean: localized(r.zh, native), key: r.key }));
+    });
+  }
+  return out;
+};
+export const tenseNames = (sq, native, lang = 'en') => {
+  const seen = new Map();
+  tenseItems(sq, native, lang).forEach((x) => seen.has(x.tense) || seen.set(x.tense, x.label));
+  return sq.tenses.filter((x) => seen.has(x)).map((x) => seen.get(x));
+};
+// 同一句、同一种说法（肯定 / 否定 / 疑问）的其他时态：做干扰项最能练出差别
+const siblings = (items, x) => items.filter((y) => y.id === x.id && y.form === x.form && y.tense !== x.tense);
+// 看意思选句子：will 和 be going to 翻成母语几乎一样，不放在一起比；只用肯定句，意思要和其他选项不同
+const FUTURE = ['future', 'going'];
+const meaningSiblings = (items, x) =>
+  siblings(items, x).filter((y) => !(FUTURE.includes(x.tense) && FUTURE.includes(y.tense)) && y.mean !== x.mean);
+const tenseGen = {
+  name: (items, rng) => {
+    const x = items[Math.floor(rng() * items.length)];
+    const labels = [...new Set(items.map((y) => y.label))];
+    const opts = shuffle([x.label, ...shuffle(labels.filter((l) => l !== x.label), rng).slice(0, 3)], rng);
+    return { kind: 'whichTense', obj: 'name', show: x.text, options: opts, answer: opts.indexOf(x.label) };
+  },
+  build: (items, rng) => {
+    const pool = items.filter((x) => x.form === 0 && meaningSiblings(items, x).length >= 1);
+    const x = pool[Math.floor(rng() * pool.length)];
+    const opts = shuffle([x.text, ...shuffle(meaningSiblings(items, x), rng).slice(0, 3).map((y) => y.text)], rng);
+    return { kind: 'pickSentence', obj: 'build', show: x.mean, options: opts, answer: opts.indexOf(x.text) };
+  },
+  listen: (items, rng) => {
+    const pool = items.filter((x) => getDrillAudio(x.key)?.url && siblings(items, x).length >= 1);
+    const x = pool[Math.floor(rng() * pool.length)];
+    const opts = shuffle([x.text, ...shuffle(siblings(items, x), rng).slice(0, 3).map((y) => y.text)], rng);
+    return { kind: 'listenWord', obj: 'listen', audio: getDrillAudio(x.key).url, speak: x.text, options: opts, answer: opts.indexOf(x.text) };
+  }
+};
+const tenseQs = (sq, native, obj, n, rng) => {
+  const items = tenseItems(sq, native);
+  return Array.from({ length: n }, () => tenseGen[obj](items, rng));
+};
+
 // ---------- 一般课（第 1 格、寒暄、单词、代词、自我介绍）：按目标出题 ----------
 const lessonObjQs = (board, index, obj, n, native, rng) => {
   const sq = board.squares[index];
@@ -330,7 +410,7 @@ const lessonObjQs = (board, index, obj, n, native, rng) => {
   if (group.length) return shuffle(group, rng).slice(0, n).map((w, i) => vocabQ(w, group, rng, i));
   return shuffle((sq.quiz || []).filter((q) => q.obj === obj), rng)
     .slice(0, n)
-    .map((q) => conceptQ(q, native, rng));
+    .map((q) => conceptQ(q, native, rng, board.lang));
 };
 const isLesson = (sq) => !!sq.objectives && sq.type !== 'skeleton';
 
@@ -339,6 +419,7 @@ export const cardCheckQuestions = (board, index, cardIdx, native, rng) => {
   const sq = board.squares[index];
   const card = sq.cards?.[cardIdx];
   if (sq.type === 'skeleton') return card?.obj ? [0, 1].map((i) => skelObjQ(sq, card.obj, native, rng, i)) : [];
+  if (sq.type === 'tense') return card?.obj ? tenseQs(sq, native, card.obj, 2, rng) : [];
   if (isLesson(sq)) return card?.obj ? lessonObjQs(board, index, card.obj, 2, native, rng) : [];
   if (sq.type === 'kana') {
     const { all, fresh } = learnedKana(board, index);
@@ -366,7 +447,8 @@ export const practiceQuestions = (board, index, native, rng) => {
   const sq = board.squares[index];
   if (sq.type === 'skeleton') return skelObjIds(sq).flatMap((o) => [0, 1].map((i) => skelObjQ(sq, o, native, rng, i)));
   if (isLesson(sq)) return shuffle(sq.objectives.flatMap((o) => lessonObjQs(board, index, o.id, 2, native, rng)), rng).slice(0, 8);
-  if (sq.type === 'checkpoint' && sq.scope === 'skeleton') return shuffle(examQuestions(board, index, native, rng), rng).slice(0, 8);
+  if (sq.type === 'checkpoint' && sq.scope) return shuffle(examQuestions(board, index, native, rng), rng).slice(0, 8);
+  if (sq.type === 'tense') return shuffle(['name', 'build', 'listen'].flatMap((o) => tenseQs(sq, native, o, 3, rng)), rng);
   if (sq.type === 'final') return shuffle(examQuestions(board, index, native, rng), rng).slice(0, 10);
   const { all, fresh } = learnedKana(board, index);
   const focus = sq.type === 'kana' ? fresh : all;
@@ -385,11 +467,37 @@ export const examQuestions = (board, index, native, rng) => {
     const per = sq.perObjective || (sq.groups ? 4 : 2);
     return shuffle(sq.objectives.flatMap((o) => lessonObjQs(board, index, o.id, per, native, rng)), rng);
   }
+  if (sq.type === 'tense') {
+    const per = sq.perObjective || 3;
+    return shuffle(['name', 'build', 'listen'].flatMap((o) => tenseQs(sq, native, o, per, rng)), rng);
+  }
+  if (sq.type === 'checkpoint' && sq.scope === 'words') {
+    // 单词检查站：只考指定范围（from 之后）各课的单词，一共 15 题
+    const words = taughtWords(board, index, native, true, sq.from || 0).filter((w) => !w.word.startsWith('/'));
+    return wordQs(words, sq.quizSize || 15, rng).map((q) => ({ ...q, obj: 'words' }));
+  }
   if (sq.type === 'checkpoint' && sq.scope === 'skeleton') {
     // 名词句检查站：从前面的每一格骨架课里各抽几题，一共 15 题
     const list = skeletonSquares(board, sq.from ?? 0, index);
     const qs = list.flatMap(({ sq: s }) => shuffle(skelObjIds(s), rng).flatMap((o, i) => [skelObjQ(s, o, native, rng, i)]));
     return shuffle(qs, rng).slice(0, 15).map((q) => ({ ...q, obj: 'skel' }));
+  }
+  if (sq.type === 'final' && !board.squares.some((x) => x.type === 'kana')) {
+    // 没有假名的棋盘（英语）：单词 5 题 + 骨架句 10 题 + 时态 5 题 = 20 题
+    const words = taughtWords(board, index, native, true).filter((w) => !w.word.startsWith('/'));
+    const skel = skeletonSquares(board, 0, index).flatMap(({ sq: s }) => skelObjIds(s).map((o, i) => skelObjQ(s, o, native, rng, i)));
+    const tenseSq = board.squares.filter((x) => x.type === 'tense').pop();
+    const tq = tenseSq ? ['name', 'build', 'listen', 'build', 'name'].map((o) => tenseQs(tenseSq, native, o, 1, rng)[0]) : [];
+    return shuffle(
+      [
+        ...wordQs(words, 5, rng).map((q) => ({ ...q, obj: 'words' })),
+        ...shuffle(skel, rng)
+          .slice(0, tq.length ? 10 : 15)
+          .map((q) => ({ ...q, obj: 'skel' })),
+        ...tq.map((q) => ({ ...q, obj: 'tense' }))
+      ],
+      rng
+    );
   }
   if (sq.type === 'final') {
     // 毕业考：假名 7 题 + 单词 4 题 + 骨架句 9 题 = 20 题

@@ -701,5 +701,11 @@ export default {
   "board.revisitNote": "✅ Toca una casilla superada para repasarla: vuelve a ver la lección, practica o repite el examen. No cambia tu progreso.",
   "board.revisitExam": "Es un repaso: no retrocedes con ninguna nota; si mejoras, se actualiza tu mejor nota de esta casilla.",
   "board.revisitDone": "Casilla {n} repasada",
-  "board.revisitBody": "Esta vez {score} de {total}; tu mejor nota en esta casilla es {best}. Tu progreso no cambia."
+  "board.revisitBody": "Esta vez {score} de {total}; tu mejor nota en esta casilla es {best}. Tu progreso no cambia.",
+  "board.obj.wordsCheck": "Oír y leer las {n} palabras de las lecciones anteriores",
+  "board.obj.tense.name": "Decir el tiempo de una frase: {list}",
+  "board.obj.tense.build": "Por el significado, elegir la frase en el tiempo correcto",
+  "board.obj.tense.listen": "Escuchar y elegir la frase en el tiempo que oyes",
+  "board.obj.finalTense": "Tiempos de las 12 frases clave",
+  "board.q.whichTense": "¿En qué tiempo está esta frase?"
 };

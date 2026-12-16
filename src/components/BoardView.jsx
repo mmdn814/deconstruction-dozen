@@ -22,6 +22,7 @@ import {
   examQuestions,
   passMark,
   boardState,
+  SKELETONS,
   chapterQuestions,
   zoneSquares,
   addWrong,
@@ -29,7 +30,9 @@ import {
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
 import { KANA_STROKES } from '../data/kanaStrokes.js';
-import { SKELETONS, stripRuby } from '../data/boards/skeletons.js';
+import { stripRuby } from '../data/boards/skeletons.js';
+import { drillsFor } from '../i18n/content.js';
+import { getDrillAudio } from '../data/drillAudio.js';
 import { SKELETON_RULES } from '../data/boards/ja1.js';
 import { KanaDetailModal } from './KanaStudio.jsx';
 import { RubyText } from './RubyText.jsx';
@@ -49,7 +52,7 @@ export const playJa = (text, url, rate = 1.0) => {
 const zoneOf = (board, n) => board.zones.find((z) => n >= z.from && n <= z.to) || board.zones[0];
 
 // ---------- 讲 ----------
-const ExplainCard = ({ card, native, skel }) => {
+const ExplainCard = ({ card, native, skel, lang = 'ja' }) => {
   card = skel ? { ...card, skel } : card;
   const { t } = useI18n();
   return (
@@ -69,7 +72,7 @@ const ExplainCard = ({ card, native, skel }) => {
                 </button>
               );
             }
-            const url = getWordAudioUrl(ex.word, 'ja');
+            const url = getWordAudioUrl(ex.word, lang);
             return (
               <button key={i} type="button" onClick={() => playJa(ex.word, url)} className="text-left rounded-lg bg-indigo-50/60 border border-indigo-100 px-2.5 py-1.5 flex items-center gap-2">
                 <Volume2 className="w-3.5 h-3.5 text-indigo-600 shrink-0" />
@@ -101,7 +104,8 @@ const ExplainCard = ({ card, native, skel }) => {
           })}
         </div>
       )}
-      {card.blocksOf?.length > 0 && <SkelExamples list={card.blocksOf} skel={card.skel} native={native} />}
+      {card.blocksOf?.length > 0 && <SkelExamples list={card.blocksOf} skel={card.skel} native={native} lang={lang} />}
+      {card.tenseOf && <TenseExamples spec={card.tenseOf} native={native} lang={lang} />}
       {card.sentences?.length > 0 && (
         <div className="mt-2 flex flex-col gap-1.5">
           {card.sentences.map((x, i) => (
@@ -121,7 +125,7 @@ const ExplainCard = ({ card, native, skel }) => {
 
 // 骨架课讲解卡里的例句：用色块显示
 const comboOf = (def, ids) => Object.fromEntries(Object.entries(ids).map(([k, id]) => [k, def.slots[k].find((f) => f.id === id)]));
-const SkelExamples = ({ list, skel, native }) => {
+const SkelExamples = ({ list, skel, native, lang }) => {
   const def = SKELETONS[skel];
   if (!def) return null;
   return (
@@ -130,7 +134,7 @@ const SkelExamples = ({ list, skel, native }) => {
         const r = def.make(comboOf(def, x.c), x.form);
         return (
           <div key={i}>
-            <SentenceBlocks lang="ja" blocks={r.blocks} />
+            <SentenceBlocks lang={lang} blocks={r.blocks} />
             <p className="text-xs text-slate-600 mt-1">= {localized(r.meaning, native)}</p>
           </div>
         );
@@ -292,8 +296,32 @@ const WordList = ({ words }) => (
   </div>
 );
 
+// 时态课讲解卡里的例句：12 金句里某一句的几种时态，点一下听录音
+const TenseExamples = ({ spec, native, lang }) => {
+  const d = drillsFor(lang, spec.id, native);
+  const groups = spec.tenses.map((tn) => d.tenses.find((g) => g.tense === tn)).filter(Boolean);
+  return (
+    <div className="mt-2 flex flex-col gap-1.5" data-tense-examples>
+      {groups.map((g) => {
+        const row = g.rows[0];
+        const url = getDrillAudio(row.key)?.url;
+        return (
+          <button key={g.tense} type="button" onClick={() => url && playJa(row.text, url)} className="text-left rounded-lg bg-indigo-50/60 border border-indigo-100 px-2.5 py-1.5">
+            <span className="text-[10.5px] font-black text-indigo-700">{localized(g.label, native)}</span>
+            <span className="flex items-center gap-1.5 text-base font-black text-slate-900">
+              {url && <Volume2 className="w-3.5 h-3.5 text-indigo-600 shrink-0" />}
+              {row.text}
+            </span>
+            <span className="block text-xs text-slate-600">{localized(row.zh, native)}</span>
+          </button>
+        );
+      })}
+    </div>
+  );
+};
+
 // ---------- 换词造句：看意思，按顺序点积木拼句子；至少造对 N 个不同的句子 ----------
-const Workshop = ({ sq, native, rng, onDone }) => {
+const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
   const { t } = useI18n();
   const def = SKELETONS[sq.skel];
   const forms = def.forms[sq.part];
@@ -372,7 +400,7 @@ const Workshop = ({ sq, native, rng, onDone }) => {
       {(state === 'right' || state === 'reveal') && (
         <div className="mt-3">
           <p className={`text-sm font-black mb-1 ${state === 'right' ? 'text-emerald-700' : 'text-amber-700'}`}>{state === 'right' ? t('board.workshop.right') : t('board.workshop.reveal')}</p>
-          <SentenceBlocks lang="ja" blocks={cur.x.blocks} />
+          <SentenceBlocks lang={lang} blocks={cur.x.blocks} />
         </div>
       )}
       <div className="flex flex-wrap justify-end gap-2 mt-3">
@@ -482,7 +510,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
             {card && !checking && (
               <>
                 {lessonCards.length > 1 && <p className="text-[11px] font-bold text-slate-400 mb-1">{t('board.cardOf', { n: ci + 1, total: lessonCards.length })}</p>}
-                <ExplainCard card={card} native={native} skel={sq.skel} />
+                <ExplainCard card={card} native={native} skel={sq.skel} lang={board.lang} />
                 {fresh.length > 0 && sq.type === 'kana' && (
                   <div className="mb-3">
                     <p className="text-xs font-bold text-slate-600 mb-1.5">{t('board.tapAll')}</p>
@@ -498,7 +526,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
                     </div>
                   </div>
                 )}
-                {sq.type === 'checkpoint' && <KanaTiles kana={learned} big={false} />}
+                {sq.type === 'checkpoint' && !sq.scope && learned.length > 0 && <KanaTiles kana={learned} big={false} />}
                 {cardWords.length > 0 && (
                   <div className="mb-3">
                     <WordList words={cardWords} />
@@ -517,7 +545,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
                 <QuizRunner key={`check-${ci}`} questions={checkQs} scored={false} onDone={afterCard} onAnswer={answerHook} />
               </div>
             )}
-            {page === 'workshop' && <Workshop sq={sq} native={native} rng={rng} onDone={afterCard} />}
+            {page === 'workshop' && <Workshop sq={sq} native={native} rng={rng} onDone={afterCard} lang={board.lang} />}
             {page === 'words' && (
               <div>
                 <p className="text-sm font-bold text-slate-800 mb-2">{t('board.lessonWords', { n: words.length })}</p>
@@ -557,7 +585,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
             )}
           </div>
         )}
-        {step === 'review' && <CardDeck ids={reviewIds} lang="ja" native={native} mode="review" onGrade={onGrade} onDone={next} />}
+        {step === 'review' && <CardDeck ids={reviewIds} lang={board.lang} native={native} mode="review" onGrade={onGrade} onDone={next} />}
         {step === 'exam' &&
           (examQs ? (
             <QuizRunner
