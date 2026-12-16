@@ -39,10 +39,12 @@ const vocabItem = (lang, x, native, obj) => {
     ...(obj ? { obj } : {}),
     word: x.w,
     kana,
-    romaji: lang === 'ja' ? kanaToRomaji(kana) : x.ipa || info?.r || '',
+    romaji: lang === 'ja' ? kanaToRomaji(kana) : x.ex || x.ipa || info?.r || '',
     gloss,
-    audioUrl: x.audio ? resolveAudioUrl(x.audio) : getWordAudioUrl(x.w, lang),
-    alts: x.alts || null
+    // ex：辅音用例词的录音（单独合成的辅音读不准）
+    audioUrl: x.audio ? resolveAudioUrl(x.audio) : getWordAudioUrl(x.ex || x.w, lang),
+    alts: x.alts || null,
+    ...(x.ex ? { ex: x.ex, noListen: !!x.noListen } : {})
   };
 };
 
@@ -246,6 +248,11 @@ const conceptQ = (q, native, rng, lang = 'ja') => {
 
 // 词汇课：听音选词、看词选意思；数字课：听音选数字、看数字选读法；拍子课：听音分辨多一拍 / 少一拍
 const vocabQ = (w, words, rng, i) => {
+  // 辅音：听例词，选开头的音（ŋ 在词尾，只出看音标题）
+  if (w.ex) {
+    if (i % 2 === 0 && !w.noListen) return { kind: 'listenSound', obj: w.obj, audio: w.audioUrl, speak: w.ex, ...pickOptions(w.kana, words.map((x) => x.kana), 4, rng) };
+    return qWordMeaning(w, words, rng, w.obj);
+  }
   if (w.alts) {
     const opts = shuffle([w.kana, ...w.alts], rng);
     return { kind: 'listenWord', obj: w.obj, audio: w.audioUrl, speak: w.kana, options: opts, answer: opts.indexOf(w.kana) };

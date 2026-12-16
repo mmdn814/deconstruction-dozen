@@ -707,5 +707,6 @@ export default {
   "board.obj.tense.build": "Por el significado, elegir la frase en el tiempo correcto",
   "board.obj.tense.listen": "Escuchar y elegir la frase en el tiempo que oyes",
   "board.obj.finalTense": "Tiempos de las 12 frases clave",
-  "board.q.whichTense": "¿En qué tiempo está esta frase?"
+  "board.q.whichTense": "¿En qué tiempo está esta frase?",
+  "board.q.listenSound": "Escucha la palabra. ¿Con qué sonido empieza?"
 };

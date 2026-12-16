@@ -707,5 +707,6 @@ export default {
   "board.obj.tense.build": "意味を見て、正しい時制の文を選ぶ",
   "board.obj.tense.listen": "文を聞いて、聞こえた時制の文を選ぶ",
   "board.obj.finalTense": "12 の基本文の時制",
-  "board.q.whichTense": "この文の時制は？"
+  "board.q.whichTense": "この文の時制は？",
+  "board.q.listenSound": "この単語を聞いて、最初の音はどれ？"
 };

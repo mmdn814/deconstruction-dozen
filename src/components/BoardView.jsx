@@ -178,7 +178,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
   const [correct, setCorrect] = useState(0);
   const q = questions[i];
   useEffect(() => {
-    if (q?.audio && (q.kind === 'listenKana' || q.kind === 'listenWord')) {
+    if (q?.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound')) {
       const id = setTimeout(() => playJa(q.speak, q.audio), 250);
       return () => clearTimeout(id);
     }
@@ -228,7 +228,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
           )}
         </div>
       )}
-      {q.audio && (q.kind === 'listenKana' || q.kind === 'listenWord') && (
+      {q.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound') && (
         <div className="flex justify-center gap-2 my-3">
           <button type="button" onClick={() => playJa(q.speak, q.audio)} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-700 text-sm font-bold">
             <Volume2 className="w-4 h-4" /> {t('game.replay')}

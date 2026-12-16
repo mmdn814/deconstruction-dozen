@@ -8,6 +8,8 @@
 
 const L = (zh, ja, es) => ({ zh, ja, es });
 const ipa = (sym, zh, ja, es) => ({ w: `/${sym}/`, audio: `audio/ipa/${sym}_isolation.mp3`, gloss: L(zh, ja, es) });
+// 辅音单独合成读不准（常带上元音），所以辅音播放以它开头的例词；ŋ 在词尾，只出看音标题
+const cons = (sym, ex, zh, ja, es, extra = {}) => ({ w: `/${sym}/`, ex, gloss: L(zh, ja, es), ...extra });
 const pair = (w, alt) => ({ w, alts: [alt] });
 const words = (...ws) => ws.map((w) => ({ w }));
 
@@ -170,7 +172,8 @@ export const EN_BOARD_1 = {
             '把手放在喉咙上：发 /p/、/t/、/k/、/f/、/s/ 喉咙不振动，是清音；发 /b/、/d/、/g/、/v/、/z/ 喉咙振动，是浊音。每一对口型一样，只差振不振动。',
             'のどに手を当てて：/p/ /t/ /k/ /f/ /s/ はのどがふるえない無声音、/b/ /d/ /g/ /v/ /z/ はふるえる有声音。各組は口の形が同じで、ふるえるかどうかだけが違います。',
             'Pon la mano en la garganta: con /p/ /t/ /k/ /f/ /s/ no vibra (sordas); con /b/ /d/ /g/ /v/ /z/ vibra (sonoras). Cada pareja tiene la misma posición de la boca; solo cambia la vibración.'
-          )
+          ),
+          examples: [{ word: 'pen', gloss: L('pen：开头是 /p/（清）', 'pen：最初は /p/（無声）', 'pen: empieza por /p/ (sorda)') }, { word: 'bed', gloss: L('bed：开头是 /b/（浊）', 'bed：最初は /b/（有声）', 'bed: empieza por /b/ (sonora)') }]
         },
         {
           obj: 'others',
@@ -194,26 +197,26 @@ export const EN_BOARD_1 = {
       ],
       groups: {
         voiced: [
-          ipa('p', 'pen 的 p（清）', 'pen の p（無声）', 'la p de pen (sorda)'),
-          ipa('b', 'bed 的 b（浊）', 'bed の b（有声）', 'la b de bed (sonora)'),
-          ipa('t', 'ten 的 t（清）', 'ten の t（無声）', 'la t de ten (sorda)'),
-          ipa('d', 'dog 的 d（浊）', 'dog の d（有声）', 'la d de dog (sonora)'),
-          ipa('k', 'cat 的 c（清）', 'cat の c（無声）', 'la c de cat (sorda)'),
-          ipa('g', 'go 的 g（浊）', 'go の g（有声）', 'la g de go (sonora)'),
-          ipa('f', 'fish 的 f（清）', 'fish の f（無声）', 'la f de fish (sorda)'),
-          ipa('v', 'very 的 v（浊）', 'very の v（有声）', 'la v de very (sonora)'),
-          ipa('s', 'see 的 s（清）', 'see の s（無声）', 'la s de see (sorda)'),
-          ipa('z', 'zoo 的 z（浊）', 'zoo の z（有声）', 'la z de zoo (sonora)')
+          cons('p', 'pen', 'pen 的 p（清）', 'pen の p（無声）', 'la p de pen (sorda)'),
+          cons('b', 'bed', 'bed 的 b（浊）', 'bed の b（有声）', 'la b de bed (sonora)'),
+          cons('t', 'ten', 'ten 的 t（清）', 'ten の t（無声）', 'la t de ten (sorda)'),
+          cons('d', 'dog', 'dog 的 d（浊）', 'dog の d（有声）', 'la d de dog (sonora)'),
+          cons('k', 'cat', 'cat 的 c（清）', 'cat の c（無声）', 'la c de cat (sorda)'),
+          cons('g', 'go', 'go 的 g（浊）', 'go の g（有声）', 'la g de go (sonora)'),
+          cons('f', 'fish', 'fish 的 f（清）', 'fish の f（無声）', 'la f de fish (sorda)'),
+          cons('v', 'very', 'very 的 v（浊）', 'very の v（有声）', 'la v de very (sonora)'),
+          cons('s', 'see', 'see 的 s（清）', 'see の s（無声）', 'la s de see (sorda)'),
+          cons('z', 'zoo', 'zoo 的 z（浊）', 'zoo の z（有声）', 'la z de zoo (sonora)')
         ],
         others: [
-          ipa('θ', 'think 的 th（清）', 'think の th（無声）', 'la th de think (sorda)'),
-          ipa('ð', 'this 的 th（浊）', 'this の th（有声）', 'la th de this (sonora)'),
-          ipa('r', 'red 的 r', 'red の r', 'la r de red'),
-          ipa('l', 'light 的 l', 'light の l', 'la l de light'),
-          ipa('w', 'wet 的 w', 'wet の w', 'la w de wet'),
-          ipa('ŋ', 'sing 的 ng', 'sing の ng', 'la ng de sing'),
-          ipa('ʃ', 'ship 的 sh', 'ship の sh', 'la sh de ship'),
-          ipa('tʃ', 'chair 的 ch', 'chair の ch', 'la ch de chair')
+          cons('θ', 'think', 'think 的 th（清）', 'think の th（無声）', 'la th de think (sorda)'),
+          cons('ð', 'this', 'this 的 th（浊）', 'this の th（有声）', 'la th de this (sonora)'),
+          cons('r', 'red', 'red 的 r', 'red の r', 'la r de red'),
+          cons('l', 'light', 'light 的 l', 'light の l', 'la l de light'),
+          cons('w', 'wet', 'wet 的 w', 'wet の w', 'la w de wet'),
+          cons('ŋ', 'sing', 'sing 的 ng', 'sing の ng', 'la ng de sing', { noListen: true }),
+          cons('ʃ', 'ship', 'ship 的 sh', 'ship の sh', 'la sh de ship'),
+          cons('tʃ', 'chair', 'chair 的 ch', 'chair の ch', 'la ch de chair')
         ],
         pairs: [pair('pig', 'big'), pair('big', 'pig'), pair('sink', 'think'), pair('think', 'sink'), pair('light', 'right'), pair('right', 'light')]
       },

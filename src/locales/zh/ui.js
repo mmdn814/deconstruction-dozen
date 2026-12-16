@@ -706,5 +706,6 @@ export default {
   "board.obj.tense.build": "看意思，在几种时态里选出对的句子",
   "board.obj.tense.listen": "听句子，选出听到的那一种时态",
   "board.obj.finalTense": "12 金句的时态",
-  "board.q.whichTense": "这句是什么时态？"
+  "board.q.whichTense": "这句是什么时态？",
+  "board.q.listenSound": "听这个词，开头是哪个音？"
 };

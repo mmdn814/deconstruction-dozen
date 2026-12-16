@@ -707,5 +707,6 @@ export default {
   "board.obj.tense.build": "From the meaning, pick the sentence in the right tense",
   "board.obj.tense.listen": "Listen and pick the tense you hear",
   "board.obj.finalTense": "Tenses of the 12 key sentences",
-  "board.q.whichTense": "Which tense is this sentence?"
+  "board.q.whichTense": "Which tense is this sentence?",
+  "board.q.listenSound": "Listen to the word. Which sound does it start with?"
 };
