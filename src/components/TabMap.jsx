@@ -386,7 +386,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
   const J = useMemo(() => applyOverlay({ ...JA_RAW }, getPack(native, 'langMap')?.ja), [native]);
   const esSpec = useMemo(() => applyOverlay(MAP_ES, getPack(native, 'langMap')?.es), [native]);
   const enSpec = useMemo(() => applyOverlay(MAP_EN, getPack(native, 'langMap')?.en), [native]);
-  const ptSpec = MAP_PT;
+  const ptSpec = useMemo(() => applyOverlay(MAP_PT, getPack(native, 'langMap')?.pt), [native]);
   const zData = useMemo(() => localizeData(zeroToOneDataByLang, 'zeroToOne', native), [native]);
   const mapCtx = useMemo(() => ({ J, t }), [J, t]);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
@@ -495,7 +495,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     }
 
     return list;
-  }, [targetLang, langConfig.speechLang, J, esSpec, enSpec, zData, t]);
+  }, [targetLang, langConfig.speechLang, J, esSpec, enSpec, ptSpec, zData, t]);
 
   useEffect(() => {
     if (player.isPlaying && player.currentItem) {

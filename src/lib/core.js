@@ -50,14 +50,13 @@ export const LANGUAGE_CONFIG = {
     flag: '🇪🇸',
     title: 'Español'
   },
-  // 巴西葡语：讲解只写了中文，所以只给中文母语开放（natives）。tabs 可以限制建设中的语言只显示部分页面
+  // 可选字段：natives 限制哪些母语能学（讲解没翻完时用），tabs 限制建设中的语言只显示部分页面
   pt: {
     code: 'pt',
     speechLang: 'pt-BR',
     name: '葡萄牙语',
     flag: '🇧🇷',
-    title: 'Português',
-    natives: ['zh']
+    title: 'Português'
   }
 };
 /** 某个母语能不能学这门语言（没写 natives 的语言所有母语都能学） */

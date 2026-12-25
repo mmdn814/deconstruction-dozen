@@ -10,7 +10,8 @@ const s = (lit, nat, mapping, trap, workplaceCn) => ({
   workplaceCn,
   cn: nat.join(' ')
 });
-const items = (rows) => rows.map(([tip, sampleCn, sub]) => (sub ? { tip, sampleCn, sub } : { tip, sampleCn }));
+// 第 4 项可选：替换中文的格子标签（如「词尾 -e」）
+const items = (rows) => rows.map(([tip, sampleCn, sub, char]) => ({ tip, sampleCn, ...(sub ? { sub } : {}), ...(char ? { char } : {}) }));
 const glosses = (list) => list.map((cn) => ({ cn }));
 const pair = (list) => list.map((g) => [null, g]);
 
@@ -30,8 +31,8 @@ export default {
           ['Wide, rounded "o" as in "law"', 'grandma', '/ɔ/ (open o)'],
           ['Tight, rounded "o" (no glide)', 'grandpa', '/o/ (closed o)'],
           ['"oo" as in "food"', 'everything', '/u/'],
-          ['Unstressed final e sounds like "ee"', 'name', 'sounds /i/'],
-          ['Unstressed final o sounds like "oo"', 'book', 'sounds /u/'],
+          ['Unstressed final e sounds like "ee"', 'name', 'sounds /i/', 'final -e'],
+          ['Unstressed final o sounds like "oo"', 'book', 'sounds /u/', 'final -o'],
           ['Two vowels gliding together', 'money', 'ay / oh']
         ])
       },
@@ -57,14 +58,14 @@ export default {
         items: items([
           ['t before i and final e sounds like "ch"', 'milk', 'sounds "ch"'],
           ['d before i and final e sounds like "j" in "jeep"', 'city', 'sounds "j"'],
-          ['Like English "h", not a trill', 'car', 'sounds "h"'],
-          ['Between vowels: one quick tap, like "tt" in American "water"', 'for; to', 'one tap'],
-          ['Light "h" or almost silent', 'to speak', 'light h / silent'],
-          ['Sounds like "w": Brasil → "bra-ZEEW"', 'Brazil', 'sounds "w"'],
+          ['Like English "h", not a trill', 'car', 'sounds "h"', 'initial r / rr'],
+          ['Between vowels: one quick tap, like "tt" in American "water"', 'for; to', 'one tap', 'middle r'],
+          ['Light "h" or almost silent', 'to speak', 'light h / silent', 'syllable-final r'],
+          ['Sounds like "w": Brasil → "bra-ZEEW"', 'Brazil', 'sounds "w"', 'syllable-final l'],
           ['Like English "sh"', 'key', 'sounds "sh"'],
           ['Like "s" in "measure"', 'people; we', 'sounds "zh"'],
           ['ç is always "s"', 'sugar', '/s/'],
-          ['A single s between vowels is "z"; ss is "s"', 'table', '/z/'],
+          ['A single s between vowels is "z"; ss is "s"', 'table', '/z/', 's between vowels'],
           ['Always silent', 'hotel', 'silent'],
           ['The u in que / qui, gue / gui is usually silent', 'cheese', 'u silent']
         ])

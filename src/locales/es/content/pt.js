@@ -10,7 +10,8 @@ const s = (lit, nat, mapping, trap, workplaceCn) => ({
   workplaceCn,
   cn: nat.join(' ')
 });
-const items = (rows) => rows.map(([tip, sampleCn, sub]) => (sub ? { tip, sampleCn, sub } : { tip, sampleCn }));
+// 第 4 项可选：替换中文的格子标签（如「词尾 -e」）
+const items = (rows) => rows.map(([tip, sampleCn, sub, char]) => ({ tip, sampleCn, ...(sub ? { sub } : {}), ...(char ? { char } : {}) }));
 const glosses = (list) => list.map((cn) => ({ cn }));
 const pair = (list) => list.map((g) => [null, g]);
 
@@ -30,8 +31,8 @@ export default {
           ['«o» muy abierta y redondeada', 'abuela', '/ɔ/ (o abierta)'],
           ['«o» cerrada, labios apretados', 'abuelo', '/o/ (o cerrada)'],
           ['«u» como en español', 'todo', '/u/'],
-          ['La e átona final suena «i»', 'nombre', 'suena /i/'],
-          ['La o átona final suena «u»', 'libro', 'suena /u/'],
+          ['La e átona final suena «i»', 'nombre', 'suena /i/', 'e final'],
+          ['La o átona final suena «u»', 'libro', 'suena /u/', 'o final'],
           ['Dos vocales que se deslizan juntas', 'dinero', 'ei / ou']
         ])
       },
@@ -57,14 +58,14 @@ export default {
         items: items([
           ['La t ante i y e final suena «ch»', 'leche', 'suena «ch»'],
           ['La d ante i y e final suena como «y» en «yo» (rioplatense «ll»)', 'ciudad', 'suena «dy»'],
-          ['Como una «j» suave, no vibrante', 'coche', 'suena «j» suave'],
-          ['Entre vocales: un solo toque, como la r de «pero»', 'para', 'un toque'],
-          ['«j» muy suave o casi muda', 'hablar', 'suave / muda'],
-          ['Suena «u»: Brasil → «bra-SIU»', 'Brasil', 'suena «u»'],
+          ['Como una «j» suave, no vibrante', 'coche', 'suena «j» suave', 'r inicial / rr'],
+          ['Entre vocales: un solo toque, como la r de «pero»', 'para', 'un toque', 'r intermedia'],
+          ['«j» muy suave o casi muda', 'hablar', 'suave / muda', 'r final de sílaba'],
+          ['Suena «u»: Brasil → «bra-SIU»', 'Brasil', 'suena «u»', 'l final de sílaba'],
           ['Como «sh» en inglés', 'llave', 'suena «sh»'],
           ['Como la «ll» rioplatense sonora («yo» en Buenos Aires)', 'gente; nosotros', 'suena «zh»'],
           ['La ç siempre suena «s»', 'azúcar', '/s/'],
-          ['Una s entre vocales suena «z» sonora; ss suena «s»', 'mesa', '/z/'],
+          ['Una s entre vocales suena «z» sonora; ss suena «s»', 'mesa', '/z/', 's entre vocales'],
           ['Siempre muda, como en español', 'hotel', 'muda'],
           ['En que / qui, gue / gui la u no suena, como en español', 'queso', 'u muda']
         ])

@@ -1,17 +1,25 @@
 // 葡语（巴西）棋盘①「30 天读懂葡语」：规则和其他棋盘一样（讲 → 练 → 复习 → 考试，答对 80% 前进，考不过退回上一格）。
 // 发音占第 2–3 格（口元音、鼻元音和重音；巴西口音的辅音和 r / rr），重点放在单词、
 // 句子结构（骨架句：ser、阴阳性和单复数、dar 的变位、宾语代词放在动词前）和时态（12 金句）。
-// 目前只给中文母语开放，文字只写中文：{ zh }。
+// 文字按中文写，英 / 日 / 西译文在 pt1Text.js 里按中文原文查表（L 会自动带上）。
 // 单词课只写葡语单词：释义、录音和复习卡都从葡语词库里自动取。
+import { PT1_TEXT } from './pt1Text.js';
 
-const L = (zh) => ({ zh });
+const L = (zh) => ({ zh, ...(PT1_TEXT[zh] || {}) });
 const vowel = (sym, cat, i, zh) => ({ w: `/${sym}/`, audio: `audio/phonemes/pt/${cat}_${i}.mp3`, gloss: L(zh) });
 const cons = (sym, ex, zh) => ({ w: `/${sym}/`, ex, gloss: L(zh) });
 const pair = (w, alt, zh) => ({ w, alts: [alt], gloss: L(zh) });
 const words = (...ws) => ws.map((w) => ({ w }));
 const BUILD = { obj: 'build', title: L('动手换词造句'), body: L('至少造对 5 个不同的句子再进入练习。') };
 const BUILD_Q = { obj: 'build', title: L('动手换词造问句'), body: L('至少造对 5 个不同的问句再进入练习。') };
-const BUILD_B = (what) => ({ obj: 'build', title: L(`换词造句（${what}）`), body: L('至少造对 5 个不同的句子再进入练习。') });
+const BUILD_B = (what) => {
+  const w = PT1_TEXT[what] || {};
+  return {
+    obj: 'build',
+    title: { zh: `换词造句（${what}）`, en: `Build sentences (${w.en})`, ja: `入れ替えて作文（${w.ja}）`, es: `Construye frases (${w.es})` },
+    body: L('至少造对 5 个不同的句子再进入练习。')
+  };
+};
 
 export const PT_BOARD_1 = {
   id: 'pt-1',
