@@ -1,0 +1,147 @@
+eu|私は
+você|あなたは
+ele|彼は
+ela|彼女は
+ele (coisa)|それは
+nós|私たちは
+eles|彼らは
+vocês|あなたたちは
+me|私を；私に
+o (pronome)|彼を；彼に
+a (pronome)|彼女を；彼女に
+nos|私たちを；私たちに
+os (pronome)|彼らを；彼らに
+meu|私の
+teu|あなたの
+seu|彼の
+nosso|私たちの
+deles|彼らの
+o meu|私のもの
+o teu|あなたのもの
+eu mesmo|私自身
+todos|みんな
+alguém|だれか
+ninguém|だれも〜ない
+algo|何か
+nada|何も〜ない
+tudo|すべて
+qualquer coisa|何でも
+isto|これ
+isso|あれ；それ
+estes|これら
+esses|あれら
+aqui|ここ
+ali|そこ
+lá|あそこ
+em algum lugar|どこか
+em todo lugar|どこでも
+em lugar nenhum|どこにも〜ない
+o que|何
+quem|だれ
+onde|どこ
+quando|いつ
+por quê|なぜ
+como|どうやって
+qual|どれ
+de quem|だれの
+quanto|いくら（量）
+quantos|いくつ
+o|その（定冠詞）
+um (artigo)|ひとつの（不定冠詞）
+alguns|いくつかの
+algum|どんな〜でも
+cada|それぞれの
+cada um|すべての（ひとつひとつ）
+ambos|両方の
+todo o|全部の
+outro|ほかの
+mais um|もうひとつの
+mesmo|同じ
+tal|そのような
+e|と；そして
+ou|または
+mas|しかし
+porque|なぜなら
+por isso|だから
+se|もし
+quando (conj.)|〜するとき
+enquanto|〜する間；一方で
+embora|〜だけれども
+do que|〜より
+como (conj.)|〜のように；〜として
+que|〜ということ（節をつなぐ）
+então|それから；それでは
+também|〜も
+além disso|〜も；そのうえ
+tampouco|〜も（否定文で）
+não (adv.)|〜ない
+nunca|決して〜ない
+só|〜だけ
+justamente|ちょうど；ただ
+até mesmo|〜さえ
+ainda|まだ（今も）
+já|もう；すでに
+ainda (aún)|まだ（否定・疑問）
+de novo|また；もう一度
+em|〜の中に
+sobre|〜の上に
+a|〜で（地点）
+rumo a|〜へ
+desde|〜から
+de|〜の
+com|〜と；〜で（道具）
+sem|〜なしで
+para|〜のために；〜に
+por|〜によって；〜で（交通手段）
+a respeito de|〜について
+entre|（2 つ）の間に
+no meio de|（3 つ以上）の中で
+antes de|〜の前に
+depois de|〜の後に
+durante|〜の間（期間）
+até|〜まで
+desde que|〜以来
+contra|〜に反対して；〜にもたれて
+através de|〜を通り抜けて
+do outro lado de|〜を横切って；向かい側に
+dentro de|〜の中へ
+fora de|〜の中から外へ
+para cima|上へ
+para baixo|下へ
+em cima de|〜の上方に
+embaixo de|〜の下に
+perto de|〜の近くに
+longe de|〜から遠く
+ao lado de|〜のとなりに
+na frente de|〜の前に（場所）
+atrás de|〜のうしろに
+dentro|内側
+fora|外側
+em volta de|〜のまわりに
+ao longo de|〜に沿って
+em direção a|〜の方へ
+de acordo com|〜によると
+em vez de|〜の代わりに
+por causa de|〜のせいで
+ser|〜である
+estar|（状態・場所に）ある；いる
+ter|持っている
+fazer|する
+poder|できる
+dever|〜しなければならない
+querer|欲しい
+precisar|必要とする
+tem (existe)|〜がある（存在）
+a coisa|もの；こと
+a maneira|方法；道
+o lugar|場所
+a parte|部分
+o tipo|種類
+o lado|側
+o topo|上部
+o fundo|底
+o meio|真ん中
+a frente|前
+a parte de trás|後ろ
+a esquerda|左
+a direita|右

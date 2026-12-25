@@ -1,0 +1,81 @@
+a doença|病気
+o resfriado|かぜ
+a gripe|インフルエンザ
+a febre|熱
+a tosse|せき
+o espirro|くしゃみ
+a dor de cabeça|頭痛
+a dor de estômago|腹痛
+a dor de dente|歯痛
+a dor de garganta|のどの痛み
+a diarreia|下痢
+a náusea|吐き気
+a tontura|めまい
+a lesão|けが
+a ferida|傷
+a queimadura|やけど
+a fratura|骨折
+a reação alérgica|アレルギー反応
+o vírus|ウイルス
+a infecção|感染
+o sintoma|症状
+o estado de saúde|体調
+a pressão arterial|血圧
+o termômetro|体温計
+o check-up|健康診断
+o exame médico|検査
+o raio-x|レントゲン
+a injeção|注射
+a cirurgia|手術
+o tratamento|治療
+a prevenção|予防
+a vacina|ワクチン
+o medicamento|薬
+o comprimido|錠剤
+o analgésico|痛み止め
+o antibiótico|抗生物質
+a pomada|ぬり薬
+a atadura|包帯
+o band-aid|ばんそうこう
+a receita médica|処方せん
+o efeito colateral|副作用
+a dose|服用量
+o plano de saúde|健康保険
+a emergência|緊急事態
+o pronto-socorro|救急外来
+a ambulância|救急車
+o paciente|患者
+o dentista|歯医者
+o cirurgião|外科医
+o farmacêutico|薬剤師
+a sala de espera|待合室
+a consulta médica|診察の予約
+a gravidez|妊娠
+a deficiência|障がい
+a vida|命；生活
+a morte|死
+o câncer|がん
+o diabetes|糖尿病
+a depressão|うつ病
+a insônia|不眠症
+a fadiga|疲労
+a dieta|食生活
+a vitamina|ビタミン
+o exercício|運動
+o sono|睡眠
+ficar doente|病気になる
+resfriar-se|かぜをひく
+tossir|せきをする
+espirrar|くしゃみをする
+vomitar|吐く
+sangrar|出血する
+inchar|はれる
+recuperar-se|回復する
+curar|治す
+tomar remédio|薬を飲む
+ir ao médico|医者に診てもらう
+estar internado|入院する
+emagrecer|やせる
+engordar|太る
+estar tonto|めまいがする
+dói aqui|ここが痛いです

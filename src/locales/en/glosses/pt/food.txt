@@ -1,0 +1,146 @@
+a comida|food
+a bebida|drink
+a refeição|meal
+o café da manhã|breakfast
+o almoço|lunch
+o jantar|dinner
+o lanche|snack
+o arroz|rice
+o pão|bread
+o macarrão|noodles
+a massa|pasta
+a carne|meat
+a carne bovina|beef
+a carne de porco|pork
+o frango|chicken
+a carne de cordeiro|lamb
+o peixe|fish
+os frutos do mar|seafood
+o camarão|shrimp
+o caranguejo|crab
+o ovo|egg
+o presunto|ham
+a salsicha|sausage
+o bacon|bacon
+a verdura|vegetable
+a fruta|fruit
+a batata|potato
+o tomate|tomato
+a cebola|onion
+o alho|garlic
+a cenoura|carrot
+o pepino|cucumber
+a alface|lettuce
+o repolho|cabbage
+o espinafre|spinach
+o pimentão|pepper (vegetable)
+a pimenta|chili
+o milho|corn
+o feijão|bean
+a ervilha|pea
+o cogumelo|mushroom
+a abóbora|pumpkin
+a berinjela|eggplant
+a maçã|apple
+a laranja|orange
+a banana|banana
+a uva|grape
+o morango|strawberry
+o limão|lemon
+o pêssego|peach
+a pera|pear
+a melancia|watermelon
+o melão|melon
+o abacaxi|pineapple
+a manga|mango
+a cereja|cherry
+o abacate|avocado
+o coco|coconut
+a noz|nut
+o leite|milk
+o queijo|cheese
+a manteiga|butter
+o iogurte|yogurt
+o creme de leite|cream
+a água|water
+o chá|tea
+o café|coffee
+o suco|juice
+o refrigerante|soda
+a cerveja|beer
+o vinho|wine
+o álcool|alcohol
+o gelo|ice
+o açúcar|sugar
+o sal|salt
+a pimenta-do-reino|pepper (spice)
+o óleo|oil
+o vinagre|vinegar
+o molho|sauce
+o molho de soja|soy sauce
+o mel|honey
+a geleia|jam
+a farinha|flour
+o tempero|spice
+a sopa|soup
+a salada|salad
+o sanduíche|sandwich
+o hambúrguer|hamburger
+a pizza|pizza
+o bife|steak
+o frango frito|fried chicken
+as batatas fritas|french fries
+a omelete|omelet
+o ensopado|stew
+o pastel|pastel (Brazilian fried pastry)
+o bolo|cake
+o biscoito|cookie
+o chocolate|chocolate
+o sorvete|ice cream
+a bala|candy
+a sobremesa|dessert
+a torta|pie
+o sabor|flavor
+o cheiro|smell
+o apetite|appetite
+o ingrediente|ingredient
+a receita|recipe
+a porção|portion
+vegetariano|vegetarian
+congelado|frozen
+assado|roasted
+cozido|boiled
+frito|fried
+grelhado|grilled
+o cereal|cereal
+a torrada|toast
+o atum|tuna
+o salmão|salmon
+a lula|squid
+o polvo|octopus
+o peru|turkey
+a carne de pato|duck meat
+a costela|rib
+a almôndega|meatball
+o tofu|tofu
+a azeitona|olive
+o azeite|olive oil
+a mostarda|mustard
+o ketchup|ketchup
+a maionese|mayonnaise
+a canela|cinnamon
+o gengibre|ginger
+a salsinha|parsley
+a amêndoa|almond
+o amendoim|peanut
+a uva-passa|raisin
+o pudim|pudding
+a rosquinha|donut
+a panqueca|pancake
+a pipoca|popcorn
+a batata chips|chips
+o milk-shake|milkshake
+o chocolate quente|hot chocolate
+a limonada|lemonade
+a água mineral|mineral water
+o cubo de gelo|ice cube

@@ -1,0 +1,118 @@
+a política|la política
+o governo|el gobierno
+a lei|la ley
+a norma|la norma
+o direito|el derecho
+o dever|el deber
+as eleições|las elecciones
+o presidente|el presidente
+o primeiro-ministro|el primer ministro
+o prefeito|el alcalde
+o rei|el rey
+a rainha|la reina
+a população|la población
+a paz|la paz
+a guerra|la guerra
+o exército|el ejército
+o crime|el delito
+o ladrão|el ladrón
+o roubo|el robo
+o golpe|la estafa
+a polícia|la policía
+o tribunal|el tribunal
+o juiz|el juez
+a prisão|la cárcel
+a vítima|la víctima
+a testemunha|el testigo
+a reportagem|el artículo de prensa
+a mídia|los medios de comunicación
+a transmissão|la emisión
+o tema|el tema
+o boato|el rumor
+o fato|el hecho
+a verdade|la verdad
+a mentira|la mentira
+o segredo|el secreto
+a influência|la influencia
+a mudança social|el cambio social
+a crise|la crisis
+o custo de vida|el coste de la vida
+a inflação|la inflación
+as ações|las acciones
+o investimento|la inversión
+a pensão|la pensión
+o seguro|el seguro
+o bem-estar social|el bienestar social
+a pobreza|la pobreza
+a riqueza|la riqueza
+o trâmite|el trámite
+o formulário|el formulario
+o formulário de inscrição|el formulario de solicitud
+o certificado|el certificado
+a carteira de identidade|el documento de identidad
+a autorização de residência|el permiso de residencia
+a autorização de trabalho|el permiso de trabajo
+o registro|el registro
+a data de validade|la fecha de caducidad
+válido|válido
+vencido|caducado
+os dados pessoais|los datos personales
+a data de nascimento|la fecha de nacimiento
+o nome completo|el nombre completo
+o CEP|el código postal
+o correio|el correo
+a carta registrada|el correo certificado
+a transferência bancária|la transferencia bancaria
+a comissão|la comisión
+o saldo|el saldo
+a declaração de imposto de renda|la declaración de la renta
+a infração|la infracción
+a proibição|la prohibición
+a licença oficial|el permiso oficial
+o aviso|la advertencia
+entrada proibida|prohibido el paso
+proibido fumar|prohibido fumar
+as boas maneiras|los modales
+o costume|la costumbre
+o hábito|el hábito
+a tradição|la tradición
+a religião|la religión
+o deus|el dios
+o voluntário|el voluntario
+a organização|la organización
+a associação|la asociación
+o representante|el representante
+a maioria das pessoas|la mayoría de la gente
+a minoria|la minoría
+a liberdade|la libertad
+a igualdade|la igualdad
+a justiça|la justicia
+a segurança|la seguridad
+a violência|la violencia
+o protesto|la protesta
+a manifestação|la manifestación
+o imigrante|el inmigrante
+o refugiado|el refugiado
+a época|la época
+preencher (um formulário)|rellenar
+apresentar (documentos)|presentar
+renovar|renovar
+inscrever-se|inscribirse
+registrar um boletim de ocorrência|denunciar un robo
+pagar impostos|pagar impuestos
+o voto|el voto
+o partido político|el partido político
+a democracia|la democracia
+o parlamento|el parlamento
+o ministro|el ministro
+o embaixador|el embajador
+a nação|la nación
+a bandeira|la bandera
+o hino|el himno
+o controle de fronteira|el control fronterizo
+o número de emergência|el número de emergencias
+os objetos extraviados|los objetos extraviados
+a instituição de caridade|la organización benéfica
+a doação|la donación
+o morador de rua|la persona sin hogar
+a greve geral|la huelga general

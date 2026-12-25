@@ -1,0 +1,113 @@
+o corpo|body
+a cabeça|head
+o rosto|face
+o cabelo|hair
+o olho|eye
+a orelha|ear
+o nariz|nose
+a boca|mouth
+o lábio|lip
+o dente|tooth
+a língua|tongue
+o pescoço|neck
+a garganta|throat
+o ombro|shoulder
+o peito|chest
+as costas|back (body)
+o estômago|stomach
+a barriga|belly
+a cintura|waist
+o braço|arm
+o cotovelo|elbow
+a mão|hand
+o dedo|finger
+a unha|nail
+a perna|leg
+o joelho|knee
+o pé|foot
+o dedo do pé|toe
+a pele|skin
+o osso|bone
+o sangue|blood
+o coração|heart
+o cérebro|brain
+o pulmão|lung
+o músculo|muscle
+a voz|voice
+o fôlego|breath
+o suor|sweat
+a lágrima|tear
+a barba|beard
+o sentimento|feeling
+a emoção|emotion
+o humor|mood
+a mente|mind
+a alma|soul
+a saúde|health
+a força|strength
+a energia|energy
+feliz|happy
+contente|glad
+triste|sad
+zangado|angry
+assustado|afraid
+preocupado|worried
+nervoso|nervous
+tranquilo|calm
+cansado|tired
+com sono|sleepy
+com fome|hungry
+com sede|thirsty
+doente|sick
+saudável|healthy
+forte|strong
+fraco|weak
+surpreso|surprised
+animado|excited
+entediado|bored
+solitário|lonely
+orgulhoso|proud
+envergonhado|ashamed
+ciumento|jealous
+confuso|confused
+decepcionado|disappointed
+satisfeito|satisfied
+relaxado|relaxed
+estressado|stressed
+confortável|comfortable
+dolorido|painful
+o amor|love
+o ódio|hate
+o medo|fear
+a alegria|joy
+a tristeza|sadness
+a raiva|anger
+a esperança|hope
+o sonho|dream
+a dor|pain
+o estresse|stress
+o sorriso|smile
+rir|laugh
+chorar|cry
+sentir|feel
+amar|love
+gostar|like
+odiar|hate
+temer|fear
+preocupar-se|worry
+zangar-se|get angry
+cansar-se|get tired
+descansar|rest
+respirar|breathe
+doer|hurt
+alto|tall
+baixo|short (height)
+gordo|fat
+magro|thin
+jovem|young
+velho|old
+lindo|beautiful
+bonito|handsome
+feio|ugly
+a personalidade|personality
+a aparência|appearance

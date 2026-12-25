@@ -1,0 +1,128 @@
+o emprego|job
+o trabalho|work
+a carreira|career
+a profissão|profession
+o local de trabalho|workplace
+a sede|headquarters
+a filial|branch
+o departamento|department
+as vendas|sales
+o marketing|marketing
+recursos humanos|human resources
+a contabilidade|accounting
+o funcionário|employee
+o empregador|employer
+o colega|colleague
+o gerente|manager
+o diretor|director
+o secretário|secretary
+o assistente|assistant
+o estagiário|intern
+a equipe|team
+o cliente (negócio)|client
+o fornecedor|supplier
+o trabalho de meio período|part-time job
+em tempo integral|full-time
+a reunião|meeting
+a conferência|conference
+a apresentação|presentation
+o projeto|project
+a tarefa|task
+o documento|document
+o relatório|report
+a proposta|proposal
+o plano|plan
+a estratégia|strategy
+o objetivo|goal
+o resultado|result
+a causa|cause
+o problema|problem
+a solução|solution
+a decisão|decision
+a opinião|opinion
+a ideia|idea
+o progresso|progress
+a situação|situation
+a agenda|schedule (work)
+o turno|shift
+as horas extras|overtime
+a viagem de negócios|business trip
+o dia de folga|day off
+a licença|leave
+o trajeto para o trabalho|commute
+o home office|remote work
+a entrevista de emprego|job interview
+o currículo|résumé
+a candidatura|application
+a contratação|hiring
+o treinamento|training
+a experiência|experience
+a habilidade|skill
+a capacidade|ability
+a responsabilidade|responsibility
+o papel (função)|role
+o cargo|position
+a promoção|promotion
+o aumento de salário|raise
+o bônus|bonus
+a remuneração|wage
+a aposentadoria|retirement
+o desemprego|unemployment
+o pedido de demissão|resignation
+a demissão|dismissal
+a greve|strike
+o sindicato|union
+a assinatura|signature
+a cópia|copy
+o arquivo|file
+os dados|data
+o e-mail|email
+o anexo|attachment
+a ligação|phone call
+a mensagem|message
+urgente|urgent
+o negócio|business
+a indústria|industry
+a economia|economy
+o comércio|trade
+a exportação|export
+a importação|import
+a produção|production
+o desenvolvimento|development
+a tecnologia|technology
+a concorrência|competition
+o sucesso|success
+o fracasso|failure
+a vantagem|advantage
+a desvantagem|disadvantage
+a oportunidade|opportunity
+o risco|risk
+o esforço|effort
+contratar|hire
+demitir|fire
+pedir demissão|resign
+aposentar-se|retire
+candidatar-se|apply for
+assinar|sign
+imprimir|print
+copiar|copy
+mandar um e-mail|send an email
+participar de uma reunião|attend a meeting
+estar encarregado|be in charge
+fazer hora extra|work overtime
+fazer uma pausa|take a break
+negociar|negotiate
+investir|invest
+produzir|produce
+lançar|launch
+agendar|schedule
+o prazo de entrega|deadline (work)
+o orçamento do projeto|budget (work)
+a cotação|quote
+o acordo|agreement
+o sócio|partner (business)
+o acionista|shareholder
+a satisfação do cliente|customer satisfaction
+a carga de trabalho|workload
+o desempenho|performance
+o feedback|feedback

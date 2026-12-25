@@ -1,0 +1,146 @@
+a comida|食べ物
+a bebida|飲み物
+a refeição|食事
+o café da manhã|朝食
+o almoço|昼食
+o jantar|夕食
+o lanche|おやつ
+o arroz|ご飯；米
+o pão|パン
+o macarrão|めん
+a massa|パスタ
+a carne|肉
+a carne bovina|牛肉
+a carne de porco|豚肉
+o frango|鶏肉
+a carne de cordeiro|羊肉
+o peixe|魚
+os frutos do mar|シーフード
+o camarão|えび
+o caranguejo|かに
+o ovo|卵
+o presunto|ハム
+a salsicha|ソーセージ
+o bacon|ベーコン
+a verdura|野菜
+a fruta|果物
+a batata|じゃがいも
+o tomate|トマト
+a cebola|たまねぎ
+o alho|にんにく
+a cenoura|にんじん
+o pepino|きゅうり
+a alface|レタス
+o repolho|キャベツ
+o espinafre|ほうれん草
+o pimentão|ピーマン
+a pimenta|とうがらし
+o milho|とうもろこし
+o feijão|豆
+a ervilha|グリーンピース
+o cogumelo|きのこ
+a abóbora|かぼちゃ
+a berinjela|なす
+a maçã|りんご
+a laranja|オレンジ
+a banana|バナナ
+a uva|ぶどう
+o morango|いちご
+o limão|レモン
+o pêssego|もも
+a pera|洋なし
+a melancia|すいか
+o melão|メロン
+o abacaxi|パイナップル
+a manga|マンゴー
+a cereja|さくらんぼ
+o abacate|アボカド
+o coco|ココナッツ
+a noz|ナッツ
+o leite|牛乳
+o queijo|チーズ
+a manteiga|バター
+o iogurte|ヨーグルト
+o creme de leite|クリーム
+a água|水
+o chá|お茶
+o café|コーヒー
+o suco|ジュース
+o refrigerante|炭酸飲料
+a cerveja|ビール
+o vinho|ワイン
+o álcool|アルコール
+o gelo|氷
+o açúcar|砂糖
+o sal|塩
+a pimenta-do-reino|こしょう
+o óleo|油
+o vinagre|酢
+o molho|ソース
+o molho de soja|しょうゆ
+o mel|はちみつ
+a geleia|ジャム
+a farinha|小麦粉
+o tempero|スパイス
+a sopa|スープ
+a salada|サラダ
+o sanduíche|サンドイッチ
+o hambúrguer|ハンバーガー
+a pizza|ピザ
+o bife|ステーキ
+o frango frito|フライドチキン
+as batatas fritas|フライドポテト
+a omelete|オムレツ
+o ensopado|シチュー
+o pastel|パステル（ブラジルの揚げパイ）
+o bolo|ケーキ
+o biscoito|クッキー
+o chocolate|チョコレート
+o sorvete|アイスクリーム
+a bala|あめ
+a sobremesa|デザート
+a torta|パイ
+o sabor|味
+o cheiro|におい
+o apetite|食欲
+o ingrediente|材料
+a receita|レシピ
+a porção|1 人前
+vegetariano|菜食の
+congelado|冷凍の
+assado|ローストした
+cozido|ゆでた
+frito|揚げた
+grelhado|グリルした
+o cereal|シリアル
+a torrada|トースト
+o atum|ツナ
+o salmão|サーモン
+a lula|いか
+o polvo|たこ
+o peru|七面鳥
+a carne de pato|鴨肉
+a costela|スペアリブ
+a almôndega|ミートボール
+o tofu|豆腐
+a azeitona|オリーブ
+o azeite|オリーブオイル
+a mostarda|マスタード
+o ketchup|ケチャップ
+a maionese|マヨネーズ
+a canela|シナモン
+o gengibre|しょうが
+a salsinha|パセリ
+a amêndoa|アーモンド
+o amendoim|ピーナッツ
+a uva-passa|レーズン
+o pudim|プリン
+a rosquinha|ドーナツ
+a panqueca|パンケーキ
+a pipoca|ポップコーン
+a batata chips|ポテトチップス
+o milk-shake|ミルクシェイク
+o chocolate quente|ホットチョコレート
+a limonada|レモネード
+a água mineral|ミネラルウォーター
+o cubo de gelo|角氷

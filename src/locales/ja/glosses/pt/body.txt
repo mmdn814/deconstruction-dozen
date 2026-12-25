@@ -1,0 +1,113 @@
+o corpo|体
+a cabeça|頭
+o rosto|顔
+o cabelo|髪
+o olho|目
+a orelha|耳
+o nariz|鼻
+a boca|口
+o lábio|くちびる
+o dente|歯
+a língua|舌
+o pescoço|首
+a garganta|のど
+o ombro|肩
+o peito|胸
+as costas|背中
+o estômago|胃；おなか
+a barriga|おなか
+a cintura|腰
+o braço|腕
+o cotovelo|ひじ
+a mão|手
+o dedo|指
+a unha|つめ
+a perna|脚
+o joelho|ひざ
+o pé|足
+o dedo do pé|足の指
+a pele|皮膚
+o osso|骨
+o sangue|血
+o coração|心臓
+o cérebro|脳
+o pulmão|肺
+o músculo|筋肉
+a voz|声
+o fôlego|息
+o suor|汗
+a lágrima|涙
+a barba|ひげ
+o sentimento|感情；気持ち
+a emoção|感情
+o humor|気分
+a mente|心；頭
+a alma|魂
+a saúde|健康
+a força|力
+a energia|元気；エネルギー
+feliz|幸せな
+contente|うれしい
+triste|悲しい
+zangado|怒った
+assustado|こわがった
+preocupado|心配した
+nervoso|緊張した
+tranquilo|落ち着いた
+cansado|疲れた
+com sono|眠い
+com fome|おなかがすいた
+com sede|のどが渇いた
+doente|病気の
+saudável|健康な
+forte|強い
+fraco|弱い
+surpreso|驚いた
+animado|わくわくした
+entediado|退屈した
+solitário|さびしい
+orgulhoso|誇りに思う
+envergonhado|恥ずかしい
+ciumento|うらやましい
+confuso|混乱した
+decepcionado|がっかりした
+satisfeito|満足した
+relaxado|リラックスした
+estressado|ストレスがたまった
+confortável|快適な
+dolorido|痛い
+o amor|愛
+o ódio|憎しみ
+o medo|恐れ
+a alegria|喜び
+a tristeza|悲しみ
+a raiva|怒り
+a esperança|希望
+o sonho|夢
+a dor|痛み
+o estresse|ストレス
+o sorriso|ほほえみ
+rir|笑う
+chorar|泣く
+sentir|感じる
+amar|愛する
+gostar|好きだ
+odiar|大きらいだ
+temer|恐れる
+preocupar-se|心配する
+zangar-se|怒る
+cansar-se|疲れる
+descansar|休む
+respirar|呼吸する
+doer|痛む；傷つける
+alto|背が高い
+baixo|背が低い
+gordo|太った
+magro|やせた
+jovem|若い
+velho|年をとった
+lindo|美しい
+bonito|ハンサムな
+feio|醜い
+a personalidade|性格
+a aparência|外見

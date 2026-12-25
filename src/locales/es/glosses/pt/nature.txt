@@ -1,0 +1,128 @@
+o tempo (clima)|el tiempo
+a previsão do tempo|el pronóstico del tiempo
+o sol|el sol
+a chuva|la lluvia
+a neve|la nieve
+o vento|el viento
+a nuvem|la nube
+a tempestade|la tormenta
+o trovão|el trueno
+o relâmpago|el relámpago
+a neblina|la niebla
+o arco-íris|el arcoíris
+o furacão|el huracán
+a enchente|la inundación
+a seca|la sequía
+o clima|el clima
+a umidade|la humedad
+ensolarado|soleado
+nublado|nublado
+chuvoso|lluvioso
+ventoso|ventoso
+úmido|húmedo
+o céu|el cielo
+a lua|la luna
+a estrela|la estrella
+o planeta|el planeta
+a terra|la tierra
+o universo|el universo
+o ar|el aire
+o fogo|el fuego
+a fumaça|el humo
+o solo|el suelo
+a pedra|la piedra
+a rocha|la roca
+a areia|la arena
+a onda|la ola
+a natureza|la naturaleza
+o meio ambiente|el medio ambiente
+a poluição|la contaminación
+a planta|la planta
+a árvore|el árbol
+a flor|la flor
+a grama|la hierba
+a folha|la hoja
+o galho|la rama
+a raiz|la raíz
+a semente|la semilla
+a rosa|la rosa
+o pinheiro|el pino
+o bambu|el bambú
+o animal|el animal
+o cachorro|el perro
+o gato|el gato
+o pássaro|el pájaro
+o cavalo|el caballo
+a vaca|la vaca
+o porco|el cerdo
+a ovelha|la oveja
+a cabra|la cabra
+a galinha|la gallina
+o pato|el pato
+o coelho|el conejo
+o rato|el ratón
+o macaco|el mono
+o urso|el oso
+o lobo|el lobo
+a raposa|el zorro
+o cervo|el ciervo
+o elefante|el elefante
+o leão|el león
+o tigre|el tigre
+o panda|el oso panda
+a cobra|la serpiente
+o sapo|la rana
+a tartaruga|la tortuga
+a baleia|la ballena
+o golfinho|el delfín
+o tubarão|el tiburón
+o inseto|el insecto
+o mosquito|el mosquito
+a mosca|la mosca
+a abelha|la abeja
+a borboleta|la mariposa
+a formiga|la hormiga
+a aranha|la araña
+a barata|la cucaracha
+o animal de estimação|la mascota
+a asa|el ala
+o rabo|la cola
+florescer|florecer
+murchar|marchitarse
+latir|ladrar
+o desastre|el desastre
+a energia (recurso)|la energía
+o metal|el metal
+o ferro|el hierro
+o ouro|el oro
+a prata|la plata
+o vidro|el vidrio
+o plástico|el plástico
+a madeira|la madera
+o nascer do sol|la salida del sol
+o pôr do sol|la puesta de sol
+a sombra|la sombra
+o calor|el calor
+o frio|el frío
+o gelo (natural)|el hielo natural
+a geada|la escarcha
+o granizo|el granizo
+a brisa|la brisa
+a maré|la marea
+o vulcão|el volcán
+a selva|la selva
+o pântano|el pantano
+o riacho|el arroyo
+a lagoa|el estanque
+o penhasco|el acantilado
+o pico|el pico
+a lama|el barro
+a pena|la pluma
+o pelo|el pelaje
+o chifre|el cuerno
+o ninho|el nido
+a gaiola|la jaula
+a árvore frutífera|el árbol frutal
+o arbusto|el arbusto
+o espinho|la espina
+a colheita|la cosecha

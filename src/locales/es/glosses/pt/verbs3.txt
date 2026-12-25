@@ -1,0 +1,120 @@
+pensar|pensar
+acreditar|creer
+saber|saber
+conhecer|conocer
+compreender|comprender
+perceber|darse cuenta
+notar|notar
+imaginar|imaginar
+adivinhar|adivinar
+duvidar|dudar
+supor|suponer
+esperar que|esperar que
+ter esperança|tener esperanza
+desejar|desear
+sonhar|soñar
+planejar|planear
+ter a intenção|tener la intención
+preferir|preferir
+comparar|comparar
+julgar|juzgar
+concordar|estar de acuerdo
+discordar|no estar de acuerdo
+aceitar|aceptar
+recusar|rechazar
+permitir|permitir
+proibir|prohibir
+prometer|prometer
+jurar|jurar
+mentir|mentir
+enganar|engañar
+confiar|confiar
+respeitar|respetar
+admirar|admirar
+perdoar|perdonar
+culpar|culpar
+elogiar|elogiar
+repreender|regañar
+reclamar|quejarse
+discutir|discutir
+brigar|pelear
+conversar|conversar
+bater papo|charlar
+debater|debatir
+sugerir|sugerir
+recomendar|recomendar
+aconselhar|aconsejar
+advertir|advertir
+fazer lembrar|hacer recordar
+informar|informar
+anunciar|anunciar
+relatar|reportar
+descrever|describir
+mencionar|mencionar
+repetir|repetir
+traduzir|traducir
+pronunciar|pronunciar
+soletrar|deletrear
+significar|significar
+expressar|expresar
+comunicar|comunicar
+contatar|contactar
+responder (mensagem)|contestar
+solicitar|solicitar
+exigir|exigir
+oferecer|ofrecer
+propor|proponer
+convencer|convencer
+encorajar|animar
+apoiar|apoyar
+cooperar|cooperar
+competir|competir
+comparecer|asistir
+participar|participar
+organizar|organizar
+gerenciar|gestionar
+liderar|dirigir
+obedecer|obedecer
+resolver|resolver
+descobrir|descubrir
+inventar|inventar
+criar (algo novo)|crear
+projetar|diseñar
+pesquisar|investigar
+analisar|analizar
+testar|poner a prueba
+provar (demonstrar)|probar
+confirmar|confirmar
+corrigir|corregir
+errar|equivocarse
+conseguir fazer|lograr
+desistir|rendirse
+esforçar-se|esforzarse
+desafiar|desafiar
+atingir (um objetivo)|conseguir
+vivenciar|experimentar
+aproveitar|disfrutar
+sofrer|sufrir
+suportar|soportar
+arrepender-se|arrepentirse
+sentir falta|echar de menos
+importar-se|importar
+incomodar-se|molestar
+incomodar|incomodar
+surpreender|sorprender
+assustar|asustar
+divertir|divertir
+acostumar-se|acostumbrarse
+prestar atenção|prestar atención
+concentrar-se|concentrarse
+ignorar|ignorar
+fingir|fingir
+comportar-se|comportarse
+tratar|tratar
+proteger|proteger
+defender|defender
+atacar|atacar
+castigar|castigar
+votar|votar
+rezar|rezar
+celebrar|celebrar

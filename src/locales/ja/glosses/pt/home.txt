@@ -1,0 +1,107 @@
+o cômodo|部屋
+o apartamento (imóvel)|アパート（の部屋）
+a quitinete|ワンルーム
+o aluguel|家賃
+o inquilino|借り主
+o contrato|契約
+a caução|敷金
+a imobiliária|不動産屋
+mobiliado|家具つきの
+as contas de consumo|光熱費
+a mudança|引っ越し
+a sala de estar|リビング
+o quarto|寝室
+a sala de jantar|ダイニング
+o banheiro (da casa)|浴室
+a varanda|ベランダ
+a garagem|ガレージ
+o quintal|庭
+o sótão|屋根裏部屋
+a porta|ドア
+a janela|窓
+a parede|壁
+o chão|床
+o teto|天井
+a chave|鍵
+a fechadura|錠
+a campainha|玄関のチャイム
+a caixa de correio|郵便受け
+os móveis|家具
+a escrivaninha|机
+a cadeira|いす
+o sofá|ソファ
+a poltrona|ひじかけいす
+a cama|ベッド
+o colchão|マットレス
+o travesseiro|まくら
+o cobertor|毛布
+o lençol|シーツ
+o guarda-roupa|洋服ダンス
+a gaveta|引き出し
+a prateleira|棚
+a estante|本棚
+o espelho|鏡
+a luminária|ランプ
+a luz|明かり；電気
+a cortina|カーテン
+o tapete|じゅうたん
+o quadro|絵
+o vaso|花びん
+o interruptor|スイッチ
+a tomada|コンセント
+a pilha|電池
+o eletrodoméstico|家電
+a geladeira|冷蔵庫
+o freezer|冷凍庫
+o forno|オーブン
+o fogão|コンロ
+a máquina de lavar|洗濯機
+a secadora|乾燥機
+a lava-louças|食器洗い機
+o aspirador de pó|掃除機
+o ar-condicionado|エアコン
+o aquecimento|暖房
+o ventilador|扇風機
+a televisão|テレビ
+o secador de cabelo|ドライヤー
+o ferro de passar|アイロン
+a pia|流し
+a torneira|蛇口
+a banheira|浴槽
+o chuveiro|シャワー
+o vaso sanitário|便器
+o gás|ガス
+a eletricidade|電気
+a conta de água|水道料金の請求書
+o lixo|ごみ
+a lixeira|ごみ箱
+a reciclagem|リサイクル
+as tarefas domésticas|家事
+a limpeza|掃除
+a roupa suja|洗濯物
+a poeira|ほこり
+o barulho|騒音
+o vazamento|水漏れ
+o defeito|故障
+o apagão|停電
+o incêndio|火事
+o terremoto|地震
+o encanador|配管工
+o eletricista|電気工事士
+o porteiro|ドアマン
+o síndico|管理人
+o vizinho de cima|上の階の住人
+morar sozinho|ひとり暮らしをする
+dividir apartamento|ルームシェアをする
+instalar-se|入居する
+varrer|（ほうきで）掃く
+passar pano|モップをかける
+lavar a louça|皿を洗う
+lavar a roupa|洗濯をする
+estender a roupa|洗濯物を干す
+arrumar a cama|ベッドを整える
+levar o lixo para fora|ごみを出す
+aconchegante|居心地のいい
+espaçoso|広々とした
+barulhento (lugar)|うるさい
+iluminado|日当たりのいい

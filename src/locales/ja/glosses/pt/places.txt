@@ -1,0 +1,125 @@
+a cidade|都市
+a cidadezinha|町
+a aldeia|村
+a capital|首都
+o país|国
+o campo|田舎
+a região|地方
+o estado|州；国家
+a província|省；県
+o bairro|近所
+o centro|中心街
+a periferia|郊外
+o mundo|世界
+o continente|大陸
+Ásia|アジア
+Europa|ヨーロッパ
+América|アメリカ大陸
+África|アフリカ
+China|中国
+Japão|日本
+Espanha|スペイン
+México|メキシコ
+Estados Unidos|アメリカ合衆国
+Inglaterra|イングランド
+França|フランス
+Alemanha|ドイツ
+o prédio|建物
+a casa|家（建物）
+o lar|家；自宅
+o apartamento|アパート；マンション
+o escritório|事務所
+a empresa|会社
+a fábrica|工場
+a escola|学校
+a universidade|大学
+o hospital|病院
+a clínica|診療所
+os correios|郵便局
+a delegacia|警察署
+o corpo de bombeiros|消防署
+a prefeitura|市役所
+a embaixada|大使館
+a biblioteca|図書館
+o museu|博物館；美術館
+a galeria|画廊
+o teatro|劇場
+o cinema|映画館
+o parque|公園
+a praça|広場
+o zoológico|動物園
+o aquário|水族館
+o parque de diversões|遊園地
+o estádio|スタジアム
+a academia|ジム
+a piscina|プール
+a igreja|教会
+o templo|寺
+o castelo|城
+o palácio|宮殿
+a torre|塔
+o monumento|記念碑
+o hotel|ホテル
+o albergue|ゲストハウス
+o salão de beleza|美容院
+a lavanderia|クリーニング店
+a fazenda|農場
+o jardim|庭
+a praia|ビーチ
+o mar|海
+o oceano|大洋
+a montanha|山
+a colina|丘
+o rio|川
+o lago|湖
+a ilha|島
+a floresta|森
+o deserto|砂漠
+o vale|谷
+a costa|海岸
+o prado|畑；野原
+a caverna|洞窟
+a cachoeira|滝
+a recepção|受付；フロント
+o saguão|ロビー
+as escadas|階段
+o corredor|廊下
+o andar|階
+o térreo|1 階
+o porão|地下
+o telhado|屋根
+a saída de emergência|非常口
+os banheiros|トイレ
+o ponto de referência|ランドマーク
+a atração turística|観光名所
+a vista|眺め
+a paisagem|風景
+a fronteira|国境
+a zona|地域
+o espaço|空間
+a localização|位置
+a cidade natal|故郷
+Itália|イタリア
+Portugal|ポルトガル
+Rússia|ロシア
+Índia|インド
+Coreia|韓国
+Brasil|ブラジル
+Argentina|アルゼンチン
+Canadá|カナダ
+Austrália|オーストラリア
+Londres|ロンドン
+Madri|マドリード
+Nova York|ニューヨーク
+Tóquio|東京
+Pequim|北京
+a banca de jornal|売店；キオスク
+o parquinho|（子どもの）遊び場
+o cemitério|墓地
+a feira|市の立つ広場
+o cais|波止場
+o farol|灯台
+a fonte|噴水
+a estátua|像
+as ruínas|遺跡
+o centro histórico|旧市街

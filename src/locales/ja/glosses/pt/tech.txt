@@ -1,0 +1,91 @@
+o telefone|電話
+o celular|携帯電話
+o smartphone|スマートフォン
+o computador|パソコン
+o notebook|ノートパソコン
+o tablet|タブレット
+a tela|画面
+o teclado|キーボード
+o mouse|マウス
+a impressora|プリンター
+a câmera|カメラ
+os fones de ouvido|ヘッドホン
+a caixa de som|スピーカー
+o microfone|マイク
+o cabo|ケーブル
+a energia elétrica|電源
+a internet|インターネット
+a rede|ネットワーク
+o wi-fi|Wi-Fi
+o sinal|電波
+o site|ウェブサイト
+a página da web|ウェブページ
+o aplicativo|アプリ
+o software|ソフトウェア
+o programa|プログラム
+o sistema|システム
+a conta de usuário|アカウント
+o nome de usuário|ユーザー名
+a senha|パスワード
+o PIN|暗証番号
+as configurações|設定
+a busca|検索
+o link|リンク
+o download|ダウンロード
+a atualização|アップデート
+o backup|バックアップ
+o armazenamento|保存容量
+a memória|メモリ
+a pasta|フォルダ
+a mensagem de texto|ショートメッセージ
+a notificação|通知
+o número de telefone|電話番号
+o endereço de e-mail|メールアドレス
+o contato|連絡先
+o vídeo|動画
+a imagem|画像
+o áudio|音声
+a gravação|録音
+as redes sociais|SNS
+a publicação|投稿
+o comentário|コメント
+o seguidor|フォロワー
+o blog|ブログ
+on-line|オンライン
+off-line|オフライン
+o QR code|QR コード
+o erro|エラー
+o bug|バグ
+a função|機能
+a máquina|機械
+o robô|ロボット
+a inteligência artificial|人工知能
+digital|デジタルの
+sem fio|無線の
+o chip|SIM カード
+o plano de dados|データプラン
+telefonar|電話をかける
+desligar o telefone|電話を切る
+mandar uma mensagem|メッセージを送る
+carregar (bateria)|充電する
+ligar (aparelho)|電源を入れる
+reiniciar|再起動する
+fazer login|ログインする
+sair (da conta)|ログアウトする
+cadastrar-se|登録する
+pesquisar na internet|検索する
+clicar|クリックする
+digitar|入力する
+salvar|保存する
+apagar|削除する
+baixar|ダウンロードする
+fazer upload|アップロードする
+instalar|インストールする
+atualizar|更新する
+conectar|接続する
+desconectar|切断する
+escanear|スキャンする
+gravar|録画する；録音する
+tirar uma foto|写真を撮る
+compartilhar um link|リンクを共有する
+não funciona|動きません

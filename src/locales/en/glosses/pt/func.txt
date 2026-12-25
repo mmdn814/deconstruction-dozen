@@ -1,0 +1,147 @@
+eu|I
+você|you
+ele|he
+ela|she
+ele (coisa)|it
+nós|we
+eles|they
+vocês|you all
+me|me
+o (pronome)|him
+a (pronome)|her
+nos|us
+os (pronome)|them
+meu|my
+teu|your
+seu|his
+nosso|our
+deles|their
+o meu|mine
+o teu|yours
+eu mesmo|myself
+todos|everyone
+alguém|someone
+ninguém|nobody
+algo|something
+nada|nothing
+tudo|everything
+qualquer coisa|anything
+isto|this
+isso|that
+estes|these
+esses|those
+aqui|here
+ali|there
+lá|over there
+em algum lugar|somewhere
+em todo lugar|everywhere
+em lugar nenhum|nowhere
+o que|what
+quem|who
+onde|where
+quando|when
+por quê|why
+como|how
+qual|which
+de quem|whose
+quanto|how much
+quantos|how many
+o|the
+um (artigo)|a
+alguns|some
+algum|any
+cada|each
+cada um|every
+ambos|both
+todo o|all
+outro|other
+mais um|another
+mesmo|same
+tal|such
+e|and
+ou|or
+mas|but
+porque|because
+por isso|so
+se|if
+quando (conj.)|when (conj.)
+enquanto|while
+embora|although
+do que|than
+como (conj.)|as
+que|that (conj.)
+então|then
+também|also
+além disso|too
+tampouco|either
+não (adv.)|not
+nunca|never
+só|only
+justamente|just
+até mesmo|even
+ainda|still
+já|already
+ainda (aún)|yet
+de novo|again
+em|in
+sobre|on
+a|at
+rumo a|to
+desde|from
+de|of
+com|with
+sem|without
+para|for
+por|by
+a respeito de|about
+entre|between
+no meio de|among
+antes de|before
+depois de|after
+durante|during
+até|until
+desde que|since
+contra|against
+através de|through
+do outro lado de|across
+dentro de|into
+fora de|out of
+para cima|up
+para baixo|down
+em cima de|over
+embaixo de|under
+perto de|near
+longe de|far from
+ao lado de|next to
+na frente de|in front of
+atrás de|behind
+dentro|inside
+fora|outside
+em volta de|around
+ao longo de|along
+em direção a|toward
+de acordo com|according to
+em vez de|instead of
+por causa de|because of
+ser|be
+estar|be (state)
+ter|have
+fazer|do
+poder|can
+dever|must
+querer|want
+precisar|need
+tem (existe)|there is
+a coisa|thing
+a maneira|way
+o lugar|place
+a parte|part
+o tipo|kind
+o lado|side
+o topo|top
+o fundo|bottom
+o meio|middle
+a frente|front
+a parte de trás|back
+a esquerda|left
+a direita|right

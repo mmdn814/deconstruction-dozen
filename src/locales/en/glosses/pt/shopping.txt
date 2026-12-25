@@ -1,0 +1,100 @@
+as compras|shopping
+a loja|shop
+a loja de departamentos|department store
+o shopping|mall
+o mercado|market
+a farmácia|pharmacy
+a livraria|bookstore
+a floricultura|florist
+o açougue|butcher shop
+a peixaria|fish shop
+o hortifrúti|greengrocer
+a loja de roupas|clothing store
+a sapataria|shoe store
+a joalheria|jewelry store
+a loja de ferragens|hardware store
+a máquina de venda automática|vending machine
+o custo|cost
+a tarifa|fee
+o imposto|tax
+o desconto|discount
+a liquidação|sale
+a oferta|offer
+o cupom|coupon
+a pechincha|bargain
+pela metade do preço|half price
+o dinheiro|money
+a carteira|wallet
+o cartão de crédito|credit card
+o pagamento|payment
+a parcela|installment
+o reembolso|refund
+a troca|exchange
+a taxa de câmbio|exchange rate
+o banco|bank
+a conta bancária|account
+as economias|savings
+o salário|salary
+a renda|income
+o gasto|expense
+a dívida|debt
+o empréstimo|loan
+o orçamento|budget
+o produto|product
+a mercadoria|goods
+o artigo|item
+a marca|brand
+a qualidade|quality
+a quantidade (de produto)|quantity
+o estoque|stock
+esgotado|sold out
+a novidade|new arrival
+de segunda mão|second-hand
+a amostra|sample
+o modelo|model
+a cor|color
+a forma|shape
+o material|material
+o provador|fitting room
+experimentar|try on
+a garantia|warranty
+o presente|gift
+a lembrança|souvenir
+a embalagem|wrapping
+a cesta|basket
+o carrinho|cart
+a escada rolante|escalator
+o elevador|elevator
+a entrada|entrance
+a saída|exit
+o operador de caixa|cashier
+o vendedor|seller
+o comprador|buyer
+a fila|queue
+as compras on-line|online shopping
+o envio|shipping
+o frete|shipping fee
+a encomenda|package
+o volume|parcel
+a bagagem|luggage
+o luxo|luxury
+o atendimento ao cliente|customer service
+a reclamação|complaint
+a etiqueta|label
+o código de barras|barcode
+a nota fiscal|invoice
+o lucro|profit
+no atacado|wholesale
+no varejo|retail
+a bugiganga|cheap goods
+em promoção|on sale
+de brinde|for free
+valer|worth
+poder pagar|afford
+pechinchar|bargain
+comparar preços|compare prices
+pagar em dinheiro|pay in cash
+pagar com cartão|pay by card
+sacar dinheiro|withdraw money
+depositar dinheiro|deposit
+trocar dinheiro|change money

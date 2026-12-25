@@ -1,0 +1,107 @@
+o cômodo|room
+o apartamento (imóvel)|flat
+a quitinete|studio
+o aluguel|rent
+o inquilino|tenant
+o contrato|contract
+a caução|deposit (rental)
+a imobiliária|real estate agency
+mobiliado|furnished
+as contas de consumo|utilities
+a mudança|moving
+a sala de estar|living room
+o quarto|bedroom
+a sala de jantar|dining room
+o banheiro (da casa)|bathroom
+a varanda|balcony
+a garagem|garage
+o quintal|yard
+o sótão|attic
+a porta|door
+a janela|window
+a parede|wall
+o chão|floor
+o teto|ceiling
+a chave|key
+a fechadura|lock
+a campainha|doorbell
+a caixa de correio|mailbox
+os móveis|furniture
+a escrivaninha|desk
+a cadeira|chair
+o sofá|sofa
+a poltrona|armchair
+a cama|bed
+o colchão|mattress
+o travesseiro|pillow
+o cobertor|blanket
+o lençol|sheet
+o guarda-roupa|wardrobe
+a gaveta|drawer
+a prateleira|shelf
+a estante|bookshelf
+o espelho|mirror
+a luminária|lamp
+a luz|light
+a cortina|curtain
+o tapete|carpet
+o quadro|picture
+o vaso|vase
+o interruptor|switch
+a tomada|socket
+a pilha|battery
+o eletrodoméstico|appliance
+a geladeira|refrigerator
+o freezer|freezer
+o forno|oven
+o fogão|stove
+a máquina de lavar|washing machine
+a secadora|dryer
+a lava-louças|dishwasher
+o aspirador de pó|vacuum cleaner
+o ar-condicionado|air conditioner
+o aquecimento|heating
+o ventilador|fan
+a televisão|television
+o secador de cabelo|hair dryer
+o ferro de passar|iron
+a pia|sink
+a torneira|tap
+a banheira|bathtub
+o chuveiro|shower
+o vaso sanitário|toilet bowl
+o gás|gas
+a eletricidade|electricity
+a conta de água|water bill
+o lixo|garbage
+a lixeira|trash can
+a reciclagem|recycling
+as tarefas domésticas|housework
+a limpeza|cleaning
+a roupa suja|laundry (clothes)
+a poeira|dust
+o barulho|noise
+o vazamento|leak
+o defeito|breakdown
+o apagão|power cut
+o incêndio|fire
+o terremoto|earthquake
+o encanador|plumber
+o eletricista|electrician
+o porteiro|doorman
+o síndico|building manager
+o vizinho de cima|upstairs neighbor
+morar sozinho|live alone
+dividir apartamento|share a flat
+instalar-se|move in
+varrer|sweep
+passar pano|mop
+lavar a louça|wash the dishes
+lavar a roupa|do the laundry
+estender a roupa|hang out clothes
+arrumar a cama|make the bed
+levar o lixo para fora|take out the trash
+aconchegante|cozy
+espaçoso|spacious
+barulhento (lugar)|noisy
+iluminado|sunny (room)

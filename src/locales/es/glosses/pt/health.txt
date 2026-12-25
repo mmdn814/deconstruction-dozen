@@ -1,0 +1,81 @@
+a doença|la enfermedad
+o resfriado|el resfriado
+a gripe|la gripe
+a febre|la fiebre
+a tosse|la tos
+o espirro|el estornudo
+a dor de cabeça|el dolor de cabeza
+a dor de estômago|el dolor de estómago
+a dor de dente|el dolor de muelas
+a dor de garganta|el dolor de garganta
+a diarreia|la diarrea
+a náusea|las náuseas
+a tontura|el mareo
+a lesão|la lesión
+a ferida|la herida
+a queimadura|la quemadura
+a fratura|la fractura
+a reação alérgica|la reacción alérgica
+o vírus|el virus
+a infecção|la infección
+o sintoma|el síntoma
+o estado de saúde|el estado de salud
+a pressão arterial|la presión arterial
+o termômetro|el termómetro
+o check-up|el chequeo
+o exame médico|el examen médico
+o raio-x|la radiografía
+a injeção|la inyección
+a cirurgia|la operación
+o tratamento|el tratamiento
+a prevenção|la prevención
+a vacina|la vacuna
+o medicamento|el medicamento
+o comprimido|la pastilla
+o analgésico|el analgésico
+o antibiótico|el antibiótico
+a pomada|la pomada
+a atadura|la venda
+o band-aid|la tirita
+a receita médica|la receta médica
+o efeito colateral|el efecto secundario
+a dose|la dosis
+o plano de saúde|el seguro médico
+a emergência|la emergencia
+o pronto-socorro|las urgencias
+a ambulância|la ambulancia
+o paciente|el paciente
+o dentista|el dentista
+o cirurgião|el cirujano
+o farmacêutico|el farmacéutico
+a sala de espera|la sala de espera
+a consulta médica|la cita médica
+a gravidez|el embarazo
+a deficiência|la discapacidad
+a vida|la vida
+a morte|la muerte
+o câncer|el cáncer
+o diabetes|la diabetes
+a depressão|la depresión
+a insônia|el insomnio
+a fadiga|la fatiga
+a dieta|la dieta
+a vitamina|la vitamina
+o exercício|el ejercicio
+o sono|el sueño
+ficar doente|enfermarse
+resfriar-se|resfriarse
+tossir|toser
+espirrar|estornudar
+vomitar|vomitar
+sangrar|sangrar
+inchar|hincharse
+recuperar-se|recuperarse
+curar|curar
+tomar remédio|tomar medicina
+ir ao médico|ir al médico
+estar internado|estar ingresado
+emagrecer|adelgazar
+engordar|engordar
+estar tonto|estar mareado
+dói aqui|me duele aquí

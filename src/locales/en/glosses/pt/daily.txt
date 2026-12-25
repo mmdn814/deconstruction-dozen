@@ -1,0 +1,89 @@
+o sabonete|soap
+o xampu|shampoo
+o condicionador|conditioner
+o sabonete líquido|shower gel
+a escova de dentes|toothbrush
+a pasta de dentes|toothpaste
+a toalha|towel
+o lenço de papel|tissue
+o papel higiênico|toilet paper
+o lenço umedecido|wet wipe
+o lenço|handkerchief
+a máscara|mask
+o barbeador|razor
+o pente|comb
+a escova de cabelo|hairbrush
+o cortador de unha|nail clipper
+o cotonete|cotton swab
+os cosméticos|cosmetics
+a maquiagem|makeup
+o batom|lipstick
+o creme facial|face cream
+o protetor solar|sunscreen
+a loção|lotion
+o perfume|perfume
+o desodorante|deodorant
+o detergente|detergent
+a água sanitária|bleach
+a esponja|sponge
+o pano|cloth
+a vassoura|broom
+o balde|bucket
+o cabide|hanger
+o prendedor|clothespin
+o guarda-chuva|umbrella
+a bolsa|handbag
+os óculos|glasses
+os óculos de sol|sunglasses
+as lentes de contato|contact lenses
+o relógio de pulso|watch
+o cantil|water bottle
+a marmita|lunch box
+a panela|pot
+a frigideira|frying pan
+a chaleira|kettle
+a tábua de cortar|cutting board
+o abridor de latas|can opener
+o saca-rolhas|corkscrew
+o papel-alumínio|aluminum foil
+o filme plástico|plastic wrap
+o fósforo|match (fire)
+a vela|candle
+a lâmpada|light bulb
+o carregador|charger
+a extensão|extension cord
+a tesoura|scissors
+a fita adesiva|tape
+a cola|glue
+a corda|string
+o elástico|rubber band
+a agulha|needle
+a linha de costura|thread
+o botão|button
+o lápis|pencil
+a caneta|pen
+a borracha|eraser
+o caderno|notebook
+o papel|paper
+o envelope|envelope
+o cartão-postal|postcard
+a carta|letter
+o cartão de visita|business card
+a ferramenta|tool
+o martelo|hammer
+a chave de fenda|screwdriver
+o prego|nail (metal)
+a escada de mão|ladder
+o brinquedo|toy
+a boneca|doll
+a foto|photo
+o álbum|album
+o cinzeiro|ashtray
+a fralda|diaper
+o absorvente|sanitary pad
+o repelente|insect repellent
+o kit de primeiros socorros|first-aid kit
+a lanterna|flashlight
+o despertador|alarm clock
+as coisas|stuff
+o objeto|object

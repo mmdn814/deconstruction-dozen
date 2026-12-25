@@ -1,0 +1,169 @@
+comer|comer
+beber|beber
+ver|ver
+olhar|mirar
+observar|observar
+ouvir|oír
+escutar|escuchar
+ler|leer
+escrever|escribir
+falar|hablar
+dizer|decir
+contar|contar
+perguntar|preguntar
+responder|responder
+comprar|comprar
+vender|vender
+pagar|pagar
+usar|usar
+fabricar|fabricar
+dormir|dormir
+acordar|despertarse
+levantar-se|levantarse
+sentar-se|sentarse
+ficar de pé|estar de pie
+andar|caminar
+correr|correr
+pular|saltar
+nadar|nadar
+jogar|jugar
+trabalhar|trabajar
+estudar|estudiar
+viver|vivir
+lavar|lavar
+limpar|limpiar
+cozinhar|cocinar
+vestir|llevar puesto
+pôr (roupa)|ponerse
+tirar (roupa)|quitarse
+vestir-se|vestirse
+tomar banho|ducharse
+escovar|cepillar
+pentear|peinar
+fazer a barba|afeitarse
+segurar|sostener
+pegar|tomar
+pôr|poner
+dar|dar
+receber|recibir
+conseguir|conseguir
+trazer|traer
+carregar|cargar
+enviar|enviar
+emprestar|prestar
+pegar emprestado|pedir prestado
+devolver|devolver
+guardar|guardar
+abrir|abrir
+fechar|cerrar
+ligar|encender
+desligar|apagar
+empurrar|empujar
+puxar|tirar de
+apertar|presionar
+cortar|cortar
+quebrar|romper
+consertar|arreglar
+construir|construir
+desenhar|dibujar
+pintar|pintar
+cantar|cantar
+dançar|bailar
+aguardar|aguardar
+encontrar-se com|encontrarse con
+visitar|visitar
+chamar|llamar
+convidar|invitar
+ajudar|ayudar
+ensinar|enseñar
+aprender|aprender
+praticar|practicar
+lembrar|recordar
+esquecer|olvidar
+procurar|buscar
+encontrar|encontrar
+mostrar|mostrar
+tentar|intentar
+escolher|elegir
+decidir|decidir
+iniciar|comenzar
+parar|parar
+continuar|continuar
+pedir|pedir
+reservar|reservar
+preparar|preparar
+verificar|comprobar
+explicar|explicar
+apresentar|presentar
+cumprimentar|saludar
+agradecer|agradecer
+pedir desculpas|disculparse
+fumar|fumar
+morder|morder
+tocar|tocar
+abraçar|abrazar
+beijar|besar
+atirar|tirar
+agarrar|atrapar
+apanhar|recoger
+embrulhar|envolver
+amarrar|atar
+pendurar|colgar
+dobrar|doblar
+encher|llenar
+esvaziar|vaciar
+despejar|verter
+misturar|mezclar
+ferver|hervir
+fritar|freír
+assar|hornear
+esquentar|calentar
+esfriar|enfriar
+provar|probar
+cheirar|oler
+dar de comer|dar de comer
+regar|regar
+plantar|plantar
+cultivar|cultivar
+criar|criar
+cuidar|cuidar
+arrumar|ordenar
+passar roupa|planchar
+costurar|coser
+trancar|cerrar con llave
+bater na porta|llamar a la puerta
+tocar (som)|sonar
+gritar|gritar
+sussurrar|susurrar
+deitar-se|acostarse
+ficar em pé|ponerse de pie
+sentar|tomar asiento
+ir para a cama|irse a la cama
+tomar café da manhã|desayunar
+almoçar|almorzar
+jantar|cenar
+fazer compras|ir de compras
+tomar uma ducha|darse una ducha
+escovar os dentes|cepillarse los dientes
+lavar as mãos|lavarse las manos
+pôr a mesa|poner la mesa
+descascar|pelar
+picar|picar
+mexer|remover
+servir|servir
+engolir|tragar
+mastigar|masticar
+lamber|lamer
+bocejar|bostezar
+roncar|roncar
+sonhar com|soñar con
+encarar|mirar fijamente
+apontar|señalar
+acenar|saludar con la mano
+acenar com a cabeça|asentir
+aplaudir|aplaudir
+chutar|dar una patada
+bater|golpear
+espremer|apretar
+coçar|rascar
+esfregar|frotar

@@ -1,0 +1,113 @@
+o corpo|el cuerpo
+a cabeça|la cabeza
+o rosto|la cara
+o cabelo|el pelo
+o olho|el ojo
+a orelha|la oreja
+o nariz|la nariz
+a boca|la boca
+o lábio|el labio
+o dente|el diente
+a língua|la lengua
+o pescoço|el cuello
+a garganta|la garganta
+o ombro|el hombro
+o peito|el pecho
+as costas|la espalda
+o estômago|el estómago
+a barriga|la barriga
+a cintura|la cintura
+o braço|el brazo
+o cotovelo|el codo
+a mão|la mano
+o dedo|el dedo
+a unha|la uña
+a perna|la pierna
+o joelho|la rodilla
+o pé|el pie
+o dedo do pé|el dedo del pie
+a pele|la piel
+o osso|el hueso
+o sangue|la sangre
+o coração|el corazón
+o cérebro|el cerebro
+o pulmão|el pulmón
+o músculo|el músculo
+a voz|la voz
+o fôlego|el aliento
+o suor|el sudor
+a lágrima|la lágrima
+a barba|la barba
+o sentimento|el sentimiento
+a emoção|la emoción
+o humor|el humor
+a mente|la mente
+a alma|el alma
+a saúde|la salud
+a força|la fuerza
+a energia|la energía
+feliz|feliz
+contente|contento
+triste|triste
+zangado|enfadado
+assustado|asustado
+preocupado|preocupado
+nervoso|nervioso
+tranquilo|tranquilo
+cansado|cansado
+com sono|con sueño
+com fome|con hambre
+com sede|con sed
+doente|enfermo
+saudável|sano
+forte|fuerte
+fraco|débil
+surpreso|sorprendido
+animado|emocionado
+entediado|aburrido
+solitário|solitario
+orgulhoso|orgulloso
+envergonhado|avergonzado
+ciumento|celoso
+confuso|confundido
+decepcionado|decepcionado
+satisfeito|satisfecho
+relaxado|relajado
+estressado|estresado
+confortável|cómodo
+dolorido|doloroso
+o amor|el amor
+o ódio|el odio
+o medo|el miedo
+a alegria|la alegría
+a tristeza|la tristeza
+a raiva|la ira
+a esperança|la esperanza
+o sonho|el sueño
+a dor|el dolor
+o estresse|el estrés
+o sorriso|la sonrisa
+rir|reír
+chorar|llorar
+sentir|sentir
+amar|amar
+gostar|gustar
+odiar|odiar
+temer|temer
+preocupar-se|preocuparse
+zangar-se|enfadarse
+cansar-se|cansarse
+descansar|descansar
+respirar|respirar
+doer|doler
+alto|alto
+baixo|bajo
+gordo|gordo
+magro|delgado
+jovem|joven
+velho|viejo
+lindo|hermoso
+bonito|guapo
+feio|feo
+a personalidade|la personalidad
+a aparência|la apariencia

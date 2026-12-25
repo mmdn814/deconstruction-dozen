@@ -1,0 +1,89 @@
+o sabonete|せっけん
+o xampu|シャンプー
+o condicionador|リンス
+o sabonete líquido|ボディソープ
+a escova de dentes|歯ブラシ
+a pasta de dentes|歯みがき粉
+a toalha|タオル
+o lenço de papel|ティッシュ
+o papel higiênico|トイレットペーパー
+o lenço umedecido|ウェットティッシュ
+o lenço|ハンカチ
+a máscara|マスク
+o barbeador|かみそり
+o pente|くし
+a escova de cabelo|ヘアブラシ
+o cortador de unha|つめ切り
+o cotonete|綿棒
+os cosméticos|化粧品
+a maquiagem|メイク
+o batom|口紅
+o creme facial|フェイスクリーム
+o protetor solar|日焼け止め
+a loção|乳液；ローション
+o perfume|香水
+o desodorante|制汗剤
+o detergente|洗剤
+a água sanitária|漂白剤
+a esponja|スポンジ
+o pano|ぞうきん
+a vassoura|ほうき
+o balde|バケツ
+o cabide|ハンガー
+o prendedor|洗濯ばさみ
+o guarda-chuva|かさ
+a bolsa|ハンドバッグ
+os óculos|めがね
+os óculos de sol|サングラス
+as lentes de contato|コンタクトレンズ
+o relógio de pulso|腕時計
+o cantil|水筒
+a marmita|弁当箱
+a panela|なべ
+a frigideira|フライパン
+a chaleira|やかん
+a tábua de cortar|まな板
+o abridor de latas|缶切り
+o saca-rolhas|コルク抜き
+o papel-alumínio|アルミホイル
+o filme plástico|ラップ
+o fósforo|マッチ
+a vela|ろうそく
+a lâmpada|電球
+o carregador|充電器
+a extensão|延長コード
+a tesoura|はさみ
+a fita adesiva|テープ
+a cola|のり
+a corda|ひも
+o elástico|輪ゴム
+a agulha|針
+a linha de costura|糸
+o botão|ボタン
+o lápis|えんぴつ
+a caneta|ボールペン
+a borracha|消しゴム
+o caderno|ノート
+o papel|紙
+o envelope|封筒
+o cartão-postal|はがき
+a carta|手紙
+o cartão de visita|名刺
+a ferramenta|道具
+o martelo|かなづち
+a chave de fenda|ドライバー
+o prego|くぎ
+a escada de mão|はしご
+o brinquedo|おもちゃ
+a boneca|人形
+a foto|写真
+o álbum|アルバム
+o cinzeiro|灰皿
+a fralda|おむつ
+o absorvente|生理用ナプキン
+o repelente|虫よけ
+o kit de primeiros socorros|救急箱
+a lanterna|懐中電灯
+o despertador|目覚まし時計
+as coisas|もの（身の回りの品）
+o objeto|物体

@@ -1,0 +1,91 @@
+o telefone|phone
+o celular|cell phone
+o smartphone|smartphone
+o computador|computer
+o notebook|laptop
+o tablet|tablet
+a tela|screen
+o teclado|keyboard
+o mouse|mouse
+a impressora|printer
+a câmera|camera
+os fones de ouvido|headphones
+a caixa de som|speaker
+o microfone|microphone
+o cabo|cable
+a energia elétrica|power
+a internet|internet
+a rede|network
+o wi-fi|wifi
+o sinal|signal
+o site|website
+a página da web|web page
+o aplicativo|app
+o software|software
+o programa|program
+o sistema|system
+a conta de usuário|account (online)
+o nome de usuário|username
+a senha|password
+o PIN|PIN
+as configurações|settings
+a busca|search
+o link|link
+o download|download
+a atualização|update
+o backup|backup
+o armazenamento|storage
+a memória|memory
+a pasta|folder
+a mensagem de texto|text message
+a notificação|notification
+o número de telefone|phone number
+o endereço de e-mail|email address
+o contato|contact
+o vídeo|video
+a imagem|image
+o áudio|audio
+a gravação|recording
+as redes sociais|social media
+a publicação|post
+o comentário|comment
+o seguidor|follower
+o blog|blog
+on-line|online
+off-line|offline
+o QR code|QR code
+o erro|error
+o bug|bug
+a função|function
+a máquina|machine
+o robô|robot
+a inteligência artificial|artificial intelligence
+digital|digital
+sem fio|wireless
+o chip|SIM card
+o plano de dados|data plan
+telefonar|call
+desligar o telefone|hang up
+mandar uma mensagem|text
+carregar (bateria)|charge
+ligar (aparelho)|turn on (device)
+reiniciar|restart
+fazer login|log in
+sair (da conta)|log out
+cadastrar-se|sign up
+pesquisar na internet|search
+clicar|click
+digitar|type
+salvar|save (file)
+apagar|delete
+baixar|download
+fazer upload|upload
+instalar|install
+atualizar|update
+conectar|connect
+desconectar|disconnect
+escanear|scan
+gravar|record
+tirar uma foto|take a photo
+compartilhar um link|share a link
+não funciona|it doesn't work

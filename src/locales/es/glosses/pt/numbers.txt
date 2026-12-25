@@ -1,0 +1,119 @@
+zero|cero
+um|uno
+dois|dos
+três|tres
+quatro|cuatro
+cinco|cinco
+seis|seis
+sete|siete
+oito|ocho
+nove|nueve
+dez|diez
+onze|once
+doze|doce
+treze|trece
+catorze|catorce
+quinze|quince
+dezesseis|dieciséis
+dezessete|diecisiete
+dezoito|dieciocho
+dezenove|diecinueve
+vinte|veinte
+vinte e um|veintiuno
+trinta|treinta
+quarenta|cuarenta
+cinquenta|cincuenta
+sessenta|sesenta
+setenta|setenta
+oitenta|ochenta
+noventa|noventa
+cem|cien
+duzentos|doscientos
+quinhentos|quinientos
+mil|mil
+dez mil|diez mil
+um milhão|el millón
+um bilhão|mil millones
+primeiro|primero
+segundo|segundo
+terceiro|tercero
+quarto|cuarto
+quinto|quinto
+sexto|sexto
+sétimo|séptimo
+oitavo|octavo
+nono|noveno
+décimo|décimo
+último|último
+seguinte|siguiente
+o número|el número
+a quantidade|la cantidad
+o total|el total
+a metade|la mitad
+um quarto (1/4)|el cuarto
+o dobro|el doble
+o par|el par
+a dúzia|la docena
+por cento|por ciento
+o pedaço|el trozo
+a fatia|la rebanada
+a xícara|la taza
+o copo|el vaso
+a garrafa|la botella
+a lata|la lata
+a caixa|la caja
+a sacola|la bolsa
+o pacote|el paquete
+o quilo|el kilo
+o grama|el gramo
+o litro|el litro
+o metro|el metro
+o quilômetro|el kilómetro
+o centímetro|el centímetro
+a milha|la milla
+o tamanho|el tamaño
+o peso|el peso
+o comprimento|la longitud
+a altura|la altura
+a largura|la anchura
+a distância|la distancia
+a velocidade|la velocidad
+a temperatura|la temperatura
+o grau|el grado
+muitos|muchos
+muito|mucho
+poucos|pocos
+pouco|poco
+um pouco|un poco
+um monte|un montón
+mais|más
+menos|menos
+a maioria|la mayoría
+o mínimo|lo mínimo
+suficiente|suficiente
+demais|demasiado
+vários|varios
+inteiro|entero
+os dois|los dos
+nenhum|ninguno
+único|único
+mais (soma)|más
+menos (subtração)|menos
+vezes|por
+dividido por|dividido por
+igual a|igual a
+contar (números)|contar
+somar|sumar
+calcular|calcular
+medir|medir
+pesar|pesar
+uma vez|una vez
+duas vezes|dos veces
+o preço|el precio
+o dólar|el dólar
+o euro|el euro
+o centavo|el céntimo
+o real|real (moneda de Brasil)
+a moeda|la moneda
+a nota|el billete
+o troco|el cambio

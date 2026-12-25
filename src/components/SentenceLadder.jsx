@@ -8,6 +8,7 @@ import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { ReadingText } from './ReadingText.jsx';
 import { useI18n, localized } from '../i18n/index.js';
 import { PICTURE_STAGES, SceneArt } from '../data/pictures.jsx';
+import { ladderNotePt } from '../i18n/content.js';
 
 // 13 阶小人图放进对应的课，作为“看图热身”
 const STAGE_TO_LESSON = {
@@ -251,7 +252,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
         <div className="text-xs font-black text-slate-800">
           {t('ladder.lessonHead', { n: lessonIdx + 1, total: LADDER_LESSONS.length, title: localized(lesson.title, native) })}
         </div>
-        <p className="text-[11px] text-slate-600">💡 {(targetLang === 'pt' && lesson.notePt) || localized(lesson.note, native)}</p>
+        <p className="text-[11px] text-slate-600">💡 {(targetLang === 'pt' && ladderNotePt(lesson, native)) || localized(lesson.note, native)}</p>
       </div>
 
       {STAGE_SCENES[lesson.id] && (

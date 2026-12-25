@@ -1,0 +1,128 @@
+o tempo (clima)|天気
+a previsão do tempo|天気予報
+o sol|太陽
+a chuva|雨
+a neve|雪
+o vento|風
+a nuvem|雲
+a tempestade|嵐
+o trovão|雷
+o relâmpago|稲妻
+a neblina|霧
+o arco-íris|虹
+o furacão|ハリケーン
+a enchente|洪水
+a seca|干ばつ
+o clima|気候
+a umidade|湿度
+ensolarado|晴れた
+nublado|くもりの
+chuvoso|雨の
+ventoso|風の強い
+úmido|蒸し暑い
+o céu|空
+a lua|月
+a estrela|星
+o planeta|惑星
+a terra|地球；大地
+o universo|宇宙
+o ar|空気
+o fogo|火
+a fumaça|煙
+o solo|土
+a pedra|石
+a rocha|岩
+a areia|砂
+a onda|波
+a natureza|自然
+o meio ambiente|環境
+a poluição|汚染
+a planta|植物
+a árvore|木
+a flor|花
+a grama|草
+a folha|葉
+o galho|枝
+a raiz|根
+a semente|種
+a rosa|バラ
+o pinheiro|松
+o bambu|竹
+o animal|動物
+o cachorro|犬
+o gato|猫
+o pássaro|鳥
+o cavalo|馬
+a vaca|牛
+o porco|豚
+a ovelha|羊
+a cabra|ヤギ
+a galinha|ニワトリ
+o pato|アヒル
+o coelho|ウサギ
+o rato|ネズミ
+o macaco|サル
+o urso|クマ
+o lobo|オオカミ
+a raposa|キツネ
+o cervo|シカ
+o elefante|ゾウ
+o leão|ライオン
+o tigre|トラ
+o panda|パンダ
+a cobra|ヘビ
+o sapo|カエル
+a tartaruga|カメ
+a baleia|クジラ
+o golfinho|イルカ
+o tubarão|サメ
+o inseto|昆虫
+o mosquito|蚊
+a mosca|ハエ
+a abelha|ハチ
+a borboleta|チョウ
+a formiga|アリ
+a aranha|クモ
+a barata|ゴキブリ
+o animal de estimação|ペット
+a asa|つばさ
+o rabo|しっぽ
+florescer|花が咲く
+murchar|しおれる
+latir|（犬が）ほえる
+o desastre|災害
+a energia (recurso)|エネルギー（資源）
+o metal|金属
+o ferro|鉄
+o ouro|金
+a prata|銀
+o vidro|ガラス
+o plástico|プラスチック
+a madeira|木材
+o nascer do sol|日の出
+o pôr do sol|日の入り
+a sombra|影
+o calor|暑さ
+o frio|寒さ
+o gelo (natural)|氷
+a geada|霜
+o granizo|ひょう
+a brisa|そよ風
+a maré|潮
+o vulcão|火山
+a selva|ジャングル
+o pântano|沼
+o riacho|小川
+a lagoa|池
+o penhasco|がけ
+o pico|山頂
+a lama|泥
+a pena|羽
+o pelo|毛皮
+o chifre|角
+o ninho|巣
+a gaiola|かご；おり
+a árvore frutífera|果樹
+o arbusto|低木
+o espinho|とげ
+a colheita|収穫

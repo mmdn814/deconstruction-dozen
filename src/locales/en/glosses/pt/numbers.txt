@@ -1,0 +1,119 @@
+zero|zero
+um|one
+dois|two
+três|three
+quatro|four
+cinco|five
+seis|six
+sete|seven
+oito|eight
+nove|nine
+dez|ten
+onze|eleven
+doze|twelve
+treze|thirteen
+catorze|fourteen
+quinze|fifteen
+dezesseis|sixteen
+dezessete|seventeen
+dezoito|eighteen
+dezenove|nineteen
+vinte|twenty
+vinte e um|twenty-one
+trinta|thirty
+quarenta|forty
+cinquenta|fifty
+sessenta|sixty
+setenta|seventy
+oitenta|eighty
+noventa|ninety
+cem|hundred
+duzentos|two hundred
+quinhentos|five hundred
+mil|thousand
+dez mil|ten thousand
+um milhão|million
+um bilhão|billion
+primeiro|first
+segundo|second
+terceiro|third
+quarto|fourth
+quinto|fifth
+sexto|sixth
+sétimo|seventh
+oitavo|eighth
+nono|ninth
+décimo|tenth
+último|last
+seguinte|next
+o número|number
+a quantidade|amount
+o total|total
+a metade|half
+um quarto (1/4)|quarter
+o dobro|double
+o par|pair
+a dúzia|dozen
+por cento|percent
+o pedaço|piece
+a fatia|slice
+a xícara|cup
+o copo|glass
+a garrafa|bottle
+a lata|can (container)
+a caixa|box
+a sacola|bag
+o pacote|pack
+o quilo|kilo
+o grama|gram
+o litro|liter
+o metro|meter
+o quilômetro|kilometer
+o centímetro|centimeter
+a milha|mile
+o tamanho|size
+o peso|weight
+o comprimento|length
+a altura|height
+a largura|width
+a distância|distance
+a velocidade|speed
+a temperatura|temperature
+o grau|degree
+muitos|many
+muito|much
+poucos|few
+pouco|little
+um pouco|a little
+um monte|a lot
+mais|more
+menos|less
+a maioria|most
+o mínimo|least
+suficiente|enough
+demais|too much
+vários|several
+inteiro|whole
+os dois|both of them
+nenhum|none
+único|single
+mais (soma)|plus
+menos (subtração)|minus
+vezes|times
+dividido por|divided by
+igual a|equals
+contar (números)|count
+somar|add
+calcular|calculate
+medir|measure
+pesar|weigh
+uma vez|once
+duas vezes|twice
+o preço|price
+o dólar|dollar
+o euro|euro
+o centavo|cent
+o real|real (Brazilian currency)
+a moeda|coin
+a nota|bill
+o troco|change

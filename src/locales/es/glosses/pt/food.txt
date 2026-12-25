@@ -1,0 +1,146 @@
+a comida|la comida
+a bebida|la bebida
+a refeição|el plato de comida
+o café da manhã|el desayuno
+o almoço|el almuerzo
+o jantar|la cena
+o lanche|la merienda
+o arroz|el arroz
+o pão|el pan
+o macarrão|los fideos
+a massa|la pasta
+a carne|la carne
+a carne bovina|la carne de res
+a carne de porco|el cerdo
+o frango|el pollo
+a carne de cordeiro|el cordero
+o peixe|el pescado
+os frutos do mar|los mariscos
+o camarão|la gamba
+o caranguejo|el cangrejo
+o ovo|el huevo
+o presunto|el jamón
+a salsicha|la salchicha
+o bacon|el tocino
+a verdura|la verdura
+a fruta|la fruta
+a batata|la patata
+o tomate|el tomate
+a cebola|la cebolla
+o alho|el ajo
+a cenoura|la zanahoria
+o pepino|el pepino
+a alface|la lechuga
+o repolho|el repollo
+o espinafre|la espinaca
+o pimentão|el pimiento
+a pimenta|el chile
+o milho|el maíz
+o feijão|el frijol
+a ervilha|el guisante
+o cogumelo|el champiñón
+a abóbora|la calabaza
+a berinjela|la berenjena
+a maçã|la manzana
+a laranja|la naranja
+a banana|el plátano
+a uva|la uva
+o morango|la fresa
+o limão|el limón
+o pêssego|el melocotón
+a pera|la pera
+a melancia|la sandía
+o melão|el melón
+o abacaxi|la piña
+a manga|el mango
+a cereja|la cereza
+o abacate|el aguacate
+o coco|el coco
+a noz|la nuez
+o leite|la leche
+o queijo|el queso
+a manteiga|la mantequilla
+o iogurte|el yogur
+o creme de leite|la nata
+a água|el agua
+o chá|el té
+o café|el café
+o suco|el zumo
+o refrigerante|el refresco
+a cerveja|la cerveza
+o vinho|el vino
+o álcool|el alcohol
+o gelo|el hielo
+o açúcar|el azúcar
+o sal|la sal
+a pimenta-do-reino|la pimienta
+o óleo|el aceite
+o vinagre|el vinagre
+o molho|la salsa
+o molho de soja|la salsa de soja
+o mel|la miel
+a geleia|la mermelada
+a farinha|la harina
+o tempero|la especia
+a sopa|la sopa
+a salada|la ensalada
+o sanduíche|el bocadillo
+o hambúrguer|la hamburguesa
+a pizza|la pizza
+o bife|el filete
+o frango frito|el pollo frito
+as batatas fritas|las patatas fritas
+a omelete|la tortilla
+o ensopado|el guiso
+o pastel|pastel (empanada frita brasileña)
+o bolo|el pastel
+o biscoito|la galleta
+o chocolate|el chocolate
+o sorvete|el helado
+a bala|el caramelo
+a sobremesa|el postre
+a torta|la tarta
+o sabor|el sabor
+o cheiro|el olor
+o apetite|el apetito
+o ingrediente|el ingrediente
+a receita|la receta
+a porção|la ración
+vegetariano|vegetariano
+congelado|congelado
+assado|asado
+cozido|hervido
+frito|frito
+grelhado|a la plancha
+o cereal|los cereales
+a torrada|la tostada
+o atum|el atún
+o salmão|el salmón
+a lula|el calamar
+o polvo|el pulpo
+o peru|el pavo
+a carne de pato|la carne de pato
+a costela|la costilla
+a almôndega|la albóndiga
+o tofu|el tofu
+a azeitona|la aceituna
+o azeite|el aceite de oliva
+a mostarda|la mostaza
+o ketchup|el kétchup
+a maionese|la mayonesa
+a canela|la canela
+o gengibre|el jengibre
+a salsinha|el perejil
+a amêndoa|la almendra
+o amendoim|el cacahuete
+a uva-passa|la pasa
+o pudim|el flan
+a rosquinha|la rosquilla
+a panqueca|el panqueque
+a pipoca|las palomitas
+a batata chips|las patatas de bolsa
+o milk-shake|el batido
+o chocolate quente|el chocolate caliente
+a limonada|la limonada
+a água mineral|el agua mineral
+o cubo de gelo|el cubito de hielo

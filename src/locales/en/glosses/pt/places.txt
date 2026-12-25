@@ -1,0 +1,125 @@
+a cidade|city
+a cidadezinha|town
+a aldeia|village
+a capital|capital
+o país|country
+o campo|countryside
+a região|region
+o estado|state
+a província|province
+o bairro|neighborhood
+o centro|downtown
+a periferia|suburb
+o mundo|world
+o continente|continent
+Ásia|Asia
+Europa|Europe
+América|America
+África|Africa
+China|China
+Japão|Japan
+Espanha|Spain
+México|Mexico
+Estados Unidos|United States
+Inglaterra|England
+França|France
+Alemanha|Germany
+o prédio|building
+a casa|house
+o lar|home
+o apartamento|apartment
+o escritório|office
+a empresa|company
+a fábrica|factory
+a escola|school
+a universidade|university
+o hospital|hospital
+a clínica|clinic
+os correios|post office
+a delegacia|police station
+o corpo de bombeiros|fire station
+a prefeitura|city hall
+a embaixada|embassy
+a biblioteca|library
+o museu|museum
+a galeria|gallery
+o teatro|theater
+o cinema|cinema
+o parque|park
+a praça|square (plaza)
+o zoológico|zoo
+o aquário|aquarium
+o parque de diversões|amusement park
+o estádio|stadium
+a academia|gym
+a piscina|swimming pool
+a igreja|church
+o templo|temple
+o castelo|castle
+o palácio|palace
+a torre|tower
+o monumento|monument
+o hotel|hotel
+o albergue|hostel
+o salão de beleza|hair salon
+a lavanderia|laundry
+a fazenda|farm
+o jardim|garden
+a praia|beach
+o mar|sea
+o oceano|ocean
+a montanha|mountain
+a colina|hill
+o rio|river
+o lago|lake
+a ilha|island
+a floresta|forest
+o deserto|desert
+o vale|valley
+a costa|coast
+o prado|field
+a caverna|cave
+a cachoeira|waterfall
+a recepção|reception
+o saguão|lobby
+as escadas|stairs
+o corredor|hallway
+o andar|floor (level)
+o térreo|ground floor
+o porão|basement
+o telhado|roof
+a saída de emergência|emergency exit
+os banheiros|toilet
+o ponto de referência|landmark
+a atração turística|tourist attraction
+a vista|view
+a paisagem|landscape
+a fronteira|border
+a zona|area
+o espaço|space
+a localização|location
+a cidade natal|hometown
+Itália|Italy
+Portugal|Portugal
+Rússia|Russia
+Índia|India
+Coreia|Korea
+Brasil|Brazil
+Argentina|Argentina
+Canadá|Canada
+Austrália|Australia
+Londres|London
+Madri|Madrid
+Nova York|New York
+Tóquio|Tokyo
+Pequim|Beijing
+a banca de jornal|bookshop corner
+o parquinho|playground
+o cemitério|cemetery
+a feira|market square
+o cais|harbor
+o farol|lighthouse
+a fonte|fountain
+a estátua|statue
+as ruínas|ruins
+o centro histórico|old town

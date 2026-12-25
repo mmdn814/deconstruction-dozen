@@ -1,0 +1,75 @@
+olá|hola
+oi|buenas
+bom dia|buenos días
+boa tarde|buenas tardes
+boa noite|buenas noches
+adeus|adiós
+tchau|chao
+até logo|hasta luego
+até amanhã|hasta mañana
+até breve|hasta pronto
+obrigado|gracias
+muito obrigado|muchas gracias
+de nada|de nada
+por favor|por favor
+desculpa|perdón
+sinto muito|lo siento
+com licença|disculpe
+sem problema|no hay problema
+sim|sí
+não|no
+tá bom|vale
+claro|claro
+talvez|quizás
+isso mesmo|así es
+entendi|ya veo
+de verdade|de verdad
+eu entendo|entiendo
+não entendo|no entiendo
+não sei|no sé
+muito prazer|mucho gusto
+como vai você|cómo estás
+estou bem|estoy bien
+e você|y tú
+como você se chama|cómo te llamas
+eu me chamo|me llamo
+bem-vindo|bienvenido
+pode entrar|adelante
+parabéns|felicidades
+feliz aniversário|feliz cumpleaños
+boa sorte|buena suerte
+saúde|salud
+bom apetite|buen provecho
+se cuida|cuídate
+tome cuidado|ten cuidado
+melhoras|que te mejores
+socorro|socorro
+um momento|un momento
+outra vez|otra vez
+mais devagar, por favor|más despacio por favor
+pode me ajudar|puede ayudarme
+quanto custa|cuánto cuesta
+onde fica|dónde está
+o que é isso|qué es esto
+que horas são|qué hora es
+eu gostaria|quisiera
+eu preciso|necesito
+eu gosto|me gusta
+não gosto|no me gusta
+tudo bem|está bien
+não importa|no importa
+vamos|vamos
+vem cá|ven aquí
+olha|mira
+ei|oye
+bom (então)|bueno
+nossa|vaya
+que legal|genial
+que pena|qué lástima
+quanto tempo|cuánto tiempo
+durma bem|que descanses
+tenha um bom dia|que tengas un buen día
+eu também|yo también
+eu também não|yo tampoco
+você fala inglês|hablas inglés
+falo um pouco|hablo un poco

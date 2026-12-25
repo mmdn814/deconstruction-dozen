@@ -1,0 +1,105 @@
+a estação|駅
+o trem|電車
+o metrô|地下鉄
+o trem-bala|高速鉄道（新幹線）
+o ônibus|バス
+o ônibus de viagem|長距離バス
+o bonde|路面電車
+o táxi|タクシー
+o carro|車
+a bicicleta|自転車
+a moto|オートバイ
+o caminhão|トラック
+o avião|飛行機
+o barco|船
+a balsa|フェリー
+o aeroporto|空港
+o porto|港
+o ponto de ônibus|バス停
+a plataforma|ホーム
+o trilho|線路；番線
+a passagem|切符
+a bilheteria|切符売り場
+a máquina de passagens|券売機
+só ida|片道
+ida e volta|往復
+o passe|定期券；パス
+o preço da passagem|運賃
+o assento reservado|指定席
+o assento na janela|窓側の席
+o assento no corredor|通路側の席
+primeira classe|ファーストクラス
+o horário dos trens|時刻表
+a partida|出発
+a chegada|到着
+o atraso|遅れ
+o cancelamento|運休；キャンセル
+a baldeação|乗り換え
+a linha|路線
+a rota|ルート
+a direção (sentido)|方向
+o destino|目的地
+o terminal|ターミナル
+a próxima parada|次の停留所
+o último trem|終電
+o horário de pico|ラッシュアワー
+o passageiro|乗客
+o fiscal|車掌
+o piloto|パイロット
+o voo|フライト
+o embarque|搭乗
+o cartão de embarque|搭乗券
+o portão de embarque|搭乗口
+o passaporte|パスポート
+o visto|ビザ
+a alfândega|税関
+o controle de passaportes|入国審査
+a retirada de bagagem|手荷物受取所
+a bagagem de mão|機内持ち込み手荷物
+a mala|スーツケース
+a mochila|リュック
+o guarda-volumes|ロッカー
+achados e perdidos|遺失物取扱所
+a estrada|道路
+a rua|通り
+a avenida|大通り
+a rodovia|高速道路
+o cruzamento|交差点
+o semáforo|信号
+a faixa de pedestres|横断歩道
+a esquina|角
+a ponte|橋
+o túnel|トンネル
+a calçada|歩道
+o estacionamento|駐車場
+o posto de gasolina|ガソリンスタンド
+o mapa|地図
+o norte|北
+o sul|南
+o leste|東
+o oeste|西
+sempre em frente|まっすぐ
+virar à esquerda|左に曲がる
+virar à direita|右に曲がる
+lá no fundo|突き当たりに
+o atalho|近道
+a caminho|途中で
+o trânsito|交通
+o engarrafamento|渋滞
+o acidente|事故
+a carteira de motorista|運転免許証
+o cinto de segurança|シートベルト
+o carro alugado|レンタカー
+a gasolina|ガソリン
+a roda|車輪
+o motor|エンジン
+o freio|ブレーキ
+o capacete|ヘルメット
+o pedestre|歩行者
+o limite de velocidade|制限速度
+a multa|罰金
+como chego a|〜へはどう行けばいいですか
+é longe|遠いですか
+entrar no carro|（車に）乗る
+pegar um táxi|タクシーに乗る
+perder o ônibus|バスに乗り遅れる

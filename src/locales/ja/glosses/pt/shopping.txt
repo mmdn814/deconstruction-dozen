@@ -1,0 +1,100 @@
+as compras|買い物
+a loja|店
+a loja de departamentos|デパート
+o shopping|ショッピングモール
+o mercado|市場
+a farmácia|薬局
+a livraria|本屋
+a floricultura|花屋
+o açougue|肉屋
+a peixaria|魚屋
+o hortifrúti|八百屋
+a loja de roupas|洋服屋
+a sapataria|靴屋
+a joalheria|宝石店
+a loja de ferragens|金物屋
+a máquina de venda automática|自動販売機
+o custo|費用
+a tarifa|料金
+o imposto|税金
+o desconto|割引
+a liquidação|セール
+a oferta|特売；お得な品
+o cupom|クーポン
+a pechincha|掘り出し物
+pela metade do preço|半額
+o dinheiro|お金
+a carteira|財布
+o cartão de crédito|クレジットカード
+o pagamento|支払い
+a parcela|分割払い
+o reembolso|返金
+a troca|交換
+a taxa de câmbio|為替レート
+o banco|銀行
+a conta bancária|口座
+as economias|貯金
+o salário|給料
+a renda|収入
+o gasto|支出
+a dívida|借金
+o empréstimo|ローン
+o orçamento|予算
+o produto|製品
+a mercadoria|商品
+o artigo|品物
+a marca|ブランド
+a qualidade|品質
+a quantidade (de produto)|数量
+o estoque|在庫
+esgotado|売り切れ
+a novidade|新商品
+de segunda mão|中古の
+a amostra|見本
+o modelo|型；モデル
+a cor|色
+a forma|形
+o material|素材
+o provador|試着室
+experimentar|試着する
+a garantia|保証
+o presente|プレゼント
+a lembrança|おみやげ
+a embalagem|包装
+a cesta|かご
+o carrinho|カート
+a escada rolante|エスカレーター
+o elevador|エレベーター
+a entrada|入口
+a saída|出口
+o operador de caixa|レジ係
+o vendedor|売り手
+o comprador|買い手
+a fila|列
+as compras on-line|ネットショッピング
+o envio|配送
+o frete|送料
+a encomenda|小包
+o volume|郵便小包
+a bagagem|荷物
+o luxo|ぜいたく
+o atendimento ao cliente|カスタマーサービス
+a reclamação|苦情
+a etiqueta|ラベル
+o código de barras|バーコード
+a nota fiscal|請求書
+o lucro|利益
+no atacado|卸売り
+no varejo|小売り
+a bugiganga|安物
+em promoção|セール中
+de brinde|無料で
+valer|〜の価値がある
+poder pagar|（お金の）余裕がある
+pechinchar|値切る
+comparar preços|値段を比べる
+pagar em dinheiro|現金で払う
+pagar com cartão|カードで払う
+sacar dinheiro|お金を引き出す
+depositar dinheiro|預金する
+trocar dinheiro|両替する

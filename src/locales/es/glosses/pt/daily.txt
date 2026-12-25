@@ -1,0 +1,89 @@
+o sabonete|el jabón
+o xampu|el champú
+o condicionador|el acondicionador
+o sabonete líquido|el gel de ducha
+a escova de dentes|el cepillo de dientes
+a pasta de dentes|la pasta de dientes
+a toalha|la toalla
+o lenço de papel|el pañuelo de papel
+o papel higiênico|el papel higiénico
+o lenço umedecido|la toallita húmeda
+o lenço|el pañuelo
+a máscara|la mascarilla
+o barbeador|la maquinilla de afeitar
+o pente|el peine
+a escova de cabelo|el cepillo
+o cortador de unha|el cortaúñas
+o cotonete|el bastoncillo
+os cosméticos|los cosméticos
+a maquiagem|el maquillaje
+o batom|el pintalabios
+o creme facial|la crema facial
+o protetor solar|el protector solar
+a loção|la loción
+o perfume|el perfume
+o desodorante|el desodorante
+o detergente|el detergente
+a água sanitária|la lejía
+a esponja|la esponja
+o pano|el trapo
+a vassoura|la escoba
+o balde|el cubo
+o cabide|la percha
+o prendedor|la pinza
+o guarda-chuva|el paraguas
+a bolsa|el bolso
+os óculos|las gafas
+os óculos de sol|las gafas de sol
+as lentes de contato|las lentillas
+o relógio de pulso|el reloj de pulsera
+o cantil|la cantimplora
+a marmita|la fiambrera
+a panela|la olla
+a frigideira|la sartén
+a chaleira|el hervidor
+a tábua de cortar|la tabla de cortar
+o abridor de latas|el abrelatas
+o saca-rolhas|el sacacorchos
+o papel-alumínio|el papel de aluminio
+o filme plástico|el film transparente
+o fósforo|la cerilla
+a vela|la vela
+a lâmpada|la bombilla
+o carregador|el cargador
+a extensão|el alargador
+a tesoura|las tijeras
+a fita adesiva|la cinta adhesiva
+a cola|el pegamento
+a corda|la cuerda
+o elástico|la goma elástica
+a agulha|la aguja
+a linha de costura|el hilo
+o botão|el botón
+o lápis|el lápiz
+a caneta|el bolígrafo
+a borracha|la goma de borrar
+o caderno|el cuaderno
+o papel|el papel
+o envelope|el sobre
+o cartão-postal|la postal
+a carta|la carta
+o cartão de visita|la tarjeta de visita
+a ferramenta|la herramienta
+o martelo|el martillo
+a chave de fenda|el destornillador
+o prego|el clavo
+a escada de mão|la escalera de mano
+o brinquedo|el juguete
+a boneca|la muñeca
+a foto|la foto
+o álbum|el álbum
+o cinzeiro|el cenicero
+a fralda|el pañal
+o absorvente|la compresa
+o repelente|el repelente de insectos
+o kit de primeiros socorros|el botiquín
+a lanterna|la linterna
+o despertador|el despertador
+as coisas|las cosas
+o objeto|el objeto

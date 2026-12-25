@@ -1,0 +1,102 @@
+o restaurante|レストラン
+a cafeteria|カフェ
+o bar|バー
+o fast-food|ファストフード
+a padaria|パン屋
+a barraca de comida|屋台
+o refeitório|食堂
+o cardápio|メニュー
+o prato|料理；皿
+o aperitivo|前菜
+o prato principal|メインディッシュ
+o prato do dia|本日のおすすめ
+o combo|定食；セットメニュー
+a especialidade|名物料理
+o pedido|注文
+a mesa|テーブル
+o assento|席
+a reserva|予約
+mesa para dois|2 名用のテーブル
+a garçonete|ウェイトレス
+o chef|シェフ
+a conta|お会計（伝票）
+a gorjeta|チップ
+o recibo|レシート
+o dinheiro em espécie|現金
+o cartão|カード
+para viagem|持ち帰り
+para comer aqui|店内で
+a entrega em domicílio|デリバリー
+o garfo|フォーク
+a faca|ナイフ
+a colher|スプーン
+os hashis|はし
+o prato raso|平皿
+a tigela|おわん；ボウル
+o guardanapo|紙ナプキン
+o canudo|ストロー
+a bandeja|トレー
+o palito de dente|つまようじ
+a bebida quente|温かい飲み物
+a bebida gelada|冷たい飲み物
+com gelo|氷入りで
+sem gelo|氷なしで
+com leite|ミルク入りで
+sem açúcar|砂糖なし
+o café preto|ブラックコーヒー
+o café com leite|ラテ
+a água da torneira|水道水
+a água com gás|炭酸水
+a água sem gás|炭酸なしの水
+o vinho tinto|赤ワイン
+o vinho branco|白ワイン
+o chope|生ビール
+o coquetel|カクテル
+o uísque|ウイスキー
+a bebida sem álcool|ソフトドリンク
+o refil|おかわり
+grande (tamanho)|大盛り；L サイズ
+médio|並盛り；M サイズ
+pequeno (tamanho)|小盛り；S サイズ
+adicional|追加の；大盛りの
+meia porção|ハーフサイズ
+mal passado|レア
+ao ponto|ミディアム
+bem passado|ウェルダン
+a alergia|アレルギー
+sem glúten|グルテンフリー
+vegano|ヴィーガンの
+a recomendação|（料理を）すすめる
+a área de fumantes|喫煙席
+não fumantes|禁煙
+a área externa|テラス席
+o balcão|カウンター
+a cozinha|キッチン
+aberto|営業中
+fechado|閉店
+o horário de funcionamento|営業時間
+sem lugares|満席
+a lista de espera|順番待ちリスト
+o happy hour|ハッピーアワー
+o brinde|乾杯
+a ressaca|二日酔い
+bêbado|酔っぱらった
+dividir a conta|割り勘にする
+eu pago|私のおごり
+pode ficar com o troco|おつりはとっておいて
+o supermercado|スーパー
+a loja de conveniência|コンビニ
+o caixa|レジ
+a sacola plástica|レジ袋
+o micro-ondas|電子レンジ
+a comida pronta|お惣菜；調理済み食品
+a comida enlatada|缶詰
+o macarrão instantâneo|インスタントラーメン
+o chiclete|ガム
+o cigarro|たばこ
+o isqueiro|ライター
+o jornal|新聞
+a revista|雑誌
+o selo|切手
+o caixa eletrônico|ATM
+o banheiro|トイレ

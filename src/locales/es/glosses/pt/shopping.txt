@@ -1,0 +1,100 @@
+as compras|las compras
+a loja|la tienda
+a loja de departamentos|los grandes almacenes
+o shopping|el centro comercial
+o mercado|el mercado
+a farmácia|la farmacia
+a livraria|la librería
+a floricultura|la floristería
+o açougue|la carnicería
+a peixaria|la pescadería
+o hortifrúti|la frutería
+a loja de roupas|la tienda de ropa
+a sapataria|la zapatería
+a joalheria|la joyería
+a loja de ferragens|la ferretería
+a máquina de venda automática|la máquina expendedora
+o custo|el coste
+a tarifa|la tarifa
+o imposto|el impuesto
+o desconto|el descuento
+a liquidação|las rebajas
+a oferta|la oferta
+o cupom|el cupón
+a pechincha|la ganga
+pela metade do preço|a mitad de precio
+o dinheiro|el dinero
+a carteira|la cartera
+o cartão de crédito|la tarjeta de crédito
+o pagamento|el pago
+a parcela|el plazo
+o reembolso|el reembolso
+a troca|el intercambio
+a taxa de câmbio|el tipo de cambio
+o banco|el banco
+a conta bancária|la cuenta bancaria
+as economias|los ahorros
+o salário|el sueldo
+a renda|los ingresos
+o gasto|el gasto
+a dívida|la deuda
+o empréstimo|el préstamo
+o orçamento|el presupuesto
+o produto|el producto
+a mercadoria|la mercancía
+o artigo|el artículo
+a marca|la marca
+a qualidade|la calidad
+a quantidade (de produto)|la cantidad
+o estoque|las existencias
+esgotado|agotado
+a novidade|la novedad
+de segunda mão|de segunda mano
+a amostra|la muestra
+o modelo|el modelo
+a cor|el color
+a forma|la forma
+o material|el material
+o provador|el probador
+experimentar|probarse
+a garantia|la garantía
+o presente|el regalo
+a lembrança|el recuerdo
+a embalagem|el envoltorio
+a cesta|la cesta
+o carrinho|el carrito
+a escada rolante|la escalera mecánica
+o elevador|el ascensor
+a entrada|la entrada
+a saída|la salida
+o operador de caixa|el cajero
+o vendedor|el vendedor
+o comprador|el comprador
+a fila|la cola
+as compras on-line|las compras en línea
+o envio|el envío
+o frete|los gastos de envío
+a encomenda|el paquete
+o volume|el bulto
+a bagagem|el equipaje
+o luxo|el lujo
+o atendimento ao cliente|la atención al cliente
+a reclamação|la queja
+a etiqueta|la etiqueta
+o código de barras|el código de barras
+a nota fiscal|la factura
+o lucro|el beneficio
+no atacado|al por mayor
+no varejo|al por menor
+a bugiganga|la baratija
+em promoção|en oferta
+de brinde|de regalo
+valer|valer
+poder pagar|permitirse
+pechinchar|regatear
+comparar preços|comparar precios
+pagar em dinheiro|pagar en efectivo
+pagar com cartão|pagar con tarjeta
+sacar dinheiro|sacar dinero
+depositar dinheiro|ingresar dinero
+trocar dinheiro|cambiar dinero

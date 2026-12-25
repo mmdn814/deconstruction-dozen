@@ -1,0 +1,90 @@
+o hobby|hobby
+o tempo livre|free time
+a viagem|trip
+o turismo|tourism
+o percurso|journey
+a excursão|tour
+o guia|guide
+o guia de viagem|guidebook
+a hospedagem|accommodation
+o check-in|check-in
+o check-out|check-out
+o quarto individual|single room
+o quarto duplo|double room
+café da manhã incluído|breakfast included
+o quarto vago|vacancy
+o ingresso|admission
+a loja de lembranças|souvenir shop
+a festa|festival
+os fogos de artifício|fireworks
+o evento|event
+o show|concert
+o espetáculo|show
+o filme|movie
+a série|series
+os desenhos animados|cartoon
+o programa de TV|program (TV)
+as notícias|news
+o jogo|game
+o videogame|video game
+a canção|song
+o karaokê|karaoke
+a dança|dance
+o piano|piano
+o violão|guitar
+o instrumento|instrument
+a leitura|reading
+a pintura|painting
+a fotografia|photography
+a exposição|exhibition
+o esporte|sport
+a partida (jogo)|match
+o jogador|player
+o futebol|soccer
+o basquete|basketball
+o tênis (esporte)|tennis
+o beisebol|baseball
+o vôlei|volleyball
+a natação|swimming
+a corrida|running
+o ciclismo|cycling
+a ioga|yoga
+o esqui|skiing
+a trilha|hiking
+o acampamento|camping
+a pesca|fishing
+a escalada|climbing
+o passeio|walk
+o piquenique|picnic
+a confraternização|party
+o encontro (romântico)|date (romantic)
+o descanso|break
+a soneca|nap
+a diversão|fun
+a recordação|memory (remembrance)
+o campeão|champion
+o fã|fan (supporter)
+a regra do jogo|rule
+o árbitro|referee
+o treinador|coach (trainer)
+o músico|musician
+o pintor|painter
+o personagem|character
+o conto|story
+a piada|joke
+o xadrez|chess
+as cartas (baralho)|cards
+a loteria|lottery
+dar um passeio|go for a walk
+ir viajar|go on a trip
+tirar férias|take a vacation
+reservar um quarto|book a room
+fazer turismo|sightsee
+divertir-se|have fun
+relaxar|relax
+praticar esporte|play sports
+tocar um instrumento|play an instrument
+assistir à televisão|watch TV
+ir ao cinema|go to the movies
+sair com amigos|hang out
+colecionar selos|collect (hobby)

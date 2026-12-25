@@ -1,0 +1,113 @@
+a família|家族
+os pais|両親
+o pai|父
+a mãe|母
+o papai|お父さん；パパ
+a mamãe|お母さん；ママ
+o filho|息子
+a filha|娘
+os filhos|子どもたち
+o irmão|兄弟
+a irmã|姉妹
+o irmão mais velho|兄
+a irmã mais nova|妹
+o avô|祖父
+a avó|祖母
+os avós|祖父母
+o neto|孫（男の子）
+a neta|孫（女の子）
+o tio|おじ
+a tia|おば
+o primo|いとこ
+o sobrinho|おい
+a sobrinha|めい
+o marido|夫
+a esposa|妻
+o casal|夫婦；カップル
+o namorado|彼氏
+a namorada|彼女（恋人）
+o noivo|婚約者（男性）
+o parente|親戚
+o sogro|義理の父
+a sogra|義理の母
+o gêmeo|双子
+o bebê|赤ちゃん
+a criança|子ども
+o menino|男の子
+a menina|女の子
+o adolescente|ティーンエイジャー
+o jovem|若者
+o adulto|大人
+o idoso|お年寄り
+o homem|男性
+a mulher|女性
+o senhor|紳士
+a senhora|婦人
+a senhorita|〜さん（未婚の女性）
+a pessoa|人
+as pessoas|人々
+o ser humano|人間
+o amigo|友達
+o melhor amigo|親友
+o vizinho|近所の人
+o colega de classe|同級生
+o colega de quarto|ルームメイト
+o companheiro|パートナー
+o desconhecido|知らない人
+o convidado|客
+o anfitrião|もてなす側の人；主催者
+o cliente|顧客
+o estrangeiro|外国人
+o turista|観光客
+o cidadão|市民
+o professor|先生
+o estudante|学生
+o médico|医者
+a enfermeira|看護師
+o policial|警察官
+o bombeiro|消防士
+o motorista|運転手
+o garçom|ウェイター
+o cozinheiro|料理人
+o atendente|店員
+o agricultor|農家の人
+o engenheiro|エンジニア
+o advogado|弁護士
+o artista|芸術家
+o cantor|歌手
+o ator|俳優
+o escritor|作家
+o jornalista|記者
+o cientista|科学者
+o soldado|兵士
+o trabalhador|労働者
+o chefe|上司；社長
+o dono|持ち主；オーナー
+o senhorio|大家
+o nome|名前
+o sobrenome|名字
+o apelido|あだ名
+o gênero|性別
+a nacionalidade|国籍
+o endereço|住所
+o local de nascimento|出身地
+solteiro|独身の
+casado|結婚している
+divorciado|離婚した
+o casamento|結婚式
+o matrimônio|結婚
+a relação|関係
+a amizade|友情
+a geração|世代
+o antepassado|祖先
+o órfão|孤児
+a viúva|未亡人
+o grupo|グループ
+a multidão|群衆
+o membro|メンバー
+a sociedade|社会
+a comunidade|地域社会
+seu (senhor)|〜さん（男性への敬称）
+juntos|いっしょに
+sozinho|ひとりで
+um ao outro|おたがい

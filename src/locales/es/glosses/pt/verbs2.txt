@@ -1,0 +1,128 @@
+ir|ir
+vir|venir
+voltar|volver
+regressar|regresar
+chegar|llegar
+ir embora|irse
+sair|salir
+entrar|entrar
+subir|subir
+descer|bajar
+passar|pasar
+atravessar|cruzar
+virar|girar
+seguir|seguir
+mover|mover
+mudar-se|mudarse
+ficar|quedarse
+permanecer|permanecer
+viajar|viajar
+dirigir|conducir
+montar|montar
+voar|volar
+navegar|navegar
+embarcar|subirse a
+desembarcar|bajarse de
+fazer baldeação|hacer transbordo
+escalar|escalar
+cair|caer
+deixar cair|dejar caer
+escorregar|resbalar
+escapar|escapar
+perseguir|perseguir
+ir depressa|apresurarse
+perder-se|perderse
+aproximar-se|acercarse
+afastar-se|alejarse
+reunir|reunir
+separar|separar
+mudar|cambiar
+tornar-se|convertirse en
+aumentar|aumentar
+diminuir|disminuir
+crescer|crecer
+encolher|encoger
+aparecer|aparecer
+desaparecer|desaparecer
+nascer|nacer
+morrer|morir
+acontecer|ocurrir
+existir|existir
+perdurar|perdurar
+acabar|acabar
+perder|perder
+ganhar|ganar
+perder (o trem)|perder
+alcançar|alcanzar
+levantar|levantar
+abaixar|descender
+subir (preços)|subir
+sacudir|agitar
+girar|dar vueltas
+rolar|rodar
+fluir|fluir
+flutuar|flotar
+afundar|hundirse
+queimar|quemar
+derreter|derretir
+congelar|congelar
+secar|secar
+molhar-se|mojarse
+sujar-se|ensuciarse
+derramar|derramar
+rasgar|rasgar
+curvar-se|doblarse
+esticar|estirar
+estender|extender
+cobrir|cubrir
+esconder|esconder
+brilhar|brillar
+chover|llover
+nevar|nevar
+soprar|soplar
+melhorar|mejorar
+piorar|empeorar
+reparar|reparar
+destruir|destruir
+danificar|dañar
+falhar|fallar
+ter sucesso|tener éxito
+caber|caber
+combinar|combinar
+diferenciar-se|diferenciarse
+parecer-se com|parecerse a
+pertencer|pertenecer
+conter|contener
+incluir|incluir
+faltar|faltar
+bastar|bastar
+sobrar|sobrar
+custar|costar
+demorar|tardar
+depender|depender
+parecer|parecer
+soar como|sonar a
+transformar-se|transformarse
+desenvolver|desarrollar
+avançar|avanzar
+recuar|retroceder
+deter-se|detenerse
+estacionar|aparcar
+entregar|entregar
+colecionar|coleccionar
+carregar (o carro)|cargar
+descarregar|descargar
+unir|unir
+colar|pegar
+remover|quitar
+substituir|reemplazar
+trocar|intercambiar
+compartilhar|compartir
+dividir|dividir
+economizar|ahorrar
+desperdiçar|malgastar
+gastar|gastar
+ganhar dinheiro|ganar dinero
+dever (dinheiro)|adeudar
+alugar|alquilar
+possuir|poseer

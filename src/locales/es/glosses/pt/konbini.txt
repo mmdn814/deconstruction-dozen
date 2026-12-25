@@ -1,0 +1,102 @@
+o restaurante|el restaurante
+a cafeteria|la cafetería
+o bar|el bar
+o fast-food|la comida rápida
+a padaria|la panadería
+a barraca de comida|el puesto de comida
+o refeitório|el comedor
+o cardápio|el menú
+o prato|el plato
+o aperitivo|el entrante
+o prato principal|el plato principal
+o prato do dia|el menú del día
+o combo|el combo
+a especialidade|la especialidad
+o pedido|el pedido
+a mesa|la mesa
+o assento|el asiento
+a reserva|la reserva
+mesa para dois|mesa para dos
+a garçonete|la camarera
+o chef|el chef
+a conta|la cuenta
+a gorjeta|la propina
+o recibo|el recibo
+o dinheiro em espécie|el efectivo
+o cartão|la tarjeta
+para viagem|para llevar
+para comer aqui|para comer aquí
+a entrega em domicílio|el reparto a domicilio
+o garfo|el tenedor
+a faca|el cuchillo
+a colher|la cuchara
+os hashis|los palillos
+o prato raso|el plato llano
+a tigela|el cuenco
+o guardanapo|la servilleta
+o canudo|la pajita
+a bandeja|la bandeja
+o palito de dente|el palillo de dientes
+a bebida quente|la bebida caliente
+a bebida gelada|la bebida fría
+com gelo|con hielo
+sem gelo|sin hielo
+com leite|con leche
+sem açúcar|sin azúcar
+o café preto|el café solo
+o café com leite|el café con leche
+a água da torneira|el agua del grifo
+a água com gás|el agua con gas
+a água sem gás|el agua sin gas
+o vinho tinto|el vino tinto
+o vinho branco|el vino blanco
+o chope|la cerveza de barril
+o coquetel|el cóctel
+o uísque|el whisky
+a bebida sem álcool|la gaseosa
+o refil|rellenar
+grande (tamanho)|grande
+médio|mediano
+pequeno (tamanho)|pequeño
+adicional|adicional
+meia porção|media ración
+mal passado|poco hecho
+ao ponto|al punto
+bem passado|muy hecho
+a alergia|la alergia
+sem glúten|sin gluten
+vegano|vegano
+a recomendação|la recomendación
+a área de fumantes|la zona de fumadores
+não fumantes|no fumadores
+a área externa|la terraza
+o balcão|la barra
+a cozinha|la cocina
+aberto|abierto
+fechado|cerrado
+o horário de funcionamento|el horario de apertura
+sem lugares|completo
+a lista de espera|la lista de espera
+o happy hour|la hora feliz
+o brinde|el brindis
+a ressaca|la resaca
+bêbado|borracho
+dividir a conta|dividir la cuenta
+eu pago|invito yo
+pode ficar com o troco|quédese con el cambio
+o supermercado|el supermercado
+a loja de conveniência|la tienda de conveniencia
+o caixa|la caja registradora
+a sacola plástica|la bolsa de plástico
+o micro-ondas|el microondas
+a comida pronta|la comida preparada
+a comida enlatada|la comida enlatada
+o macarrão instantâneo|los fideos instantáneos
+o chiclete|el chicle
+o cigarro|el cigarrillo
+o isqueiro|el mechero
+o jornal|el periódico
+a revista|la revista
+o selo|el sello
+o caixa eletrônico|el cajero automático
+o banheiro|el baño

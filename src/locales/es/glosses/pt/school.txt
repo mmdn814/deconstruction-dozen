@@ -1,0 +1,113 @@
+o estudo|el estudio
+a educação|la educación
+a creche|la guardería
+a escola primária|la escuela primaria
+o ensino médio|el instituto
+a faculdade|la facultad
+a escola de idiomas|la academia de idiomas
+a sala de aula|el aula
+a aula|la clase
+a lição|la lección
+o curso|el curso
+a lição de casa|los deberes
+a prova|el examen
+o teste|la prueba
+a nota (escolar)|la nota
+a pontuação|la puntuación
+ser aprovado|aprobar
+ser reprovado|suspender
+a pergunta|la pregunta
+a resposta|la respuesta
+o exercício (de aula)|el ejercicio
+a revisão|el repaso
+a pesquisa|la investigación
+a tese|la tesis
+o ensaio|el ensayo
+a formatura|la graduación
+o título|el título
+o diploma|el diploma
+a bolsa de estudos|la beca
+a mensalidade|la matrícula
+o intercambista|el estudiante de intercambio
+o aluno|el alumno
+o catedrático|el catedrático
+o diretor da escola|el director de escuela
+o semestre|el semestre
+o ano letivo|el año escolar
+a grade horária|el horario de clases
+a frequência|la asistencia
+a falta|la ausencia
+o livro didático|el libro de texto
+o dicionário|el diccionario
+o livro|el libro
+o romance|la novela
+a história em quadrinhos|el cómic
+a página|la página
+o capítulo|el capítulo
+a frase|la frase
+o parágrafo|el párrafo
+o texto|el texto
+a gramática|la gramática
+o vocabulário|el vocabulario
+a palavra|la palabra
+a letra|la letra
+o alfabeto|el alfabeto
+o idioma|el idioma
+o significado|el significado
+a pronúncia|la pronunciación
+o sotaque|el acento
+a ortografia|la ortografía
+a conversa|la conversación
+a redação|la redacción
+a tradução|la traducción
+o intérprete|el intérprete
+o dialeto|el dialecto
+o inglês|el inglés
+o espanhol|el español
+o chinês|el chino
+o japonês|el japonés
+a língua estrangeira|la lengua extranjera
+a língua materna|la lengua materna
+a matéria|la asignatura
+a matemática|las matemáticas
+a ciência|la ciencia
+a física|la física
+a química|la química
+a biologia|la biología
+a história|la historia
+a geografia|la geografía
+a literatura|la literatura
+a arte|el arte
+a música|la música
+a educação física|la educación física
+a cultura|la cultura
+o conhecimento|el conocimiento
+a informação|la información
+a explicação|la explicación
+o exemplo|el ejemplo
+o conteúdo|el contenido
+o método|el método
+a razão|la razón
+o propósito|el propósito
+a teoria|la teoría
+o nível|el nivel
+o iniciante|el principiante
+intermediário|intermedio
+avançado|avanzado
+a lousa|la pizarra
+o giz|la tiza
+a régua|la regla
+a mochila escolar|la mochila escolar
+o recreio|el recreo
+o clube|el club
+fazer uma prova|hacer un examen
+fazer anotações|tomar apuntes
+memorizar|memorizar
+revisar|repasar
+formar-se|graduarse
+matricular-se|matricularse
+faltar à aula|faltar a clase
+levantar a mão|levantar la mano
+consultar|consultar
+sublinhar|subrayar
+resumir|resumir

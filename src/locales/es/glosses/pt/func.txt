@@ -1,0 +1,147 @@
+eu|yo
+você|tú
+ele|él
+ela|ella
+ele (coisa)|ello
+nós|nosotros
+eles|ellos
+vocês|ustedes
+me|me
+o (pronome)|lo
+a (pronome)|la
+nos|nos
+os (pronome)|los
+meu|mi
+teu|tu
+seu|su
+nosso|nuestro
+deles|suyo
+o meu|mío
+o teu|tuyo
+eu mesmo|mí mismo
+todos|todos
+alguém|alguien
+ninguém|nadie
+algo|algo
+nada|nada
+tudo|todo
+qualquer coisa|cualquier cosa
+isto|esto
+isso|eso
+estes|estos
+esses|esos
+aqui|aquí
+ali|allí
+lá|allá
+em algum lugar|en algún lugar
+em todo lugar|en todas partes
+em lugar nenhum|en ninguna parte
+o que|qué
+quem|quién
+onde|dónde
+quando|cuándo
+por quê|por qué
+como|cómo
+qual|cuál
+de quem|de quién
+quanto|cuánto
+quantos|cuántos
+o|el
+um (artigo)|un
+alguns|algunos
+algum|alguno
+cada|cada
+cada um|cada uno
+ambos|ambos
+todo o|todo el
+outro|otro
+mais um|otro más
+mesmo|mismo
+tal|tal
+e|y
+ou|o
+mas|pero
+porque|porque
+por isso|así que
+se|si
+quando (conj.)|cuando
+enquanto|mientras
+embora|aunque
+do que|que
+como (conj.)|como
+que|que
+então|entonces
+também|también
+além disso|además
+tampouco|tampoco
+não (adv.)|no
+nunca|nunca
+só|solo
+justamente|justo
+até mesmo|incluso
+ainda|todavía
+já|ya
+ainda (aún)|aún
+de novo|de nuevo
+em|en
+sobre|sobre
+a|a
+rumo a|hacia
+desde|desde
+de|de
+com|con
+sem|sin
+para|para
+por|por
+a respeito de|acerca de
+entre|entre
+no meio de|en medio de
+antes de|antes de
+depois de|después de
+durante|durante
+até|hasta
+desde que|desde que
+contra|contra
+através de|a través de
+do outro lado de|al otro lado de
+dentro de|dentro de
+fora de|fuera de
+para cima|arriba
+para baixo|abajo
+em cima de|encima de
+embaixo de|debajo de
+perto de|cerca de
+longe de|lejos de
+ao lado de|al lado de
+na frente de|delante de
+atrás de|detrás de
+dentro|dentro
+fora|fuera
+em volta de|alrededor de
+ao longo de|a lo largo de
+em direção a|en dirección a
+de acordo com|según
+em vez de|en lugar de
+por causa de|a causa de
+ser|ser
+estar|estar
+ter|tener
+fazer|hacer
+poder|poder
+dever|deber
+querer|querer
+precisar|necesitar
+tem (existe)|hay
+a coisa|la cosa
+a maneira|la manera
+o lugar|el lugar
+a parte|la parte
+o tipo|el tipo
+o lado|el lado
+o topo|la cima
+o fundo|el fondo
+o meio|el medio
+a frente|el frente
+a parte de trás|la parte de atrás
+a esquerda|la izquierda
+a direita|la derecha

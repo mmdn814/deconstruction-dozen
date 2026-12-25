@@ -1,0 +1,81 @@
+a roupa|la ropa
+o uniforme|el uniforme
+o terno|el traje
+a camisa|la camisa
+a camiseta|la camiseta
+a blusa|la blusa
+o suéter|el jersey
+o moletom|la sudadera
+a jaqueta|la chaqueta
+o casaco|el abrigo
+a capa de chuva|el impermeable
+o colete|el chaleco
+a roupa íntima|la ropa interior
+o pijama|el pijama
+a calça|los pantalones
+a calça jeans|los vaqueros
+o short|los pantalones cortos
+a saia|la falda
+o vestido|el vestido
+o maiô|el bañador
+os sapatos|los zapatos
+as meias|los calcetines
+o tênis|las zapatillas deportivas
+as sandálias|las sandalias
+as botas|las botas
+os chinelos|las pantuflas
+o salto alto|los tacones
+o chapéu|el sombrero
+o boné|la gorra
+as luvas|los guantes
+o cachecol|la bufanda
+a gravata|la corbata
+o cinto|el cinturón
+o anel|el anillo
+o colar|el collar
+os brincos|los pendientes
+a pulseira|la pulsera
+as joias|las joyas
+o bolso|el bolsillo
+a manga (roupa)|la manga
+a gola|el cuello de camisa
+o zíper|la cremallera
+manga comprida|manga larga
+manga curta|manga corta
+o tecido|la tela
+o algodão|el algodón
+a seda|la seda
+a lã|la lana
+o couro|el cuero
+a estampa|el estampado
+listrado|a rayas
+liso (sem estampa)|liso
+o estilo|el estilo
+a moda|la moda
+tamanho P|talla pequeña
+tamanho M|talla mediana
+tamanho G|talla grande
+vermelho|rojo
+azul|azul
+branco|blanco
+preto|negro
+amarelo|amarillo
+verde|verde
+marrom|marrón
+roxo|morado
+cinza|gris
+rosa|rosa
+laranja (cor)|naranja
+dourado|dorado
+prateado|plateado
+bege|beis
+azul-marinho|azul marino
+azul-claro|azul claro
+cor escura|color oscuro
+cor clara|color claro
+colorido|colorido
+elegante|elegante
+informal|informal
+formal|formal
+ficar bem|quedar bien
+trocar de roupa|cambiarse de ropa

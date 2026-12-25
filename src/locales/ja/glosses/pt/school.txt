@@ -1,0 +1,113 @@
+o estudo|勉強
+a educação|教育
+a creche|幼稚園
+a escola primária|小学校
+o ensino médio|中学校；高校
+a faculdade|大学；専門学校
+a escola de idiomas|語学学校
+a sala de aula|教室
+a aula|授業
+a lição|レッスン
+o curso|コース
+a lição de casa|宿題
+a prova|試験
+o teste|小テスト
+a nota (escolar)|成績
+a pontuação|点数
+ser aprovado|試験に受かる
+ser reprovado|不合格になる
+a pergunta|質問
+a resposta|答え
+o exercício (de aula)|練習問題
+a revisão|復習
+a pesquisa|研究
+a tese|論文
+o ensaio|作文；エッセイ
+a formatura|卒業
+o título|学位
+o diploma|卒業証書
+a bolsa de estudos|奨学金
+a mensalidade|授業料
+o intercambista|交換留学生
+o aluno|生徒
+o catedrático|教授
+o diretor da escola|校長
+o semestre|学期
+o ano letivo|学年
+a grade horária|時間割
+a frequência|出席
+a falta|欠席
+o livro didático|教科書
+o dicionário|辞書
+o livro|本
+o romance|小説
+a história em quadrinhos|マンガ
+a página|ページ
+o capítulo|章
+a frase|文
+o parágrafo|段落
+o texto|文章
+a gramática|文法
+o vocabulário|語彙
+a palavra|単語
+a letra|文字
+o alfabeto|アルファベット
+o idioma|言語
+o significado|意味
+a pronúncia|発音
+o sotaque|なまり；アクセント
+a ortografia|つづり
+a conversa|会話
+a redação|作文
+a tradução|翻訳
+o intérprete|通訳者
+o dialeto|方言
+o inglês|英語
+o espanhol|スペイン語
+o chinês|中国語
+o japonês|日本語
+a língua estrangeira|外国語
+a língua materna|母語
+a matéria|科目
+a matemática|数学
+a ciência|理科
+a física|物理
+a química|化学
+a biologia|生物
+a história|歴史
+a geografia|地理
+a literatura|文学
+a arte|芸術
+a música|音楽
+a educação física|体育
+a cultura|文化
+o conhecimento|知識
+a informação|情報
+a explicação|説明
+o exemplo|例
+o conteúdo|内容
+o método|方法
+a razão|理由
+o propósito|目的
+a teoria|理論
+o nível|レベル
+o iniciante|初心者
+intermediário|中級
+avançado|上級
+a lousa|黒板
+o giz|チョーク
+a régua|定規
+a mochila escolar|通学かばん
+o recreio|休み時間
+o clube|クラブ；部活
+fazer uma prova|試験を受ける
+fazer anotações|メモをとる
+memorizar|暗記する
+revisar|復習する
+formar-se|卒業する
+matricular-se|入学する
+faltar à aula|授業をサボる
+levantar a mão|手を挙げる
+consultar|調べる
+sublinhar|下線を引く
+resumir|要約する

@@ -1,0 +1,128 @@
+ir|行く
+vir|来る
+voltar|戻る
+regressar|帰る；戻っていく
+chegar|着く
+ir embora|出発する；去る
+sair|出かける
+entrar|入る
+subir|上がる；のぼる
+descer|下りる
+passar|通り過ぎる
+atravessar|渡る
+virar|曲がる
+seguir|ついて行く
+mover|動く；動かす
+mudar-se|引っ越す
+ficar|とどまる
+permanecer|〜のままでいる
+viajar|旅行する
+dirigir|運転する
+montar|乗る（自転車・馬など）
+voar|飛ぶ
+navegar|航海する
+embarcar|（乗り物に）乗る
+desembarcar|（乗り物から）降りる
+fazer baldeação|乗り換える
+escalar|登る
+cair|落ちる
+deixar cair|落とす
+escorregar|すべる
+escapar|逃げる
+perseguir|追いかける
+ir depressa|急ぐ
+perder-se|道に迷う
+aproximar-se|近づく
+afastar-se|立ち去る
+reunir|集まる
+separar|分ける；離れる
+mudar|変える；変わる
+tornar-se|〜になる
+aumentar|増える
+diminuir|減る
+crescer|成長する
+encolher|縮む
+aparecer|現れる
+desaparecer|消える
+nascer|生まれる
+morrer|死ぬ
+acontecer|起こる
+existir|存在する
+perdurar|続く
+acabar|終わる
+perder|なくす；負ける
+ganhar|勝つ
+perder (o trem)|（電車に）乗り遅れる
+alcançar|届く；達する
+levantar|持ち上げる
+abaixar|下げる
+subir (preços)|（値段を）上げる
+sacudir|振る
+girar|回る
+rolar|転がる
+fluir|流れる
+flutuar|浮かぶ
+afundar|沈む
+queimar|燃える
+derreter|溶ける
+congelar|凍る
+secar|乾かす
+molhar-se|ぬれる
+sujar-se|汚れる
+derramar|こぼす
+rasgar|破る
+curvar-se|曲げる
+esticar|伸ばす
+estender|広げる
+cobrir|おおう
+esconder|隠す
+brilhar|輝く
+chover|雨が降る
+nevar|雪が降る
+soprar|（風が）吹く
+melhorar|よくする；よくなる
+piorar|悪化する
+reparar|修理する
+destruir|破壊する
+danificar|損傷を与える
+falhar|失敗する；故障する
+ter sucesso|成功する
+caber|（サイズが）合う
+combinar|似合う；合う
+diferenciar-se|異なる
+parecer-se com|似ている
+pertencer|属する
+conter|含む
+incluir|含める
+faltar|欠けている
+bastar|足りる
+sobrar|残る
+custar|（費用が）かかる
+demorar|（時間が）かかる
+depender|〜次第である
+parecer|〜のように見える
+soar como|〜のように聞こえる
+transformar-se|〜に変わる
+desenvolver|発展する
+avançar|前進する
+recuar|後退する
+deter-se|止まる
+estacionar|駐車する
+entregar|配達する
+colecionar|集める
+carregar (o carro)|積む
+descarregar|降ろす
+unir|つなぐ；参加する
+colar|貼りつける
+remover|取り除く
+substituir|取り替える
+trocar|交換する
+compartilhar|分け合う
+dividir|分ける
+economizar|節約する；保存する
+desperdiçar|むだにする
+gastar|（お金を）使う
+ganhar dinheiro|かせぐ
+dever (dinheiro)|借りがある
+alugar|借りる（料金を払って）
+possuir|所有する

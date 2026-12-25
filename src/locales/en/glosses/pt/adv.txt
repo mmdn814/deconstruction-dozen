@@ -1,0 +1,111 @@
+muito (adv.)|very
+bastante|quite
+realmente|really
+tanto|so much
+demais (adv.)|too (excess)
+quase|almost
+por pouco|nearly
+aproximadamente|about (approx.)
+exatamente|exactly
+pelo menos|at least
+no máximo|at most
+especialmente|especially
+principalmente|mainly
+geralmente|generally
+provavelmente|probably
+quem sabe|perhaps
+certamente|certainly
+sem dúvida|definitely
+absolutamente|absolutely
+na verdade|actually
+de fato|in fact
+por exemplo|for example
+em primeiro lugar|first of all
+em segundo lugar|secondly
+enfim|at last
+no final|in the end
+no início|at first
+em seguida|afterwards
+rapidamente|quickly
+lentamente|slowly
+com cuidado|carefully
+facilmente|easily
+bem|well
+mal|badly
+melhor|better
+pior|worse
+o melhor|best
+o pior|worst
+conjuntamente|together
+separadamente|separately
+a sós|alone
+diretamente|directly
+reto|straight
+claramente|clearly
+simplesmente|simply
+naturalmente|naturally
+livremente|freely
+completamente|completely
+em parte|partly
+mal (quase não)|hardly
+de jeito nenhum|not at all
+ainda não|not yet
+não mais|no longer
+nunca mais|anymore
+como sempre|as usual
+de propósito|on purpose
+por acaso|by chance
+aliás|by the way
+de qualquer forma|anyway
+no entanto|however
+portanto|therefore
+além do mais|in addition
+à parte|besides
+senão|otherwise
+em vez disso|instead
+por outro lado|on the other hand
+ou seja|in other words
+em resumo|in short
+mesmo que|even if
+assim que|as soon as
+contanto que|as long as
+por via das dúvidas|in case
+para que|so that
+a menos que|unless
+se (dúvida)|whether
+a qualquer hora|whenever
+em qualquer lugar|wherever
+seja o que for|whatever
+quem quer que seja|whoever
+de alguma forma|somehow
+algum dia|sometime
+mais uma vez|once more
+passo a passo|little by little
+mais ou menos|more or less
+razoável|so-so
+por sorte|luckily
+infelizmente|unfortunately
+sinceramente|honestly
+falando sério|seriously
+pessoalmente|personally
+em geral|normally
+originalmente|originally
+basicamente|basically
+obviamente|obviously
+pelo visto|apparently
+efetivamente|indeed
+no exterior|abroad
+em casa|at home
+no andar de cima|upstairs
+no andar de baixo|downstairs
+adiante|ahead
+para trás|backwards
+para a frente|forward
+perto|nearby
+longe|far away
+de lado|aside
+no centro|in the middle
+a pé|on foot
+de cor|by heart
+em voz alta|out loud
+em voz baixa|in a low voice

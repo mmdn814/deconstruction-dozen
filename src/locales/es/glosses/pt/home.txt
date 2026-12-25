@@ -1,0 +1,107 @@
+o cômodo|la habitación
+o apartamento (imóvel)|el piso
+a quitinete|el estudio
+o aluguel|el alquiler
+o inquilino|el inquilino
+o contrato|el contrato
+a caução|la fianza
+a imobiliária|la inmobiliaria
+mobiliado|amueblado
+as contas de consumo|los suministros
+a mudança|la mudanza
+a sala de estar|el salón
+o quarto|el dormitorio
+a sala de jantar|el comedor
+o banheiro (da casa)|el cuarto de baño
+a varanda|el balcón
+a garagem|el garaje
+o quintal|el patio
+o sótão|el ático
+a porta|la puerta
+a janela|la ventana
+a parede|la pared
+o chão|el suelo
+o teto|el techo
+a chave|la llave
+a fechadura|la cerradura
+a campainha|el timbre
+a caixa de correio|el buzón
+os móveis|los muebles
+a escrivaninha|el escritorio
+a cadeira|la silla
+o sofá|el sofá
+a poltrona|el sillón
+a cama|la cama
+o colchão|el colchón
+o travesseiro|la almohada
+o cobertor|la manta
+o lençol|la sábana
+o guarda-roupa|el armario
+a gaveta|el cajón
+a prateleira|el estante
+a estante|la estantería
+o espelho|el espejo
+a luminária|la lámpara
+a luz|la luz
+a cortina|la cortina
+o tapete|la alfombra
+o quadro|el cuadro
+o vaso|el jarrón
+o interruptor|el interruptor
+a tomada|el enchufe
+a pilha|la pila
+o eletrodoméstico|el electrodoméstico
+a geladeira|la nevera
+o freezer|el congelador
+o forno|el horno
+o fogão|la estufa
+a máquina de lavar|la lavadora
+a secadora|la secadora
+a lava-louças|el lavavajillas
+o aspirador de pó|la aspiradora
+o ar-condicionado|el aire acondicionado
+o aquecimento|la calefacción
+o ventilador|el ventilador
+a televisão|la televisión
+o secador de cabelo|el secador de pelo
+o ferro de passar|la plancha
+a pia|el fregadero
+a torneira|el grifo
+a banheira|la bañera
+o chuveiro|la ducha
+o vaso sanitário|el inodoro
+o gás|el gas
+a eletricidade|la electricidad
+a conta de água|la factura del agua
+o lixo|la basura
+a lixeira|el cubo de basura
+a reciclagem|el reciclaje
+as tarefas domésticas|las tareas domésticas
+a limpeza|la limpieza
+a roupa suja|la colada
+a poeira|el polvo
+o barulho|el ruido
+o vazamento|la fuga
+o defeito|la avería
+o apagão|el apagón
+o incêndio|el incendio
+o terremoto|el terremoto
+o encanador|el fontanero
+o eletricista|el electricista
+o porteiro|el portero
+o síndico|el administrador
+o vizinho de cima|el vecino de arriba
+morar sozinho|vivir solo
+dividir apartamento|compartir piso
+instalar-se|instalarse
+varrer|barrer
+passar pano|fregar
+lavar a louça|lavar los platos
+lavar a roupa|hacer la colada
+estender a roupa|tender la ropa
+arrumar a cama|hacer la cama
+levar o lixo para fora|sacar la basura
+aconchegante|acogedor
+espaçoso|espacioso
+barulhento (lugar)|ruidoso
+iluminado|luminoso

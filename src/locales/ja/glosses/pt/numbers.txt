@@ -1,0 +1,119 @@
+zero|0（ゼロ）
+um|1
+dois|2
+três|3
+quatro|4
+cinco|5
+seis|6
+sete|7
+oito|8
+nove|9
+dez|10
+onze|11
+doze|12
+treze|13
+catorze|14
+quinze|15
+dezesseis|16
+dezessete|17
+dezoito|18
+dezenove|19
+vinte|20
+vinte e um|21
+trinta|30
+quarenta|40
+cinquenta|50
+sessenta|60
+setenta|70
+oitenta|80
+noventa|90
+cem|100
+duzentos|200
+quinhentos|500
+mil|1,000（千）
+dez mil|10,000（1 万）
+um milhão|100 万
+um bilhão|10 億
+primeiro|1 番目
+segundo|2 番目
+terceiro|3 番目
+quarto|4 番目
+quinto|5 番目
+sexto|6 番目
+sétimo|7 番目
+oitavo|8 番目
+nono|9 番目
+décimo|10 番目
+último|最後の
+seguinte|次の
+o número|数；番号
+a quantidade|量
+o total|合計
+a metade|半分
+um quarto (1/4)|4 分の 1
+o dobro|2 倍
+o par|1 組
+a dúzia|1 ダース（12 個）
+por cento|パーセント
+o pedaço|1 個；1 切れ
+a fatia|1 枚（パンなど）
+a xícara|カップ；1 杯
+o copo|グラス
+a garrafa|びん
+a lata|缶
+a caixa|箱
+a sacola|袋
+o pacote|パック
+o quilo|キロ
+o grama|グラム
+o litro|リットル
+o metro|メートル
+o quilômetro|キロメートル
+o centímetro|センチメートル
+a milha|マイル
+o tamanho|大きさ；サイズ
+o peso|重さ
+o comprimento|長さ
+a altura|高さ
+a largura|幅
+a distância|距離
+a velocidade|速さ
+a temperatura|温度
+o grau|度
+muitos|たくさんの（数えられる）
+muito|たくさんの（数えられない）
+poucos|少しの（数えられる）
+pouco|少しの（数えられない）
+um pouco|少し
+um monte|たくさん
+mais|もっと
+menos|より少なく
+a maioria|ほとんどの
+o mínimo|最も少ない
+suficiente|十分な
+demais|多すぎる
+vários|いくつかの
+inteiro|全体の
+os dois|両方とも
+nenhum|ひとつも〜ない
+único|ひとつの；単独の
+mais (soma)|プラス（足す）
+menos (subtração)|マイナス（引く）
+vezes|かける
+dividido por|割る
+igual a|イコール
+contar (números)|数える
+somar|足す
+calcular|計算する
+medir|はかる
+pesar|重さをはかる
+uma vez|1 回
+duas vezes|2 回
+o preço|値段
+o dólar|ドル
+o euro|ユーロ
+o centavo|セント
+o real|レアル（ブラジルの通貨）
+a moeda|硬貨
+a nota|紙幣
+o troco|おつり

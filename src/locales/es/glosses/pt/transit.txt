@@ -1,0 +1,105 @@
+a estação|la estación
+o trem|el tren
+o metrô|el metro
+o trem-bala|el tren de alta velocidad
+o ônibus|el autobús
+o ônibus de viagem|el autocar
+o bonde|el tranvía
+o táxi|el taxi
+o carro|el coche
+a bicicleta|la bicicleta
+a moto|la moto
+o caminhão|el camión
+o avião|el avión
+o barco|el barco
+a balsa|el ferri
+o aeroporto|el aeropuerto
+o porto|el puerto
+o ponto de ônibus|la parada de autobús
+a plataforma|el andén
+o trilho|la vía
+a passagem|el billete
+a bilheteria|la taquilla
+a máquina de passagens|la máquina de billetes
+só ida|de ida
+ida e volta|de ida y vuelta
+o passe|el abono
+o preço da passagem|el pasaje
+o assento reservado|el asiento reservado
+o assento na janela|el asiento de ventanilla
+o assento no corredor|el asiento de pasillo
+primeira classe|primera clase
+o horário dos trens|el horario de trenes
+a partida|la salida
+a chegada|la llegada
+o atraso|el retraso
+o cancelamento|la cancelación
+a baldeação|el transbordo
+a linha|la línea
+a rota|la ruta
+a direção (sentido)|la dirección
+o destino|el destino
+o terminal|la terminal
+a próxima parada|la próxima parada
+o último trem|el último tren
+o horário de pico|la hora punta
+o passageiro|el pasajero
+o fiscal|el revisor
+o piloto|el piloto
+o voo|el vuelo
+o embarque|el embarque
+o cartão de embarque|la tarjeta de embarque
+o portão de embarque|la puerta de embarque
+o passaporte|el pasaporte
+o visto|el visado
+a alfândega|la aduana
+o controle de passaportes|el control de pasaportes
+a retirada de bagagem|la recogida de equipaje
+a bagagem de mão|el equipaje de mano
+a mala|la maleta
+a mochila|la mochila
+o guarda-volumes|la taquilla
+achados e perdidos|objetos perdidos
+a estrada|la carretera
+a rua|la calle
+a avenida|la avenida
+a rodovia|la autopista
+o cruzamento|el cruce
+o semáforo|el semáforo
+a faixa de pedestres|el paso de peatones
+a esquina|la esquina
+a ponte|el puente
+o túnel|el túnel
+a calçada|la acera
+o estacionamento|el aparcamiento
+o posto de gasolina|la gasolinera
+o mapa|el mapa
+o norte|el norte
+o sul|el sur
+o leste|el este
+o oeste|el oeste
+sempre em frente|todo recto
+virar à esquerda|girar a la izquierda
+virar à direita|girar a la derecha
+lá no fundo|al fondo
+o atalho|el atajo
+a caminho|de camino
+o trânsito|el tráfico
+o engarrafamento|el atasco
+o acidente|el accidente
+a carteira de motorista|el carné de conducir
+o cinto de segurança|el cinturón de seguridad
+o carro alugado|el coche de alquiler
+a gasolina|la gasolina
+a roda|la rueda
+o motor|el motor
+o freio|el freno
+o capacete|el casco
+o pedestre|el peatón
+o limite de velocidade|el límite de velocidad
+a multa|la multa
+como chego a|cómo llego a
+é longe|está lejos
+entrar no carro|subir al coche
+pegar um táxi|coger un taxi
+perder o ônibus|perder el autobús

@@ -1,0 +1,91 @@
+o telefone|el teléfono
+o celular|el móvil
+o smartphone|el teléfono inteligente
+o computador|el ordenador
+o notebook|el portátil
+o tablet|la tableta
+a tela|la pantalla
+o teclado|el teclado
+o mouse|el ratón
+a impressora|la impresora
+a câmera|la cámara
+os fones de ouvido|los auriculares
+a caixa de som|el altavoz
+o microfone|el micrófono
+o cabo|el cable
+a energia elétrica|la corriente
+a internet|el internet
+a rede|la red
+o wi-fi|el wifi
+o sinal|la señal
+o site|el sitio web
+a página da web|la página web
+o aplicativo|la aplicación
+o software|el software
+o programa|el programa
+o sistema|el sistema
+a conta de usuário|la cuenta de usuario
+o nome de usuário|el nombre de usuario
+a senha|la contraseña
+o PIN|el código PIN
+as configurações|los ajustes
+a busca|la búsqueda
+o link|el enlace
+o download|la descarga
+a atualização|la actualización
+o backup|la copia de seguridad
+o armazenamento|el almacenamiento
+a memória|la memoria
+a pasta|la carpeta
+a mensagem de texto|el mensaje de texto
+a notificação|la notificación
+o número de telefone|el número de teléfono
+o endereço de e-mail|la dirección de correo
+o contato|el contacto
+o vídeo|el vídeo
+a imagem|la imagen
+o áudio|el audio
+a gravação|la grabación
+as redes sociais|las redes sociales
+a publicação|la publicación
+o comentário|el comentario
+o seguidor|el seguidor
+o blog|el blog
+on-line|en línea
+off-line|sin conexión
+o QR code|el código QR
+o erro|el error
+o bug|el fallo
+a função|la función
+a máquina|la máquina
+o robô|el robot
+a inteligência artificial|la inteligencia artificial
+digital|digital
+sem fio|inalámbrico
+o chip|la tarjeta SIM
+o plano de dados|el plan de datos
+telefonar|telefonear
+desligar o telefone|colgar
+mandar uma mensagem|enviar un mensaje
+carregar (bateria)|cargar
+ligar (aparelho)|encender
+reiniciar|reiniciar
+fazer login|iniciar sesión
+sair (da conta)|cerrar sesión
+cadastrar-se|registrarse
+pesquisar na internet|buscar en internet
+clicar|hacer clic
+digitar|teclear
+salvar|guardar
+apagar|borrar
+baixar|descargar
+fazer upload|subir
+instalar|instalar
+atualizar|actualizar
+conectar|conectar
+desconectar|desconectar
+escanear|escanear
+gravar|grabar
+tirar uma foto|sacar una foto
+compartilhar um link|compartir un enlace
+não funciona|no funciona

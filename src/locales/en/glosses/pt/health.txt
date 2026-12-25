@@ -1,0 +1,81 @@
+a doença|illness
+o resfriado|cold (illness)
+a gripe|flu
+a febre|fever
+a tosse|cough
+o espirro|sneeze
+a dor de cabeça|headache
+a dor de estômago|stomachache
+a dor de dente|toothache
+a dor de garganta|sore throat
+a diarreia|diarrhea
+a náusea|nausea
+a tontura|dizziness
+a lesão|injury
+a ferida|wound
+a queimadura|burn
+a fratura|fracture
+a reação alérgica|allergy (medical)
+o vírus|virus
+a infecção|infection
+o sintoma|symptom
+o estado de saúde|condition
+a pressão arterial|blood pressure
+o termômetro|thermometer
+o check-up|checkup
+o exame médico|examination
+o raio-x|X-ray
+a injeção|injection
+a cirurgia|surgery
+o tratamento|treatment
+a prevenção|prevention
+a vacina|vaccine
+o medicamento|medicine
+o comprimido|pill
+o analgésico|painkiller
+o antibiótico|antibiotic
+a pomada|ointment
+a atadura|bandage
+o band-aid|band-aid
+a receita médica|prescription
+o efeito colateral|side effect
+a dose|dose
+o plano de saúde|health insurance
+a emergência|emergency
+o pronto-socorro|emergency room
+a ambulância|ambulance
+o paciente|patient
+o dentista|dentist
+o cirurgião|surgeon
+o farmacêutico|pharmacist
+a sala de espera|waiting room
+a consulta médica|appointment (medical)
+a gravidez|pregnancy
+a deficiência|disability
+a vida|life
+a morte|death
+o câncer|cancer
+o diabetes|diabetes
+a depressão|depression
+a insônia|insomnia
+a fadiga|fatigue
+a dieta|diet
+a vitamina|vitamin
+o exercício|exercise
+o sono|sleep
+ficar doente|get sick
+resfriar-se|catch a cold
+tossir|cough
+espirrar|sneeze
+vomitar|vomit
+sangrar|bleed
+inchar|swell
+recuperar-se|recover
+curar|cure
+tomar remédio|take medicine
+ir ao médico|see a doctor
+estar internado|be hospitalized
+emagrecer|lose weight
+engordar|gain weight
+estar tonto|feel dizzy
+dói aqui|it hurts here

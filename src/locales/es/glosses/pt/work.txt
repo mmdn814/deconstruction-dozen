@@ -1,0 +1,128 @@
+o emprego|el empleo
+o trabalho|el trabajo
+a carreira|la carrera profesional
+a profissão|la profesión
+o local de trabalho|el lugar de trabajo
+a sede|la sede
+a filial|la sucursal
+o departamento|el departamento
+as vendas|las ventas
+o marketing|el marketing
+recursos humanos|recursos humanos
+a contabilidade|la contabilidad
+o funcionário|el empleado
+o empregador|el empleador
+o colega|el colega
+o gerente|el gerente
+o diretor|el director
+o secretário|el secretario
+o assistente|el asistente
+o estagiário|el becario
+a equipe|el equipo
+o cliente (negócio)|el cliente
+o fornecedor|el proveedor
+o trabalho de meio período|el trabajo a tiempo parcial
+em tempo integral|a tiempo completo
+a reunião|la reunión
+a conferência|la conferencia
+a apresentação|la presentación
+o projeto|el proyecto
+a tarefa|la tarea
+o documento|el documento
+o relatório|el informe
+a proposta|la propuesta
+o plano|el plan
+a estratégia|la estrategia
+o objetivo|el objetivo
+o resultado|el resultado
+a causa|la causa
+o problema|el problema
+a solução|la solución
+a decisão|la decisión
+a opinião|la opinión
+a ideia|la idea
+o progresso|el progreso
+a situação|la situación
+a agenda|la agenda
+o turno|el turno
+as horas extras|las horas extra
+a viagem de negócios|el viaje de negocios
+o dia de folga|el día libre
+a licença|el permiso
+o trajeto para o trabalho|el trayecto al trabajo
+o home office|el teletrabajo
+a entrevista de emprego|la entrevista de trabajo
+o currículo|el currículum
+a candidatura|la solicitud
+a contratação|la contratación
+o treinamento|la formación
+a experiência|la experiencia
+a habilidade|la habilidad
+a capacidade|la capacidad
+a responsabilidade|la responsabilidad
+o papel (função)|el papel
+o cargo|el puesto
+a promoção|el ascenso
+o aumento de salário|el aumento de sueldo
+o bônus|la bonificación
+a remuneração|el salario
+a aposentadoria|la jubilación
+o desemprego|el desempleo
+o pedido de demissão|la dimisión
+a demissão|el despido
+a greve|la huelga
+o sindicato|el sindicato
+a assinatura|la firma
+a cópia|la copia
+o arquivo|el archivo
+os dados|los datos
+o e-mail|el correo electrónico
+o anexo|el archivo adjunto
+a ligação|la llamada
+a mensagem|el mensaje
+urgente|urgente
+o negócio|el negocio
+a indústria|la industria
+a economia|la economía
+o comércio|el comercio
+a exportação|la exportación
+a importação|la importación
+a produção|la producción
+o desenvolvimento|el desarrollo
+a tecnologia|la tecnología
+a concorrência|la competencia
+o sucesso|el éxito
+o fracasso|el fracaso
+a vantagem|la ventaja
+a desvantagem|la desventaja
+a oportunidade|la oportunidad
+o risco|el riesgo
+o esforço|el esfuerzo
+contratar|contratar
+demitir|despedir
+pedir demissão|dimitir
+aposentar-se|jubilarse
+candidatar-se|solicitar
+assinar|firmar
+imprimir|imprimir
+copiar|copiar
+mandar um e-mail|mandar un correo
+participar de uma reunião|asistir a una reunión
+estar encarregado|estar a cargo
+fazer hora extra|hacer horas extra
+fazer uma pausa|tomar un descanso
+negociar|negociar
+investir|invertir
+produzir|producir
+lançar|lanzar
+agendar|programar
+o prazo de entrega|el plazo de entrega
+o orçamento do projeto|el presupuesto del proyecto
+a cotação|la cotización
+o acordo|el acuerdo
+o sócio|el socio
+o acionista|el accionista
+a satisfação do cliente|la satisfacción del cliente
+a carga de trabalho|la carga de trabajo
+o desempenho|el rendimiento
+o feedback|los comentarios

@@ -1,0 +1,90 @@
+o hobby|趣味
+o tempo livre|自由な時間
+a viagem|旅行
+o turismo|観光
+o percurso|旅
+a excursão|ツアー
+o guia|ガイド
+o guia de viagem|ガイドブック
+a hospedagem|宿泊
+o check-in|チェックイン
+o check-out|チェックアウト
+o quarto individual|シングルルーム
+o quarto duplo|ダブルルーム
+café da manhã incluído|朝食つき
+o quarto vago|空室
+o ingresso|入場料
+a loja de lembranças|おみやげ屋
+a festa|祭り
+os fogos de artifício|花火
+o evento|イベント
+o show|コンサート
+o espetáculo|ショー
+o filme|映画
+a série|ドラマ
+os desenhos animados|アニメ
+o programa de TV|テレビ番組
+as notícias|ニュース
+o jogo|ゲーム
+o videogame|テレビゲーム
+a canção|歌
+o karaokê|カラオケ
+a dança|ダンス
+o piano|ピアノ
+o violão|ギター
+o instrumento|楽器
+a leitura|読書
+a pintura|絵画
+a fotografia|写真撮影
+a exposição|展覧会
+o esporte|スポーツ
+a partida (jogo)|試合
+o jogador|選手
+o futebol|サッカー
+o basquete|バスケットボール
+o tênis (esporte)|テニス
+o beisebol|野球
+o vôlei|バレーボール
+a natação|水泳
+a corrida|ランニング
+o ciclismo|サイクリング
+a ioga|ヨガ
+o esqui|スキー
+a trilha|ハイキング
+o acampamento|キャンプ
+a pesca|釣り
+a escalada|登山；クライミング
+o passeio|散歩
+o piquenique|ピクニック
+a confraternização|パーティー
+o encontro (romântico)|デート
+o descanso|休憩
+a soneca|昼寝
+a diversão|楽しみ
+a recordação|思い出
+o campeão|チャンピオン
+o fã|ファン
+a regra do jogo|ルール
+o árbitro|審判
+o treinador|コーチ
+o músico|音楽家
+o pintor|画家
+o personagem|登場人物
+o conto|物語
+a piada|冗談
+o xadrez|チェス
+as cartas (baralho)|トランプ
+a loteria|宝くじ
+dar um passeio|散歩に行く
+ir viajar|旅行に行く
+tirar férias|休暇をとる
+reservar um quarto|部屋を予約する
+fazer turismo|観光する
+divertir-se|楽しむ
+relaxar|リラックスする
+praticar esporte|スポーツをする
+tocar um instrumento|楽器を演奏する
+assistir à televisão|テレビを見る
+ir ao cinema|映画を見に行く
+sair com amigos|（友達と）遊びに行く
+colecionar selos|（趣味で）集める

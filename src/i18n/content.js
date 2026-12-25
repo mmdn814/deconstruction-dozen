@@ -72,6 +72,8 @@ export const wordDictFor = (dict, native) => {
 };
 
 export const scenarioBatchesFor = (batches, native) => getPack(native, 'sentences')?.scenarioBatches || batches;
+/** 常用句子每课的葡语提示：中文写在 src/data/ladder/pt.json，其他母语在 content/pt.js 的 ladderNotes */
+export const ladderNotePt = (lesson, native) => (native === 'zh' ? lesson.notePt : getPack(native, 'ladderPt')?.[lesson.id]) || lesson.notePt;
 export const legoHintsFor = (lang, native) => getPack(native, 'sentences')?.legoHints?.[lang];
 export const personasFor = (list, lang, native) => applyOverlay(list, getPack(native, 'personas')?.[lang]);
 

@@ -1,0 +1,521 @@
+{
+ "1": {
+  "note": "ser para lo que algo es (é vermelha); «ponerse rojo» se dice ficar (vai ficar vermelha). La negación es não delante del verbo; la pregunta no cambia el orden.",
+  "t": [
+   [
+    "La manzana es roja.",
+    "La manzana no es roja.",
+    "¿Es roja la manzana?"
+   ],
+   [
+    "La manzana era roja.",
+    "La manzana no era roja.",
+    "¿Era roja la manzana?"
+   ],
+   [
+    "La manzana va a estar roja pronto.",
+    "La manzana no va a estar roja.",
+    "¿Va a estar roja la manzana?"
+   ],
+   [
+    "La manzana se está poniendo roja.",
+    "La manzana no se está poniendo roja.",
+    "¿Se está poniendo roja la manzana?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "La manzana es roja."
+   ],
+   [
+    "+ adjetivo",
+    "La manzana grande es roja."
+   ],
+   [
+    "+ lugar",
+    "La manzana grande de la mesa es roja."
+   ],
+   [
+    "+ grado",
+    "La manzana grande de la mesa es muy roja."
+   ],
+   [
+    "+ oración causal",
+    "La manzana grande de la mesa es muy roja porque está madura."
+   ]
+  ]
+ },
+ "2": {
+  "note": "de + o = do (a maçã do João), de + a = da (a maçã da Maria): en Brasil los nombres llevan artículo.",
+  "t": [
+   [
+    "Es la manzana de João.",
+    "No es la manzana de João.",
+    "¿Es la manzana de João?"
+   ],
+   [
+    "Era la manzana de João.",
+    "No era la manzana de João.",
+    "¿Era la manzana de João?"
+   ],
+   [
+    "Va a ser la manzana de João.",
+    "No va a ser la manzana de João.",
+    "¿Va a ser la manzana de João?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Es la manzana de João."
+   ],
+   [
+    "+ adjetivo",
+    "Es la manzana roja de João."
+   ],
+   [
+    "+ oración de relativo",
+    "Es la manzana roja que João compró."
+   ],
+   [
+    "+ tiempo y lugar",
+    "Es la manzana roja que João compró ayer en el mercado."
+   ],
+   [
+    "+ oración principal Acho que",
+    "Creo que es la manzana roja que João compró ayer en el mercado."
+   ]
+  ]
+ },
+ "3": {
+  "note": "dar: dou (doy) → dei (di) → vou dar (voy a dar, ¡sin «a»!) → estou dando (estoy dando). En el habla para se vuelve pra.",
+  "t": [
+   [
+    "Le doy la manzana a João.",
+    "No le doy la manzana a João.",
+    "¿Le doy la manzana a João?"
+   ],
+   [
+    "Le di la manzana a João.",
+    "No le di la manzana a João.",
+    "¿Le diste la manzana a João?"
+   ],
+   [
+    "Le voy a dar la manzana a João.",
+    "No le voy a dar la manzana a João.",
+    "¿Le vas a dar la manzana a João?"
+   ],
+   [
+    "Le estoy dando la manzana a João.",
+    "No le estoy dando la manzana a João.",
+    "¿Le estás dando la manzana a João?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Le doy la manzana a João."
+   ],
+   [
+    "+ adjetivo",
+    "Le doy la manzana roja a João."
+   ],
+   [
+    "+ tiempo",
+    "Le doy la manzana roja a João todas las mañanas."
+   ],
+   [
+    "+ lugar",
+    "Le doy la manzana roja a João en la escuela todas las mañanas."
+   ],
+   [
+    "+ oración causal",
+    "Le doy la manzana roja a João en la escuela todas las mañanas porque le gusta la fruta."
+   ]
+  ]
+ },
+ "4": {
+  "note": "La terminación indica la persona: damos, demos (dimos). Ojo: el pretérito demos coincide con el presente español «demos».",
+  "t": [
+   [
+    "Le damos la manzana.",
+    "No le damos la manzana.",
+    "¿Le damos la manzana?"
+   ],
+   [
+    "Le dimos la manzana.",
+    "No le dimos la manzana.",
+    "¿Le dimos la manzana?"
+   ],
+   [
+    "Le vamos a dar la manzana.",
+    "No le vamos a dar la manzana.",
+    "¿Le vamos a dar la manzana?"
+   ],
+   [
+    "Le estamos dando la manzana.",
+    "No le estamos dando la manzana.",
+    "¿Le estamos dando la manzana?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Le damos la manzana."
+   ],
+   [
+    "+ superlativo",
+    "Le damos la manzana más grande."
+   ],
+   [
+    "+ ámbito",
+    "Le damos la manzana más grande de la caja."
+   ],
+   [
+    "+ tiempo",
+    "Después del almuerzo, le damos la manzana más grande de la caja."
+   ],
+   [
+    "+ oración causal",
+    "Después del almuerzo, le damos la manzana más grande porque nos ayudó."
+   ]
+  ]
+ },
+ "5": {
+  "note": "El pronombre a («la») va delante del verbo conjugado: a dá, a deu; con infinitivo se une con guion: dá-la. No existe el «se la» español.",
+  "t": [
+   [
+    "Se la da a João.",
+    "No se la da a João.",
+    "¿Se la da a João?"
+   ],
+   [
+    "Se la dio a João.",
+    "No se la dio a João.",
+    "¿Se la dio a João?"
+   ],
+   [
+    "Se la va a dar a João.",
+    "No se la va a dar a João.",
+    "¿Se la va a dar a João?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Se la da a João."
+   ],
+   [
+    "con sustantivo",
+    "Le da el libro a João."
+   ],
+   [
+    "+ modo",
+    "Le da el libro a João rápidamente."
+   ],
+   [
+    "+ lugar y tiempo",
+    "Le da el libro a João en la puerta antes de la clase."
+   ],
+   [
+    "+ oración final",
+    "Le da el libro a João antes de la clase para que pueda leerlo."
+   ]
+  ]
+ },
+ "6": {
+  "note": "«la» (a) delante del verbo y «para él» (para ele) detrás; nunca dos pronombres juntos.",
+  "t": [
+   [
+    "Ella se la da.",
+    "Ella no se la da.",
+    "¿Ella se la da?"
+   ],
+   [
+    "Ella se la dio.",
+    "Ella no se la dio.",
+    "¿Ella se la dio?"
+   ],
+   [
+    "Ella se la va a dar.",
+    "Ella no se la va a dar.",
+    "¿Ella se la va a dar?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Ella se la da."
+   ],
+   [
+    "con sustantivo",
+    "Ella le da la carta."
+   ],
+   [
+    "+ modo",
+    "Ella le da la carta con una sonrisa."
+   ],
+   [
+    "+ lugar",
+    "Ella le da la carta con una sonrisa en la estación."
+   ],
+   [
+    "+ oración coordinada",
+    "Ella le da la carta en la estación, y él la lee en el tren."
+   ]
+  ]
+ },
+ "7": {
+  "note": "Sin ¿ y sin inversión: solo se sube la entonación. Los interrogativos van al principio: De que cor…? Quando…?",
+  "t": [
+   [
+    "¿Es roja la manzana?",
+    "¿De qué color es la manzana?",
+    "¿No es roja la manzana?"
+   ],
+   [
+    "¿Era roja la manzana?",
+    "¿De qué color era la manzana?",
+    "¿No era roja la manzana?"
+   ],
+   [
+    "¿Va a estar roja la manzana?",
+    "¿Cuándo va a estar roja la manzana?",
+    "¿No va a estar roja la manzana?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "¿Es roja la manzana?"
+   ],
+   [
+    "+ adjetivo",
+    "¿Es roja la manzana grande?"
+   ],
+   [
+    "+ lugar",
+    "¿Es roja la manzana grande de la caja?"
+   ],
+   [
+    "+ todavía",
+    "¿Sigue roja la manzana grande de la caja?"
+   ],
+   [
+    "+ oración de relativo",
+    "¿Sigue roja la manzana que compraste ayer?"
+   ]
+  ]
+ },
+ "8": {
+  "note": "Todo concuerda en plural, como en español: a maçã é vermelha → as maçãs são vermelhas.",
+  "t": [
+   [
+    "Las manzanas son rojas.",
+    "Las manzanas no son rojas.",
+    "¿Son rojas las manzanas?"
+   ],
+   [
+    "Las manzanas eran rojas.",
+    "Las manzanas no eran rojas.",
+    "¿Eran rojas las manzanas?"
+   ],
+   [
+    "Las manzanas van a estar rojas.",
+    "Las manzanas no van a estar rojas.",
+    "¿Van a estar rojas las manzanas?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Las manzanas son rojas."
+   ],
+   [
+    "+ todas",
+    "Todas las manzanas son rojas."
+   ],
+   [
+    "+ lugar",
+    "Todas las manzanas de esta cesta son rojas."
+   ],
+   [
+    "+ dos adjetivos",
+    "Todas las manzanas de esta cesta son rojas y dulces."
+   ],
+   [
+    "+ oración causal",
+    "Todas las manzanas de esta cesta son rojas y dulces porque crecieron al sol."
+   ]
+  ]
+ },
+ "9": {
+  "note": "ter que + infinitivo = tener que; «no tener que» es não ter que y «no deber», não dever. El pronombre se une al infinitivo: dá-la.",
+  "t": [
+   [
+    "Debo dársela.",
+    "No tengo que dársela.",
+    "¿Tengo que dársela?"
+   ],
+   [
+    "Tuve que dársela.",
+    "No tuve que dársela.",
+    "¿Tuviste que dársela?"
+   ],
+   [
+    "Voy a tener que dársela.",
+    "No voy a tener que dársela.",
+    "¿Vas a tener que dársela?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Debo dársela."
+   ],
+   [
+    "con sustantivo",
+    "Debo darle la llave."
+   ],
+   [
+    "+ tiempo",
+    "Hoy debo darle la llave."
+   ],
+   [
+    "+ oración temporal",
+    "Hoy debo darle la llave antes de que se vaya."
+   ],
+   [
+    "+ destino",
+    "Hoy debo darle la llave antes de que se vaya a Tokio."
+   ]
+  ]
+ },
+ "10": {
+  "note": "Igual que en español: quero / queria + infinitivo. La forma cortés es gostaria de (¡con de!), como «me gustaría».",
+  "t": [
+   [
+    "Quiero dársela a ella.",
+    "No quiero dársela a ella.",
+    "¿Quieres dársela a ella?"
+   ],
+   [
+    "Quería dársela a ella.",
+    "No quería dársela a ella.",
+    "¿Querías dársela a ella?"
+   ],
+   [
+    "Me gustaría dársela a ella.",
+    "No me gustaría dársela a ella.",
+    "¿Te gustaría dársela a ella?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Quiero dársela a ella."
+   ],
+   [
+    "con sustantivo",
+    "Quiero darle este libro."
+   ],
+   [
+    "+ tiempo",
+    "Mañana quiero darle este libro."
+   ],
+   [
+    "+ lugar",
+    "Mañana quiero darle este libro en la fiesta."
+   ],
+   [
+    "+ oración causal",
+    "Mañana quiero darle este libro en la fiesta porque le encantan las historias."
+   ]
+  ]
+ },
+ "11": {
+  "note": "Futuro coloquial: vou + infinitivo, sin la «a» del español (vou dar). El presente con amanhã también expresa futuro.",
+  "t": [
+   [
+    "Voy a dársela mañana.",
+    "No voy a dársela mañana.",
+    "¿Vas a dársela mañana?"
+   ],
+   [
+    "Se la doy mañana.",
+    "No se la doy mañana.",
+    "¿Se la das mañana?"
+   ],
+   [
+    "Se la di ayer.",
+    "No se la di ayer.",
+    "¿Se la diste ayer?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "Voy a dársela mañana."
+   ],
+   [
+    "con sustantivo",
+    "Voy a darle el dinero mañana."
+   ],
+   [
+    "+ hora concreta",
+    "Voy a darle el dinero mañana por la mañana."
+   ],
+   [
+    "+ lugar",
+    "Voy a darle el dinero mañana por la mañana en el banco."
+   ],
+   [
+    "+ oración condicional",
+    "Si está libre, voy a darle el dinero mañana por la mañana en el banco."
+   ]
+  ]
+ },
+ "12": {
+  "note": "poder es irregular: posso → pude (él: pôde); el futuro es vou poder.",
+  "t": [
+   [
+    "Puedo comer la manzana.",
+    "No puedo comer la manzana.",
+    "¿Puedo comer la manzana?"
+   ],
+   [
+    "Pude comer la manzana.",
+    "No pude comer la manzana.",
+    "¿Pudiste comer la manzana?"
+   ],
+   [
+    "Voy a poder comer la manzana.",
+    "No voy a poder comer la manzana.",
+    "¿Vas a poder comer la manzana?"
+   ]
+  ],
+  "x": [
+   [
+    "frase base",
+    "No puedo comer la manzana."
+   ],
+   [
+    "+ inteira",
+    "No puedo comer toda la manzana."
+   ],
+   [
+    "+ tiempo",
+    "Ahora no puedo comer toda la manzana."
+   ],
+   [
+    "+ oración causal",
+    "Ahora no puedo comer toda la manzana porque estoy lleno."
+   ],
+   [
+    "+ oración más larga",
+    "Ahora no puedo comer toda la manzana porque acabo de almorzar con mis amigos."
+   ]
+  ]
+ }
+}

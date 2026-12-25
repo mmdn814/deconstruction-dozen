@@ -1,0 +1,113 @@
+a família|la familia
+os pais|los padres
+o pai|el padre
+a mãe|la madre
+o papai|el papá
+a mamãe|la mamá
+o filho|el hijo
+a filha|la hija
+os filhos|los hijos
+o irmão|el hermano
+a irmã|la hermana
+o irmão mais velho|el hermano mayor
+a irmã mais nova|la hermana menor
+o avô|el abuelo
+a avó|la abuela
+os avós|los abuelos
+o neto|el nieto
+a neta|la nieta
+o tio|el tío
+a tia|la tía
+o primo|el primo
+o sobrinho|el sobrino
+a sobrinha|la sobrina
+o marido|el marido
+a esposa|la esposa
+o casal|la pareja
+o namorado|el novio
+a namorada|la novia
+o noivo|el prometido
+o parente|el pariente
+o sogro|el suegro
+a sogra|la suegra
+o gêmeo|el gemelo
+o bebê|el bebé
+a criança|el niño
+o menino|el chico
+a menina|la chica
+o adolescente|el adolescente
+o jovem|el joven
+o adulto|el adulto
+o idoso|el anciano
+o homem|el hombre
+a mulher|la mujer
+o senhor|el señor
+a senhora|la señora
+a senhorita|la señorita
+a pessoa|la persona
+as pessoas|la gente
+o ser humano|el ser humano
+o amigo|el amigo
+o melhor amigo|el mejor amigo
+o vizinho|el vecino
+o colega de classe|el compañero de clase
+o colega de quarto|el compañero de piso
+o companheiro|el compañero
+o desconhecido|el desconocido
+o convidado|el invitado
+o anfitrião|el anfitrión
+o cliente|el cliente
+o estrangeiro|el extranjero
+o turista|el turista
+o cidadão|el ciudadano
+o professor|el profesor
+o estudante|el estudiante
+o médico|el médico
+a enfermeira|la enfermera
+o policial|el policía
+o bombeiro|el bombero
+o motorista|el conductor
+o garçom|el camarero
+o cozinheiro|el cocinero
+o atendente|el dependiente
+o agricultor|el agricultor
+o engenheiro|el ingeniero
+o advogado|el abogado
+o artista|el artista
+o cantor|el cantante
+o ator|el actor
+o escritor|el escritor
+o jornalista|el periodista
+o cientista|el científico
+o soldado|el soldado
+o trabalhador|el trabajador
+o chefe|el jefe
+o dono|el dueño
+o senhorio|el casero
+o nome|el nombre
+o sobrenome|el apellido
+o apelido|el apodo
+o gênero|el género
+a nacionalidade|la nacionalidad
+o endereço|la dirección
+o local de nascimento|el lugar de nacimiento
+solteiro|soltero
+casado|casado
+divorciado|divorciado
+o casamento|la boda
+o matrimônio|el matrimonio
+a relação|la relación
+a amizade|la amistad
+a geração|la generación
+o antepassado|el antepasado
+o órfão|el huérfano
+a viúva|la viuda
+o grupo|el grupo
+a multidão|la multitud
+o membro|el miembro
+a sociedade|la sociedad
+a comunidade|la comunidad
+seu (senhor)|don
+juntos|juntos
+sozinho|a solas
+um ao outro|el uno al otro

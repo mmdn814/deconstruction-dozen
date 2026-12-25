@@ -1,0 +1,118 @@
+a política|政治
+o governo|政府
+a lei|法律
+a norma|規則
+o direito|権利
+o dever|義務
+as eleições|選挙
+o presidente|大統領
+o primeiro-ministro|首相
+o prefeito|市長
+o rei|王
+a rainha|女王
+a população|人口
+a paz|平和
+a guerra|戦争
+o exército|軍隊
+o crime|犯罪
+o ladrão|どろぼう
+o roubo|強盗
+o golpe|詐欺
+a polícia|警察
+o tribunal|裁判所
+o juiz|裁判官
+a prisão|刑務所
+a vítima|被害者
+a testemunha|証人
+a reportagem|ニュース記事
+a mídia|メディア
+a transmissão|放送
+o tema|話題
+o boato|うわさ
+o fato|事実
+a verdade|真実
+a mentira|うそ
+o segredo|秘密
+a influência|影響
+a mudança social|変化
+a crise|危機
+o custo de vida|物価
+a inflação|インフレ
+as ações|株
+o investimento|投資
+a pensão|年金
+o seguro|保険
+o bem-estar social|福祉
+a pobreza|貧困
+a riqueza|富
+o trâmite|手続き
+o formulário|用紙
+o formulário de inscrição|申込書
+o certificado|証明書
+a carteira de identidade|身分証明書
+a autorização de residência|在留許可
+a autorização de trabalho|就労許可
+o registro|登録
+a data de validade|有効期限
+válido|有効な
+vencido|期限切れの
+os dados pessoais|個人情報
+a data de nascimento|生年月日
+o nome completo|氏名
+o CEP|郵便番号
+o correio|郵便
+a carta registrada|書留
+a transferência bancária|銀行振込
+a comissão|手数料
+o saldo|残高
+a declaração de imposto de renda|確定申告
+a infração|違反
+a proibição|禁止
+a licença oficial|許可
+o aviso|警告
+entrada proibida|立入禁止
+proibido fumar|禁煙
+as boas maneiras|マナー
+o costume|習慣（社会の）
+o hábito|習慣（個人の）
+a tradição|伝統
+a religião|宗教
+o deus|神
+o voluntário|ボランティア
+a organização|組織
+a associação|協会
+o representante|代表者
+a maioria das pessoas|多数派
+a minoria|少数派
+a liberdade|自由
+a igualdade|平等
+a justiça|正義
+a segurança|安全
+a violência|暴力
+o protesto|抗議
+a manifestação|デモ
+o imigrante|移民
+o refugiado|難民
+a época|時代
+preencher (um formulário)|記入する
+apresentar (documentos)|提出する
+renovar|更新する
+inscrever-se|登録する
+registrar um boletim de ocorrência|盗難を届け出る
+pagar impostos|税金を払う
+o voto|票
+o partido político|政党
+a democracia|民主主義
+o parlamento|議会
+o ministro|大臣
+o embaixador|大使
+a nação|国家；国民
+a bandeira|旗
+o hino|国歌
+o controle de fronteira|国境検査
+o número de emergência|緊急電話番号
+os objetos extraviados|遺失物
+a instituição de caridade|慈善団体
+a doação|寄付
+o morador de rua|ホームレスの人
+a greve geral|ゼネスト

@@ -1,0 +1,121 @@
+agora|now
+hoje|today
+amanhã|tomorrow
+ontem|yesterday
+depois de amanhã|day after tomorrow
+anteontem|day before yesterday
+hoje à noite|tonight
+a manhã|morning
+o meio-dia|noon
+a tarde|afternoon
+o entardecer|evening
+a noite|night
+a meia-noite|midnight
+o amanhecer|dawn
+o dia|day
+a semana|week
+o mês|month
+o ano|year
+o fim de semana|weekend
+o dia útil|weekday
+esta semana|this week
+a próxima semana|next week
+a semana passada|last week
+este mês|this month
+o próximo mês|next month
+o mês passado|last month
+este ano|this year
+o próximo ano|next year
+o ano passado|last year
+todos os dias|every day
+segunda-feira|Monday
+terça-feira|Tuesday
+quarta-feira|Wednesday
+quinta-feira|Thursday
+sexta-feira|Friday
+sábado|Saturday
+domingo|Sunday
+janeiro|January
+fevereiro|February
+março|March
+abril|April
+maio|May
+junho|June
+julho|July
+agosto|August
+setembro|September
+outubro|October
+novembro|November
+dezembro|December
+a primavera|spring
+o verão|summer
+o outono|autumn
+o inverno|winter
+a estação do ano|season
+a hora|hour
+o minuto|minute
+o segundo (tempo)|second (time)
+o momento|moment
+o tempo|time
+em ponto|o'clock
+e meia|half past
+e quinze|quarter past
+o relógio|clock
+o calendário|calendar
+a data|date
+o aniversário|birthday
+o feriado|holiday
+as férias|vacation
+o aniversário (de casamento)|anniversary
+o Natal|Christmas
+o Ano-Novo|New Year
+o horário|schedule
+o compromisso|appointment
+o prazo|deadline
+o passado|past
+o presente (tempo)|present
+o futuro|future
+o século|century
+a idade|age
+o período|period
+o começo|beginning
+o final|end
+cedo|early
+tarde|late
+logo|soon
+mais tarde|later
+antes|before
+depois|after
+recentemente|recently
+há muito tempo|long ago
+agora há pouco|just now
+agora mesmo|right now
+sempre|always
+normalmente|usually
+frequentemente|often
+às vezes|sometimes
+raramente|rarely
+diariamente|daily
+toda semana|weekly
+todo mês|monthly
+todo ano|yearly
+para sempre|forever
+há|ago
+por muito tempo|for a long time
+o dia todo|all day
+a tempo|on time
+com pressa|in a hurry
+ao mesmo tempo|at the same time
+enquanto isso|meanwhile
+finalmente|finally
+de repente|suddenly
+imediatamente|immediately
+pouco a pouco|gradually
+começar|start
+terminar|finish
+durar|last
+esperar|wait
+chegar atrasado|be late
+apressar-se|hurry
+passar (tempo)|spend (time)
+adiar|postpone

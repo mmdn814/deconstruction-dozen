@@ -1,0 +1,113 @@
+a família|family
+os pais|parents
+o pai|father
+a mãe|mother
+o papai|dad
+a mamãe|mom
+o filho|son
+a filha|daughter
+os filhos|children
+o irmão|brother
+a irmã|sister
+o irmão mais velho|older brother
+a irmã mais nova|younger sister
+o avô|grandfather
+a avó|grandmother
+os avós|grandparents
+o neto|grandson
+a neta|granddaughter
+o tio|uncle
+a tia|aunt
+o primo|cousin
+o sobrinho|nephew
+a sobrinha|niece
+o marido|husband
+a esposa|wife
+o casal|couple
+o namorado|boyfriend
+a namorada|girlfriend
+o noivo|fiancé
+o parente|relative
+o sogro|father-in-law
+a sogra|mother-in-law
+o gêmeo|twin
+o bebê|baby
+a criança|child
+o menino|boy
+a menina|girl
+o adolescente|teenager
+o jovem|young person
+o adulto|adult
+o idoso|old person
+o homem|man
+a mulher|woman
+o senhor|gentleman
+a senhora|lady
+a senhorita|miss
+a pessoa|person
+as pessoas|people
+o ser humano|human
+o amigo|friend
+o melhor amigo|best friend
+o vizinho|neighbor
+o colega de classe|classmate
+o colega de quarto|roommate
+o companheiro|partner
+o desconhecido|stranger
+o convidado|guest
+o anfitrião|host
+o cliente|customer
+o estrangeiro|foreigner
+o turista|tourist
+o cidadão|citizen
+o professor|teacher
+o estudante|student
+o médico|doctor
+a enfermeira|nurse
+o policial|police officer
+o bombeiro|firefighter
+o motorista|driver
+o garçom|waiter
+o cozinheiro|cook
+o atendente|shop assistant
+o agricultor|farmer
+o engenheiro|engineer
+o advogado|lawyer
+o artista|artist
+o cantor|singer
+o ator|actor
+o escritor|writer
+o jornalista|journalist
+o cientista|scientist
+o soldado|soldier
+o trabalhador|worker
+o chefe|boss
+o dono|owner
+o senhorio|landlord
+o nome|name
+o sobrenome|surname
+o apelido|nickname
+o gênero|gender
+a nacionalidade|nationality
+o endereço|address
+o local de nascimento|birthplace
+solteiro|single (unmarried)
+casado|married
+divorciado|divorced
+o casamento|wedding
+o matrimônio|marriage
+a relação|relationship
+a amizade|friendship
+a geração|generation
+o antepassado|ancestor
+o órfão|orphan
+a viúva|widow
+o grupo|group
+a multidão|crowd
+o membro|member
+a sociedade|society
+a comunidade|community
+seu (senhor)|Mr.
+juntos|together
+sozinho|alone
+um ao outro|each other

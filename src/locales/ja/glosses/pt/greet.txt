@@ -1,0 +1,75 @@
+olá|こんにちは
+oi|やあ
+bom dia|おはよう
+boa tarde|こんにちは（午後）
+boa noite|こんばんは
+adeus|さようなら
+tchau|バイバイ
+até logo|またあとで
+até amanhã|また明日
+até breve|またすぐに
+obrigado|ありがとう
+muito obrigado|どうもありがとう
+de nada|どういたしまして
+por favor|どうぞ；お願いします
+desculpa|ごめんなさい
+sinto muito|申し訳ありません
+com licença|すみません（呼びかけ）
+sem problema|大丈夫です；問題ありません
+sim|はい
+não|いいえ
+tá bom|オーケー；いいよ
+claro|もちろん
+talvez|たぶん
+isso mesmo|そのとおり
+entendi|なるほど
+de verdade|本当？
+eu entendo|わかります
+não entendo|わかりません
+não sei|知りません
+muito prazer|はじめまして
+como vai você|お元気ですか
+estou bem|元気です
+e você|あなたは？
+como você se chama|お名前は？
+eu me chamo|私の名前は…です
+bem-vindo|ようこそ
+pode entrar|どうぞお入りください
+parabéns|おめでとう
+feliz aniversário|お誕生日おめでとう
+boa sorte|がんばって；幸運を
+saúde|乾杯
+bom apetite|どうぞ召し上がれ
+se cuida|気をつけてね（別れ際）
+tome cuidado|気をつけて
+melhoras|お大事に
+socorro|助けて
+um momento|少々お待ちください
+outra vez|もう一度
+mais devagar, por favor|ゆっくりお願いします
+pode me ajudar|手伝ってもらえますか
+quanto custa|いくらですか
+onde fica|どこですか
+o que é isso|これは何ですか
+que horas são|今何時ですか
+eu gostaria|…が欲しいのですが
+eu preciso|…が必要です
+eu gosto|気に入りました
+não gosto|好きではありません
+tudo bem|大丈夫です
+não importa|かまいません
+vamos|行きましょう
+vem cá|こっちに来て
+olha|見て
+ei|ねえ；ちょっと
+bom (então)|ええと；さて
+nossa|わあ
+que legal|すばらしい
+que pena|残念ですね
+quanto tempo|久しぶり
+durma bem|おやすみなさい
+tenha um bom dia|よい一日を
+eu também|私も
+eu também não|私もそうではありません
+você fala inglês|英語を話せますか
+falo um pouco|少し話せます

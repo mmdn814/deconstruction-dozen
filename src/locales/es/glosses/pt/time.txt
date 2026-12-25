@@ -1,0 +1,121 @@
+agora|ahora
+hoje|hoy
+amanhã|mañana
+ontem|ayer
+depois de amanhã|pasado mañana
+anteontem|anteayer
+hoje à noite|esta noche
+a manhã|la mañana
+o meio-dia|el mediodía
+a tarde|la tarde
+o entardecer|el atardecer
+a noite|la noche
+a meia-noite|la medianoche
+o amanhecer|el amanecer
+o dia|el día
+a semana|la semana
+o mês|el mes
+o ano|el año
+o fim de semana|el fin de semana
+o dia útil|el día laborable
+esta semana|esta semana
+a próxima semana|la próxima semana
+a semana passada|la semana pasada
+este mês|este mes
+o próximo mês|el próximo mes
+o mês passado|el mes pasado
+este ano|este año
+o próximo ano|el próximo año
+o ano passado|el año pasado
+todos os dias|todos los días
+segunda-feira|lunes
+terça-feira|martes
+quarta-feira|miércoles
+quinta-feira|jueves
+sexta-feira|viernes
+sábado|sábado
+domingo|domingo
+janeiro|enero
+fevereiro|febrero
+março|marzo
+abril|abril
+maio|mayo
+junho|junio
+julho|julio
+agosto|agosto
+setembro|septiembre
+outubro|octubre
+novembro|noviembre
+dezembro|diciembre
+a primavera|la primavera
+o verão|el verano
+o outono|el otoño
+o inverno|el invierno
+a estação do ano|la estación del año
+a hora|la hora
+o minuto|el minuto
+o segundo (tempo)|el segundo
+o momento|el momento
+o tempo|el tiempo
+em ponto|en punto
+e meia|y media
+e quinze|y cuarto
+o relógio|el reloj
+o calendário|el calendario
+a data|la fecha
+o aniversário|el cumpleaños
+o feriado|el día festivo
+as férias|las vacaciones
+o aniversário (de casamento)|el aniversario
+o Natal|la Navidad
+o Ano-Novo|el Año Nuevo
+o horário|el horario
+o compromisso|la cita
+o prazo|la fecha límite
+o passado|el pasado
+o presente (tempo)|el presente
+o futuro|el futuro
+o século|el siglo
+a idade|la edad
+o período|el período
+o começo|el principio
+o final|el final
+cedo|temprano
+tarde|tarde
+logo|pronto
+mais tarde|más tarde
+antes|antes
+depois|después
+recentemente|recientemente
+há muito tempo|hace mucho
+agora há pouco|hace un momento
+agora mesmo|ahora mismo
+sempre|siempre
+normalmente|normalmente
+frequentemente|a menudo
+às vezes|a veces
+raramente|rara vez
+diariamente|a diario
+toda semana|cada semana
+todo mês|cada mes
+todo ano|cada año
+para sempre|para siempre
+há|hace
+por muito tempo|por mucho tiempo
+o dia todo|todo el día
+a tempo|a tiempo
+com pressa|con prisa
+ao mesmo tempo|al mismo tiempo
+enquanto isso|mientras tanto
+finalmente|por fin
+de repente|de repente
+imediatamente|inmediatamente
+pouco a pouco|poco a poco
+começar|empezar
+terminar|terminar
+durar|durar
+esperar|esperar
+chegar atrasado|llegar tarde
+apressar-se|darse prisa
+passar (tempo)|pasar
+adiar|aplazar

@@ -1,0 +1,113 @@
+o estudo|study
+a educação|education
+a creche|kindergarten
+a escola primária|primary school
+o ensino médio|secondary school
+a faculdade|college
+a escola de idiomas|language school
+a sala de aula|classroom
+a aula|class
+a lição|lesson
+o curso|course
+a lição de casa|homework
+a prova|exam
+o teste|quiz
+a nota (escolar)|grade
+a pontuação|score
+ser aprovado|pass an exam
+ser reprovado|fail (exam)
+a pergunta|question
+a resposta|answer
+o exercício (de aula)|exercise (study)
+a revisão|review
+a pesquisa|research
+a tese|thesis
+o ensaio|essay
+a formatura|graduation
+o título|degree (academic)
+o diploma|diploma
+a bolsa de estudos|scholarship
+a mensalidade|tuition
+o intercambista|exchange student
+o aluno|pupil
+o catedrático|professor
+o diretor da escola|principal
+o semestre|semester
+o ano letivo|school year
+a grade horária|timetable (school)
+a frequência|attendance
+a falta|absence
+o livro didático|textbook
+o dicionário|dictionary
+o livro|book
+o romance|novel
+a história em quadrinhos|comic
+a página|page
+o capítulo|chapter
+a frase|sentence
+o parágrafo|paragraph
+o texto|text
+a gramática|grammar
+o vocabulário|vocabulary
+a palavra|word
+a letra|letter (alphabet)
+o alfabeto|alphabet
+o idioma|language
+o significado|meaning
+a pronúncia|pronunciation
+o sotaque|accent
+a ortografia|spelling
+a conversa|conversation
+a redação|composition
+a tradução|translation
+o intérprete|interpreter
+o dialeto|dialect
+o inglês|English
+o espanhol|Spanish
+o chinês|Chinese
+o japonês|Japanese
+a língua estrangeira|foreign language
+a língua materna|mother tongue
+a matéria|subject
+a matemática|mathematics
+a ciência|science
+a física|physics
+a química|chemistry
+a biologia|biology
+a história|history
+a geografia|geography
+a literatura|literature
+a arte|art
+a música|music
+a educação física|physical education
+a cultura|culture
+o conhecimento|knowledge
+a informação|information
+a explicação|explanation
+o exemplo|example
+o conteúdo|content
+o método|method
+a razão|reason
+o propósito|purpose
+a teoria|theory
+o nível|level
+o iniciante|beginner
+intermediário|intermediate
+avançado|advanced
+a lousa|blackboard
+o giz|chalk
+a régua|ruler
+a mochila escolar|schoolbag
+o recreio|recess
+o clube|club
+fazer uma prova|take an exam
+fazer anotações|take notes
+memorizar|memorize
+revisar|review
+formar-se|graduate
+matricular-se|enroll
+faltar à aula|skip class
+levantar a mão|raise your hand
+consultar|look up
+sublinhar|underline
+resumir|summarize

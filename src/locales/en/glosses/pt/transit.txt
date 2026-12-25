@@ -1,0 +1,105 @@
+a estação|station
+o trem|train
+o metrô|subway
+o trem-bala|high-speed train
+o ônibus|bus
+o ônibus de viagem|coach
+o bonde|tram
+o táxi|taxi
+o carro|car
+a bicicleta|bicycle
+a moto|motorcycle
+o caminhão|truck
+o avião|airplane
+o barco|ship
+a balsa|ferry
+o aeroporto|airport
+o porto|port
+o ponto de ônibus|bus stop
+a plataforma|platform
+o trilho|track
+a passagem|ticket
+a bilheteria|ticket office
+a máquina de passagens|ticket machine
+só ida|one-way
+ida e volta|round trip
+o passe|pass
+o preço da passagem|fare
+o assento reservado|reserved seat
+o assento na janela|window seat
+o assento no corredor|aisle seat
+primeira classe|first class
+o horário dos trens|timetable
+a partida|departure
+a chegada|arrival
+o atraso|delay
+o cancelamento|cancellation
+a baldeação|transfer
+a linha|line
+a rota|route
+a direção (sentido)|direction
+o destino|destination
+o terminal|terminal
+a próxima parada|next stop
+o último trem|last train
+o horário de pico|rush hour
+o passageiro|passenger
+o fiscal|conductor
+o piloto|pilot
+o voo|flight
+o embarque|boarding
+o cartão de embarque|boarding pass
+o portão de embarque|gate
+o passaporte|passport
+o visto|visa
+a alfândega|customs
+o controle de passaportes|immigration
+a retirada de bagagem|baggage claim
+a bagagem de mão|hand luggage
+a mala|suitcase
+a mochila|backpack
+o guarda-volumes|locker
+achados e perdidos|lost and found
+a estrada|road
+a rua|street
+a avenida|avenue
+a rodovia|highway
+o cruzamento|intersection
+o semáforo|traffic light
+a faixa de pedestres|crosswalk
+a esquina|corner
+a ponte|bridge
+o túnel|tunnel
+a calçada|sidewalk
+o estacionamento|parking lot
+o posto de gasolina|gas station
+o mapa|map
+o norte|north
+o sul|south
+o leste|east
+o oeste|west
+sempre em frente|straight ahead
+virar à esquerda|turn left
+virar à direita|turn right
+lá no fundo|at the end
+o atalho|shortcut
+a caminho|on the way
+o trânsito|traffic
+o engarrafamento|traffic jam
+o acidente|accident
+a carteira de motorista|driver's license
+o cinto de segurança|seat belt
+o carro alugado|rental car
+a gasolina|gasoline
+a roda|wheel
+o motor|engine
+o freio|brake
+o capacete|helmet
+o pedestre|pedestrian
+o limite de velocidade|speed limit
+a multa|fine
+como chego a|how do I get to
+é longe|is it far
+entrar no carro|get in (car)
+pegar um táxi|take a taxi
+perder o ônibus|miss the bus

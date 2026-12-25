@@ -1,0 +1,128 @@
+o emprego|仕事（職）
+o trabalho|仕事
+a carreira|キャリア
+a profissão|職業
+o local de trabalho|職場
+a sede|本社
+a filial|支社
+o departamento|部署
+as vendas|営業
+o marketing|マーケティング
+recursos humanos|人事
+a contabilidade|経理
+o funcionário|従業員
+o empregador|雇い主
+o colega|同僚
+o gerente|マネージャー
+o diretor|部長；ディレクター
+o secretário|秘書
+o assistente|アシスタント
+o estagiário|インターン
+a equipe|チーム
+o cliente (negócio)|顧客；クライアント
+o fornecedor|仕入れ先
+o trabalho de meio período|アルバイト
+em tempo integral|フルタイムの
+a reunião|会議
+a conferência|大会；カンファレンス
+a apresentação|プレゼン
+o projeto|プロジェクト
+a tarefa|タスク
+o documento|書類
+o relatório|報告書
+a proposta|提案書
+o plano|計画
+a estratégia|戦略
+o objetivo|目標
+o resultado|結果
+a causa|原因
+o problema|問題
+a solução|解決策
+a decisão|決定
+a opinião|意見
+a ideia|アイデア
+o progresso|進み具合
+a situação|状況
+a agenda|スケジュール
+o turno|シフト
+as horas extras|残業
+a viagem de negócios|出張
+o dia de folga|休みの日
+a licença|休暇
+o trajeto para o trabalho|通勤
+o home office|リモートワーク
+a entrevista de emprego|面接
+o currículo|履歴書
+a candidatura|応募
+a contratação|採用
+o treinamento|研修
+a experiência|経験
+a habilidade|スキル
+a capacidade|能力
+a responsabilidade|責任
+o papel (função)|役割
+o cargo|地位；ポジション
+a promoção|昇進
+o aumento de salário|昇給
+o bônus|ボーナス
+a remuneração|賃金
+a aposentadoria|退職
+o desemprego|失業
+o pedido de demissão|辞職
+a demissão|解雇
+a greve|ストライキ
+o sindicato|労働組合
+a assinatura|署名
+a cópia|コピー
+o arquivo|ファイル
+os dados|データ
+o e-mail|メール
+o anexo|添付ファイル
+a ligação|電話
+a mensagem|メッセージ
+urgente|急ぎの
+o negócio|ビジネス
+a indústria|産業
+a economia|経済
+o comércio|貿易
+a exportação|輸出
+a importação|輸入
+a produção|生産
+o desenvolvimento|開発
+a tecnologia|技術
+a concorrência|競争
+o sucesso|成功
+o fracasso|失敗
+a vantagem|長所
+a desvantagem|短所
+a oportunidade|機会
+o risco|リスク
+o esforço|努力
+contratar|雇う
+demitir|解雇する
+pedir demissão|辞める
+aposentar-se|退職する
+candidatar-se|〜に応募する
+assinar|署名する
+imprimir|印刷する
+copiar|コピーする
+mandar um e-mail|メールを送る
+participar de uma reunião|会議に出る
+estar encarregado|担当する
+fazer hora extra|残業する
+fazer uma pausa|休憩する
+negociar|交渉する
+investir|投資する
+produzir|生産する
+lançar|発売する
+agendar|予定を組む
+o prazo de entrega|納期
+o orçamento do projeto|予算
+a cotação|見積もり
+o acordo|合意
+o sócio|ビジネスパートナー
+o acionista|株主
+a satisfação do cliente|顧客満足度
+a carga de trabalho|仕事量
+o desempenho|業績
+o feedback|フィードバック

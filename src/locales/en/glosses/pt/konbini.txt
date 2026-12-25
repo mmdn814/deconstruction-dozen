@@ -1,0 +1,102 @@
+o restaurante|restaurant
+a cafeteria|cafe
+o bar|bar
+o fast-food|fast food
+a padaria|bakery
+a barraca de comida|food stand
+o refeitório|canteen
+o cardápio|menu
+o prato|dish
+o aperitivo|starter
+o prato principal|main course
+o prato do dia|daily special
+o combo|set meal
+a especialidade|specialty
+o pedido|order
+a mesa|table
+o assento|seat
+a reserva|reservation
+mesa para dois|table for two
+a garçonete|waitress
+o chef|chef
+a conta|bill (check)
+a gorjeta|tip
+o recibo|receipt
+o dinheiro em espécie|cash
+o cartão|card
+para viagem|to go
+para comer aqui|to eat here
+a entrega em domicílio|delivery
+o garfo|fork
+a faca|knife
+a colher|spoon
+os hashis|chopsticks
+o prato raso|plate
+a tigela|bowl
+o guardanapo|napkin
+o canudo|straw
+a bandeja|tray
+o palito de dente|toothpick
+a bebida quente|hot drink
+a bebida gelada|cold drink
+com gelo|with ice
+sem gelo|without ice
+com leite|with milk
+sem açúcar|sugar-free
+o café preto|black coffee
+o café com leite|latte
+a água da torneira|tap water
+a água com gás|sparkling water
+a água sem gás|still water
+o vinho tinto|red wine
+o vinho branco|white wine
+o chope|draft beer
+o coquetel|cocktail
+o uísque|whisky
+a bebida sem álcool|soft drink
+o refil|refill
+grande (tamanho)|large
+médio|medium
+pequeno (tamanho)|small (size)
+adicional|extra
+meia porção|half portion
+mal passado|rare (meat)
+ao ponto|medium (meat)
+bem passado|well done
+a alergia|allergy
+sem glúten|gluten-free
+vegano|vegan
+a recomendação|recommend (dish)
+a área de fumantes|smoking area
+não fumantes|non-smoking
+a área externa|terrace
+o balcão|counter
+a cozinha|kitchen
+aberto|open
+fechado|closed
+o horário de funcionamento|opening hours
+sem lugares|full (no seats)
+a lista de espera|waiting list
+o happy hour|happy hour
+o brinde|toast (cheers)
+a ressaca|hangover
+bêbado|drunk
+dividir a conta|split the bill
+eu pago|my treat
+pode ficar com o troco|keep the change
+o supermercado|supermarket
+a loja de conveniência|convenience store
+o caixa|checkout
+a sacola plástica|plastic bag
+o micro-ondas|microwave
+a comida pronta|ready meal
+a comida enlatada|canned food
+o macarrão instantâneo|instant noodles
+o chiclete|chewing gum
+o cigarro|cigarette
+o isqueiro|lighter
+o jornal|newspaper
+a revista|magazine
+o selo|stamp
+o caixa eletrônico|ATM
+o banheiro|restroom

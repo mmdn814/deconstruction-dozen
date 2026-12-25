@@ -174,29 +174,31 @@ const es = {
   12: [sYo('puedo'), b('aux', 'No puedo', S('我不能', "I can't", '〜られない（私が）')), b('verb', 'comer', S('吃', 'eat', '食べる')), sManzana]
 };
 
-// ---------- 葡语（巴西）：目前只写中文释义 ----------
-const P = (zh) => ({ zh });
-const pApple = b('obj', 'a maçã', P('这个苹果'));
-const pDaLa = (zh, t = 'dá-la') => b('verb', t, P(zh), { parts: [['dá', 'verb'], ['-la', 'obj']] });
+// ---------- 葡语（巴西）：释义写给中 / 英 / 日 / 西四种母语 ----------
+const P = (zh, en, ja, es) => ({ zh, en, ja, es });
+const pApple = b('obj', 'a maçã', P('这个苹果', 'the apple', 'そのりんごを', 'la manzana'));
+const pDaLa = (zh, en, ja, es, t = 'dá-la') => b('verb', t, P(zh, en, ja, es), { parts: [['dá', 'verb'], ['-la', 'obj']] });
+const pEu = b('subj', 'Eu', P('我', 'I', '私は', 'yo'));
+const pRecv = (t, zh, en, ja, es) => b('recv', t, P(zh, en, ja, es));
 
 const pt = {
-  1: [b('subj', 'A maçã', P('这个苹果（阴性）')), b('be', 'é', P('是')), b('comp', 'vermelha.', P('红的（阴性）'))],
+  1: [b('subj', 'A maçã', P('这个苹果（阴性）', 'the apple (feminine)', 'そのりんごは（女性）', 'la manzana')), b('be', 'é', P('是', 'is', 'です', 'es')), b('comp', 'vermelha.', P('红的（阴性）', 'red (feminine)', '赤い（女性形）', 'roja'))],
   2: [
-    b('subj', '(isso)', P('它（省略）'), { ghost: true }),
-    b('be', 'É', P('是')),
-    b('comp', 'a maçã', P('苹果')),
-    b('attr', 'do João.', P('若昂的（de + o，放在后面）'))
+    b('subj', '(isso)', P('它（省略）', 'it (left out)', 'それは（省略）', '(eso, se omite)'), { ghost: true }),
+    b('be', 'É', P('是', 'is', 'です', 'es')),
+    b('comp', 'a maçã', P('苹果', 'the apple', 'りんご', 'la manzana')),
+    b('attr', 'do João.', P('若昂的（de + o，放在后面）', "João's (de + o, comes after)", 'ジョアンの（de + o、後ろに来る）', 'de João (de + o = do)'))
   ],
-  3: [b('subj', 'Eu', P('我')), b('verb', 'dou', P('给')), pApple, b('recv', 'para o João.', P('给若昂（para = 给）'))],
-  4: [b('subj', 'Nós', P('我们（可以省略：damos 已经表示“我们”）')), b('verb', 'damos', P('给')), pApple, b('recv', 'para ele.', P('给他'))],
-  5: [b('subj', 'Ele', P('他')), b('obj', 'a', P('它（阴性，指苹果，放在动词前）')), b('verb', 'dá', P('给')), b('recv', 'para o João.', P('给若昂'))],
-  6: [b('subj', 'Ela', P('她')), b('obj', 'a', P('它（阴性）')), b('verb', 'dá', P('给')), b('recv', 'para ele.', P('给他'))],
-  7: [b('subj', 'A maçã', P('这个苹果')), b('be', 'é', P('是')), b('comp', 'vermelha?', P('红的吗？（语序不变，句尾升调）'))],
-  8: [b('subj', 'As maçãs', P('这些苹果')), b('be', 'são', P('是（复数）')), b('comp', 'vermelhas.', P('红的（阴性复数）'))],
-  9: [b('subj', 'Eu', P('我')), b('aux', 'tenho que', P('必须（ter que）')), pDaLa('给它（dar + a → dá-la）'), b('recv', 'a ele.', P('给他'))],
-  10: [b('subj', 'Eu', P('我')), b('aux', 'quero', P('想')), pDaLa('给它'), b('recv', 'a ela.', P('给她'))],
-  11: [b('subj', 'Eu', P('我')), b('aux', 'vou', P('打算（ir + 原形）')), pDaLa('给它'), b('recv', 'a ele', P('给他')), b('time', 'amanhã.', P('明天'))],
-  12: [b('subj', 'Eu', P('我')), b('aux', 'não posso', P('不能')), b('verb', 'comer', P('吃')), b('obj', 'a maçã.', P('这个苹果'))]
+  3: [pEu, b('verb', 'dou', P('给', 'give', 'あげる', 'doy')), pApple, pRecv('para o João.', '给若昂（para = 给）', 'to João (para = to)', 'ジョアンに（para ＝〜に）', 'a João (para = a)')],
+  4: [b('subj', 'Nós', P('我们（可以省略：damos 已经表示“我们”）', 'we (can be dropped: damos already means "we")', '私たちは（省略できる：damos が「私たち」を表す）', 'nosotros (se puede omitir)')), b('verb', 'damos', P('给', 'give', 'あげる', 'damos')), pApple, pRecv('para ele.', '给他', 'to him', '彼に', 'a él (le)')],
+  5: [b('subj', 'Ele', P('他', 'he', '彼は', 'él')), b('obj', 'a', P('它（阴性，指苹果，放在动词前）', 'it (feminine: the apple; before the verb)', 'それを（女性：りんご。動詞の前）', 'la (antes del verbo)')), b('verb', 'dá', P('给', 'gives', 'あげる', 'da')), pRecv('para o João.', '给若昂', 'to João', 'ジョアンに', 'a João')],
+  6: [b('subj', 'Ela', P('她', 'she', '彼女は', 'ella')), b('obj', 'a', P('它（阴性）', 'it (feminine)', 'それを（女性）', 'la')), b('verb', 'dá', P('给', 'gives', 'あげる', 'da')), pRecv('para ele.', '给他', 'to him', '彼に', 'a él')],
+  7: [b('subj', 'A maçã', P('这个苹果', 'the apple', 'そのりんごは', 'la manzana')), b('be', 'é', P('是', 'is', 'です', 'es')), b('comp', 'vermelha?', P('红的吗？（语序不变，句尾升调）', 'red? (same order, rising voice)', '赤いですか？（語順はそのまま、文末を上げる）', '¿roja? (mismo orden, entonación)'))],
+  8: [b('subj', 'As maçãs', P('这些苹果', 'the apples', 'そのりんご（複数）は', 'las manzanas')), b('be', 'são', P('是（复数）', 'are', 'です（複数）', 'son')), b('comp', 'vermelhas.', P('红的（阴性复数）', 'red (feminine plural)', '赤い（女性・複数）', 'rojas'))],
+  9: [pEu, b('aux', 'tenho que', P('必须（ter que）', 'have to (ter que)', '〜なければならない（ter que）', 'tengo que')), pDaLa('给它（dar + a → dá-la）', 'give it (dar + a → dá-la)', 'それをあげる（dar + a → dá-la）', 'darla (dar + a → dá-la)'), pRecv('a ele.', '给他', 'to him', '彼に', 'a él')],
+  10: [pEu, b('aux', 'quero', P('想', 'want to', '〜たい', 'quiero')), pDaLa('给它', 'give it', 'それをあげる', 'darla'), pRecv('a ela.', '给她', 'to her', '彼女に', 'a ella')],
+  11: [pEu, b('aux', 'vou', P('打算（ir + 原形）', "'m going to (ir + infinitive)", '〜つもり（ir + 原形）', 'voy a (¡sin «a»!)')), pDaLa('给它', 'give it', 'それをあげる', 'darla'), pRecv('a ele', '给他', 'to him', '彼に', 'a él'), b('time', 'amanhã.', P('明天', 'tomorrow', '明日', 'mañana'))],
+  12: [pEu, b('aux', 'não posso', P('不能', "can't", '〜られない', 'no puedo')), b('verb', 'comer', P('吃', 'eat', '食べる', 'comer')), b('obj', 'a maçã.', P('这个苹果', 'the apple', 'そのりんごを', 'la manzana'))]
 };
 
 export const SENTENCE_BLOCKS = { ja, en, es, pt };

@@ -1,0 +1,128 @@
+ir|go
+vir|come
+voltar|return
+regressar|go back
+chegar|arrive
+ir embora|leave
+sair|go out
+entrar|enter
+subir|go up
+descer|go down
+passar|pass
+atravessar|cross
+virar|turn
+seguir|follow
+mover|move
+mudar-se|move (house)
+ficar|stay
+permanecer|remain
+viajar|travel
+dirigir|drive
+montar|ride
+voar|fly
+navegar|sail
+embarcar|get on
+desembarcar|get off
+fazer baldeação|transfer
+escalar|climb
+cair|fall
+deixar cair|drop
+escorregar|slip
+escapar|escape
+perseguir|chase
+ir depressa|hurry up
+perder-se|get lost
+aproximar-se|approach
+afastar-se|go away
+reunir|gather
+separar|separate
+mudar|change
+tornar-se|become
+aumentar|increase
+diminuir|decrease
+crescer|grow
+encolher|shrink
+aparecer|appear
+desaparecer|disappear
+nascer|be born
+morrer|die
+acontecer|happen
+existir|exist
+perdurar|last (continue)
+acabar|end
+perder|lose
+ganhar|win
+perder (o trem)|miss (a train)
+alcançar|reach
+levantar|lift
+abaixar|lower
+subir (preços)|raise (prices)
+sacudir|shake
+girar|spin
+rolar|roll
+fluir|flow
+flutuar|float
+afundar|sink
+queimar|burn
+derreter|melt
+congelar|freeze
+secar|dry
+molhar-se|get wet
+sujar-se|get dirty
+derramar|spill
+rasgar|tear
+curvar-se|bend
+esticar|stretch
+estender|spread
+cobrir|cover
+esconder|hide
+brilhar|shine
+chover|rain
+nevar|snow
+soprar|blow
+melhorar|improve
+piorar|get worse
+reparar|repair
+destruir|destroy
+danificar|damage
+falhar|fail
+ter sucesso|succeed
+caber|fit
+combinar|match
+diferenciar-se|differ
+parecer-se com|resemble
+pertencer|belong
+conter|contain
+incluir|include
+faltar|lack
+bastar|be enough
+sobrar|be left
+custar|cost
+demorar|take (time)
+depender|depend
+parecer|seem
+soar como|sound
+transformar-se|turn into
+desenvolver|develop
+avançar|advance
+recuar|go backward
+deter-se|stop (moving)
+estacionar|park
+entregar|deliver
+colecionar|collect
+carregar (o carro)|load
+descarregar|unload
+unir|join
+colar|attach
+remover|remove
+substituir|replace
+trocar|exchange
+compartilhar|share
+dividir|divide
+economizar|save
+desperdiçar|waste
+gastar|spend
+ganhar dinheiro|earn
+dever (dinheiro)|owe
+alugar|rent
+possuir|own

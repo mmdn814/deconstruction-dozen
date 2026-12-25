@@ -1,0 +1,111 @@
+muito (adv.)|muy
+bastante|bastante
+realmente|realmente
+tanto|tanto
+demais (adv.)|demasiado
+quase|casi
+por pouco|por poco
+aproximadamente|aproximadamente
+exatamente|exactamente
+pelo menos|al menos
+no máximo|como máximo
+especialmente|especialmente
+principalmente|principalmente
+geralmente|generalmente
+provavelmente|probablemente
+quem sabe|tal vez
+certamente|ciertamente
+sem dúvida|sin duda
+absolutamente|absolutamente
+na verdade|en realidad
+de fato|de hecho
+por exemplo|por ejemplo
+em primeiro lugar|en primer lugar
+em segundo lugar|en segundo lugar
+enfim|al fin
+no final|al final
+no início|al principio
+em seguida|luego
+rapidamente|rápidamente
+lentamente|lentamente
+com cuidado|con cuidado
+facilmente|fácilmente
+bem|bien
+mal|mal
+melhor|mejor
+pior|peor
+o melhor|lo mejor
+o pior|lo peor
+conjuntamente|conjuntamente
+separadamente|por separado
+a sós|solo
+diretamente|directamente
+reto|recto
+claramente|claramente
+simplesmente|simplemente
+naturalmente|naturalmente
+livremente|libremente
+completamente|completamente
+em parte|en parte
+mal (quase não)|apenas
+de jeito nenhum|en absoluto
+ainda não|todavía no
+não mais|ya no
+nunca mais|nunca más
+como sempre|como siempre
+de propósito|a propósito
+por acaso|por casualidad
+aliás|por cierto
+de qualquer forma|de todos modos
+no entanto|sin embargo
+portanto|por lo tanto
+além do mais|además de eso
+à parte|aparte
+senão|si no
+em vez disso|en cambio
+por outro lado|por otro lado
+ou seja|es decir
+em resumo|en resumen
+mesmo que|aunque sea
+assim que|en cuanto
+contanto que|siempre que
+por via das dúvidas|por si acaso
+para que|para que
+a menos que|a menos que
+se (dúvida)|si
+a qualquer hora|cuando sea
+em qualquer lugar|donde sea
+seja o que for|lo que sea
+quem quer que seja|quien sea
+de alguma forma|de alguna manera
+algum dia|algún día
+mais uma vez|una vez más
+passo a passo|paso a paso
+mais ou menos|más o menos
+razoável|regular
+por sorte|por suerte
+infelizmente|por desgracia
+sinceramente|sinceramente
+falando sério|en serio
+pessoalmente|personalmente
+em geral|por lo general
+originalmente|originalmente
+basicamente|básicamente
+obviamente|obviamente
+pelo visto|al parecer
+efetivamente|efectivamente
+no exterior|en el extranjero
+em casa|en casa
+no andar de cima|en el piso de arriba
+no andar de baixo|en el piso de abajo
+adiante|adelante
+para trás|hacia atrás
+para a frente|hacia adelante
+perto|cerca
+longe|lejos
+de lado|a un lado
+no centro|en el centro
+a pé|a pie
+de cor|de memoria
+em voz alta|en voz alta
+em voz baixa|en voz baja

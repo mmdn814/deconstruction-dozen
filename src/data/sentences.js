@@ -806,6 +806,18 @@ export const buildLegoBlocksForSentence = (targetLang, skeletonId, opts = {}) =>
       { word: 'listo', hint: '准备好的' },
       { word: 'hoy', hint: '今天' },
       { word: 'mañana', hint: '明天' }
+    ],
+    pt: [
+      { word: 'o', hint: '这(阳)' },
+      { word: 'contrato', hint: '合同' },
+      { word: 'relatório', hint: '报告' },
+      { word: 'para o', hint: '给那个' },
+      { word: 'cliente', hint: '客户' },
+      { word: 'gerente', hint: '经理' },
+      { word: 'enviar', hint: '发送' },
+      { word: 'pronto', hint: '准备好的' },
+      { word: 'hoje', hint: '今天' },
+      { word: 'amanhã', hint: '明天' }
     ]
   };
 

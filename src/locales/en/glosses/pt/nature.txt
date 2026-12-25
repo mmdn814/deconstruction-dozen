@@ -1,0 +1,128 @@
+o tempo (clima)|weather
+a previsão do tempo|weather forecast
+o sol|sun
+a chuva|rain
+a neve|snow
+o vento|wind
+a nuvem|cloud
+a tempestade|storm
+o trovão|thunder
+o relâmpago|lightning
+a neblina|fog
+o arco-íris|rainbow
+o furacão|hurricane
+a enchente|flood
+a seca|drought
+o clima|climate
+a umidade|humidity
+ensolarado|sunny
+nublado|cloudy
+chuvoso|rainy
+ventoso|windy
+úmido|humid
+o céu|sky
+a lua|moon
+a estrela|star
+o planeta|planet
+a terra|earth
+o universo|universe
+o ar|air
+o fogo|fire
+a fumaça|smoke
+o solo|soil
+a pedra|stone
+a rocha|rock
+a areia|sand
+a onda|wave
+a natureza|nature
+o meio ambiente|environment
+a poluição|pollution
+a planta|plant
+a árvore|tree
+a flor|flower
+a grama|grass
+a folha|leaf
+o galho|branch (tree)
+a raiz|root
+a semente|seed
+a rosa|rose
+o pinheiro|pine
+o bambu|bamboo
+o animal|animal
+o cachorro|dog
+o gato|cat
+o pássaro|bird
+o cavalo|horse
+a vaca|cow
+o porco|pig
+a ovelha|sheep
+a cabra|goat
+a galinha|chicken (animal)
+o pato|duck
+o coelho|rabbit
+o rato|mouse (animal)
+o macaco|monkey
+o urso|bear
+o lobo|wolf
+a raposa|fox
+o cervo|deer
+o elefante|elephant
+o leão|lion
+o tigre|tiger
+o panda|panda
+a cobra|snake
+o sapo|frog
+a tartaruga|turtle
+a baleia|whale
+o golfinho|dolphin
+o tubarão|shark
+o inseto|insect
+o mosquito|mosquito
+a mosca|fly (insect)
+a abelha|bee
+a borboleta|butterfly
+a formiga|ant
+a aranha|spider
+a barata|cockroach
+o animal de estimação|pet
+a asa|wing
+o rabo|tail
+florescer|bloom
+murchar|wither
+latir|bark
+o desastre|disaster
+a energia (recurso)|energy (resource)
+o metal|metal
+o ferro|iron (metal)
+o ouro|gold (metal)
+a prata|silver (metal)
+o vidro|glass (material)
+o plástico|plastic
+a madeira|wood
+o nascer do sol|sunrise
+o pôr do sol|sunset
+a sombra|shadow
+o calor|heat
+o frio|cold
+o gelo (natural)|ice (nature)
+a geada|frost
+o granizo|hail
+a brisa|breeze
+a maré|tide
+o vulcão|volcano
+a selva|jungle
+o pântano|swamp
+o riacho|stream
+a lagoa|pond
+o penhasco|cliff
+o pico|peak
+a lama|mud
+a pena|feather
+o pelo|fur
+o chifre|horn
+o ninho|nest
+a gaiola|cage
+a árvore frutífera|fruit tree
+o arbusto|bush
+o espinho|thorn
+a colheita|harvest

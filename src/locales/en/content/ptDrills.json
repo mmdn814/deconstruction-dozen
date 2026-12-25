@@ -1,0 +1,521 @@
+{
+ "1": {
+  "note": "Use ser for what something is by nature (é vermelha); \"turning red\" uses ficar (vai ficar vermelha). For a negative, put não before the verb; questions keep the same order with a rising voice.",
+  "t": [
+   [
+    "The apple is red.",
+    "The apple isn't red.",
+    "Is the apple red?"
+   ],
+   [
+    "The apple was red.",
+    "The apple wasn't red.",
+    "Was the apple red?"
+   ],
+   [
+    "The apple will be red soon.",
+    "The apple won't turn red.",
+    "Will the apple turn red?"
+   ],
+   [
+    "The apple is turning red.",
+    "The apple isn't turning red.",
+    "Is the apple turning red?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "The apple is red."
+   ],
+   [
+    "+ adjective",
+    "The big apple is red."
+   ],
+   [
+    "+ place",
+    "The big apple on the table is red."
+   ],
+   [
+    "+ degree",
+    "The big apple on the table is very red."
+   ],
+   [
+    "+ reason clause",
+    "The big apple on the table is very red because it is ripe."
+   ]
+  ]
+ },
+ "2": {
+  "note": "Portuguese uses de for \"of\": de + o = do (a maçã do João), de + a = da (a maçã da Maria).",
+  "t": [
+   [
+    "It's João's apple.",
+    "It isn't João's apple.",
+    "Is it João's apple?"
+   ],
+   [
+    "It was João's apple.",
+    "It wasn't João's apple.",
+    "Was it João's apple?"
+   ],
+   [
+    "It's going to be João's apple.",
+    "It isn't going to be João's apple.",
+    "Is it going to be João's apple?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "It's João's apple."
+   ],
+   [
+    "+ adjective",
+    "It's João's red apple."
+   ],
+   [
+    "+ relative clause",
+    "It's the red apple that João bought."
+   ],
+   [
+    "+ time and place",
+    "It's the red apple that João bought at the market yesterday."
+   ],
+   [
+    "+ Creo que",
+    "I think it's the red apple that João bought at the market yesterday."
+   ]
+  ]
+ },
+ "3": {
+  "note": "dar changes: dou (I give) → dei (I gave) → vou dar (I'm going to give) → estou dando (I'm giving). In speech para often becomes pra.",
+  "t": [
+   [
+    "I give the apple to João.",
+    "I don't give the apple to João.",
+    "Shall I give the apple to João?"
+   ],
+   [
+    "I gave the apple to João.",
+    "I didn't give the apple to João.",
+    "Did you give the apple to João?"
+   ],
+   [
+    "I'm going to give the apple to João.",
+    "I'm not going to give the apple to João.",
+    "Are you going to give the apple to João?"
+   ],
+   [
+    "I'm giving the apple to João.",
+    "I'm not giving the apple to João.",
+    "Are you giving the apple to João?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "I give the apple to João."
+   ],
+   [
+    "+ adjective",
+    "I give the red apple to João."
+   ],
+   [
+    "+ time",
+    "I give the red apple to João every morning."
+   ],
+   [
+    "+ place",
+    "I give the red apple to João at school every morning."
+   ],
+   [
+    "+ reason clause",
+    "I give the red apple to João at school every morning because he likes fruit."
+   ]
+  ]
+ },
+ "4": {
+  "note": "The verb ending shows the subject: damos = we give, demos = we gave, so nós is often dropped. People also say a gente dá.",
+  "t": [
+   [
+    "We give him the apple.",
+    "We don't give him the apple.",
+    "Shall we give him the apple?"
+   ],
+   [
+    "We gave him the apple.",
+    "We didn't give him the apple.",
+    "Did we give him the apple?"
+   ],
+   [
+    "We're going to give him the apple.",
+    "We're not going to give him the apple.",
+    "Are we going to give him the apple?"
+   ],
+   [
+    "We are giving him the apple.",
+    "We aren't giving him the apple.",
+    "Are we giving him the apple?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "We give him the apple."
+   ],
+   [
+    "+ superlative",
+    "We give him the biggest apple."
+   ],
+   [
+    "+ scope",
+    "We give him the biggest apple in the box."
+   ],
+   [
+    "+ time",
+    "After lunch, we give him the biggest apple in the box."
+   ],
+   [
+    "+ reason clause",
+    "After lunch, we give him the biggest apple because he helped us."
+   ]
+  ]
+ },
+ "5": {
+  "note": "The pronoun a (\"it\") goes before the conjugated verb: a dá, a deu; after an infinitive dar drops its r: dá-la. In speech \"it\" is often dropped: Ele dá pro João.",
+  "t": [
+   [
+    "He gives it to João.",
+    "He doesn't give it to João.",
+    "Does he give it to João?"
+   ],
+   [
+    "He gave it to João.",
+    "He didn't give it to João.",
+    "Did he give it to João?"
+   ],
+   [
+    "He's going to give it to João.",
+    "He's not going to give it to João.",
+    "Is he going to give it to João?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "He gives it to João."
+   ],
+   [
+    "noun instead of \"it\"",
+    "He gives the book to João."
+   ],
+   [
+    "+ manner",
+    "He quickly gives the book to João."
+   ],
+   [
+    "+ place and time",
+    "He gives the book to João at the door before class."
+   ],
+   [
+    "+ purpose clause",
+    "He gives the book to João before class so that he can read it."
+   ]
+  ]
+ },
+ "6": {
+  "note": "\"It\" (a) goes before the verb and \"to him\" (para ele) after it; the two pronouns are not stacked.",
+  "t": [
+   [
+    "She gives it to him.",
+    "She doesn't give it to him.",
+    "Does she give it to him?"
+   ],
+   [
+    "She gave it to him.",
+    "She didn't give it to him.",
+    "Did she give it to him?"
+   ],
+   [
+    "She's going to give it to him.",
+    "She's not going to give it to him.",
+    "Is she going to give it to him?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "She gives it to him."
+   ],
+   [
+    "noun instead of \"it\"",
+    "She gives him the letter."
+   ],
+   [
+    "+ manner",
+    "She gives him the letter with a smile."
+   ],
+   [
+    "+ place",
+    "She gives him the letter with a smile at the station."
+   ],
+   [
+    "+ second clause",
+    "She gives him the letter at the station, and he reads it on the train."
+   ]
+  ]
+ },
+ "7": {
+  "note": "Brazilian questions are not inverted; just raise your voice at the end. Question words go first: De que cor…? Quando…?",
+  "t": [
+   [
+    "Is the apple red?",
+    "What color is the apple?",
+    "Isn't the apple red?"
+   ],
+   [
+    "Was the apple red?",
+    "What color was the apple?",
+    "Wasn't the apple red?"
+   ],
+   [
+    "Will the apple turn red?",
+    "When will the apple turn red?",
+    "Won't the apple turn red?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "Is the apple red?"
+   ],
+   [
+    "+ adjective",
+    "Is the big apple red?"
+   ],
+   [
+    "+ place",
+    "Is the big apple in the box red?"
+   ],
+   [
+    "+ still",
+    "Is the big apple in the box still red?"
+   ],
+   [
+    "+ relative clause",
+    "Is the apple you bought yesterday still red?"
+   ]
+  ]
+ },
+ "8": {
+  "note": "In the plural the article, noun, adjective and verb all change: a maçã é vermelha → as maçãs são vermelhas.",
+  "t": [
+   [
+    "The apples are red.",
+    "The apples aren't red.",
+    "Are the apples red?"
+   ],
+   [
+    "The apples were red.",
+    "The apples weren't red.",
+    "Were the apples red?"
+   ],
+   [
+    "The apples are going to turn red.",
+    "The apples aren't going to turn red.",
+    "Are the apples going to turn red?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "The apples are red."
+   ],
+   [
+    "+ todas",
+    "All the apples are red."
+   ],
+   [
+    "+ place",
+    "All the apples in this basket are red."
+   ],
+   [
+    "+ two adjectives",
+    "All the apples in this basket are red and sweet."
+   ],
+   [
+    "+ reason clause",
+    "All the apples in this basket are red and sweet because they grew in the sun."
+   ]
+  ]
+ },
+ "9": {
+  "note": "ter que + infinitive = have to; \"don't have to\" is não ter que, \"shouldn't\" is não dever. Pronouns attach to the infinitive: dar + a = dá-la.",
+  "t": [
+   [
+    "I must give it to him.",
+    "I don't have to give it to him.",
+    "Do I have to give it to him?"
+   ],
+   [
+    "I had to give it to him.",
+    "I didn't have to give it to him.",
+    "Did you have to give it to him?"
+   ],
+   [
+    "I'm going to have to give it to him.",
+    "I'm not going to have to give it to him.",
+    "Are you going to have to give it to him?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "I must give it to him."
+   ],
+   [
+    "noun instead of \"it\"",
+    "I must give him the key."
+   ],
+   [
+    "+ time",
+    "I must give him the key today."
+   ],
+   [
+    "+ time clause",
+    "I must give him the key today before he leaves."
+   ],
+   [
+    "+ destination",
+    "I must give him the key today before he leaves for Tokyo."
+   ]
+  ]
+ },
+ "10": {
+  "note": "quero is followed directly by the infinitive; only quero → queria changes for the past. To be more polite, use gostaria de + infinitive (note the de).",
+  "t": [
+   [
+    "I want to give it to her.",
+    "I don't want to give it to her.",
+    "Do you want to give it to her?"
+   ],
+   [
+    "I wanted to give it to her.",
+    "I didn't want to give it to her.",
+    "Did you want to give it to her?"
+   ],
+   [
+    "I'd like to give it to her.",
+    "I wouldn't like to give it to her.",
+    "Would you like to give it to her?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "I want to give it to her."
+   ],
+   [
+    "noun instead of \"it\"",
+    "I want to give her this book."
+   ],
+   [
+    "+ time",
+    "I want to give her this book tomorrow."
+   ],
+   [
+    "+ place",
+    "I want to give her this book at the party tomorrow."
+   ],
+   [
+    "+ reason clause",
+    "I want to give her this book at the party tomorrow because she loves stories."
+   ]
+  ]
+ },
+ "11": {
+  "note": "In speech the future is usually ir + infinitive (vou dar, no a in between); the present plus amanhã can also mean the future.",
+  "t": [
+   [
+    "I'm going to give it to him tomorrow.",
+    "I'm not going to give it to him tomorrow.",
+    "Are you going to give it to him tomorrow?"
+   ],
+   [
+    "I'll give it to him tomorrow.",
+    "I won't give it to him tomorrow.",
+    "Will you give it to him tomorrow?"
+   ],
+   [
+    "I gave it to him yesterday.",
+    "I didn't give it to him yesterday.",
+    "Did you give it to him yesterday?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "I'm going to give it to him tomorrow."
+   ],
+   [
+    "noun instead of \"it\"",
+    "I'm going to give him the money tomorrow."
+   ],
+   [
+    "+ exact time",
+    "I'm going to give him the money tomorrow morning."
+   ],
+   [
+    "+ place",
+    "I'm going to give him the money at the bank tomorrow morning."
+   ],
+   [
+    "+ condition clause",
+    "If he's free, I'm going to give him the money at the bank tomorrow morning."
+   ]
+  ]
+ },
+ "12": {
+  "note": "poder is irregular: posso → pude (he: pôde); the future is vou poder.",
+  "t": [
+   [
+    "I can eat the apple.",
+    "I can't eat the apple.",
+    "Can I eat the apple?"
+   ],
+   [
+    "I managed to eat the apple.",
+    "I couldn't eat the apple.",
+    "Did you get to eat the apple?"
+   ],
+   [
+    "I'm going to be able to eat the apple.",
+    "I'm not going to be able to eat the apple.",
+    "Are you going to be able to eat the apple?"
+   ]
+  ],
+  "x": [
+   [
+    "base sentence",
+    "I can't eat the apple."
+   ],
+   [
+    "+ inteira",
+    "I can't eat the whole apple."
+   ],
+   [
+    "+ time",
+    "I can't eat the whole apple now."
+   ],
+   [
+    "+ reason clause",
+    "I can't eat the whole apple now because I'm full."
+   ],
+   [
+    "+ longer clause",
+    "I can't eat the whole apple now because I just had lunch with my friends."
+   ]
+  ]
+ }
+}

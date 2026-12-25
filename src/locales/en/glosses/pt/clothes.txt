@@ -1,0 +1,81 @@
+a roupa|clothes
+o uniforme|uniform
+o terno|suit
+a camisa|shirt
+a camiseta|T-shirt
+a blusa|blouse
+o suéter|sweater
+o moletom|hoodie
+a jaqueta|jacket
+o casaco|coat
+a capa de chuva|raincoat
+o colete|vest
+a roupa íntima|underwear
+o pijama|pajamas
+a calça|pants
+a calça jeans|jeans
+o short|shorts
+a saia|skirt
+o vestido|dress
+o maiô|swimsuit
+os sapatos|shoes
+as meias|socks
+o tênis|sneakers
+as sandálias|sandals
+as botas|boots
+os chinelos|slippers
+o salto alto|high heels
+o chapéu|hat
+o boné|cap
+as luvas|gloves
+o cachecol|scarf
+a gravata|tie
+o cinto|belt
+o anel|ring
+o colar|necklace
+os brincos|earrings
+a pulseira|bracelet
+as joias|jewelry
+o bolso|pocket
+a manga (roupa)|sleeve
+a gola|collar
+o zíper|zipper
+manga comprida|long sleeve
+manga curta|short sleeve
+o tecido|fabric
+o algodão|cotton
+a seda|silk
+a lã|wool
+o couro|leather
+a estampa|pattern
+listrado|striped
+liso (sem estampa)|plain
+o estilo|style
+a moda|fashion
+tamanho P|size S
+tamanho M|size M
+tamanho G|size L
+vermelho|red
+azul|blue
+branco|white
+preto|black
+amarelo|yellow
+verde|green
+marrom|brown
+roxo|purple
+cinza|gray
+rosa|pink
+laranja (cor)|orange (color)
+dourado|gold
+prateado|silver
+bege|beige
+azul-marinho|navy blue
+azul-claro|light blue
+cor escura|dark color
+cor clara|light color
+colorido|colorful
+elegante|elegant
+informal|casual
+formal|formal
+ficar bem|suit
+trocar de roupa|change clothes

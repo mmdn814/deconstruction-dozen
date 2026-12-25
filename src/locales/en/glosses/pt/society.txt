@@ -1,0 +1,118 @@
+a política|politics
+o governo|government
+a lei|law
+a norma|rule (regulation)
+o direito|right
+o dever|duty
+as eleições|election
+o presidente|president
+o primeiro-ministro|prime minister
+o prefeito|mayor
+o rei|king
+a rainha|queen
+a população|population
+a paz|peace
+a guerra|war
+o exército|army
+o crime|crime
+o ladrão|thief
+o roubo|robbery
+o golpe|fraud
+a polícia|police
+o tribunal|court
+o juiz|judge
+a prisão|prison
+a vítima|victim
+a testemunha|witness
+a reportagem|news article
+a mídia|media
+a transmissão|broadcast
+o tema|topic
+o boato|rumor
+o fato|fact
+a verdade|truth
+a mentira|lie
+o segredo|secret
+a influência|influence
+a mudança social|change
+a crise|crisis
+o custo de vida|price level
+a inflação|inflation
+as ações|stock (shares)
+o investimento|investment
+a pensão|pension
+o seguro|insurance
+o bem-estar social|welfare
+a pobreza|poverty
+a riqueza|wealth
+o trâmite|procedure
+o formulário|form
+o formulário de inscrição|application form
+o certificado|certificate
+a carteira de identidade|ID card
+a autorização de residência|residence permit
+a autorização de trabalho|work permit
+o registro|registration
+a data de validade|expiration date
+válido|valid
+vencido|expired
+os dados pessoais|personal data
+a data de nascimento|date of birth
+o nome completo|full name
+o CEP|zip code
+o correio|mail
+a carta registrada|registered mail
+a transferência bancária|bank transfer
+a comissão|commission
+o saldo|balance
+a declaração de imposto de renda|tax return
+a infração|violation
+a proibição|prohibition
+a licença oficial|permission
+o aviso|warning
+entrada proibida|no entry
+proibido fumar|no smoking
+as boas maneiras|manners
+o costume|custom
+o hábito|habit
+a tradição|tradition
+a religião|religion
+o deus|god
+o voluntário|volunteer
+a organização|organization
+a associação|association
+o representante|representative
+a maioria das pessoas|majority
+a minoria|minority
+a liberdade|freedom
+a igualdade|equality
+a justiça|justice
+a segurança|safety
+a violência|violence
+o protesto|protest
+a manifestação|demonstration
+o imigrante|immigrant
+o refugiado|refugee
+a época|era
+preencher (um formulário)|fill out
+apresentar (documentos)|submit
+renovar|renew
+inscrever-se|register
+registrar um boletim de ocorrência|report a theft
+pagar impostos|pay taxes
+o voto|vote
+o partido político|party (political)
+a democracia|democracy
+o parlamento|parliament
+o ministro|minister
+o embaixador|ambassador
+a nação|nation
+a bandeira|flag
+o hino|anthem
+o controle de fronteira|border control
+o número de emergência|emergency number
+os objetos extraviados|lost property
+a instituição de caridade|charity
+a doação|donation
+o morador de rua|homeless person
+a greve geral|strike

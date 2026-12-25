@@ -1,0 +1,125 @@
+a cidade|la ciudad
+a cidadezinha|el pueblo
+a aldeia|la aldea
+a capital|la capital
+o país|el país
+o campo|el campo
+a região|la región
+o estado|el estado
+a província|la provincia
+o bairro|el barrio
+o centro|el centro
+a periferia|las afueras
+o mundo|el mundo
+o continente|el continente
+Ásia|Asia
+Europa|Europa
+América|América
+África|África
+China|China
+Japão|Japón
+Espanha|España
+México|México
+Estados Unidos|Estados Unidos
+Inglaterra|Inglaterra
+França|Francia
+Alemanha|Alemania
+o prédio|el edificio
+a casa|la casa
+o lar|el hogar
+o apartamento|el apartamento
+o escritório|la oficina
+a empresa|la empresa
+a fábrica|la fábrica
+a escola|la escuela
+a universidade|la universidad
+o hospital|el hospital
+a clínica|la clínica
+os correios|la oficina de correos
+a delegacia|la comisaría
+o corpo de bombeiros|la estación de bomberos
+a prefeitura|el ayuntamiento
+a embaixada|la embajada
+a biblioteca|la biblioteca
+o museu|el museo
+a galeria|la galería
+o teatro|el teatro
+o cinema|el cine
+o parque|el parque
+a praça|la plaza
+o zoológico|el zoológico
+o aquário|el acuario
+o parque de diversões|el parque de atracciones
+o estádio|el estadio
+a academia|el gimnasio
+a piscina|la piscina
+a igreja|la iglesia
+o templo|el templo
+o castelo|el castillo
+o palácio|el palacio
+a torre|la torre
+o monumento|el monumento
+o hotel|el hotel
+o albergue|el albergue
+o salão de beleza|la peluquería
+a lavanderia|la lavandería
+a fazenda|la granja
+o jardim|el jardín
+a praia|la playa
+o mar|el mar
+o oceano|el océano
+a montanha|la montaña
+a colina|la colina
+o rio|el río
+o lago|el lago
+a ilha|la isla
+a floresta|el bosque
+o deserto|el desierto
+o vale|el valle
+a costa|la costa
+o prado|el prado
+a caverna|la cueva
+a cachoeira|la cascada
+a recepção|la recepción
+o saguão|el vestíbulo
+as escadas|las escaleras
+o corredor|el pasillo
+o andar|la planta
+o térreo|la planta baja
+o porão|el sótano
+o telhado|el tejado
+a saída de emergência|la salida de emergencia
+os banheiros|los servicios
+o ponto de referência|el punto de referencia
+a atração turística|la atracción turística
+a vista|la vista
+a paisagem|el paisaje
+a fronteira|la frontera
+a zona|la zona
+o espaço|el espacio
+a localização|la ubicación
+a cidade natal|la ciudad natal
+Itália|Italia
+Portugal|Portugal
+Rússia|Rusia
+Índia|la India
+Coreia|Corea
+Brasil|Brasil
+Argentina|Argentina
+Canadá|Canadá
+Austrália|Australia
+Londres|Londres
+Madri|Madrid
+Nova York|Nueva York
+Tóquio|Tokio
+Pequim|Pekín
+a banca de jornal|el quiosco
+o parquinho|el parque infantil
+o cemitério|el cementerio
+a feira|la plaza del mercado
+o cais|el muelle
+o farol|el faro
+a fonte|la fuente
+a estátua|la estatua
+as ruínas|las ruinas
+o centro histórico|el casco antiguo

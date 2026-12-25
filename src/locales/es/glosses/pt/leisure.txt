@@ -1,0 +1,90 @@
+o hobby|la afición
+o tempo livre|el tiempo libre
+a viagem|el viaje
+o turismo|el turismo
+o percurso|el trayecto
+a excursão|la excursión
+o guia|el guía
+o guia de viagem|la guía de viaje
+a hospedagem|el alojamiento
+o check-in|el registro de entrada
+o check-out|la salida del hotel
+o quarto individual|la habitación individual
+o quarto duplo|la habitación doble
+café da manhã incluído|desayuno incluido
+o quarto vago|la habitación libre
+o ingresso|la entrada
+a loja de lembranças|la tienda de recuerdos
+a festa|la fiesta
+os fogos de artifício|los fuegos artificiales
+o evento|el evento
+o show|el concierto
+o espetáculo|el espectáculo
+o filme|la película
+a série|la serie
+os desenhos animados|los dibujos animados
+o programa de TV|el programa de televisión
+as notícias|las noticias
+o jogo|el juego
+o videogame|el videojuego
+a canção|la canción
+o karaokê|el karaoke
+a dança|el baile
+o piano|el piano
+o violão|la guitarra
+o instrumento|el instrumento
+a leitura|la lectura
+a pintura|la pintura
+a fotografia|la fotografía
+a exposição|la exposición
+o esporte|el deporte
+a partida (jogo)|el partido
+o jogador|el jugador
+o futebol|el fútbol
+o basquete|el baloncesto
+o tênis (esporte)|el tenis
+o beisebol|el béisbol
+o vôlei|el voleibol
+a natação|la natación
+a corrida|correr
+o ciclismo|el ciclismo
+a ioga|el yoga
+o esqui|el esquí
+a trilha|el senderismo
+o acampamento|la acampada
+a pesca|la pesca
+a escalada|la escalada
+o passeio|el paseo
+o piquenique|el pícnic
+a confraternização|la fiesta
+o encontro (romântico)|la cita romántica
+o descanso|el descanso
+a soneca|la siesta
+a diversão|la diversión
+a recordação|el recuerdo
+o campeão|el campeón
+o fã|el aficionado
+a regra do jogo|la regla del juego
+o árbitro|el árbitro
+o treinador|el entrenador
+o músico|el músico
+o pintor|el pintor
+o personagem|el personaje
+o conto|el cuento
+a piada|el chiste
+o xadrez|el ajedrez
+as cartas (baralho)|las cartas
+a loteria|la lotería
+dar um passeio|dar un paseo
+ir viajar|ir de viaje
+tirar férias|tomar vacaciones
+reservar um quarto|reservar una habitación
+fazer turismo|hacer turismo
+divertir-se|divertirse
+relaxar|relajarse
+praticar esporte|hacer deporte
+tocar um instrumento|tocar un instrumento
+assistir à televisão|ver la televisión
+ir ao cinema|ir al cine
+sair com amigos|salir con amigos
+colecionar selos|coleccionar sellos

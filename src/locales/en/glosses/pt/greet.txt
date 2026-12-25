@@ -1,0 +1,75 @@
+olá|hello
+oi|hi
+bom dia|good morning
+boa tarde|good afternoon
+boa noite|good evening
+adeus|goodbye
+tchau|bye
+até logo|see you later
+até amanhã|see you tomorrow
+até breve|see you soon
+obrigado|thank you
+muito obrigado|thanks a lot
+de nada|you're welcome
+por favor|please
+desculpa|sorry
+sinto muito|I'm sorry
+com licença|excuse me
+sem problema|no problem
+sim|yes
+não|no
+tá bom|okay
+claro|of course
+talvez|maybe
+isso mesmo|that's right
+entendi|I see
+de verdade|really
+eu entendo|I understand
+não entendo|I don't understand
+não sei|I don't know
+muito prazer|nice to meet you
+como vai você|how are you
+estou bem|I'm fine
+e você|and you
+como você se chama|what's your name
+eu me chamo|my name is
+bem-vindo|welcome
+pode entrar|come in
+parabéns|congratulations
+feliz aniversário|happy birthday
+boa sorte|good luck
+saúde|cheers
+bom apetite|enjoy your meal
+se cuida|take care
+tome cuidado|be careful
+melhoras|get well soon
+socorro|help
+um momento|wait a moment
+outra vez|one more time
+mais devagar, por favor|slowly please
+pode me ajudar|can you help me
+quanto custa|how much is it
+onde fica|where is it
+o que é isso|what is this
+que horas são|what time is it
+eu gostaria|I would like
+eu preciso|I need
+eu gosto|I like it
+não gosto|I don't like it
+tudo bem|it's fine
+não importa|it doesn't matter
+vamos|let's go
+vem cá|come here
+olha|look
+ei|hey
+bom (então)|well
+nossa|wow
+que legal|great
+que pena|what a pity
+quanto tempo|long time no see
+durma bem|good night
+tenha um bom dia|have a nice day
+eu também|me too
+eu também não|me neither
+você fala inglês|do you speak English
+falo um pouco|I speak a little
