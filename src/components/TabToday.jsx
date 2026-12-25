@@ -10,9 +10,10 @@ import { BoardView } from './BoardView.jsx';
 import { JA_BOARD_1 } from '../data/boards/ja1.js';
 import { EN_BOARD_1 } from '../data/boards/en1.js';
 import { ES_BOARD_1 } from '../data/boards/es1.js';
+import { PT_BOARD_1 } from '../data/boards/pt1.js';
 
 // 有棋盘（按计划学）的语言；其他语言暂时用每日一课
-const BOARDS = { ja: JA_BOARD_1, en: EN_BOARD_1, es: ES_BOARD_1 };
+const BOARDS = { ja: JA_BOARD_1, en: EN_BOARD_1, es: ES_BOARD_1, pt: PT_BOARD_1 };
 import { sentencesByLang } from '../data/sentences.js';
 import { coreFor } from '../i18n/content.js';
 import { coreText } from './TabDeconstruction.jsx';

@@ -10,9 +10,10 @@ import { shuffle } from './study.js';
 import { SKELETONS as JA_SKELETONS, FORM_NAMES, answerOptions } from '../data/boards/skeletons.js';
 import { EN_SKELETONS } from '../data/boards/enSkeletons.js';
 import { ES_SKELETONS } from '../data/boards/esSkeletons.js';
+import { PT_SKELETONS } from '../data/boards/ptSkeletons.js';
 
-// 所有棋盘的骨架句（日语 s1…、英语 en1…、西语 es1…）
-export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS, ...ES_SKELETONS };
+// 所有棋盘的骨架句（日语 s1…、英语 en1…、西语 es1…、葡语 pt1…）
+export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS, ...ES_SKELETONS, ...PT_SKELETONS };
 
 const allWordFiles = import.meta.glob('../data/words/*/*.txt', { query: '?raw', import: 'default', eager: true });
 const wordFiles = Object.fromEntries(Object.entries(allWordFiles).filter(([k]) => k.includes('/words/ja/')));
@@ -267,10 +268,12 @@ const vocabQ = (w, words, rng, i) => {
     const opts = shuffle([w.kana, ...w.alts], rng);
     return { kind: 'listenWord', obj: w.obj, audio: w.audioUrl, speak: w.kana, options: opts, answer: opts.indexOf(w.kana) };
   }
+  // 读法：日语数字写成「九（kyuu）」；没有单独读法的语言（西语、葡语）只写单词，不留空括号
+  const withReading = (x) => (x.romaji && x.romaji !== x.kana ? `${x.kana}（${x.romaji}）` : x.kana);
   if (w.obj === 'numbers') {
     return i % 2 === 0
       ? { kind: 'listenWord', obj: w.obj, audio: w.audioUrl, speak: w.kana, ...pickOptions(w.gloss, words.map((x) => x.gloss), 4, rng) }
-      : { kind: 'pickReading', obj: w.obj, show: w.gloss, ...pickOptions(`${w.kana}（${w.romaji}）`, words.map((x) => `${x.kana}（${x.romaji}）`), 4, rng) };
+      : { kind: 'pickReading', obj: w.obj, show: w.gloss, ...pickOptions(withReading(w), words.map(withReading), 4, rng) };
   }
   return i % 2 === 0 ? qListenWord(w, words, rng, w.obj) : qWordMeaning(w, words, rng, w.obj);
 };

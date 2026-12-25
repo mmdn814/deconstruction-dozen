@@ -33,6 +33,17 @@ export const TRAVEL = {
       ['🏯', 'La Alhambra'], ['🌞', 'Málaga'], ['🎨', 'Museo Guggenheim, Bilbao'], ['🍢', 'San Sebastián'], ['🐚', 'Santiago de Compostela'],
       ['🌋', 'El Teide, Tenerife'], ['🌮', 'Ciudad de México'], ['🦙', 'Machu Picchu'], ['💃', 'Buenos Aires'], ['🌊', 'Cartagena de Indias']
     ]
+  },
+  pt: {
+    flag: '🇧🇷',
+    stops: [
+      ['✈️', 'Aeroporto do Galeão'], ['⛰️', 'Pão de Açúcar'], ['🙌', 'Cristo Redentor'], ['🏖️', 'Praia de Copacabana'], ['🌅', 'Ipanema'],
+      ['🪜', 'Escadaria Selarón'], ['⚽', 'Maracanã'], ['🌳', 'Jardim Botânico'], ['🎭', 'Theatro Municipal'], ['🎉', 'Sambódromo'],
+      ['🏙️', 'Avenida Paulista'], ['🌳', 'Parque Ibirapuera'], ['🍲', 'Mercado Municipal de São Paulo'], ['🖼️', 'MASP'], ['⛪', 'Catedral da Sé'],
+      ['🏛️', 'Brasília'], ['🌊', 'Cataratas do Iguaçu'], ['🐊', 'Pantanal'], ['🌴', 'Floresta Amazônica'], ['🛶', 'Manaus'],
+      ['🎶', 'Pelourinho, Salvador'], ['🥥', 'Praia do Forte'], ['🏝️', 'Fernando de Noronha'], ['🏰', 'Olinda'], ['🌵', 'Lençóis Maranhenses'],
+      ['🏔️', 'Ouro Preto'], ['🍷', 'Serra Gaúcha'], ['🌉', 'Florianópolis'], ['🏛️', 'Lisboa'], ['🍷', 'Porto']
+    ]
   }
 };
 

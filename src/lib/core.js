@@ -58,7 +58,7 @@ export const LANGUAGE_CONFIG = {
     flag: '🇧🇷',
     title: 'Português',
     natives: ['zh'],
-    tabs: ['map', 'zero', 'words', 'sentences'],
+    tabs: ['today', 'map', 'zero', 'words', 'sentences'],
     sentSubs: ['core']
   }
 };
