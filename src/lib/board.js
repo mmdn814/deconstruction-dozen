@@ -8,9 +8,10 @@ import { localized } from '../i18n/index.js';
 import { shuffle } from './study.js';
 import { SKELETONS as JA_SKELETONS, FORM_NAMES, answerOptions } from '../data/boards/skeletons.js';
 import { EN_SKELETONS } from '../data/boards/enSkeletons.js';
+import { ES_SKELETONS } from '../data/boards/esSkeletons.js';
 
-// 所有棋盘的骨架句（日语 s1…、英语 en1…）
-export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS };
+// 所有棋盘的骨架句（日语 s1…、英语 en1…、西语 es1…）
+export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS, ...ES_SKELETONS };
 
 const allWordFiles = import.meta.glob('../data/words/*/*.txt', { query: '?raw', import: 'default', eager: true });
 const wordFiles = Object.fromEntries(Object.entries(allWordFiles).filter(([k]) => k.includes('/words/ja/')));
@@ -148,7 +149,15 @@ const qPairKana = (ch, pool, rng) => {
   const f = (c) => (toK ? toKata(c) : c);
   return { kind: toK ? 'pairToKata' : 'pairToHira', obj: 'pair', show, audio: kanaAudio(ch), speak: ch, ...pickOptions(f(ch), pool.map(f), 4, rng) };
 };
-const qListenWord = (w, words, rng, obj = 'words') => ({ kind: 'listenWord', obj, audio: w.audioUrl, speak: w.kana, ...pickOptions(w.kana, words.map((x) => x.kana), 4, rng) });
+// 听音题不放读音相同的词（西语 tú / tu、él / el 只差重音符号）
+const soundKey = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const qListenWord = (w, words, rng, obj = 'words') => ({
+  kind: 'listenWord',
+  obj,
+  audio: w.audioUrl,
+  speak: w.kana,
+  ...pickOptions(w.kana, words.map((x) => x.kana).filter((k) => k === w.kana || soundKey(k) !== soundKey(w.kana)), 4, rng)
+});
 const qWordMeaning = (w, words, rng, obj = 'words') => ({
   kind: 'wordMeaning',
   obj,
@@ -205,7 +214,7 @@ export const objectivesFor = (board, index, native, t) => {
   if (sq.type === 'checkpoint' && sq.scope === 'skeleton') return [{ id: 'skel', text: t('board.obj.skelAll') }];
   if (sq.type === 'checkpoint' && sq.scope === 'words') return [{ id: 'words', text: t('board.obj.wordsCheck', { n: taughtWords(board, index, native, true, sq.from || 0).length }) }];
   if (sq.type === 'tense') {
-    const names = tenseNames(sq, native).join(' · ');
+    const names = tenseNames(sq, native, board.lang).join(' · ');
     return ['name', 'build', 'listen'].map((id) => ({ id, text: t(`board.obj.tense.${id}`, { list: names }) }));
   }
   if (sq.type === 'final') {
@@ -281,7 +290,8 @@ const skelGen = {
   parts: (def, part, native, rng) => {
     const c = def.combo(rng);
     const x = def.make(c, def.forms[part][0]);
-    const roles = x.blocks.map((b) => b.r).filter((r) => ROLE_ASK.includes(r));
+    // 同一种成分出现两次（西语 le … a Juan）就不问它，免得两个都对
+    const roles = x.blocks.map((b) => b.r).filter((r, _, all) => ROLE_ASK.includes(r) && all.filter((y) => y === r).length === 1);
     const role = roles[Math.floor(rng() * roles.length)];
     const options = x.blocks.map(blockText);
     const answer = x.blocks.findIndex((b) => b.r === role);
@@ -382,9 +392,10 @@ export const tenseNames = (sq, native, lang = 'en') => {
 // 同一句、同一种说法（肯定 / 否定 / 疑问）的其他时态：做干扰项最能练出差别
 const siblings = (items, x) => items.filter((y) => y.id === x.id && y.form === x.form && y.tense !== x.tense);
 // 看意思选句子：will 和 be going to 翻成母语几乎一样，不放在一起比；只用肯定句，意思要和其他选项不同
+// 第 11 句本身说的是明天：西语现在时 Se la doy mañana 也是「明天给」，和将来时一样不放在一起比
 const FUTURE = ['future', 'going'];
-const meaningSiblings = (items, x) =>
-  siblings(items, x).filter((y) => !(FUTURE.includes(x.tense) && FUTURE.includes(y.tense)) && y.mean !== x.mean);
+const futureLike = (x) => FUTURE.includes(x.tense) || (x.id === 11 && x.tense === 'present');
+const meaningSiblings = (items, x) => siblings(items, x).filter((y) => !(futureLike(x) && futureLike(y)) && y.mean !== x.mean);
 const tenseGen = {
   name: (items, rng) => {
     const x = items[Math.floor(rng() * items.length)];
@@ -405,8 +416,8 @@ const tenseGen = {
     return { kind: 'listenWord', obj: 'listen', audio: getDrillAudio(x.key).url, speak: x.text, options: opts, answer: opts.indexOf(x.text) };
   }
 };
-const tenseQs = (sq, native, obj, n, rng) => {
-  const items = tenseItems(sq, native);
+const tenseQs = (sq, native, obj, n, rng, lang = 'en') => {
+  const items = tenseItems(sq, native, lang);
   return Array.from({ length: n }, () => tenseGen[obj](items, rng));
 };
 
@@ -426,7 +437,7 @@ export const cardCheckQuestions = (board, index, cardIdx, native, rng) => {
   const sq = board.squares[index];
   const card = sq.cards?.[cardIdx];
   if (sq.type === 'skeleton') return card?.obj ? [0, 1].map((i) => skelObjQ(sq, card.obj, native, rng, i)) : [];
-  if (sq.type === 'tense') return card?.obj ? tenseQs(sq, native, card.obj, 2, rng) : [];
+  if (sq.type === 'tense') return card?.obj ? tenseQs(sq, native, card.obj, 2, rng, board.lang) : [];
   if (isLesson(sq)) return card?.obj ? lessonObjQs(board, index, card.obj, 2, native, rng) : [];
   if (sq.type === 'kana') {
     const { all, fresh } = learnedKana(board, index);
@@ -455,7 +466,7 @@ export const practiceQuestions = (board, index, native, rng) => {
   if (sq.type === 'skeleton') return skelObjIds(sq).flatMap((o) => [0, 1].map((i) => skelObjQ(sq, o, native, rng, i)));
   if (isLesson(sq)) return shuffle(sq.objectives.flatMap((o) => lessonObjQs(board, index, o.id, 2, native, rng)), rng).slice(0, 8);
   if (sq.type === 'checkpoint' && sq.scope) return shuffle(examQuestions(board, index, native, rng), rng).slice(0, 8);
-  if (sq.type === 'tense') return shuffle(['name', 'build', 'listen'].flatMap((o) => tenseQs(sq, native, o, 3, rng)), rng);
+  if (sq.type === 'tense') return shuffle(['name', 'build', 'listen'].flatMap((o) => tenseQs(sq, native, o, 3, rng, board.lang)), rng);
   if (sq.type === 'final') return shuffle(examQuestions(board, index, native, rng), rng).slice(0, 10);
   const { all, fresh } = learnedKana(board, index);
   const focus = sq.type === 'kana' ? fresh : all;
@@ -476,7 +487,7 @@ export const examQuestions = (board, index, native, rng) => {
   }
   if (sq.type === 'tense') {
     const per = sq.perObjective || 3;
-    return shuffle(['name', 'build', 'listen'].flatMap((o) => tenseQs(sq, native, o, per, rng)), rng);
+    return shuffle(['name', 'build', 'listen'].flatMap((o) => tenseQs(sq, native, o, per, rng, board.lang)), rng);
   }
   if (sq.type === 'checkpoint' && sq.scope === 'words') {
     // 单词检查站：只考指定范围（from 之后）各课的单词，一共 15 题
@@ -494,7 +505,7 @@ export const examQuestions = (board, index, native, rng) => {
     const words = taughtWords(board, index, native, true).filter((w) => !w.word.startsWith('/'));
     const skel = skeletonSquares(board, 0, index).flatMap(({ sq: s }) => skelObjIds(s).map((o, i) => skelObjQ(s, o, native, rng, i)));
     const tenseSq = board.squares.filter((x) => x.type === 'tense').pop();
-    const tq = tenseSq ? ['name', 'build', 'listen', 'build', 'name'].map((o) => tenseQs(tenseSq, native, o, 1, rng)[0]) : [];
+    const tq = tenseSq ? ['name', 'build', 'listen', 'build', 'name'].map((o) => tenseQs(tenseSq, native, o, 1, rng, board.lang)[0]) : [];
     return shuffle(
       [
         ...wordQs(words, 5, rng).map((q) => ({ ...q, obj: 'words' })),

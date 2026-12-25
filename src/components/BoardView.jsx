@@ -372,9 +372,9 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
           {t('board.workshop.progress', { n: doneCount, need })}
         </span>
       </div>
-      <p className="text-[11.5px] text-slate-600 mb-2">{t('board.workshop.intro', { n: need, p: def.pattern })}</p>
+      <p className="text-[11.5px] text-slate-600 mb-2">{t('board.workshop.intro', { n: need, p: def.pattern, lang: t(`lang.${lang}`) })}</p>
       <div className="rounded-xl bg-amber-50 border border-amber-200 p-3 mb-2">
-        <p className="text-[11px] font-bold text-amber-700">{t('board.workshop.say')}</p>
+        <p className="text-[11px] font-bold text-amber-700">{t('board.workshop.say', { lang: t(`lang.${lang}`) })}</p>
         <p className="text-base font-black text-slate-900">{localized(cur.x.meaning, native)}</p>
       </div>
       <div className={`min-h-[3.25rem] rounded-xl border-2 border-dashed p-2 flex flex-wrap gap-1.5 items-center ${state === 'wrong' ? 'border-rose-300 bg-rose-50' : state === 'right' ? 'border-emerald-300 bg-emerald-50' : 'border-slate-300'}`} data-workshop-answer>

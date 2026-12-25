@@ -394,13 +394,13 @@ export const SKELETONS = { s1: S1, s7: S7, s2: S2, s8: S8 };
 
 // 每种句尾形式的名字（考「这是哪种说法」）
 export const FORM_NAMES = {
-  pos: { zh: '肯定', en: 'positive', es: 'afirmativa' },
-  neg: { zh: '否定', en: 'negative', es: 'negativa' },
-  past: { zh: '过去', en: 'past', es: 'pasado' },
-  pastNeg: { zh: '过去否定', en: 'past negative', es: 'pasado negativo' },
-  q: { zh: '疑问', en: 'question', es: 'pregunta' },
-  pastQ: { zh: '过去疑问', en: 'past question', es: 'pregunta en pasado' },
-  negQ: { zh: '否定疑问', en: 'negative question', es: 'pregunta negativa' }
+  pos: { zh: '肯定', en: 'positive', es: 'afirmativa', ja: '肯定' },
+  neg: { zh: '否定', en: 'negative', es: 'negativa', ja: '否定' },
+  past: { zh: '过去', en: 'past', es: 'pasado', ja: '過去' },
+  pastNeg: { zh: '过去否定', en: 'past negative', es: 'pasado negativo', ja: '過去の否定' },
+  q: { zh: '疑问', en: 'question', es: 'pregunta', ja: '疑問' },
+  pastQ: { zh: '过去疑问', en: 'past question', es: 'pregunta en pasado', ja: '過去の疑問' },
+  negQ: { zh: '否定疑问', en: 'negative question', es: 'pregunta negativa', ja: '否定の疑問' }
 };
 
 /** 去掉振假名标记，只留正文（〔私|わたし〕→ 私） */

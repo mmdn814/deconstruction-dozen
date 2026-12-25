@@ -662,7 +662,7 @@ export default {
   "board.workshop.title": "🧩 入れ替えて作文",
   "board.workshop.intro": "文型「{p}」。意味を見て、ブロックを順番にタップして文を作りましょう。もう一度タップすると戻せます。違う文を {n} つ以上正しく作ってください。",
   "board.workshop.progress": "{n} / {need} 文",
-  "board.workshop.say": "日本語で言うと：",
+  "board.workshop.say": "{lang}で言うと：",
   "board.workshop.empty": "下のブロックを順番にタップ",
   "board.workshop.check": "チェック",
   "board.workshop.right": "正解！この文を記録しました。",

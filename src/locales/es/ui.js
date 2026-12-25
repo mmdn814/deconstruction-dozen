@@ -662,7 +662,7 @@ export default {
   "board.workshop.title": "🧩 Cambia y construye",
   "board.workshop.intro": "Patrón «{p}». Lee el significado y toca los bloques en orden para formar la frase; tócalo otra vez para quitarlo. Construye al menos {n} frases correctas distintas.",
   "board.workshop.progress": "{n} de {need}",
-  "board.workshop.say": "Dilo en japonés:",
+  "board.workshop.say": "Dilo en {lang}:",
   "board.workshop.empty": "Toca los bloques de abajo en orden",
   "board.workshop.check": "Comprobar",
   "board.workshop.right": "¡Correcto! Frase guardada.",
