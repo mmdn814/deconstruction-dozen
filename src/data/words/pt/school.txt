@@ -1,0 +1,113 @@
+o estudo||学习
+a educação||教育
+a creche||幼儿园
+a escola primária||小学
+o ensino médio||中学
+a faculdade||学院
+a escola de idiomas||语言学校
+a sala de aula||教室
+a aula||课
+a lição||一课
+o curso||课程
+a lição de casa||作业
+a prova||考试
+o teste||小测验
+a nota (escolar)||成绩
+a pontuação||分数
+ser aprovado||及格
+ser reprovado||不及格
+a pergunta||问题
+a resposta||答案
+o exercício (de aula)||练习题
+a revisão||复习
+a pesquisa||研究
+a tese||论文
+o ensaio||短文
+a formatura||毕业
+o título||学位
+o diploma||文凭
+a bolsa de estudos||奖学金
+a mensalidade||学费
+o intercambista||交换生
+o aluno||学生（中小学）
+o catedrático||教授
+o diretor da escola||校长
+o semestre||学期
+o ano letivo||学年
+a grade horária||课程表
+a frequência||出勤
+a falta||缺席
+o livro didático||教科书
+o dicionário||词典
+o livro||书
+o romance||小说
+a história em quadrinhos||漫画
+a página||页
+o capítulo||章
+a frase||句子
+o parágrafo||段落
+o texto||文本
+a gramática||语法
+o vocabulário||词汇
+a palavra||单词
+a letra||字母
+o alfabeto||字母表
+o idioma||语言
+o significado||意思
+a pronúncia||发音
+o sotaque||口音 / 重音
+a ortografia||拼写
+a conversa||对话
+a redação||作文
+a tradução||翻译
+o intérprete||口译员
+o dialeto||方言
+o inglês||英语
+o espanhol||西班牙语
+o chinês||中文
+o japonês||日语
+a língua estrangeira||外语
+a língua materna||母语
+a matéria||科目
+a matemática||数学
+a ciência||科学
+a física||物理
+a química||化学
+a biologia||生物
+a história||历史
+a geografia||地理
+a literatura||文学
+a arte||艺术
+a música||音乐
+a educação física||体育
+a cultura||文化
+o conhecimento||知识
+a informação||信息
+a explicação||解释
+o exemplo||例子
+o conteúdo||内容
+o método||方法
+a razão||理由
+o propósito||目的
+a teoria||理论
+o nível||水平
+o iniciante||初学者
+intermediário||中级
+avançado||高级
+a lousa||黑板
+o giz||粉笔
+a régua||尺子
+a mochila escolar||书包
+o recreio||课间休息
+o clube||社团
+fazer uma prova||参加考试
+fazer anotações||记笔记
+memorizar||背诵
+revisar||复习
+formar-se||毕业
+matricular-se||注册入学
+faltar à aula||逃课
+levantar a mão||举手
+consultar||查阅
+sublinhar||划线
+resumir||总结

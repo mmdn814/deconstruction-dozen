@@ -1,0 +1,128 @@
+o emprego||工作（职位）
+o trabalho||工作
+a carreira||职业生涯
+a profissão||职业
+o local de trabalho||工作场所
+a sede||总部
+a filial||分公司
+o departamento||部门
+as vendas||销售
+o marketing||市场营销
+recursos humanos||人力资源
+a contabilidade||会计
+o funcionário||员工
+o empregador||雇主
+o colega||同事
+o gerente||经理
+o diretor||总监 / 主任
+o secretário||秘书
+o assistente||助理
+o estagiário||实习生
+a equipe||团队
+o cliente (negócio)||客户
+o fornecedor||供应商
+o trabalho de meio período||兼职
+em tempo integral||全职
+a reunião||会议
+a conferência||大会
+a apresentação||演示
+o projeto||项目
+a tarefa||任务
+o documento||文件
+o relatório||报告
+a proposta||提案
+o plano||计划
+a estratégia||策略
+o objetivo||目标
+o resultado||结果
+a causa||原因
+o problema||问题
+a solução||解决办法
+a decisão||决定
+a opinião||意见
+a ideia||主意
+o progresso||进展
+a situação||情况
+a agenda||日程
+o turno||班次
+as horas extras||加班
+a viagem de negócios||出差
+o dia de folga||休息日
+a licença||请假
+o trajeto para o trabalho||通勤
+o home office||远程办公
+a entrevista de emprego||面试
+o currículo||简历
+a candidatura||申请
+a contratação||招聘
+o treinamento||培训
+a experiência||经验
+a habilidade||技能
+a capacidade||能力
+a responsabilidade||责任
+o papel (função)||角色
+o cargo||职位
+a promoção||升职
+o aumento de salário||加薪
+o bônus||奖金
+a remuneração||薪水
+a aposentadoria||退休
+o desemprego||失业
+o pedido de demissão||辞职
+a demissão||解雇
+a greve||罢工
+o sindicato||工会
+a assinatura||签名
+a cópia||复印件
+o arquivo||文件 / 档案
+os dados||数据
+o e-mail||电子邮件
+o anexo||附件
+a ligação||电话
+a mensagem||留言 / 消息
+urgente||紧急的
+o negócio||生意
+a indústria||产业
+a economia||经济
+o comércio||贸易
+a exportação||出口
+a importação||进口
+a produção||生产
+o desenvolvimento||开发
+a tecnologia||技术
+a concorrência||竞争
+o sucesso||成功
+o fracasso||失败
+a vantagem||优势
+a desvantagem||劣势
+a oportunidade||机会
+o risco||风险
+o esforço||努力
+contratar||雇用
+demitir||解雇
+pedir demissão||辞职
+aposentar-se||退休
+candidatar-se||申请
+assinar||签字
+imprimir||打印
+copiar||复印
+mandar um e-mail||发邮件
+participar de uma reunião||开会
+estar encarregado||负责
+fazer hora extra||加班
+fazer uma pausa||休息一下
+negociar||谈判
+investir||投资
+produzir||生产
+lançar||推出
+agendar||安排
+o prazo de entrega||交付期限
+o orçamento do projeto||项目预算
+a cotação||报价
+o acordo||协议
+o sócio||合伙人
+o acionista||股东
+a satisfação do cliente||客户满意度
+a carga de trabalho||工作量
+o desempenho||业绩
+o feedback||反馈

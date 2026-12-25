@@ -1,0 +1,91 @@
+o telefone||电话
+o celular||手机
+o smartphone||智能手机
+o computador||电脑
+o notebook||笔记本电脑
+o tablet||平板
+a tela||屏幕
+o teclado||键盘
+o mouse||鼠标
+a impressora||打印机
+a câmera||相机
+os fones de ouvido||耳机
+a caixa de som||音箱
+o microfone||麦克风
+o cabo||数据线
+a energia elétrica||电源
+a internet||互联网
+a rede||网络
+o wi-fi||无线网
+o sinal||信号
+o site||网站
+a página da web||网页
+o aplicativo||应用
+o software||软件
+o programa||程序
+o sistema||系统
+a conta de usuário||账号
+o nome de usuário||用户名
+a senha||密码
+o PIN||数字密码
+as configurações||设置
+a busca||搜索
+o link||链接
+o download||下载
+a atualização||更新
+o backup||备份
+o armazenamento||存储
+a memória||内存
+a pasta||文件夹
+a mensagem de texto||短信
+a notificação||通知
+o número de telefone||电话号码
+o endereço de e-mail||邮箱地址
+o contato||联系人
+o vídeo||视频
+a imagem||图片
+o áudio||音频
+a gravação||录音
+as redes sociais||社交媒体
+a publicação||帖子
+o comentário||评论
+o seguidor||粉丝
+o blog||博客
+on-line||在线
+off-line||离线
+o QR code||二维码
+o erro||错误
+o bug||程序错误
+a função||功能
+a máquina||机器
+o robô||机器人
+a inteligência artificial||人工智能
+digital||数字的
+sem fio||无线的
+o chip||SIM 卡
+o plano de dados||流量套餐
+telefonar||打电话
+desligar o telefone||挂电话
+mandar uma mensagem||发消息
+carregar (bateria)||充电
+ligar (aparelho)||开机
+reiniciar||重启
+fazer login||登录
+sair (da conta)||登出
+cadastrar-se||注册
+pesquisar na internet||搜索
+clicar||点击
+digitar||打字
+salvar||保存
+apagar||删除
+baixar||下载
+fazer upload||上传
+instalar||安装
+atualizar||更新
+conectar||连接
+desconectar||断开
+escanear||扫描
+gravar||录制
+tirar uma foto||拍照
+compartilhar um link||分享链接
+não funciona||它坏了 / 不能用

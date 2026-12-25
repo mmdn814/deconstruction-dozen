@@ -238,6 +238,11 @@ export const TabWords = ({ targetLang }) => {
       const cleanEs = raw.replace(/^(el|la|los|las|un|una)\s+/i, '');
       return splitEsSyllables(cleanEs).map((u) => (u.gap ? u : { ...u, step: { text: u.k } }));
     }
+    if (targetLang === 'pt') {
+      // 葡语同理：去掉冠词 o / a / os / as / um / uma 再拆音节
+      const cleanPt = cleanWord(item.w).replace(/^(o|a|os|as|um|uma)\s+/i, '');
+      return splitEsSyllables(cleanPt, 'pt').map((u) => (u.gap ? u : { ...u, step: { text: u.k } }));
+    }
     return [];
   };
 

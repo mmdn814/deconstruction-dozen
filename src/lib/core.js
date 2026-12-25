@@ -49,7 +49,22 @@ export const LANGUAGE_CONFIG = {
     name: '西班牙语',
     flag: '🇪🇸',
     title: 'Español'
+  },
+  // 巴西葡语（建设中）：目前只有发音和单词，讲解只写了中文，所以只给中文母语开放
+  pt: {
+    code: 'pt',
+    speechLang: 'pt-BR',
+    name: '葡萄牙语',
+    flag: '🇧🇷',
+    title: 'Português',
+    natives: ['zh'],
+    tabs: ['zero', 'words']
   }
+};
+/** 某个母语能不能学这门语言（没写 natives 的语言所有母语都能学） */
+export const targetAllowed = (code, native) => {
+  const c = LANGUAGE_CONFIG[code];
+  return !!c && code !== native && (!c.natives || c.natives.includes(native));
 };
 
 let currentSpeechLang = 'en-US';
@@ -289,7 +304,7 @@ export const getWordAudioUrl = (word, langCode = 'en') => {
     return KANA_AUDIO_MAP[clean];
   }
 
-  if (shortLang !== 'en' && shortLang !== 'ja' && shortLang !== 'es') return null;
+  if (!['en', 'ja', 'es', 'pt'].includes(shortLang)) return null;
   const file = wordAudioIndex[shortLang]?.[clean];
   if (!file) return null;
   return resolveAudioUrl(`audio/words/${shortLang}/${file}`);
@@ -352,6 +367,10 @@ export const detectLang = (text, fallbackLang = 'en-US') => {
   // 日语假名或中日标点
   if (/[\u3040-\u309F\u30A0-\u30FF]/.test(str)) {
     return 'ja-JP';
+  }
+  // 葡语：学葡语时一律按葡语读（葡语也有 á é ó，不能当成西语）；ã õ ç 只有葡语有
+  if ((fallbackLang && fallbackLang.toLowerCase().startsWith('pt')) || /[ãõçÃÕÇ]/.test(str)) {
+    return 'pt-BR';
   }
   // 西班牙特色重音与标点符号
   if (/[áéíóúÁÉÍÓÚñÑ¿¡]/.test(str)) {

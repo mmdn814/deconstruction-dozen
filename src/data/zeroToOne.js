@@ -992,5 +992,258 @@ export const zeroToOneDataByLang = {
         { w: "pero", pron: "/ˈpe.ɾo/", cn: "但是", sampleId: 12 }
       ]
     }
+  },
+  pt: {
+    subtitle: "巴西葡语发音全景表 + 鼻元音 / r / 开闭口对比 + 同尾词族串烧",
+    alphabetTitle: "🗺️ 巴西葡萄牙语发音体系全表 (第一行听单音 · 第三行听例词)",
+    phoneticCategories: [
+      {
+        id: 'pt_vowels',
+        name: '① 7 个口元音 + 弱读规则 (开口 é ó 和闭口 ê ô 要分清)',
+        desc: '葡语元音比西语多两个：e 和 o 各有开口、闭口两种读法。另外巴西口音里，词尾不重读的 e、o 会弱化成 i、u。点第一行听单音，点第三行听例词：',
+        isGrid5: true,
+        items: [
+          { char: 'A a', sound: 'a', sub: '/a/ (阿)', tip: '嘴张大发“阿”', sample: 'casa', sampleCn: '房子' },
+          { char: 'É é', sound: 'é', sub: '/ɛ/ (开口诶)', tip: '嘴张得比“诶”更大', sample: 'café', sampleCn: '咖啡' },
+          { char: 'Ê ê', sound: 'ê', sub: '/e/ (闭口诶)', tip: '嘴角微展，短而紧的“诶”', sample: 'você', sampleCn: '你' },
+          { char: 'I i', sound: 'i', sub: '/i/ (衣)', tip: '微笑发“衣”', sample: 'vida', sampleCn: '生命 / 生活' },
+          { char: 'Ó ó', sound: 'ó', sub: '/ɔ/ (开口哦)', tip: '嘴张大、圆唇的“哦”', sample: 'avó', sampleCn: '奶奶 / 外婆' },
+          { char: 'Ô ô', sound: 'ô', sub: '/o/ (闭口哦)', tip: '嘴唇收紧的“哦”', sample: 'avô', sampleCn: '爷爷 / 外公' },
+          { char: 'U u', sound: 'u', sub: '/u/ (乌)', tip: '圆唇发“乌”', sample: 'tudo', sampleCn: '一切' },
+          { char: '词尾 -e', sound: 'leite', sub: '读 /i/', tip: '词尾不重读的 e 读成“衣”', sample: 'nome', sampleCn: '名字' },
+          { char: '词尾 -o', sound: 'obrigado', sub: '读 /u/', tip: '词尾不重读的 o 读成“乌”', sample: 'livro', sampleCn: '书' },
+          { char: 'ei / ou', sound: 'meu, sou', sub: '欸 / 欧', tip: '两个元音滑在一起', sample: 'dinheiro', sampleCn: '钱' }
+        ]
+      },
+      {
+        id: 'pt_nasal',
+        name: '② 鼻元音：葡语最有特色的声音 (ã · ão · em · im · om · um)',
+        desc: '有波浪号 ~，或者元音后面跟 m / n 在音节末尾时，声音要从鼻子出来，像中文的“昂、恩”但不把 n 读出来：',
+        isGrid5: true,
+        items: [
+          { char: 'ã / an', sound: 'lã', sub: '/ɐ̃/ (昂)', tip: '“阿”加鼻音', sample: 'irmã', sampleCn: '姐妹' },
+          { char: 'ão', sound: 'não', sub: '/ɐ̃w̃/ (昂乌)', tip: '鼻音“昂”滑向“乌”', sample: 'pão', sampleCn: '面包' },
+          { char: 'ãe', sound: 'mãe', sub: '/ɐ̃j̃/ (昂衣)', tip: '鼻音“昂”滑向“衣”', sample: 'mãe', sampleCn: '妈妈' },
+          { char: 'õe', sound: 'põe', sub: '/õj̃/ (嗡衣)', tip: '鼻音“哦”滑向“衣”', sample: 'informações', sampleCn: '信息（复数）' },
+          { char: 'em / en', sound: 'bem', sub: '/ẽj̃/ (恩衣)', tip: '词尾 -em 读成鼻音“恩衣”', sample: 'também', sampleCn: '也' },
+          { char: 'im / in', sound: 'sim', sub: '/ĩ/ (因)', tip: '“衣”加鼻音', sample: 'fim', sampleCn: '结束' },
+          { char: 'om / on', sound: 'bom', sub: '/õ/ (嗡)', tip: '“哦”加鼻音', sample: 'som', sampleCn: '声音' },
+          { char: 'um / un', sound: 'um', sub: '/ũ/ (乌恩)', tip: '“乌”加鼻音', sample: 'algum', sampleCn: '某个' },
+          { char: 'nh', sound: 'nha', sub: '/ɲ/ (尼)', tip: '同西语 ñ', sample: 'vinho', sampleCn: '葡萄酒' },
+          { char: 'lh', sound: 'lha', sub: '/ʎ/ (粒)', tip: '舌面贴上颚的“粒”', sample: 'trabalho', sampleCn: '工作' }
+        ]
+      },
+      {
+        id: 'pt_special',
+        name: '③ 12 个巴西口音的辅音规则 (和西语最不一样的地方)',
+        desc: '下面这些是巴西葡语听起来“像巴西”的关键。记住它们，就能读出绝大多数单词：',
+        items: [
+          { char: 'ti / te', sound: 'tia', sub: '读“七”', tip: 'i 和词尾 e 前的 t 读成“七”', sample: 'leite', sampleCn: '牛奶' },
+          { char: 'di / de', sound: 'dia', sub: '读“吉”', tip: 'i 和词尾 e 前的 d 读成“吉”', sample: 'cidade', sampleCn: '城市' },
+          { char: '词首 r / rr', sound: 'rio', sub: '读“喝”', tip: '像中文“喝”的喉音，不打舌', sample: 'carro', sampleCn: '车' },
+          { char: '中间的 r', sound: 'caro', sub: '舌尖弹一下', tip: '两个元音之间：轻弹一下', sample: 'para', sampleCn: '为了' },
+          { char: '音节末的 r', sound: 'mar', sub: '轻“喝”或不读', tip: '词尾常常很轻，几乎听不到', sample: 'falar', sampleCn: '说话' },
+          { char: '音节末的 l', sound: 'mal', sub: '读“乌”', tip: 'Brasil 读成“布拉焦乌”', sample: 'Brasil', sampleCn: '巴西' },
+          { char: 'ch / x', sound: 'chá', sub: '读“沙”', tip: '像英语 sh', sample: 'chave', sampleCn: '钥匙' },
+          { char: 'j / ge gi', sound: 'já', sub: '读“日”', tip: '像法语 j、英语 measure 的 s', sample: 'gente', sampleCn: '人们 / 我们' },
+          { char: 'ç / ce ci', sound: 'ça', sub: '读 /s/', tip: 'ç 永远读 s', sample: 'açúcar', sampleCn: '糖' },
+          { char: '元音间的 s', sound: 'casa', sub: '读 /z/', tip: '两个元音之间的 s 读 z；ss 才读 s', sample: 'mesa', sampleCn: '桌子' },
+          { char: 'h', sound: 'hoje', sub: '不发音', tip: 'h 永远不读', sample: 'hotel', sampleCn: '酒店' },
+          { char: 'qu / gu', sound: 'que', sub: 'u 不发音', tip: 'que / qui、gue / gui 里的 u 一般不读', sample: 'queijo', sampleCn: '奶酪' }
+        ]
+      }
+    ],
+    soundClusters: [
+      {
+        title: "🎯 1. 英语秒变葡语：「-ção」同音家族 (对应英文 -tion)",
+        rule: "把英文 -tion 换成葡语 -ção（复数 -ções），重音落在最后，读鼻音“桑乌”：",
+        words: [
+          { w: "informação", pron: "in-for-ma-ÇÃO", cn: "information (信息)" },
+          { w: "estação", pron: "es-ta-ÇÃO", cn: "station (车站)" },
+          { w: "situação", pron: "si-tu-a-ÇÃO", cn: "situation (情况)" },
+          { w: "atenção", pron: "a-ten-ÇÃO", cn: "attention (注意)" },
+          { w: "educação", pron: "e-du-ca-ÇÃO", cn: "education (教育)" }
+        ]
+      },
+      {
+        title: "🎯 2. 「ti / de」变音家族 (巴西口音的标志)",
+        rule: "t、d 碰到 i 或词尾的 e，就读成“七 / 吉”：",
+        words: [
+          { w: "noite", pron: "NOI-tchi", cn: "夜晚" },
+          { w: "tarde", pron: "TAR-dji", cn: "下午 / 晚" },
+          { w: "dia", pron: "DJI-a", cn: "天" },
+          { w: "time", pron: "TCHI-mi", cn: "队伍" },
+          { w: "verdade", pron: "ver-DA-dji", cn: "真相 / 真的" }
+        ]
+      },
+      {
+        title: "🎯 3. 喉音 R 家族 (词首 r 和 rr 读“喝”)",
+        rule: "词首的 r 和双写 rr 读成喉咙里的“喝”，不像西语那样打舌：",
+        words: [
+          { w: "Rio", pron: "HI-u", cn: "里约 / 河" },
+          { w: "rua", pron: "HU-a", cn: "街道" },
+          { w: "carro", pron: "KA-hu", cn: "车" },
+          { w: "terra", pron: "TE-ha", cn: "土地" },
+          { w: "rápido", pron: "HA-pi-du", cn: "快的" }
+        ]
+      },
+      {
+        title: "🎯 4. 鼻音「-ão」家族",
+        rule: "-ão 是葡语最常见的词尾之一，嘴型从“昂”滑到“乌”，全程带鼻音：",
+        words: [
+          { w: "não", pron: "NÃO", cn: "不" },
+          { w: "pão", pron: "PÃO", cn: "面包" },
+          { w: "mão", pron: "MÃO", cn: "手" },
+          { w: "irmão", pron: "ir-MÃO", cn: "兄弟" },
+          { w: "avião", pron: "a-vi-ÃO", cn: "飞机" }
+        ]
+      },
+      {
+        title: "🎯 5. 词尾 L 读「乌」家族",
+        rule: "音节末尾的 l 不卷舌，直接读成“乌”：",
+        words: [
+          { w: "Brasil", pron: "bra-ZIU", cn: "巴西" },
+          { w: "hotel", pron: "o-TÉU", cn: "酒店" },
+          { w: "azul", pron: "a-ZUU", cn: "蓝色" },
+          { w: "difícil", pron: "dji-FI-siu", cn: "难的" },
+          { w: "papel", pron: "pa-PÉU", cn: "纸" }
+        ]
+      },
+      {
+        title: "🎯 6. 「nh / lh」家族 (等于西语的 ñ / ll)",
+        rule: "nh 读“尼”，lh 读舌面贴上颚的“粒”：",
+        words: [
+          { w: "amanhã", pron: "a-ma-NHÃ", cn: "明天" },
+          { w: "senhor", pron: "se-NHOR", cn: "先生" },
+          { w: "vinho", pron: "VI-nhu", cn: "葡萄酒" },
+          { w: "trabalho", pron: "tra-BA-lhu", cn: "工作" },
+          { w: "mulher", pron: "mu-LHÉR", cn: "女人" }
+        ]
+      },
+      {
+        title: "🎯 7. 动词原形三兄弟：「-ar / -er / -ir」",
+        rule: "葡语动词原形也以这三种结尾，巴西口语里词尾的 r 常常很轻：",
+        words: [
+          { w: "falar", pron: "fa-LAR", cn: "说话" },
+          { w: "comprar", pron: "kom-PRAR", cn: "买" },
+          { w: "comer", pron: "ko-MER", cn: "吃" },
+          { w: "beber", pron: "be-BER", cn: "喝" },
+          { w: "partir", pron: "par-TCHIR", cn: "出发" }
+        ]
+      },
+      {
+        title: "🎯 8. 英语秒变葡语：「-dade」家族 (对应英文 -ty)",
+        rule: "英文 -ty 结尾的名词，葡语变成 -dade（阴性），词尾读“达吉”：",
+        words: [
+          { w: "cidade", pron: "si-DA-dji", cn: "city (城市)" },
+          { w: "universidade", pron: "u-ni-ver-si-DA-dji", cn: "university (大学)" },
+          { w: "qualidade", pron: "kua-li-DA-dji", cn: "quality (质量)" },
+          { w: "oportunidade", pron: "o-por-tu-ni-DA-dji", cn: "opportunity (机会)" },
+          { w: "verdade", pron: "ver-DA-dji", cn: "truth (真的)" }
+        ]
+      }
+    ],
+    rules: [
+      { title: "开口 é ó，闭口 ê ô", desc: "重音符号告诉你读法：´ 是开口（café、avó），^ 是闭口（você、avô）。avó 是奶奶，avô 是爷爷！" },
+      { title: "鼻元音：声音从鼻子出来", desc: "看到 ~（ã、õ），或者 m / n 在音节末尾（bem、sim、bom、um），元音要带鼻音，m / n 本身不读出来。" },
+      { title: "巴西口音的 ti / di 和 R", desc: "t、d 遇到 i 或词尾 e 读“七 / 吉”（noite、cidade）；词首 r 和 rr 读喉音“喝”（Rio、carro）。" },
+      { title: "词尾 l 读乌，词尾 e / o 弱化", desc: "Brasil 读“布拉焦乌”；不重读的词尾 e 读 i（nome），o 读 u（livro）。" }
+    ],
+    minimalPairs: [
+      {
+        tag: "1. 开口 ó vs 闭口 ô",
+        w1: "avó",
+        ipa1: "/aˈvɔ/ (奶奶 / 外婆 - 嘴张大)",
+        w2: "avô",
+        ipa2: "/aˈvo/ (爷爷 / 外公 - 嘴唇收紧)",
+        tip: "只差一个符号：´ 开口，^ 闭口。说错了就把奶奶叫成爷爷！",
+        sentence: "Minha avó e meu avô moram juntos.",
+        sentenceCn: "我奶奶和我爷爷住在一起。"
+      },
+      {
+        tag: "2. 中间的 r vs 喉音 rr",
+        w1: "caro",
+        ipa1: "/ˈkaɾu/ (贵 - 舌尖弹一下)",
+        w2: "carro",
+        ipa2: "/ˈkahu/ (车 - 喉咙里的“喝”)",
+        tip: "单个 r 轻弹舌尖；rr 在巴西读成喉音，像轻轻的“喝”。",
+        sentence: "Esse carro é muito caro.",
+        sentenceCn: "这辆车非常贵。"
+      },
+      {
+        tag: "3. 口元音 vs 鼻元音",
+        w1: "lá",
+        ipa1: "/la/ (那里 - 普通的“啦”)",
+        w2: "lã",
+        ipa2: "/lɐ̃/ (羊毛 - 带鼻音)",
+        tip: "波浪号 ~ 表示鼻音，意思完全不同。",
+        sentence: "A lã está lá na mesa.",
+        sentenceCn: "羊毛在那边的桌子上。"
+      },
+      {
+        tag: "4. 重音位置改变词义",
+        w1: "sábia",
+        ipa1: "/ˈsabiɐ/ (聪明的 - 重音在前)",
+        w2: "sabiá",
+        ipa2: "/sabiˈa/ (画眉鸟 - 重音在后)",
+        tip: "重音符号的位置就是重读的位置，读错就变成另一个词。",
+        sentence: "A menina sábia viu um sabiá.",
+        sentenceCn: "那个聪明的女孩看见了一只画眉鸟。"
+      },
+      {
+        tag: "5. s 读 /s/ 还是 /z/",
+        w1: "caça",
+        ipa1: "/ˈkasɐ/ (打猎 - ç 读 s)",
+        w2: "casa",
+        ipa2: "/ˈkazɐ/ (房子 - 元音间 s 读 z)",
+        tip: "两个元音之间的单个 s 读 z；想读 s 要写 ss 或 ç。",
+        sentence: "Ele voltou da caça para casa.",
+        sentenceCn: "他打猎回来，回到了家。"
+      }
+    ],
+    legoWords: {
+      verbs: [
+        { w: "dou", pron: "/do/", cn: "我给 (dar)" },
+        { w: "quero", pron: "/ˈkɛɾu/", cn: "我想要" },
+        { w: "preciso", pron: "/pɾeˈsizu/", cn: "我需要" },
+        { w: "tenho", pron: "/ˈtẽɲu/", cn: "我有" },
+        { w: "vou", pron: "/vo/", cn: "我去 / 我将要" },
+        { w: "posso", pron: "/ˈpɔsu/", cn: "我能 / 可以" },
+        { w: "devo", pron: "/ˈdevu/", cn: "我必须" },
+        { w: "comprar", pron: "/kõˈpɾaɾ/", cn: "买 (原形)" },
+        { w: "comer", pron: "/koˈmeɾ/", cn: "吃 (原形)" },
+        { w: "enviar", pron: "/ẽviˈaɾ/", cn: "发送 (原形)" },
+        { w: "saber", pron: "/saˈbeɾ/", cn: "知道 (原形)" },
+        { w: "ajudar", pron: "/aʒuˈdaɾ/", cn: "帮助 (原形)" }
+      ],
+      nouns: [
+        { w: "o dinheiro", pron: "/dʒiˈɲejɾu/", cn: "钱 (阳)" },
+        { w: "a água", pron: "/ˈaɡwɐ/", cn: "水 (阴)" },
+        { w: "a passagem", pron: "/paˈsaʒẽj̃/", cn: "车票 (阴)" },
+        { w: "o hotel", pron: "/oˈtɛw/", cn: "酒店 (阳)" },
+        { w: "o banheiro", pron: "/bɐ̃ˈɲejɾu/", cn: "洗手间 (阳)" },
+        { w: "o relatório", pron: "/helaˈtɔɾju/", cn: "报告 (阳)" },
+        { w: "o cliente", pron: "/kliˈẽtʃi/", cn: "客户 (阳)" },
+        { w: "a estação", pron: "/estaˈsɐ̃w̃/", cn: "车站 (阴)" },
+        { w: "a conta", pron: "/ˈkõtɐ/", cn: "账单 (阴)" },
+        { w: "a ajuda", pron: "/aˈʒudɐ/", cn: "帮助 (阴)" },
+        { w: "hoje", pron: "/ˈoʒi/", cn: "今天" },
+        { w: "amanhã", pron: "/amɐˈɲɐ̃/", cn: "明天" }
+      ],
+      modifiers: [
+        { w: "bom / boa", pron: "/bõ/", cn: "好的" },
+        { w: "pronto / pronta", pron: "/ˈpɾõtu/", cn: "准备好的" },
+        { w: "caro / cara", pron: "/ˈkaɾu/", cn: "昂贵的" },
+        { w: "barato / barata", pron: "/baˈɾatu/", cn: "便宜的" },
+        { w: "grátis", pron: "/ˈɡɾatʃis/", cn: "免费的" },
+        { w: "urgente", pron: "/uɾˈʒẽtʃi/", cn: "紧急的" },
+        { w: "muito", pron: "/ˈmũjtu/", cn: "非常 / 很" },
+        { w: "agora", pron: "/aˈɡɔɾɐ/", cn: "现在" },
+        { w: "aqui", pron: "/aˈki/", cn: "这里" },
+        { w: "onde?", pron: "/ˈõdʒi/", cn: "在哪里？" },
+        { w: "porque", pron: "/poɾˈke/", cn: "因为" },
+        { w: "mas", pron: "/mas/", cn: "但是" }
+      ]
+    }
   }
 };

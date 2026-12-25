@@ -1,0 +1,81 @@
+a doença||疾病
+o resfriado||感冒
+a gripe||流感
+a febre||发烧
+a tosse||咳嗽
+o espirro||喷嚏
+a dor de cabeça||头痛
+a dor de estômago||胃痛
+a dor de dente||牙痛
+a dor de garganta||喉咙痛
+a diarreia||腹泻
+a náusea||恶心
+a tontura||头晕
+a lesão||受伤
+a ferida||伤口
+a queimadura||烧伤
+a fratura||骨折
+a reação alérgica||过敏反应
+o vírus||病毒
+a infecção||感染
+o sintoma||症状
+o estado de saúde||身体状况
+a pressão arterial||血压
+o termômetro||体温计
+o check-up||体检
+o exame médico||检查
+o raio-x||X 光
+a injeção||打针
+a cirurgia||手术
+o tratamento||治疗
+a prevenção||预防
+a vacina||疫苗
+o medicamento||药
+o comprimido||药片
+o analgésico||止痛药
+o antibiótico||抗生素
+a pomada||药膏
+a atadura||绷带
+o band-aid||创可贴
+a receita médica||处方
+o efeito colateral||副作用
+a dose||剂量
+o plano de saúde||医疗保险
+a emergência||紧急情况
+o pronto-socorro||急诊
+a ambulância||救护车
+o paciente||病人
+o dentista||牙医
+o cirurgião||外科医生
+o farmacêutico||药剂师
+a sala de espera||候诊室
+a consulta médica||就诊预约
+a gravidez||怀孕
+a deficiência||残疾
+a vida||生命 / 生活
+a morte||死亡
+o câncer||癌症
+o diabetes||糖尿病
+a depressão||抑郁症
+a insônia||失眠
+a fadiga||疲劳
+a dieta||饮食
+a vitamina||维生素
+o exercício||锻炼
+o sono||睡眠
+ficar doente||生病
+resfriar-se||感冒
+tossir||咳嗽
+espirrar||打喷嚏
+vomitar||呕吐
+sangrar||流血
+inchar||肿
+recuperar-se||康复
+curar||治愈
+tomar remédio||吃药
+ir ao médico||看医生
+estar internado||住院
+emagrecer||减肥
+engordar||发胖
+estar tonto||头晕
+dói aqui||我这里疼

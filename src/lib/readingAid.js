@@ -4,7 +4,7 @@
 // - 西语：每个词拆音节，标出重读音节
 import { createContext, useContext } from 'react';
 import { splitMora } from './kana.js';
-import { syllabifyEsWord } from './spell.js';
+import { syllabifyEsWord, syllabifyPtWord } from './spell.js';
 import enIpaExtra from '../data/enIpaExtra.json';
 
 export const ReadingAidContext = createContext({ show: true, setShow: () => {} });
@@ -44,14 +44,14 @@ const enTokens = (text) =>
     });
 
 // ---------- 西语：音节 + 重音 ----------
-const esTokens = (text) =>
+const esTokens = (text, syllabify = syllabifyEsWord) =>
   String(text)
     .split(/\s+/)
     .filter(Boolean)
     .map((w) => {
       const core = w.replace(/[¿?¡!.,;:"«»()]/g, '');
       if (!core) return { w, syl: [] };
-      const { syllables, stress } = syllabifyEsWord(core);
+      const { syllables, stress } = syllabify(core);
       return { w, syl: syllables, stress: syllables.length > 1 ? stress : -1 };
     });
 
@@ -238,5 +238,6 @@ export const tokenizeForReading = (text, lang, kana) => {
   if (!text) return [];
   if (lang === 'ja') return jaTokens(text, kana);
   if (lang === 'es') return esTokens(text);
+  if (lang === 'pt') return esTokens(text, syllabifyPtWord);
   return enTokens(text);
 };

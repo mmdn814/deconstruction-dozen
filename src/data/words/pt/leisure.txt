@@ -1,0 +1,90 @@
+o hobby||爱好
+o tempo livre||空闲时间
+a viagem||旅行
+o turismo||旅游
+o percurso||旅途
+a excursão||游览
+o guia||导游
+o guia de viagem||旅游指南
+a hospedagem||住宿
+o check-in||入住登记
+o check-out||退房
+o quarto individual||单人间
+o quarto duplo||双人间
+café da manhã incluído||含早餐
+o quarto vago||空房
+o ingresso||门票
+a loja de lembranças||纪念品店
+a festa||节日 / 派对
+os fogos de artifício||烟花
+o evento||活动
+o show||音乐会
+o espetáculo||演出
+o filme||电影
+a série||电视剧
+os desenhos animados||动画片
+o programa de TV||电视节目
+as notícias||新闻
+o jogo||游戏
+o videogame||电子游戏
+a canção||歌
+o karaokê||卡拉 OK
+a dança||舞蹈
+o piano||钢琴
+o violão||吉他
+o instrumento||乐器
+a leitura||阅读
+a pintura||绘画
+a fotografia||摄影
+a exposição||展览
+o esporte||运动
+a partida (jogo)||比赛
+o jogador||运动员
+o futebol||足球
+o basquete||篮球
+o tênis (esporte)||网球
+o beisebol||棒球
+o vôlei||排球
+a natação||游泳
+a corrida||跑步
+o ciclismo||骑行
+a ioga||瑜伽
+o esqui||滑雪
+a trilha||徒步
+o acampamento||露营
+a pesca||钓鱼
+a escalada||攀岩
+o passeio||散步
+o piquenique||野餐
+a confraternização||聚会
+o encontro (romântico)||约会
+o descanso||休息
+a soneca||午睡
+a diversão||乐趣
+a recordação||回忆
+o campeão||冠军
+o fã||粉丝
+a regra do jogo||规则
+o árbitro||裁判
+o treinador||教练
+o músico||音乐家
+o pintor||画家
+o personagem||角色
+o conto||故事
+a piada||笑话
+o xadrez||国际象棋
+as cartas (baralho)||扑克牌
+a loteria||彩票
+dar um passeio||去散步
+ir viajar||去旅行
+tirar férias||度假
+reservar um quarto||订房间
+fazer turismo||观光
+divertir-se||玩得开心
+relaxar||放松
+praticar esporte||做运动
+tocar um instrumento||演奏乐器
+assistir à televisão||看电视
+ir ao cinema||去看电影
+sair com amigos||和朋友出去玩
+colecionar selos||集邮

@@ -1,0 +1,81 @@
+a roupa||衣服
+o uniforme||制服
+o terno||西装
+a camisa||衬衫
+a camiseta||T 恤
+a blusa||女式衬衫
+o suéter||毛衣
+o moletom||卫衣
+a jaqueta||夹克
+o casaco||大衣
+a capa de chuva||雨衣
+o colete||背心
+a roupa íntima||内衣
+o pijama||睡衣
+a calça||裤子
+a calça jeans||牛仔裤
+o short||短裤
+a saia||裙子
+o vestido||连衣裙
+o maiô||泳衣
+os sapatos||鞋子
+as meias||袜子
+o tênis||运动鞋
+as sandálias||凉鞋
+as botas||靴子
+os chinelos||拖鞋
+o salto alto||高跟鞋
+o chapéu||帽子
+o boné||鸭舌帽
+as luvas||手套
+o cachecol||围巾
+a gravata||领带
+o cinto||腰带
+o anel||戒指
+o colar||项链
+os brincos||耳环
+a pulseira||手镯
+as joias||首饰
+o bolso||口袋
+a manga (roupa)||袖子
+a gola||衣领
+o zíper||拉链
+manga comprida||长袖
+manga curta||短袖
+o tecido||布料
+o algodão||棉
+a seda||丝绸
+a lã||羊毛
+o couro||皮革
+a estampa||花纹
+listrado||条纹的
+liso (sem estampa)||纯色的
+o estilo||风格
+a moda||时尚
+tamanho P||小号
+tamanho M||中号
+tamanho G||大号
+vermelho||红色
+azul||蓝色
+branco||白色
+preto||黑色
+amarelo||黄色
+verde||绿色
+marrom||棕色
+roxo||紫色
+cinza||灰色
+rosa||粉色
+laranja (cor)||橙色
+dourado||金色
+prateado||银色
+bege||米色
+azul-marinho||藏青色
+azul-claro||浅蓝色
+cor escura||深色
+cor clara||浅色
+colorido||彩色的
+elegante||优雅的
+informal||休闲的
+formal||正式的
+ficar bem||合适 / 相称
+trocar de roupa||换衣服

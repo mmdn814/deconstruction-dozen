@@ -1,0 +1,89 @@
+o sabonete||肥皂
+o xampu||洗发水
+o condicionador||护发素
+o sabonete líquido||沐浴露
+a escova de dentes||牙刷
+a pasta de dentes||牙膏
+a toalha||毛巾
+o lenço de papel||纸巾
+o papel higiênico||卫生纸
+o lenço umedecido||湿巾
+o lenço||手帕
+a máscara||口罩
+o barbeador||剃须刀
+o pente||梳子
+a escova de cabelo||发刷
+o cortador de unha||指甲刀
+o cotonete||棉签
+os cosméticos||化妆品
+a maquiagem||彩妆
+o batom||口红
+o creme facial||面霜
+o protetor solar||防晒霜
+a loção||乳液
+o perfume||香水
+o desodorante||止汗剂
+o detergente||洗涤剂
+a água sanitária||漂白剂
+a esponja||海绵
+o pano||抹布
+a vassoura||扫帚
+o balde||水桶
+o cabide||衣架
+o prendedor||晾衣夹
+o guarda-chuva||雨伞
+a bolsa||手提包
+os óculos||眼镜
+os óculos de sol||太阳镜
+as lentes de contato||隐形眼镜
+o relógio de pulso||手表
+o cantil||水壶
+a marmita||饭盒
+a panela||锅
+a frigideira||平底锅
+a chaleira||烧水壶
+a tábua de cortar||砧板
+o abridor de latas||开罐器
+o saca-rolhas||开瓶器
+o papel-alumínio||锡纸
+o filme plástico||保鲜膜
+o fósforo||火柴
+a vela||蜡烛
+a lâmpada||灯泡
+o carregador||充电器
+a extensão||接线板
+a tesoura||剪刀
+a fita adesiva||胶带
+a cola||胶水
+a corda||绳子
+o elástico||橡皮筋
+a agulha||针
+a linha de costura||线
+o botão||纽扣 / 按钮
+o lápis||铅笔
+a caneta||圆珠笔
+a borracha||橡皮
+o caderno||笔记本
+o papel||纸
+o envelope||信封
+o cartão-postal||明信片
+a carta||信
+o cartão de visita||名片
+a ferramenta||工具
+o martelo||锤子
+a chave de fenda||螺丝刀
+o prego||钉子
+a escada de mão||梯子
+o brinquedo||玩具
+a boneca||娃娃
+a foto||照片
+o álbum||相册
+o cinzeiro||烟灰缸
+a fralda||尿布
+o absorvente||卫生巾
+o repelente||驱虫剂
+o kit de primeiros socorros||急救箱
+a lanterna||手电筒
+o despertador||闹钟
+as coisas||东西（杂物）
+o objeto||物体

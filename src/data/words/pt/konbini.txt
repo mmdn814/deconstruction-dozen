@@ -1,0 +1,102 @@
+o restaurante||餐厅
+a cafeteria||咖啡馆
+o bar||酒吧
+o fast-food||快餐
+a padaria||面包店
+a barraca de comida||小吃摊
+o refeitório||食堂
+o cardápio||菜单
+o prato||菜 / 盘子
+o aperitivo||前菜
+o prato principal||主菜
+o prato do dia||今日套餐
+o combo||套餐
+a especialidade||招牌菜
+o pedido||订单
+a mesa||桌子
+o assento||座位
+a reserva||预订
+mesa para dois||两人桌
+a garçonete||女服务员
+o chef||主厨
+a conta||账单
+a gorjeta||小费
+o recibo||收据
+o dinheiro em espécie||现金
+o cartão||卡
+para viagem||外带
+para comer aqui||堂食
+a entrega em domicílio||外卖配送
+o garfo||叉子
+a faca||刀
+a colher||勺子
+os hashis||筷子
+o prato raso||平盘
+a tigela||碗
+o guardanapo||餐巾纸
+o canudo||吸管
+a bandeja||托盘
+o palito de dente||牙签
+a bebida quente||热饮
+a bebida gelada||冷饮
+com gelo||加冰
+sem gelo||去冰
+com leite||加奶
+sem açúcar||无糖
+o café preto||黑咖啡
+o café com leite||拿铁
+a água da torneira||自来水
+a água com gás||气泡水
+a água sem gás||无气水
+o vinho tinto||红葡萄酒
+o vinho branco||白葡萄酒
+o chope||生啤
+o coquetel||鸡尾酒
+o uísque||威士忌
+a bebida sem álcool||软饮料
+o refil||续杯
+grande (tamanho)||大份
+médio||中份
+pequeno (tamanho)||小份
+adicional||加量的
+meia porção||半份
+mal passado||三分熟
+ao ponto||五分熟
+bem passado||全熟
+a alergia||过敏
+sem glúten||无麸质
+vegano||纯素的
+a recomendação||推荐
+a área de fumantes||吸烟区
+não fumantes||禁烟
+a área externa||露台座位
+o balcão||吧台
+a cozinha||厨房
+aberto||营业中
+fechado||已关门
+o horário de funcionamento||营业时间
+sem lugares||客满
+a lista de espera||等位名单
+o happy hour||优惠时段
+o brinde||祝酒
+a ressaca||宿醉
+bêbado||喝醉的
+dividir a conta||分摊账单
+eu pago||我请客
+pode ficar com o troco||不用找了
+o supermercado||超市
+a loja de conveniência||便利店
+o caixa||收银台
+a sacola plástica||塑料袋
+o micro-ondas||微波炉
+a comida pronta||即食餐
+a comida enlatada||罐头食品
+o macarrão instantâneo||方便面
+o chiclete||口香糖
+o cigarro||香烟
+o isqueiro||打火机
+o jornal||报纸
+a revista||杂志
+o selo||邮票
+o caixa eletrônico||取款机
+o banheiro||洗手间

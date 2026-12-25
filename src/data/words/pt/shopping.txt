@@ -1,0 +1,100 @@
+as compras||购物
+a loja||商店
+a loja de departamentos||百货商场
+o shopping||购物中心
+o mercado||市场
+a farmácia||药店
+a livraria||书店
+a floricultura||花店
+o açougue||肉店
+a peixaria||鱼店
+o hortifrúti||蔬果店
+a loja de roupas||服装店
+a sapataria||鞋店
+a joalheria||珠宝店
+a loja de ferragens||五金店
+a máquina de venda automática||自动售货机
+o custo||费用
+a tarifa||收费
+o imposto||税
+o desconto||折扣
+a liquidação||促销
+a oferta||优惠
+o cupom||优惠券
+a pechincha||便宜货
+pela metade do preço||半价
+o dinheiro||钱
+a carteira||钱包
+o cartão de crédito||信用卡
+o pagamento||支付
+a parcela||分期
+o reembolso||退款
+a troca||换货
+a taxa de câmbio||汇率
+o banco||银行
+a conta bancária||账户
+as economias||存款
+o salário||工资
+a renda||收入
+o gasto||开销
+a dívida||债务
+o empréstimo||贷款
+o orçamento||预算
+o produto||产品
+a mercadoria||商品
+o artigo||物品
+a marca||品牌
+a qualidade||质量
+a quantidade (de produto)||数量
+o estoque||库存
+esgotado||售罄
+a novidade||新品
+de segunda mão||二手的
+a amostra||样品
+o modelo||型号
+a cor||颜色
+a forma||形状
+o material||材料
+o provador||试衣间
+experimentar||试穿
+a garantia||保修
+o presente||礼物
+a lembrança||纪念品
+a embalagem||包装
+a cesta||篮子
+o carrinho||购物车
+a escada rolante||自动扶梯
+o elevador||电梯
+a entrada||入口
+a saída||出口
+o operador de caixa||收银员
+o vendedor||卖家
+o comprador||买家
+a fila||排队
+as compras on-line||网购
+o envio||运送
+o frete||运费
+a encomenda||包裹
+o volume||邮包
+a bagagem||行李
+o luxo||奢侈
+o atendimento ao cliente||客服
+a reclamação||投诉
+a etiqueta||标签
+o código de barras||条形码
+a nota fiscal||发票
+o lucro||利润
+no atacado||批发
+no varejo||零售
+a bugiganga||廉价品
+em promoção||特价中
+de brinde||赠送
+valer||值
+poder pagar||买得起
+pechinchar||讨价还价
+comparar preços||比价
+pagar em dinheiro||付现金
+pagar com cartão||刷卡
+sacar dinheiro||取钱
+depositar dinheiro||存钱
+trocar dinheiro||换钱

@@ -5,9 +5,11 @@ export default {
   'lang.en': '英語',
   'lang.ja': '日本語',
   'lang.es': 'スペイン語',
+  'lang.pt': 'ポルトガル語',
 
   // ページ上部
   'app.tagline': 'Tim Ferriss の 12 文分解法 · {lang}をゼロから体に覚えさせる',
+  'app.partial': '{lang}は準備中です。今は発音と単語を学べます。文とすごろくはこれから追加します。',
   'app.mastery': '文を習得',
   'app.masteryRule': '1 文につきシャドーイング {n} 回で習得',
   'app.native': '母語',

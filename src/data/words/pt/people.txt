@@ -1,0 +1,113 @@
+a família||家庭
+os pais||父母
+o pai||父亲
+a mãe||母亲
+o papai||爸爸
+a mamãe||妈妈
+o filho||儿子
+a filha||女儿
+os filhos||孩子们
+o irmão||兄弟
+a irmã||姐妹
+o irmão mais velho||哥哥
+a irmã mais nova||妹妹
+o avô||祖父
+a avó||祖母
+os avós||祖父母
+o neto||孙子
+a neta||孙女
+o tio||叔叔 / 舅舅
+a tia||阿姨 / 姑姑
+o primo||堂表兄弟姐妹
+o sobrinho||侄子 / 外甥
+a sobrinha||侄女 / 外甥女
+o marido||丈夫
+a esposa||妻子
+o casal||夫妻 / 一对
+o namorado||男朋友
+a namorada||女朋友
+o noivo||未婚夫
+o parente||亲戚
+o sogro||岳父 / 公公
+a sogra||岳母 / 婆婆
+o gêmeo||双胞胎
+o bebê||婴儿
+a criança||小孩
+o menino||男孩
+a menina||女孩
+o adolescente||青少年
+o jovem||年轻人
+o adulto||成年人
+o idoso||老人
+o homem||男人
+a mulher||女人
+o senhor||先生
+a senhora||女士
+a senhorita||小姐
+a pessoa||人
+as pessoas||人们
+o ser humano||人类
+o amigo||朋友
+o melhor amigo||最好的朋友
+o vizinho||邻居
+o colega de classe||同学
+o colega de quarto||室友
+o companheiro||伙伴
+o desconhecido||陌生人
+o convidado||客人
+o anfitrião||主人
+o cliente||顾客
+o estrangeiro||外国人
+o turista||游客
+o cidadão||公民
+o professor||老师
+o estudante||学生
+o médico||医生
+a enfermeira||护士
+o policial||警察
+o bombeiro||消防员
+o motorista||司机
+o garçom||服务员
+o cozinheiro||厨师
+o atendente||店员
+o agricultor||农民
+o engenheiro||工程师
+o advogado||律师
+o artista||艺术家
+o cantor||歌手
+o ator||演员
+o escritor||作家
+o jornalista||记者
+o cientista||科学家
+o soldado||士兵
+o trabalhador||工人
+o chefe||老板
+o dono||主人 / 业主
+o senhorio||房东
+o nome||名字
+o sobrenome||姓
+o apelido||外号
+o gênero||性别
+a nacionalidade||国籍
+o endereço||地址
+o local de nascimento||出生地
+solteiro||单身
+casado||已婚
+divorciado||离婚的
+o casamento||婚礼
+o matrimônio||婚姻
+a relação||关系
+a amizade||友谊
+a geração||一代
+o antepassado||祖先
+o órfão||孤儿
+a viúva||寡妇
+o grupo||群体
+a multidão||人群
+o membro||成员
+a sociedade||社会
+a comunidade||社区
+seu (senhor)||先生（尊称，如 seu João）
+juntos||一起
+sozinho||独自
+um ao outro||彼此

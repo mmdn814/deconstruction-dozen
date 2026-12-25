@@ -5,9 +5,11 @@ export default {
   'lang.en': 'English',
   'lang.ja': 'Japanese',
   'lang.es': 'Spanish',
+  'lang.pt': 'Portuguese',
 
   // Header
   'app.tagline': 'Tim Ferriss’s 12-sentence method · {lang} from zero, built into muscle memory',
+  'app.partial': '{lang} is under construction: sounds and words are ready; sentences and the board game come later.',
   'app.mastery': 'key sentences mastered',
   'app.masteryRule': 'A sentence counts as mastered after {n} shadowing reps',
   'app.native': 'My language',

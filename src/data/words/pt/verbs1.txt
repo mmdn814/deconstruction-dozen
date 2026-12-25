@@ -1,0 +1,169 @@
+comer||吃
+beber||喝
+ver||看见
+olhar||看
+observar||观看
+ouvir||听见
+escutar||听
+ler||读
+escrever||写
+falar||说话
+dizer||说
+contar||告诉
+perguntar||问
+responder||回答
+comprar||买
+vender||卖
+pagar||付钱
+usar||用
+fabricar||制作
+dormir||睡觉
+acordar||醒来
+levantar-se||起床
+sentar-se||坐
+ficar de pé||站
+andar||走路
+correr||跑
+pular||跳
+nadar||游泳
+jogar||玩
+trabalhar||工作
+estudar||学习
+viver||生活 / 住
+lavar||洗
+limpar||打扫
+cozinhar||做饭
+vestir||穿着
+pôr (roupa)||穿上
+tirar (roupa)||脱下
+vestir-se||穿衣服
+tomar banho||洗澡
+escovar||刷
+pentear||梳
+fazer a barba||刮胡子
+segurar||拿着
+pegar||拿 / 取
+pôr||放
+dar||给
+receber||收到
+conseguir||得到
+trazer||带来
+carregar||搬 / 提
+enviar||寄 / 发送
+emprestar||借出
+pegar emprestado||借入
+devolver||归还
+guardar||保留
+abrir||打开
+fechar||关上
+ligar||打开（电器）
+desligar||关掉（电器）
+empurrar||推
+puxar||拉
+apertar||按
+cortar||切 / 剪
+quebrar||打破
+consertar||修理
+construir||建造
+desenhar||画
+pintar||涂色 / 油漆
+cantar||唱歌
+dançar||跳舞
+aguardar||等候
+encontrar-se com||见面
+visitar||拜访 / 参观
+chamar||打电话 / 叫
+convidar||邀请
+ajudar||帮助
+ensinar||教
+aprender||学
+praticar||练习
+lembrar||记得
+esquecer||忘记
+procurar||寻找
+encontrar||找到
+mostrar||展示
+tentar||尝试
+escolher||选择
+decidir||决定
+iniciar||开始
+parar||停止
+continuar||继续
+pedir||点餐 / 订购
+reservar||预订
+preparar||准备
+verificar||检查
+explicar||解释
+apresentar||介绍
+cumprimentar||打招呼
+agradecer||感谢
+pedir desculpas||道歉
+fumar||抽烟
+morder||咬
+tocar||摸
+abraçar||拥抱
+beijar||亲吻
+atirar||扔
+agarrar||接住
+apanhar||捡起 / 接人
+embrulhar||包
+amarrar||系
+pendurar||挂
+dobrar||折叠
+encher||装满
+esvaziar||倒空
+despejar||倒
+misturar||搅拌
+ferver||煮开
+fritar||煎 / 炸
+assar||烘烤
+esquentar||加热
+esfriar||冷却
+provar||尝
+cheirar||闻
+dar de comer||喂
+regar||浇水
+plantar||种植
+cultivar||种
+criar||养育
+cuidar||照顾
+arrumar||整理
+passar roupa||熨
+costurar||缝
+trancar||锁上
+bater na porta||敲门
+tocar (som)||响
+gritar||喊
+sussurrar||低声说
+deitar-se||躺下
+ficar em pé||站起来
+sentar||坐下
+ir para a cama||上床睡觉
+tomar café da manhã||吃早饭
+almoçar||吃午饭
+jantar||吃晚饭
+fazer compras||去购物
+tomar uma ducha||冲澡
+escovar os dentes||刷牙
+lavar as mãos||洗手
+pôr a mesa||摆餐具
+descascar||削皮
+picar||切碎
+mexer||搅动
+servir||上菜 / 服务
+engolir||吞
+mastigar||嚼
+lamber||舔
+bocejar||打哈欠
+roncar||打鼾
+sonhar com||梦见
+encarar||盯着看
+apontar||指
+acenar||挥手
+acenar com a cabeça||点头
+aplaudir||鼓掌
+chutar||踢
+bater||打
+espremer||挤 / 捏
+coçar||挠
+esfregar||擦 / 揉

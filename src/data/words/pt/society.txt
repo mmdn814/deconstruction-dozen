@@ -1,0 +1,118 @@
+a política||政治
+o governo||政府
+a lei||法律
+a norma||规定
+o direito||权利
+o dever||义务
+as eleições||选举
+o presidente||总统
+o primeiro-ministro||首相
+o prefeito||市长
+o rei||国王
+a rainha||女王
+a população||人口
+a paz||和平
+a guerra||战争
+o exército||军队
+o crime||犯罪
+o ladrão||小偷
+o roubo||抢劫
+o golpe||诈骗
+a polícia||警方
+o tribunal||法院
+o juiz||法官
+a prisão||监狱
+a vítima||受害者
+a testemunha||证人
+a reportagem||新闻报道
+a mídia||媒体
+a transmissão||广播
+o tema||话题
+o boato||谣言
+o fato||事实
+a verdade||真相
+a mentira||谎言
+o segredo||秘密
+a influência||影响
+a mudança social||变化
+a crise||危机
+o custo de vida||物价
+a inflação||通货膨胀
+as ações||股票
+o investimento||投资
+a pensão||养老金
+o seguro||保险
+o bem-estar social||福利
+a pobreza||贫困
+a riqueza||财富
+o trâmite||手续
+o formulário||表格
+o formulário de inscrição||申请表
+o certificado||证明
+a carteira de identidade||身份证
+a autorização de residência||居留许可
+a autorização de trabalho||工作许可
+o registro||登记
+a data de validade||到期日
+válido||有效的
+vencido||过期的
+os dados pessoais||个人信息
+a data de nascimento||出生日期
+o nome completo||全名
+o CEP||邮编
+o correio||邮件
+a carta registrada||挂号信
+a transferência bancária||银行转账
+a comissão||手续费
+o saldo||余额
+a declaração de imposto de renda||报税
+a infração||违规
+a proibição||禁止
+a licença oficial||许可
+o aviso||警告
+entrada proibida||禁止入内
+proibido fumar||禁止吸烟
+as boas maneiras||礼貌
+o costume||习俗
+o hábito||习惯
+a tradição||传统
+a religião||宗教
+o deus||神
+o voluntário||志愿者
+a organização||组织
+a associação||协会
+o representante||代表
+a maioria das pessoas||多数人
+a minoria||少数
+a liberdade||自由
+a igualdade||平等
+a justiça||正义
+a segurança||安全
+a violência||暴力
+o protesto||抗议
+a manifestação||游行示威
+o imigrante||移民
+o refugiado||难民
+a época||时代
+preencher (um formulário)||填写
+apresentar (documentos)||提交
+renovar||续办
+inscrever-se||登记
+registrar um boletim de ocorrência||报案
+pagar impostos||纳税
+o voto||选票
+o partido político||政党
+a democracia||民主
+o parlamento||议会
+o ministro||部长
+o embaixador||大使
+a nação||国家 / 民族
+a bandeira||旗帜
+o hino||国歌
+o controle de fronteira||边境检查
+o número de emergência||紧急电话
+os objetos extraviados||遗失物品
+a instituição de caridade||慈善机构
+a doação||捐款
+o morador de rua||无家可归者
+a greve geral||大罢工

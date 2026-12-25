@@ -1,0 +1,146 @@
+a comida||食物
+a bebida||饮料
+a refeição||一顿饭
+o café da manhã||早餐
+o almoço||午餐
+o jantar||晚餐
+o lanche||点心
+o arroz||米饭
+o pão||面包
+o macarrão||面条
+a massa||意大利面
+a carne||肉
+a carne bovina||牛肉
+a carne de porco||猪肉
+o frango||鸡肉
+a carne de cordeiro||羊肉
+o peixe||鱼
+os frutos do mar||海鲜
+o camarão||虾
+o caranguejo||螃蟹
+o ovo||鸡蛋
+o presunto||火腿
+a salsicha||香肠
+o bacon||培根
+a verdura||蔬菜
+a fruta||水果
+a batata||土豆
+o tomate||番茄
+a cebola||洋葱
+o alho||大蒜
+a cenoura||胡萝卜
+o pepino||黄瓜
+a alface||生菜
+o repolho||卷心菜
+o espinafre||菠菜
+o pimentão||青椒
+a pimenta||辣椒
+o milho||玉米
+o feijão||豆子
+a ervilha||豌豆
+o cogumelo||蘑菇
+a abóbora||南瓜
+a berinjela||茄子
+a maçã||苹果
+a laranja||橙子
+a banana||香蕉
+a uva||葡萄
+o morango||草莓
+o limão||柠檬
+o pêssego||桃子
+a pera||梨
+a melancia||西瓜
+o melão||甜瓜
+o abacaxi||菠萝
+a manga||芒果
+a cereja||樱桃
+o abacate||牛油果
+o coco||椰子
+a noz||坚果
+o leite||牛奶
+o queijo||奶酪
+a manteiga||黄油
+o iogurte||酸奶
+o creme de leite||奶油
+a água||水
+o chá||茶
+o café||咖啡
+o suco||果汁
+o refrigerante||汽水
+a cerveja||啤酒
+o vinho||葡萄酒
+o álcool||酒精
+o gelo||冰
+o açúcar||糖
+o sal||盐
+a pimenta-do-reino||胡椒
+o óleo||油
+o vinagre||醋
+o molho||酱
+o molho de soja||酱油
+o mel||蜂蜜
+a geleia||果酱
+a farinha||面粉
+o tempero||香料
+a sopa||汤
+a salada||沙拉
+o sanduíche||三明治
+o hambúrguer||汉堡
+a pizza||披萨
+o bife||牛排
+o frango frito||炸鸡
+as batatas fritas||薯条
+a omelete||煎蛋饼
+o ensopado||炖菜
+o pastel||巴西炸馅饼（类似饺子）
+o bolo||蛋糕
+o biscoito||饼干
+o chocolate||巧克力
+o sorvete||冰淇淋
+a bala||糖果
+a sobremesa||甜点
+a torta||派
+o sabor||味道
+o cheiro||气味
+o apetite||食欲
+o ingrediente||配料
+a receita||食谱
+a porção||一份
+vegetariano||素食的
+congelado||冷冻的
+assado||烤的
+cozido||水煮的
+frito||油炸的
+grelhado||铁板烤的
+o cereal||麦片
+a torrada||吐司
+o atum||金枪鱼
+o salmão||三文鱼
+a lula||鱿鱼
+o polvo||章鱼
+o peru||火鸡
+a carne de pato||鸭肉
+a costela||排骨
+a almôndega||肉丸
+o tofu||豆腐
+a azeitona||橄榄
+o azeite||橄榄油
+a mostarda||芥末酱
+o ketchup||番茄酱
+a maionese||蛋黄酱
+a canela||肉桂
+o gengibre||生姜
+a salsinha||欧芹
+a amêndoa||杏仁
+o amendoim||花生
+a uva-passa||葡萄干
+o pudim||布丁
+a rosquinha||甜甜圈
+a panqueca||松饼
+a pipoca||爆米花
+a batata chips||薯片
+o milk-shake||奶昔
+o chocolate quente||热巧克力
+a limonada||柠檬水
+a água mineral||矿泉水
+o cubo de gelo||冰块

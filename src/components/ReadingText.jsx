@@ -31,7 +31,7 @@ export const ReadingText = ({ text, lang, kana, size = 'md', className = '', for
         if (aidOn) {
           if (lang === 'ja') aid = t.roma;
           else if (lang === 'en') aid = t.aid;
-          else if (lang === 'es' && t.syl?.length) {
+          else if ((lang === 'es' || lang === 'pt') && t.syl?.length) {
             aid = t.syl.map((syl, si) => (
               <React.Fragment key={si}>
                 {si > 0 && <span className="text-slate-300">·</span>}

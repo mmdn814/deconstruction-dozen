@@ -37,30 +37,41 @@ const ES_VOWELS = 'aeiouáéíóúü';
 const ES_ACCENTED = 'áéíóú';
 const ES_CLUSTERS = ['bl', 'br', 'cl', 'cr', 'dr', 'fl', 'fr', 'gl', 'gr', 'pl', 'pr', 'tr'];
 
-const esUnits = (word) => {
+// 葡语（巴西）：多了鼻元音 ã õ 和 â ê ô à；nh / lh / ss 是一个音；ão、ãe、õe 是双元音
+const PT = {
+  vowels: 'aeiouáéíóúâêôãõàü',
+  strong: 'aeoáéóíúâêôãõà',
+  accented: 'áéíóúâêôãõ',
+  digraphs: ['ch', 'lh', 'nh', 'rr', 'ss']
+};
+const ES = { vowels: ES_VOWELS, strong: ES_STRONG, accented: ES_ACCENTED, digraphs: ['ch', 'll', 'rr'] };
+
+const esUnits = (word, L = ES) => {
   const w = word.toLowerCase();
   const units = [];
   for (let i = 0; i < w.length; i += 1) {
     const two = w.slice(i, i + 2);
     const next = w[i + 2] || '';
-    if (['ch', 'll', 'rr'].includes(two)) {
+    if (L === PT && 'ãõ'.includes(w[i - 1] || '') && 'eo'.includes(w[i])) {
+      units.push({ t: word[i], v: true, weak: true }); // ão / ãe / õe 的后半是弱元音
+    } else if (L.digraphs.includes(two)) {
       units.push({ t: word.slice(i, i + 2), v: false });
       i += 1;
     } else if (two === 'qu' || (two === 'gu' && 'eiéí'.includes(next))) {
       // qu / gu 里的 u 不发音，算作辅音的一部分
       units.push({ t: word.slice(i, i + 2), v: false });
       i += 1;
-    } else if (w[i] === 'y' && (i === w.length - 1 || !ES_VOWELS.includes(w[i + 1]))) {
+    } else if (L === ES && w[i] === 'y' && (i === w.length - 1 || !ES_VOWELS.includes(w[i + 1]))) {
       units.push({ t: word[i], v: true, weak: true }); // 词尾的 y 读作 i
     } else {
-      units.push({ t: word[i], v: ES_VOWELS.includes(w[i]), weak: 'iuü'.includes(w[i]) });
+      units.push({ t: word[i], v: L.vowels.includes(w[i]), weak: 'iuü'.includes(w[i]) });
     }
   }
   return units;
 };
 
-export const syllabifyEsWord = (word) => {
-  const units = esUnits(word);
+const syllabify = (word, L) => {
+  const units = esUnits(word, L);
   // 1) 把元音归成一个个音节核：两个强元音之间断开，其余连成双元音
   const groups = []; // { c: 辅音[], v: 元音[] }
   let pendingC = [];
@@ -99,21 +110,26 @@ export const syllabifyEsWord = (word) => {
   const syllables = syl.map((x) => x.head.join('') + x.nucleus + x.coda.join(''));
 
   // 3) 重音：有符号听符号；否则元音 / n / s 结尾落在倒数第二个，其余落在最后一个
-  let stress = syllables.findIndex((x) => [...x.toLowerCase()].some((ch) => ES_ACCENTED.includes(ch)));
+  let stress = syllables.findIndex((x) => [...x.toLowerCase()].some((ch) => L.accented.includes(ch)));
   if (stress < 0) {
-    const end = word.toLowerCase().slice(-1);
-    stress = syllables.length === 1 ? 0 : ES_VOWELS.includes(end) || end === 'n' || end === 's' ? syllables.length - 2 : syllables.length - 1;
+    const lw = word.toLowerCase();
+    const end = lw.slice(-1);
+    // 西语：元音 / n / s 结尾 → 倒数第二个。葡语：a e o（加 s）、em、ens、am 结尾 → 倒数第二个，其余（i u l r z…）→ 最后一个
+    const penult = L === PT ? /([aeo]s?|em|ens|am)$/.test(lw) : ES_VOWELS.includes(end) || end === 'n' || end === 's';
+    stress = syllables.length === 1 ? 0 : penult ? syllables.length - 2 : syllables.length - 1;
   }
   return { syllables, stress };
 };
+export const syllabifyEsWord = (word) => syllabify(word, ES);
+export const syllabifyPtWord = (word) => syllabify(word, PT);
 
 /** @returns {{ k: string, hot?: boolean, gap?: boolean }[]} 多个词之间用 gap 隔开 */
-export const splitEsSyllables = (text) => {
+export const splitEsSyllables = (text, lang = 'es') => {
   const words = String(text || '').replace(/[¿?¡!.,]/g, '').split(/[\s/]+/).filter(Boolean);
   const out = [];
   words.forEach((word, wi) => {
     if (wi > 0) out.push({ k: '', gap: true });
-    const { syllables, stress } = syllabifyEsWord(word);
+    const { syllables, stress } = (lang === 'pt' ? syllabifyPtWord : syllabifyEsWord)(word);
     const mark = syllables.length > 1 || words.length === 1;
     syllables.forEach((k, i) => out.push({ k, hot: mark && i === stress }));
   });

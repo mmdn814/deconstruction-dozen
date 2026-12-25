@@ -1,0 +1,107 @@
+o cômodo||房间
+o apartamento (imóvel)||公寓（套房）
+a quitinete||单间公寓
+o aluguel||房租
+o inquilino||租客
+o contrato||合同
+a caução||押金
+a imobiliária||房产中介
+mobiliado||带家具的
+as contas de consumo||水电煤
+a mudança||搬家
+a sala de estar||客厅
+o quarto||卧室
+a sala de jantar||餐厅（家里）
+o banheiro (da casa)||浴室
+a varanda||阳台
+a garagem||车库
+o quintal||院子
+o sótão||阁楼
+a porta||门
+a janela||窗户
+a parede||墙
+o chão||地板
+o teto||天花板
+a chave||钥匙
+a fechadura||锁
+a campainha||门铃
+a caixa de correio||信箱
+os móveis||家具
+a escrivaninha||书桌
+a cadeira||椅子
+o sofá||沙发
+a poltrona||扶手椅
+a cama||床
+o colchão||床垫
+o travesseiro||枕头
+o cobertor||毯子
+o lençol||床单
+o guarda-roupa||衣柜
+a gaveta||抽屉
+a prateleira||架子
+a estante||书架
+o espelho||镜子
+a luminária||灯
+a luz||灯光 / 电
+a cortina||窗帘
+o tapete||地毯
+o quadro||画
+o vaso||花瓶
+o interruptor||开关
+a tomada||插座
+a pilha||电池
+o eletrodoméstico||家电
+a geladeira||冰箱
+o freezer||冷冻柜
+o forno||烤箱
+o fogão||炉灶
+a máquina de lavar||洗衣机
+a secadora||烘干机
+a lava-louças||洗碗机
+o aspirador de pó||吸尘器
+o ar-condicionado||空调
+o aquecimento||暖气
+o ventilador||电风扇
+a televisão||电视
+o secador de cabelo||吹风机
+o ferro de passar||熨斗
+a pia||水槽
+a torneira||水龙头
+a banheira||浴缸
+o chuveiro||淋浴
+o vaso sanitário||马桶
+o gás||煤气
+a eletricidade||电
+a conta de água||水费单
+o lixo||垃圾
+a lixeira||垃圾桶
+a reciclagem||回收
+as tarefas domésticas||家务
+a limpeza||清洁
+a roupa suja||待洗衣物
+a poeira||灰尘
+o barulho||噪音
+o vazamento||漏水
+o defeito||故障
+o apagão||停电
+o incêndio||火灾
+o terremoto||地震
+o encanador||水管工
+o eletricista||电工
+o porteiro||门卫
+o síndico||物业管理员
+o vizinho de cima||楼上邻居
+morar sozinho||独居
+dividir apartamento||合租
+instalar-se||搬进
+varrer||扫地
+passar pano||拖地
+lavar a louça||洗碗
+lavar a roupa||洗衣服
+estender a roupa||晾衣服
+arrumar a cama||铺床
+levar o lixo para fora||倒垃圾
+aconchegante||温馨的
+espaçoso||宽敞的
+barulhento (lugar)||吵闹的
+iluminado||采光好的

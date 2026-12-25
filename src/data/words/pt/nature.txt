@@ -1,0 +1,128 @@
+o tempo (clima)||天气
+a previsão do tempo||天气预报
+o sol||太阳
+a chuva||雨
+a neve||雪
+o vento||风
+a nuvem||云
+a tempestade||暴风雨
+o trovão||雷
+o relâmpago||闪电
+a neblina||雾
+o arco-íris||彩虹
+o furacão||飓风
+a enchente||洪水
+a seca||干旱
+o clima||气候
+a umidade||湿度
+ensolarado||晴朗的
+nublado||多云的
+chuvoso||下雨的
+ventoso||刮风的
+úmido||潮湿的
+o céu||天空
+a lua||月亮
+a estrela||星星
+o planeta||行星
+a terra||地球 / 土地
+o universo||宇宙
+o ar||空气
+o fogo||火
+a fumaça||烟
+o solo||土壤
+a pedra||石头
+a rocha||岩石
+a areia||沙子
+a onda||波浪
+a natureza||自然
+o meio ambiente||环境
+a poluição||污染
+a planta||植物
+a árvore||树
+a flor||花
+a grama||草
+a folha||叶子
+o galho||树枝
+a raiz||根
+a semente||种子
+a rosa||玫瑰
+o pinheiro||松树
+o bambu||竹子
+o animal||动物
+o cachorro||狗
+o gato||猫
+o pássaro||鸟
+o cavalo||马
+a vaca||奶牛
+o porco||猪
+a ovelha||绵羊
+a cabra||山羊
+a galinha||母鸡
+o pato||鸭子
+o coelho||兔子
+o rato||老鼠
+o macaco||猴子
+o urso||熊
+o lobo||狼
+a raposa||狐狸
+o cervo||鹿
+o elefante||大象
+o leão||狮子
+o tigre||老虎
+o panda||熊猫
+a cobra||蛇
+o sapo||青蛙
+a tartaruga||乌龟
+a baleia||鲸鱼
+o golfinho||海豚
+o tubarão||鲨鱼
+o inseto||昆虫
+o mosquito||蚊子
+a mosca||苍蝇
+a abelha||蜜蜂
+a borboleta||蝴蝶
+a formiga||蚂蚁
+a aranha||蜘蛛
+a barata||蟑螂
+o animal de estimação||宠物
+a asa||翅膀
+o rabo||尾巴
+florescer||开花
+murchar||枯萎
+latir||（狗）叫
+o desastre||灾害
+a energia (recurso)||能源
+o metal||金属
+o ferro||铁
+o ouro||金
+a prata||银
+o vidro||玻璃
+o plástico||塑料
+a madeira||木头
+o nascer do sol||日出
+o pôr do sol||日落
+a sombra||影子
+o calor||炎热
+o frio||寒冷
+o gelo (natural)||冰（自然）
+a geada||霜
+o granizo||冰雹
+a brisa||微风
+a maré||潮汐
+o vulcão||火山
+a selva||丛林
+o pântano||沼泽
+o riacho||小溪
+a lagoa||池塘
+o penhasco||悬崖
+o pico||山峰
+a lama||泥
+a pena||羽毛
+o pelo||毛皮
+o chifre||角
+o ninho||鸟巢
+a gaiola||笼子
+a árvore frutífera||果树
+o arbusto||灌木
+o espinho||刺
+a colheita||收成

@@ -1,0 +1,125 @@
+a cidade||城市
+a cidadezinha||城镇
+a aldeia||村庄
+a capital||首都
+o país||国家
+o campo||乡下
+a região||地区
+o estado||州 / 国家
+a província||省
+o bairro||街区
+o centro||市中心
+a periferia||郊区
+o mundo||世界
+o continente||洲
+Ásia||亚洲
+Europa||欧洲
+América||美洲
+África||非洲
+China||中国
+Japão||日本
+Espanha||西班牙
+México||墨西哥
+Estados Unidos||美国
+Inglaterra||英格兰
+França||法国
+Alemanha||德国
+o prédio||建筑
+a casa||房子
+o lar||家
+o apartamento||公寓
+o escritório||办公室
+a empresa||公司
+a fábrica||工厂
+a escola||学校
+a universidade||大学
+o hospital||医院
+a clínica||诊所
+os correios||邮局
+a delegacia||警察局
+o corpo de bombeiros||消防站
+a prefeitura||市政厅
+a embaixada||大使馆
+a biblioteca||图书馆
+o museu||博物馆
+a galeria||画廊
+o teatro||剧院
+o cinema||电影院
+o parque||公园
+a praça||广场
+o zoológico||动物园
+o aquário||水族馆
+o parque de diversões||游乐园
+o estádio||体育场
+a academia||健身房
+a piscina||游泳池
+a igreja||教堂
+o templo||寺庙
+o castelo||城堡
+o palácio||宫殿
+a torre||塔
+o monumento||纪念碑
+o hotel||酒店
+o albergue||青年旅舍
+o salão de beleza||理发店
+a lavanderia||洗衣店
+a fazenda||农场
+o jardim||花园
+a praia||海滩
+o mar||海
+o oceano||海洋
+a montanha||山
+a colina||小山
+o rio||河
+o lago||湖
+a ilha||岛
+a floresta||森林
+o deserto||沙漠
+o vale||山谷
+a costa||海岸
+o prado||田野
+a caverna||洞穴
+a cachoeira||瀑布
+a recepção||前台
+o saguão||大厅
+as escadas||楼梯
+o corredor||走廊
+o andar||楼层
+o térreo||一楼
+o porão||地下室
+o telhado||屋顶
+a saída de emergência||紧急出口
+os banheiros||厕所
+o ponto de referência||地标
+a atração turística||旅游景点
+a vista||景色
+a paisagem||风景
+a fronteira||边境
+a zona||区域
+o espaço||空间
+a localização||位置
+a cidade natal||家乡
+Itália||意大利
+Portugal||葡萄牙
+Rússia||俄罗斯
+Índia||印度
+Coreia||韩国
+Brasil||巴西
+Argentina||阿根廷
+Canadá||加拿大
+Austrália||澳大利亚
+Londres||伦敦
+Madri||马德里
+Nova York||纽约
+Tóquio||东京
+Pequim||北京
+a banca de jornal||报刊亭
+o parquinho||儿童游乐场
+o cemitério||墓地
+a feira||集市广场
+o cais||码头
+o farol||灯塔
+a fonte||喷泉
+a estátua||雕像
+as ruínas||遗迹
+o centro histórico||老城区

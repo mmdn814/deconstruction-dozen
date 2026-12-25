@@ -1,0 +1,119 @@
+zero||零
+um||一
+dois||二
+três||三
+quatro||四
+cinco||五
+seis||六
+sete||七
+oito||八
+nove||九
+dez||十
+onze||十一
+doze||十二
+treze||十三
+catorze||十四
+quinze||十五
+dezesseis||十六
+dezessete||十七
+dezoito||十八
+dezenove||十九
+vinte||二十
+vinte e um||二十一
+trinta||三十
+quarenta||四十
+cinquenta||五十
+sessenta||六十
+setenta||七十
+oitenta||八十
+noventa||九十
+cem||一百
+duzentos||两百
+quinhentos||五百
+mil||一千
+dez mil||一万
+um milhão||百万
+um bilhão||十亿
+primeiro||第一
+segundo||第二
+terceiro||第三
+quarto||第四
+quinto||第五
+sexto||第六
+sétimo||第七
+oitavo||第八
+nono||第九
+décimo||第十
+último||最后
+seguinte||下一个
+o número||数字 / 号码
+a quantidade||数量
+o total||总计
+a metade||一半
+um quarto (1/4)||四分之一
+o dobro||两倍
+o par||一对
+a dúzia||一打
+por cento||百分之
+o pedaço||块 / 片
+a fatia||一片（面包）
+a xícara||杯
+o copo||玻璃杯
+a garrafa||瓶
+a lata||罐
+a caixa||盒
+a sacola||袋
+o pacote||包
+o quilo||公斤
+o grama||克
+o litro||升
+o metro||米
+o quilômetro||公里
+o centímetro||厘米
+a milha||英里
+o tamanho||大小 / 尺寸
+o peso||重量
+o comprimento||长度
+a altura||高度
+a largura||宽度
+a distância||距离
+a velocidade||速度
+a temperatura||温度
+o grau||度
+muitos||许多（可数）
+muito||许多（不可数）
+poucos||很少（可数）
+pouco||很少（不可数）
+um pouco||一点
+um monte||很多
+mais||更多
+menos||更少
+a maioria||大多数
+o mínimo||最少
+suficiente||足够
+demais||太多
+vários||几个
+inteiro||整个
+os dois||两个都
+nenhum||一个也没有
+único||单一的
+mais (soma)||加
+menos (subtração)||减
+vezes||乘
+dividido por||除以
+igual a||等于
+contar (números)||数数
+somar||加
+calcular||计算
+medir||测量
+pesar||称重
+uma vez||一次
+duas vezes||两次
+o preço||价格
+o dólar||美元
+o euro||欧元
+o centavo||分
+o real||雷亚尔（巴西货币）
+a moeda||硬币
+a nota||纸币
+o troco||零钱

@@ -1,0 +1,75 @@
+olá||你好
+oi||嗨
+bom dia||早上好
+boa tarde||下午好
+boa noite||晚上好 / 晚安
+adeus||再见
+tchau||拜拜
+até logo||回头见
+até amanhã||明天见
+até breve||一会儿见
+obrigado||谢谢
+muito obrigado||非常感谢
+de nada||不客气
+por favor||请
+desculpa||对不起
+sinto muito||很抱歉
+com licença||劳驾 / 打扰一下
+sem problema||没问题
+sim||是
+não||不
+tá bom||好的
+claro||当然
+talvez||也许
+isso mesmo||对的
+entendi||原来如此 / 懂了
+de verdade||真的
+eu entendo||我明白
+não entendo||我不明白
+não sei||我不知道
+muito prazer||很高兴认识你
+como vai você||你好吗
+estou bem||我很好
+e você||你呢
+como você se chama||你叫什么名字
+eu me chamo||我叫…
+bem-vindo||欢迎
+pode entrar||请进
+parabéns||恭喜
+feliz aniversário||生日快乐
+boa sorte||祝你好运
+saúde||干杯
+bom apetite||用餐愉快
+se cuida||保重
+tome cuidado||小心
+melhoras||早日康复
+socorro||救命
+um momento||等一下
+outra vez||再一次
+mais devagar, por favor||请慢一点
+pode me ajudar||能帮我吗
+quanto custa||多少钱
+onde fica||在哪里
+o que é isso||这是什么
+que horas são||几点了
+eu gostaria||我想要
+eu preciso||我需要
+eu gosto||我喜欢
+não gosto||我不喜欢
+tudo bem||可以 / 没事
+não importa||没关系
+vamos||走吧
+vem cá||过来
+olha||你看
+ei||听着 / 喂
+bom (então)||嗯 / 那么
+nossa||哇
+que legal||太棒了
+que pena||真遗憾
+quanto tempo||好久不见
+durma bem||晚安（睡前）
+tenha um bom dia||祝你今天愉快
+eu também||我也是
+eu também não||我也不
+você fala inglês||你会说英语吗
+falo um pouco||我会说一点

@@ -1,0 +1,113 @@
+o corpo||身体
+a cabeça||头
+o rosto||脸
+o cabelo||头发
+o olho||眼睛
+a orelha||耳朵
+o nariz||鼻子
+a boca||嘴
+o lábio||嘴唇
+o dente||牙齿
+a língua||舌头
+o pescoço||脖子
+a garganta||喉咙
+o ombro||肩膀
+o peito||胸
+as costas||后背
+o estômago||胃 / 肚子
+a barriga||肚子
+a cintura||腰
+o braço||手臂
+o cotovelo||手肘
+a mão||手
+o dedo||手指
+a unha||指甲
+a perna||腿
+o joelho||膝盖
+o pé||脚
+o dedo do pé||脚趾
+a pele||皮肤
+o osso||骨头
+o sangue||血
+o coração||心脏
+o cérebro||大脑
+o pulmão||肺
+o músculo||肌肉
+a voz||嗓音
+o fôlego||呼吸
+o suor||汗
+a lágrima||眼泪
+a barba||胡子
+o sentimento||感情
+a emoção||情绪
+o humor||心情
+a mente||头脑
+a alma||灵魂
+a saúde||健康
+a força||力气
+a energia||精力
+feliz||幸福的
+contente||高兴的
+triste||伤心的
+zangado||生气的
+assustado||害怕的
+preocupado||担心的
+nervoso||紧张的
+tranquilo||平静的
+cansado||累的
+com sono||困的
+com fome||饿的
+com sede||渴的
+doente||生病的
+saudável||健康的
+forte||强壮的
+fraco||虚弱的
+surpreso||惊讶的
+animado||兴奋的
+entediado||无聊的
+solitário||孤独的
+orgulhoso||骄傲的
+envergonhado||羞愧的
+ciumento||嫉妒的
+confuso||困惑的
+decepcionado||失望的
+satisfeito||满意的
+relaxado||放松的
+estressado||有压力的
+confortável||舒服的
+dolorido||疼的
+o amor||爱
+o ódio||恨
+o medo||恐惧
+a alegria||喜悦
+a tristeza||悲伤
+a raiva||愤怒
+a esperança||希望
+o sonho||梦 / 梦想
+a dor||疼痛
+o estresse||压力
+o sorriso||微笑
+rir||笑
+chorar||哭
+sentir||感觉
+amar||爱
+gostar||喜欢
+odiar||讨厌
+temer||害怕
+preocupar-se||担心
+zangar-se||生气
+cansar-se||累了
+descansar||休息
+respirar||呼吸
+doer||疼
+alto||高的
+baixo||矮的
+gordo||胖的
+magro||瘦的
+jovem||年轻的
+velho||老的
+lindo||美丽的
+bonito||帅的
+feio||丑的
+a personalidade||性格
+a aparência||外表

@@ -17,6 +17,7 @@ import {
   loadFromStorage,
   saveToStorage,
   LANGUAGE_CONFIG,
+  targetAllowed,
   setSpeechLang
 } from './lib/core.js';
 
@@ -59,8 +60,8 @@ export default function App() {
   });
   const setNative = (code) => {
     setNativeState(code);
-    if (code === targetLang) {
-      const other = Object.keys(LANGUAGE_CONFIG).find((c) => c !== code);
+    if (!targetAllowed(targetLang, code)) {
+      const other = Object.keys(LANGUAGE_CONFIG).find((c) => targetAllowed(c, code));
       if (other) setTargetLang(other);
     }
   };
@@ -71,8 +72,8 @@ export default function App() {
 
   // 打开时如果保存的目标语言和母语相同（例如母语是英语、上次学的也是英语），换成另一门语言
   useEffect(() => {
-    if (targetLang === native) {
-      const other = Object.keys(LANGUAGE_CONFIG).find((c) => c !== native);
+    if (!targetAllowed(targetLang, native)) {
+      const other = Object.keys(LANGUAGE_CONFIG).find((c) => targetAllowed(c, native));
       if (other) setTargetLang(other);
     }
   }, [native, targetLang]);
@@ -105,6 +106,7 @@ export default function App() {
     }));
   };
 
+  const langTabs = (LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en).tabs;
   const tabs = [
     { id: 'today', label: t('nav.today'), icon: CalendarCheck },
     { id: 'map', label: t('nav.map'), icon: MapIcon },
@@ -112,8 +114,11 @@ export default function App() {
     { id: 'words', label: t('nav.words'), icon: Layers },
     { id: 'sentences', label: t('nav.sentences'), icon: SentenceIcon },
     { id: 'reading', label: t('nav.reading'), icon: FileText }
-  ];
-  const targetLangs = Object.values(LANGUAGE_CONFIG).filter((l) => l.code !== native);
+  ].filter((tab) => !langTabs || langTabs.includes(tab.id));
+  // 建设中的语言只有部分页面：当前页不在里面就跳到第一页
+  const shownTab = tabs.some((tab) => tab.id === activeTab) ? activeTab : tabs[0].id;
+  const partial = !!langTabs;
+  const targetLangs = Object.values(LANGUAGE_CONFIG).filter((l) => targetAllowed(l.code, native));
 
   const coreList = sentencesByLang[targetLang] || sentencesByLang.en;
   const totalMastered = coreList.filter((item) => (readCounts[coreText(item, targetLang)] || 0) >= MASTERY_TARGET).length;
@@ -152,11 +157,17 @@ export default function App() {
                 </div>
               </div>
               <p className="text-[11px] text-slate-500 mt-0.5">
-                {t('app.tagline', { lang: t(`lang.${targetLang}`) })}{paren[0]}
-                <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length} {t('app.mastery')}
-                {paren[1]}
-                {t('app.masteryRule', { n: MASTERY_TARGET })}
-                {paren[2]}
+                {partial ? (
+                  t('app.partial', { lang: t(`lang.${targetLang}`) })
+                ) : (
+                  <>
+                    {t('app.tagline', { lang: t(`lang.${targetLang}`) })}{paren[0]}
+                    <strong className="text-emerald-600">{totalMastered}</strong> / {coreList.length} {t('app.mastery')}
+                    {paren[1]}
+                    {t('app.masteryRule', { n: MASTERY_TARGET })}
+                    {paren[2]}
+                  </>
+                )}
               </p>
               <div className="flex flex-wrap items-center gap-1.5 mt-1.5">
                 <label className="flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-bold border bg-white text-slate-600 border-slate-200">
@@ -175,14 +186,14 @@ export default function App() {
                   </select>
                 </label>
                 <ReadingAidToggle />
-                <button
+                {!partial && <button
                   type="button"
                   onClick={() => setEarOpen(true)}
                   className="px-2.5 py-1 rounded-lg text-xs font-bold border bg-blue-50 text-blue-700 border-blue-200 flex items-center gap-1"
                 >
                   <Headphones className="w-3.5 h-3.5" />
                   <span>{t('app.ear')}</span>
-                </button>
+                </button>}
                 <button
                   type="button"
                   onClick={() => setAboutOpen(true)}
@@ -209,7 +220,7 @@ export default function App() {
             <nav className="flex items-center gap-1 bg-stone-100 p-1 rounded-xl border border-stone-200/80 overflow-x-auto max-w-full scrollbar-none">
               {tabs.map((tab) => {
                 const Icon = tab.icon;
-                const active = activeTab === tab.id;
+                const active = shownTab === tab.id;
                 return (
                   <button
                     key={tab.id}
@@ -242,24 +253,24 @@ export default function App() {
 
         {/* Main Content Container */}
         <main className="bg-white rounded-2xl shadow-xs border border-stone-200/90 p-2.5 md:p-4">
-          {activeTab === 'today' && <TabToday targetLang={targetLang} onNavigate={setActiveTab} onShadow={handleIncrementReadCount} />}
-          {activeTab === 'map' && <TabMap targetLang={targetLang} onNavigate={setActiveTab} />}
-          {activeTab === 'zero' && (
+          {shownTab === 'today' && <TabToday targetLang={targetLang} onNavigate={setActiveTab} onShadow={handleIncrementReadCount} />}
+          {shownTab === 'map' && <TabMap targetLang={targetLang} onNavigate={setActiveTab} />}
+          {shownTab === 'zero' && (
             <TabZeroToOne
               targetLang={targetLang}
               getReadCount={getReadCount}
               onIncrementReadCount={handleIncrementReadCount}
             />
           )}
-          {activeTab === 'words' && <TabWords targetLang={targetLang} />}
-          {activeTab === 'sentences' && (
+          {shownTab === 'words' && <TabWords targetLang={targetLang} />}
+          {shownTab === 'sentences' && (
             <TabSentences
               targetLang={targetLang}
               getReadCount={getReadCount}
               onIncrementReadCount={handleIncrementReadCount}
             />
           )}
-          {activeTab === 'reading' && (
+          {shownTab === 'reading' && (
             <TabReading
               targetLang={targetLang}
               getReadCount={getReadCount}

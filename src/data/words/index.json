@@ -83,5 +83,33 @@
     "verbs2": 143,
     "verbs3": 124,
     "work": 147
+  },
+  "pt": {
+    "adj": 191,
+    "adv": 111,
+    "body": 113,
+    "clothes": 81,
+    "daily": 89,
+    "food": 146,
+    "func": 147,
+    "greet": 75,
+    "health": 81,
+    "home": 107,
+    "konbini": 102,
+    "leisure": 90,
+    "nature": 128,
+    "numbers": 119,
+    "people": 113,
+    "places": 125,
+    "school": 113,
+    "shopping": 100,
+    "society": 118,
+    "tech": 91,
+    "time": 121,
+    "transit": 105,
+    "verbs1": 169,
+    "verbs2": 128,
+    "verbs3": 120,
+    "work": 128
   }
 }

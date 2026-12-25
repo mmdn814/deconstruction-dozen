@@ -5,9 +5,11 @@ export default {
   'lang.en': '英语',
   'lang.ja': '日语',
   'lang.es': '西班牙语',
+  'lang.pt': '葡萄牙语',
 
   // 页面顶部
   'app.tagline': 'Tim Ferriss 12句解构法 · {lang}从零破冰与肌肉记忆引擎',
+  'app.partial': '{lang}正在建设中：目前可以学发音和单词，句子和飞行棋之后上线。',
   'app.mastery': '句已掌握',
   'app.masteryRule': '每句跟读满 {n} 遍算掌握',
   'app.native': '我的母语',

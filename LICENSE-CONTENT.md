@@ -30,6 +30,9 @@ Files in `public/audio/ladder/` and `public/audio/drills/` that are marked as re
 
 The remaining `.mp3` files under `public/audio/` (`core/`, `map/`, `phonemes/`, `stages/`, `zerotoone/`, and files marked as synthesized in `ladder/` and `drills/`) were generated with Microsoft neural voices via edge-tts. This repository grants no rights to them; they are planned to be regenerated with the Azure Speech service.
 
+巴西葡语的单词录音（`public/audio/words/pt/`）也属于这一组：和其他语言的单词不同，它们不是 Azure 生成的，而是用 edge-tts 的 `pt-BR-FranciscaNeural` 生成，脚本是 `scripts/pt-audio.py`。
+The Brazilian Portuguese word recordings (`public/audio/words/pt/`) also belong to this group: unlike the other languages' words, they were not made with Azure but with the `pt-BR-FranciscaNeural` voice via edge-tts, using `scripts/pt-audio.py`.
+
 单词发音（`public/audio/words/`）和音标单音（`public/audio/ipa/*_isolation.mp3`）不在本组，见第 4 节。
 Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_isolation.mp3` are not part of this group; see section 4.
 

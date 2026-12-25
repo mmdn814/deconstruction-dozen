@@ -1,0 +1,105 @@
+a estação||车站
+o trem||火车
+o metrô||地铁
+o trem-bala||高铁
+o ônibus||公交车
+o ônibus de viagem||长途客车
+o bonde||有轨电车
+o táxi||出租车
+o carro||汽车
+a bicicleta||自行车
+a moto||摩托车
+o caminhão||卡车
+o avião||飞机
+o barco||船
+a balsa||渡轮
+o aeroporto||机场
+o porto||港口
+o ponto de ônibus||公交站
+a plataforma||站台
+o trilho||轨道 / 站台号
+a passagem||车票
+a bilheteria||售票处
+a máquina de passagens||售票机
+só ida||单程
+ida e volta||往返
+o passe||月票 / 通票
+o preço da passagem||车费
+o assento reservado||对号座
+o assento na janela||靠窗座
+o assento no corredor||靠过道座
+primeira classe||头等舱
+o horário dos trens||时刻表
+a partida||出发
+a chegada||到达
+o atraso||延误
+o cancelamento||取消
+a baldeação||换乘
+a linha||线路
+a rota||路线
+a direção (sentido)||方向
+o destino||目的地
+o terminal||航站楼 / 终点站
+a próxima parada||下一站
+o último trem||末班车
+o horário de pico||高峰时段
+o passageiro||乘客
+o fiscal||检票员
+o piloto||飞行员
+o voo||航班
+o embarque||登机
+o cartão de embarque||登机牌
+o portão de embarque||登机口
+o passaporte||护照
+o visto||签证
+a alfândega||海关
+o controle de passaportes||入境检查
+a retirada de bagagem||行李提取
+a bagagem de mão||随身行李
+a mala||行李箱
+a mochila||背包
+o guarda-volumes||储物柜
+achados e perdidos||失物招领
+a estrada||公路
+a rua||街道
+a avenida||大道
+a rodovia||高速公路
+o cruzamento||十字路口
+o semáforo||红绿灯
+a faixa de pedestres||人行横道
+a esquina||拐角
+a ponte||桥
+o túnel||隧道
+a calçada||人行道
+o estacionamento||停车场
+o posto de gasolina||加油站
+o mapa||地图
+o norte||北
+o sul||南
+o leste||东
+o oeste||西
+sempre em frente||一直往前
+virar à esquerda||左转
+virar à direita||右转
+lá no fundo||在尽头
+o atalho||近路
+a caminho||在路上
+o trânsito||交通
+o engarrafamento||堵车
+o acidente||事故
+a carteira de motorista||驾照
+o cinto de segurança||安全带
+o carro alugado||租的车
+a gasolina||汽油
+a roda||轮子
+o motor||发动机
+o freio||刹车
+o capacete||头盔
+o pedestre||行人
+o limite de velocidade||限速
+a multa||罚款
+como chego a||怎么去…
+é longe||远吗
+entrar no carro||上车
+pegar um táxi||打车
+perder o ônibus||错过公交

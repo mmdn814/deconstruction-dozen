@@ -1,0 +1,147 @@
+eu||我
+você||你
+ele||他
+ela||她
+ele (coisa)||它（物）
+nós||我们
+eles||他们
+vocês||你们
+me||我（宾格）
+o (pronome)||他（宾格）
+a (pronome)||她（宾格）
+nos||我们（宾格）
+os (pronome)||他们（宾格）
+meu||我的
+teu||你的
+seu||他的 / 她的
+nosso||我们的
+deles||他们的
+o meu||我的（东西）
+o teu||你的（东西）
+eu mesmo||我自己
+todos||大家
+alguém||某人
+ninguém||没有人
+algo||某物
+nada||什么都没有
+tudo||一切
+qualquer coisa||任何东西
+isto||这个
+isso||那个
+estes||这些
+esses||那些
+aqui||这里
+ali||那里
+lá||那边
+em algum lugar||某处
+em todo lugar||到处
+em lugar nenhum||哪里都不
+o que||什么
+quem||谁
+onde||哪里
+quando||什么时候
+por quê||为什么
+como||怎么
+qual||哪个
+de quem||谁的
+quanto||多少
+quantos||多少个
+o||定冠词（那个）
+um (artigo)||不定冠词（一个）
+alguns||一些
+algum||任何
+cada||每个
+cada um||每一个
+ambos||两个都
+todo o||全部的
+outro||其他的
+mais um||另一个
+mesmo||同样的
+tal||这样的
+e||和
+ou||或者
+mas||但是
+porque||因为
+por isso||所以
+se||如果
+quando (conj.)||当…的时候
+enquanto||当… / 而
+embora||虽然
+do que||比
+como (conj.)||像 / 作为
+que||…这件事（连接句子）
+então||那么 / 然后
+também||也
+além disso||也 / 而且
+tampouco||也不
+não (adv.)||不
+nunca||从不
+só||只
+justamente||刚刚 / 只是
+até mesmo||甚至
+ainda||仍然
+já||已经
+ainda (aún)||还
+de novo||又 / 再
+em||在…里
+sobre||在…上
+a||在（某点）
+rumo a||往
+desde||从
+de||…的
+com||和 / 用
+sem||没有
+para||为了 / 给
+por||由 / 乘
+a respeito de||关于
+entre||在…之间
+no meio de||在…当中
+antes de||在…之前
+depois de||在…之后
+durante||在…期间
+até||直到
+desde que||自从
+contra||反对 / 靠着
+através de||穿过
+do outro lado de||横过 / 在对面
+dentro de||进入…里面
+fora de||从…出来
+para cima||向上
+para baixo||向下
+em cima de||在…上方
+embaixo de||在…下面
+perto de||靠近
+longe de||离…远
+ao lado de||在…旁边
+na frente de||在…前面
+atrás de||在…后面
+dentro||里面
+fora||外面
+em volta de||在…周围
+ao longo de||沿着
+em direção a||朝着
+de acordo com||根据
+em vez de||代替
+por causa de||由于
+ser||是
+estar||在 / 处于
+ter||有
+fazer||做
+poder||能
+dever||必须
+querer||想要
+precisar||需要
+tem (existe)||有（存在）
+a coisa||东西 / 事情
+a maneira||方式
+o lugar||地方
+a parte||部分
+o tipo||种类
+o lado||边
+o topo||顶部
+o fundo||底部
+o meio||中间
+a frente||前面
+a parte de trás||后面
+a esquerda||左
+a direita||右

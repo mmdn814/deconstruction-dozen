@@ -1,0 +1,121 @@
+agora||现在
+hoje||今天
+amanhã||明天
+ontem||昨天
+depois de amanhã||后天
+anteontem||前天
+hoje à noite||今晚
+a manhã||早上
+o meio-dia||中午
+a tarde||下午
+o entardecer||傍晚
+a noite||夜晚
+a meia-noite||午夜
+o amanhecer||黎明
+o dia||天
+a semana||周
+o mês||月
+o ano||年
+o fim de semana||周末
+o dia útil||工作日
+esta semana||这周
+a próxima semana||下周
+a semana passada||上周
+este mês||这个月
+o próximo mês||下个月
+o mês passado||上个月
+este ano||今年
+o próximo ano||明年
+o ano passado||去年
+todos os dias||每天
+segunda-feira||星期一
+terça-feira||星期二
+quarta-feira||星期三
+quinta-feira||星期四
+sexta-feira||星期五
+sábado||星期六
+domingo||星期日
+janeiro||一月
+fevereiro||二月
+março||三月
+abril||四月
+maio||五月
+junho||六月
+julho||七月
+agosto||八月
+setembro||九月
+outubro||十月
+novembro||十一月
+dezembro||十二月
+a primavera||春天
+o verão||夏天
+o outono||秋天
+o inverno||冬天
+a estação do ano||季节
+a hora||小时
+o minuto||分钟
+o segundo (tempo)||秒
+o momento||片刻
+o tempo||时间
+em ponto||…点整
+e meia||…点半
+e quinze||…点一刻
+o relógio||钟表
+o calendário||日历
+a data||日期
+o aniversário||生日
+o feriado||节日
+as férias||假期
+o aniversário (de casamento)||纪念日
+o Natal||圣诞节
+o Ano-Novo||新年
+o horário||时间表
+o compromisso||预约 / 约会
+o prazo||截止日期
+o passado||过去
+o presente (tempo)||现在
+o futuro||将来
+o século||世纪
+a idade||年龄
+o período||时期
+o começo||开始
+o final||结束
+cedo||早
+tarde||晚
+logo||很快
+mais tarde||待会儿
+antes||以前
+depois||之后
+recentemente||最近
+há muito tempo||很久以前
+agora há pouco||刚才
+agora mesmo||马上
+sempre||总是
+normalmente||通常
+frequentemente||经常
+às vezes||有时
+raramente||很少
+diariamente||每天地
+toda semana||每周
+todo mês||每月
+todo ano||每年
+para sempre||永远
+há||…之前
+por muito tempo||很长时间
+o dia todo||一整天
+a tempo||准时
+com pressa||匆忙
+ao mesmo tempo||同时
+enquanto isso||与此同时
+finalmente||终于
+de repente||突然
+imediatamente||立刻
+pouco a pouco||渐渐
+começar||开始
+terminar||结束
+durar||持续
+esperar||等
+chegar atrasado||迟到
+apressar-se||赶紧
+passar (tempo)||度过
+adiar||推迟

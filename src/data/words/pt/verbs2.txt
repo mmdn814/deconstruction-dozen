@@ -1,0 +1,128 @@
+ir||去
+vir||来
+voltar||回来
+regressar||回去
+chegar||到达
+ir embora||离开
+sair||出去
+entrar||进入
+subir||上去
+descer||下去
+passar||经过
+atravessar||穿过
+virar||转弯
+seguir||跟随
+mover||移动
+mudar-se||搬家
+ficar||留下
+permanecer||保持
+viajar||旅行
+dirigir||开车
+montar||骑
+voar||飞
+navegar||航行
+embarcar||上车
+desembarcar||下车
+fazer baldeação||换乘
+escalar||爬
+cair||掉落
+deixar cair||弄掉
+escorregar||滑倒
+escapar||逃跑
+perseguir||追
+ir depressa||赶快
+perder-se||迷路
+aproximar-se||靠近
+afastar-se||远离
+reunir||聚集
+separar||分开
+mudar||改变
+tornar-se||变成
+aumentar||增加
+diminuir||减少
+crescer||成长
+encolher||缩小
+aparecer||出现
+desaparecer||消失
+nascer||出生
+morrer||死
+acontecer||发生
+existir||存在
+perdurar||持久
+acabar||结束
+perder||丢失 / 输
+ganhar||赢 / 赚
+perder (o trem)||错过
+alcançar||够到 / 达到
+levantar||举起
+abaixar||降低
+subir (preços)||提高
+sacudir||摇
+girar||旋转
+rolar||滚动
+fluir||流动
+flutuar||漂浮
+afundar||下沉
+queimar||燃烧
+derreter||融化
+congelar||结冰
+secar||弄干
+molhar-se||弄湿
+sujar-se||弄脏
+derramar||洒出
+rasgar||撕
+curvar-se||弯曲
+esticar||伸展
+estender||展开
+cobrir||盖住
+esconder||藏
+brilhar||发光
+chover||下雨
+nevar||下雪
+soprar||吹
+melhorar||改善
+piorar||恶化
+reparar||修复
+destruir||破坏
+danificar||损坏
+falhar||失败 / 出故障
+ter sucesso||成功
+caber||装得下 / 合适
+combinar||相配
+diferenciar-se||不同
+parecer-se com||像
+pertencer||属于
+conter||包含
+incluir||包括
+faltar||缺少
+bastar||足够
+sobrar||剩下
+custar||花费
+demorar||花时间
+depender||取决于
+parecer||看起来
+soar como||听起来
+transformar-se||转变
+desenvolver||发展
+avançar||前进
+recuar||后退
+deter-se||停下
+estacionar||停车
+entregar||送达
+colecionar||收集
+carregar (o carro)||装载
+descarregar||卸下
+unir||连接 / 加入
+colar||粘贴
+remover||去掉
+substituir||替换
+trocar||交换
+compartilhar||分享
+dividir||分
+economizar||节省 / 存
+desperdiçar||浪费
+gastar||花（钱）
+ganhar dinheiro||挣钱
+dever (dinheiro)||欠
+alugar||租
+possuir||拥有

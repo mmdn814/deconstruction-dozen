@@ -1,0 +1,120 @@
+pensar||想
+acreditar||相信
+saber||知道
+conhecer||认识
+compreender||理解
+perceber||意识到
+notar||注意到
+imaginar||想象
+adivinhar||猜
+duvidar||怀疑
+supor||假设
+esperar que||预期
+ter esperança||希望
+desejar||祝愿 / 想要
+sonhar||做梦
+planejar||计划
+ter a intenção||打算
+preferir||更喜欢
+comparar||比较
+julgar||判断
+concordar||同意
+discordar||不同意
+aceitar||接受
+recusar||拒绝
+permitir||允许
+proibir||禁止
+prometer||承诺
+jurar||发誓
+mentir||撒谎
+enganar||欺骗
+confiar||信任
+respeitar||尊重
+admirar||钦佩
+perdoar||原谅
+culpar||责怪
+elogiar||表扬
+repreender||责骂
+reclamar||抱怨
+discutir||争论
+brigar||打架 / 吵架
+conversar||交谈
+bater papo||聊天
+debater||讨论
+sugerir||建议
+recomendar||推荐
+aconselhar||劝告
+advertir||警告
+fazer lembrar||提醒
+informar||通知
+anunciar||宣布
+relatar||报告
+descrever||描述
+mencionar||提到
+repetir||重复
+traduzir||翻译
+pronunciar||发音
+soletrar||拼写
+significar||意思是
+expressar||表达
+comunicar||沟通
+contatar||联系
+responder (mensagem)||回复
+solicitar||请求
+exigir||要求
+oferecer||提供
+propor||提议
+convencer||说服
+encorajar||鼓励
+apoiar||支持
+cooperar||合作
+competir||竞争
+comparecer||出席
+participar||参加
+organizar||组织
+gerenciar||管理
+liderar||领导
+obedecer||服从
+resolver||解决
+descobrir||发现
+inventar||发明
+criar (algo novo)||创造
+projetar||设计
+pesquisar||研究
+analisar||分析
+testar||测试
+provar (demonstrar)||证明
+confirmar||确认
+corrigir||改正
+errar||犯错
+conseguir fazer||做到
+desistir||放弃
+esforçar-se||努力
+desafiar||挑战
+atingir (um objetivo)||实现
+vivenciar||经历
+aproveitar||享受
+sofrer||受苦
+suportar||忍受
+arrepender-se||后悔
+sentir falta||想念
+importar-se||在乎
+incomodar-se||介意
+incomodar||打扰
+surpreender||使惊讶
+assustar||吓
+divertir||逗乐
+acostumar-se||习惯
+prestar atenção||注意
+concentrar-se||集中
+ignorar||忽视
+fingir||假装
+comportar-se||表现
+tratar||对待
+proteger||保护
+defender||保卫
+atacar||攻击
+castigar||惩罚
+votar||投票
+rezar||祈祷
+celebrar||庆祝
