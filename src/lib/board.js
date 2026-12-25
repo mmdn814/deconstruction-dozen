@@ -4,6 +4,7 @@ import { parseWordFile, WORD_THEMES } from '../data/wordThemes.js';
 import { kanaToRomaji } from './readingAid.js';
 import { wordGlossesFor, drillsFor } from '../i18n/content.js';
 import { getDrillAudio } from '../data/drillAudio.js';
+import { skeletonAudio } from './skeletonAudio.js';
 import { localized } from '../i18n/index.js';
 import { shuffle } from './study.js';
 import { SKELETONS as JA_SKELETONS, FORM_NAMES, answerOptions } from '../data/boards/skeletons.js';
@@ -366,8 +367,13 @@ const skelGen = {
 const skelObjQ = (sq, obj, native, rng, i = 0) => {
   const def = SKELETONS[sq.skel];
   // 「造句」目标一半是看意思选句子，一半是看句子选意思
-  if (obj === 'build') return (i % 2 === 0 ? skelGen.build : skelGen.meaning)(def, sq.part, native, rng);
-  return skelGen[obj](def, sq.part, native, rng);
+  const q = obj === 'build' ? (i % 2 === 0 ? skelGen.build : skelGen.meaning)(def, sq.part, native, rng) : skelGen[obj](def, sq.part, native, rng);
+  // 录音：题目是目标语句子的可以听题目；选项是句子的，答完听正确答案
+  const lang = def.id.slice(0, 2);
+  const right = q.options[q.answer];
+  if (q.kind !== 'pickSentence') q.showAudio = skeletonAudio(q.show, lang);
+  if (['pickSentence', 'pronSwap', 'answerYes', 'answerNo', 'expand'].includes(q.kind)) q.answerAudio = skeletonAudio(right, lang);
+  return q;
 };
 const skelObjIds = (sq) => (sq.part === 'A' ? ['parts', 'build', 'pron', ...(SKELETONS[sq.skel].answers ? ['answer'] : [])] : ['forms', 'expand', 'build']);
 

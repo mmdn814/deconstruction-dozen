@@ -33,6 +33,7 @@ import { KANA_STROKES } from '../data/kanaStrokes.js';
 import { stripRuby } from '../data/boards/skeletons.js';
 import { drillsFor } from '../i18n/content.js';
 import { getDrillAudio } from '../data/drillAudio.js';
+import { skeletonAudio } from '../lib/skeletonAudio.js';
 import { SKELETON_RULES } from '../data/boards/ja1.js';
 import { KanaDetailModal } from './KanaStudio.jsx';
 import { RubyText } from './RubyText.jsx';
@@ -48,6 +49,16 @@ const ZONE_STYLE = {
 };
 export const playJa = (text, url, rate = 1.0) => {
   if (url) speakText(text, rate, 1.0, null, 'ja-JP', url);
+};
+/** 骨架句的播放按钮；没有录音（日语骨架）就不显示 */
+const PlaySentence = ({ text, url }) => {
+  const { t } = useI18n();
+  if (!url) return null;
+  return (
+    <button type="button" onClick={() => playJa(text, url)} className="p-2 rounded-lg bg-indigo-50 text-indigo-700 shrink-0" aria-label={t('dict.play')} data-play-sentence>
+      <Volume2 className="w-4 h-4" />
+    </button>
+  );
 };
 const zoneOf = (board, n) => board.zones.find((z) => n >= z.from && n <= z.to) || board.zones[0];
 
@@ -135,7 +146,10 @@ const SkelExamples = ({ list, skel, native, lang }) => {
         return (
           <div key={i}>
             <SentenceBlocks lang={lang} blocks={r.blocks} />
-            <p className="text-xs text-slate-600 mt-1">= {localized(r.meaning, native)}</p>
+            <div className="flex items-center gap-2 mt-1">
+              <PlaySentence text={r.ja} url={skeletonAudio(r.ja, lang)} />
+              <p className="text-xs text-slate-600">= {localized(r.meaning, native)}</p>
+            </div>
           </div>
         );
       })}
@@ -226,6 +240,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
               <Volume2 className="w-4 h-4" />
             </button>
           )}
+          <PlaySentence text={q.show} url={q.showAudio} />
         </div>
       )}
       {q.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound') && (
@@ -256,7 +271,8 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
       </div>
       {done && (
         <div className="mt-3 flex items-center justify-between gap-2">
-          <span className={`text-sm font-bold ${ok ? 'text-emerald-700' : 'text-rose-600'}`}>
+          <span className={`flex items-center gap-2 text-sm font-bold ${ok ? 'text-emerald-700' : 'text-rose-600'}`}>
+            <PlaySentence text={q.options[q.answer]} url={q.answerAudio} />
             {ok ? t('game.correct') : t('board.answerWas', { a: stripRuby(q.options[q.answer]) })}
           </span>
           <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
@@ -347,10 +363,15 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
   const [picked, setPicked] = useState([]);
   const [state, setState] = useState('build'); // build | right | wrong | reveal
   const [tries, setTries] = useState(0);
+  const sayCur = () => {
+    const url = skeletonAudio(cur.x.ja, lang);
+    if (url) playJa(cur.x.ja, url);
+  };
   const text = (ids) => ids.map((id) => cur.pool.find((p) => p.id === id).text).join('');
   const check = () => {
     if (text(picked) === cur.answer.join('')) {
       setState('right');
+      sayCur();
       setBuilt((b) => (b.includes(cur.x.ja) ? b : [...b, cur.x.ja]));
     } else {
       setTries((n) => n + 1);
@@ -400,7 +421,10 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
       {(state === 'right' || state === 'reveal') && (
         <div className="mt-3">
           <p className={`text-sm font-black mb-1 ${state === 'right' ? 'text-emerald-700' : 'text-amber-700'}`}>{state === 'right' ? t('board.workshop.right') : t('board.workshop.reveal')}</p>
-          <SentenceBlocks lang={lang} blocks={cur.x.blocks} />
+          <div className="flex items-start gap-2">
+            <PlaySentence text={cur.x.ja} url={skeletonAudio(cur.x.ja, lang)} />
+            <SentenceBlocks lang={lang} blocks={cur.x.blocks} />
+          </div>
         </div>
       )}
       <div className="flex flex-wrap justify-end gap-2 mt-3">
@@ -426,7 +450,10 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
           <ol className="list-decimal pl-5 text-sm text-slate-700">
             {built.map((b) => (
               <li key={b} className="leading-loose">
-                <RubyText text={b} />
+                <span className="inline-flex items-center gap-2">
+                  <RubyText text={b} />
+                  <PlaySentence text={b} url={skeletonAudio(b, lang)} />
+                </span>
               </li>
             ))}
           </ol>

@@ -56,6 +56,7 @@
 | Tatoeba 句库数据 | 只用于查找和句子完全一致的录音，不包含在仓库里 | CC BY 2.0 FR |
 | [KanjiVG](https://kanjivg.tagaini.net)（Ulrich Apel） | 五十音的笔顺动画、描红和手写检查（`src/data/kanaStrokes.js`，只取了路径数据） | CC BY-SA 3.0 |
 | Azure AI Speech 神经网络语音 | 单词发音（`public/audio/words/`）和 45 个音标单音（`public/audio/ipa/*_isolation.mp3`） | 在免费层 F0 预先生成的合成语音：英语单词 en-US-JennyNeural，日语单词 ja-JP-NanamiNeural（其中带汉字的 2330 个词按假名读音用同一个声音经 edge-tts 重新生成，因为只给汉字时常常读错），西语单词和 `rr` 为 es-ES-ElviraNeural，44 个英语音标为 en-GB-SoniaNeural。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
+| [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B，用 [mlx-audio](https://github.com/Blaizzy/mlx-audio) 在本机运行 | 英语、西语棋盘的骨架句（`public/audio/skeletons/`） | 合成语音，由 `scripts/skeleton-audio.py` 生成；模型为 Apache-2.0，见 `LICENSE-CONTENT.md` |
 | 微软神经网络语音（通过 edge-tts 生成） | 没有真人录音的句子 | 不属于开源内容，本仓库不对这些音频授权，计划改用 Azure 语音服务正式生成 |
 
 单词录音放在仓库里直接播放。日语有 16 个助词和假名本来就有本地录音，仍用 `KANA_AUDIO_MAP`。没有配套录音的词不会播放，也不再使用有道。
