@@ -17,7 +17,10 @@ export const TabSentences = ({ targetLang, getReadCount, onIncrementReadCount, i
   const { t } = useI18n();
   const [sub, setSub] = useState(initialSub);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
-  const current = SUB_TABS.find(([id]) => id === sub) || SUB_TABS[0];
+  // 建设中的语言只有部分子页（葡语：只有 12 金句）
+  const subTabs = SUB_TABS.filter(([id]) => !langConfig.sentSubs || langConfig.sentSubs.includes(id));
+  const current = subTabs.find(([id]) => id === sub) || subTabs[0];
+  const shownSub = current[0];
 
   return (
     <div className="space-y-3">
@@ -30,13 +33,13 @@ export const TabSentences = ({ targetLang, getReadCount, onIncrementReadCount, i
             </h2>
           </div>
           <div className="inline-flex items-center p-0.5 bg-white/90 rounded-xl border border-indigo-200/80 overflow-x-auto scrollbar-none max-w-full">
-            {SUB_TABS.map(([id, labelKey]) => (
+            {subTabs.map(([id, labelKey]) => (
               <button
                 key={id}
                 type="button"
                 onClick={() => setSub(id)}
                 className={`px-3 py-1.5 rounded-lg text-xs font-black whitespace-nowrap transition-all ${
-                  sub === id ? 'bg-indigo-600 text-white shadow-2xs' : 'text-slate-600 hover:text-slate-900'
+                  shownSub === id ? 'bg-indigo-600 text-white shadow-2xs' : 'text-slate-600 hover:text-slate-900'
                 }`}
               >
                 {t(labelKey, { n: LADDER_TOTAL })}
@@ -47,13 +50,13 @@ export const TabSentences = ({ targetLang, getReadCount, onIncrementReadCount, i
         <p className="text-[11px] text-slate-600">{t(current[2])}</p>
       </div>
 
-      {sub === 'core' && (
+      {shownSub === 'core' && (
         <TabDeconstruction targetLang={targetLang} getReadCount={getReadCount} onIncrementReadCount={onIncrementReadCount} />
       )}
-      {sub === 'ladder' && (
+      {shownSub === 'ladder' && (
         <SentenceLadder targetLang={targetLang} getReadCount={getReadCount} onIncrementReadCount={onIncrementReadCount} />
       )}
-      {sub === 'scenario' && <TabScenario targetLang={targetLang} />}
+      {shownSub === 'scenario' && <TabScenario targetLang={targetLang} />}
     </div>
   );
 };

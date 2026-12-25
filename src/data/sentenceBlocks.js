@@ -174,5 +174,30 @@ const es = {
   12: [sYo('puedo'), b('aux', 'No puedo', S('我不能', "I can't", '〜られない（私が）')), b('verb', 'comer', S('吃', 'eat', '食べる')), sManzana]
 };
 
-export const SENTENCE_BLOCKS = { ja, en, es };
+// ---------- 葡语（巴西）：目前只写中文释义 ----------
+const P = (zh) => ({ zh });
+const pApple = b('obj', 'a maçã', P('这个苹果'));
+const pDaLa = (zh, t = 'dá-la') => b('verb', t, P(zh), { parts: [['dá', 'verb'], ['-la', 'obj']] });
+
+const pt = {
+  1: [b('subj', 'A maçã', P('这个苹果（阴性）')), b('be', 'é', P('是')), b('comp', 'vermelha.', P('红的（阴性）'))],
+  2: [
+    b('subj', '(isso)', P('它（省略）'), { ghost: true }),
+    b('be', 'É', P('是')),
+    b('comp', 'a maçã', P('苹果')),
+    b('attr', 'do João.', P('若昂的（de + o，放在后面）'))
+  ],
+  3: [b('subj', 'Eu', P('我')), b('verb', 'dou', P('给')), pApple, b('recv', 'para o João.', P('给若昂（para = 给）'))],
+  4: [b('subj', 'Nós', P('我们（可以省略：damos 已经表示“我们”）')), b('verb', 'damos', P('给')), pApple, b('recv', 'para ele.', P('给他'))],
+  5: [b('subj', 'Ele', P('他')), b('obj', 'a', P('它（阴性，指苹果，放在动词前）')), b('verb', 'dá', P('给')), b('recv', 'para o João.', P('给若昂'))],
+  6: [b('subj', 'Ela', P('她')), b('obj', 'a', P('它（阴性）')), b('verb', 'dá', P('给')), b('recv', 'para ele.', P('给他'))],
+  7: [b('subj', 'A maçã', P('这个苹果')), b('be', 'é', P('是')), b('comp', 'vermelha?', P('红的吗？（语序不变，句尾升调）'))],
+  8: [b('subj', 'As maçãs', P('这些苹果')), b('be', 'são', P('是（复数）')), b('comp', 'vermelhas.', P('红的（阴性复数）'))],
+  9: [b('subj', 'Eu', P('我')), b('aux', 'tenho que', P('必须（ter que）')), pDaLa('给它（dar + a → dá-la）'), b('recv', 'a ele.', P('给他'))],
+  10: [b('subj', 'Eu', P('我')), b('aux', 'quero', P('想')), pDaLa('给它'), b('recv', 'a ela.', P('给她'))],
+  11: [b('subj', 'Eu', P('我')), b('aux', 'vou', P('打算（ir + 原形）')), pDaLa('给它'), b('recv', 'a ele', P('给他')), b('time', 'amanhã.', P('明天'))],
+  12: [b('subj', 'Eu', P('我')), b('aux', 'não posso', P('不能')), b('verb', 'comer', P('吃')), b('obj', 'a maçã.', P('这个苹果'))]
+};
+
+export const SENTENCE_BLOCKS = { ja, en, es, pt };
 export const blocksFor = (lang, id) => SENTENCE_BLOCKS[lang]?.[id] || null;

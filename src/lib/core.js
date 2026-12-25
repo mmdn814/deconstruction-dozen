@@ -58,7 +58,8 @@ export const LANGUAGE_CONFIG = {
     flag: '🇧🇷',
     title: 'Português',
     natives: ['zh'],
-    tabs: ['zero', 'words']
+    tabs: ['map', 'zero', 'words', 'sentences'],
+    sentSubs: ['core']
   }
 };
 /** 某个母语能不能学这门语言（没写 natives 的语言所有母语都能学） */

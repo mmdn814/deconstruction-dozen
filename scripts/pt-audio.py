@@ -49,9 +49,28 @@ z.phoneticCategories.forEach((c) => c.items.forEach((it) => words.push(it.sample
 z.soundClusters.forEach((c) => c.words.forEach((x) => words.push(x.w)));
 z.minimalPairs.forEach((p) => words.push(p.w1, p.w2));
 Object.values(z.legoWords).flat().forEach((x) => words.push(x.w));
+// 12 金句、变时态 / 扩句练习、语言地图：句子录音，句子里的词也要有单词录音（点词会读）
+const { sentencesByLang } = require('./src/data/sentences.js');
+const { flattenDrills } = require('./src/data/drills.js');
+const { MAP_PT } = require('./src/data/langMapPt.js');
+const sents = [];
+sentencesByLang.pt.forEach((x) => {
+  sents.push({ text: x.en.join(' '), out: `public/audio/core/pt/core_${x.id}.mp3` }, { text: x.workplace, out: `public/audio/core/pt/workplace_${x.id}.mp3` });
+  x.en.forEach((w) => words.push(w));
+  const d = flattenDrills('pt', x.id);
+  d.tenses.forEach((g) => g.rows.forEach((r) => sents.push({ text: r.text, out: `public/audio/drills/pt/${r.key}.mp3`, drill: r.key })));
+  d.expand.forEach((r) => sents.push({ text: r.text, out: `public/audio/drills/pt/${r.key}.mp3`, drill: r.key }));
+});
+const blocks = MAP_PT.posters.flatMap((p) => p.blocks);
+blocks.filter((b) => b.t === 'ladder').forEach((b) => b.lines.forEach((l, i) => {
+  sents.push({ text: l.parts.map((p) => p[1]).join(' '), out: `public/audio/map/pt/ladder_${i}.mp3` });
+  l.parts.forEach((p) => words.push(p[1]));
+}));
+blocks.filter((b) => b.t === 'table').forEach((b) => b.rows.forEach((r) => r.forEach((c) => Array.isArray(c) && words.push(c[0]))));
+blocks.filter((b) => b.t === 'usage').forEach((b) => b.items.forEach((it) => it.rows.forEach((r) => sents.push({ text: r[1], out: null }))));
 const phon = [];
 z.phoneticCategories.forEach((c) => c.items.forEach((it, i) => phon.push({ id: c.id, i, sound: it.sound })));
-console.log(JSON.stringify({ words, phon, pairs: z.minimalPairs.map((p) => p.sentence) }));
+console.log(JSON.stringify({ words, phon, sents, pairs: z.minimalPairs.map((p) => p.sentence) }));
 """
     return json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
 
@@ -67,6 +86,12 @@ async def main():
         jobs.append(tts(key.replace('/', ', '), f'public/audio/words/pt/{index[key]}'))
     for p in d['phon']:
         jobs.append(tts(p['sound'], f"public/audio/phonemes/pt/{p['id']}_{p['i']}.mp3"))
+    drills = []
+    for x in d['sents']:
+        if x['out']:
+            jobs.append(tts(x['text'], x['out']))
+            if x.get('drill'):
+                drills.append(x['drill'])
     for i, s in enumerate(d['pairs']):
         jobs.append(tts(s, f'public/audio/zerotoone/pt/pair_{i}.mp3'))
     print(f'{len(index)} 个单词，{len(d["phon"])} 个单音，{len(d["pairs"])} 个句子', flush=True)
@@ -79,6 +104,13 @@ async def main():
     allidx = json.load(open(idx_path, encoding='utf-8'))
     allidx['pt'] = {k: v for k, v in sorted(index.items()) if os.path.exists(f'public/audio/words/pt/{v}')}
     json.dump(allidx, open(idx_path, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    man_path = 'src/data/drills-audio.json'
+    man = json.load(open(man_path, encoding='utf-8'))
+    for k in drills:
+        if os.path.exists(f'public/audio/drills/pt/{k}.mp3'):
+            man[k] = {'src': 'tts', 'voice': VOICE}
+    json.dump(dict(sorted(man.items())), open(man_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    open(man_path, 'a').write('\n')
     print('失败', len(fails), fails[:5])
 
 asyncio.run(main())

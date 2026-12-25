@@ -2323,5 +2323,713 @@
  "ja_9_x_4": {
   "src": "tts",
   "voice": "ja-JP-NanamiNeural"
+ },
+ "pt_10_t_imperfect_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_imperfect_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_imperfect_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_polite_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_polite_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_polite_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_10_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_11_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_12_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_imperfect_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_imperfect_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_imperfect_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_progressive_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_progressive_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_t_progressive_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_1_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_imperfect_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_imperfect_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_imperfect_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_2_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_progressive_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_progressive_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_t_progressive_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_3_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_progressive_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_progressive_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_t_progressive_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_4_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_5_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_6_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_imperfect_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_imperfect_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_imperfect_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_7_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_imperfect_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_imperfect_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_imperfect_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_8_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_future_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_future_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_future_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_past_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_past_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_past_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_present_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_present_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_t_present_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_x_0": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_x_1": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_x_2": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_x_3": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
+ },
+ "pt_9_x_4": {
+  "src": "tts",
+  "voice": "pt-BR-FranciscaNeural"
  }
 }

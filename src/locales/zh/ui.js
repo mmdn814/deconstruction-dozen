@@ -9,7 +9,7 @@ export default {
 
   // 页面顶部
   'app.tagline': 'Tim Ferriss 12句解构法 · {lang}从零破冰与肌肉记忆引擎',
-  'app.partial': '{lang}正在建设中：目前可以学发音和单词，句子和飞行棋之后上线。',
+  'app.partial': '{lang}正在建设中：目前可以看语言地图，学发音、单词和 12 金句；常用句子和飞行棋之后上线。',
   'app.mastery': '句已掌握',
   'app.masteryRule': '每句跟读满 {n} 遍算掌握',
   'app.native': '我的母语',

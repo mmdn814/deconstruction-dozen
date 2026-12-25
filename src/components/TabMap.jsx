@@ -4,6 +4,7 @@ import { Headphones, Mic } from 'lucide-react';
 import { say, SlowToggle, WholeLine, Poster, SubTitle, DataMap } from './mapKit.jsx';
 import { MAP_EN } from '../data/langMapEn.js';
 import { MAP_ES } from '../data/langMapEs.js';
+import { MAP_PT } from '../data/langMapPt.js';
 import { LANGUAGE_CONFIG, KANA_AUDIO_MAP, IPA_AUDIO_MAP, getIpaAudioUrl, getWordAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
@@ -385,6 +386,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
   const J = useMemo(() => applyOverlay({ ...JA_RAW }, getPack(native, 'langMap')?.ja), [native]);
   const esSpec = useMemo(() => applyOverlay(MAP_ES, getPack(native, 'langMap')?.es), [native]);
   const enSpec = useMemo(() => applyOverlay(MAP_EN, getPack(native, 'langMap')?.en), [native]);
+  const ptSpec = MAP_PT;
   const zData = useMemo(() => localizeData(zeroToOneDataByLang, 'zeroToOne', native), [native]);
   const mapCtx = useMemo(() => ({ J, t }), [J, t]);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
@@ -461,7 +463,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
         const enFile = targetLang === 'en' ? (IPA_AUDIO_MAP[it.char] || IPA_AUDIO_MAP[cleanKey] || IPA_AUDIO_MAP[slashKey]) : null;
         const audioUrl = targetLang === 'en'
           ? (enFile ? getIpaAudioUrl(enFile) : getWordAudioUrl(it.sample, 'en'))
-          : `/audio/phonemes/es/${cat.id}_${itemIdx}.mp3`;
+          : `/audio/phonemes/${targetLang}/${cat.id}_${itemIdx}.mp3`;
 
         list.push({
           id: `map-sound-${targetLang}-${cat.id}-${itemIdx}`,
@@ -476,7 +478,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     });
 
     // 2.2 一分钟看懂句子 (5 阶)
-    const spec = targetLang === 'es' ? esSpec : enSpec;
+    const spec = targetLang === 'es' ? esSpec : targetLang === 'pt' ? ptSpec : enSpec;
     const ladderBlock = spec.posters.flatMap((p) => p.blocks).find((b) => b.t === 'ladder');
     if (ladderBlock) {
       ladderBlock.lines.forEach((line, li) => {
@@ -575,6 +577,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
       {/* Main Map Posters Grid */}
       {targetLang === 'en' && <DataMap spec={enSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'es' && <DataMap spec={esSpec} activeId={player.currentItem?.id} />}
+      {targetLang === 'pt' && <DataMap spec={ptSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'ja' && (
         <MapCtx.Provider value={mapCtx}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 items-start">

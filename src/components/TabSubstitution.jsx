@@ -7,7 +7,7 @@ import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useI18n, getNative } from '../i18n/index.js';
 import { coreFor, scenarioBatchesFor, legoHintsFor } from '../i18n/content.js';
 
-const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish' };
+const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish', pt: 'Brazilian Portuguese' };
 
 // --- TAB 3: Sentence Substitution, Zero-Basis Lego Builder & AI Pronunciation Diagnosis ---
 export const TabSubstitution = ({

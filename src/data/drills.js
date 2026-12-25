@@ -35,6 +35,14 @@ export const TENSE_LABELS = {
     progressive: '进行时（estar + -ndo）',
     perfect: '现在完成时（haber + 过去分词）',
     polite: '礼貌说法（me gustaría）'
+  },
+  pt: {
+    present: '现在时',
+    past: '简单过去时',
+    imperfect: '过去未完成时（描述过去的状态）',
+    future: '将来（ir + 原形）',
+    progressive: '进行时（estar + -ndo）',
+    polite: '礼貌说法（gostaria de）'
   }
 };
 
@@ -43,7 +51,8 @@ export const DEFAULT_FORMS = ['肯定', '否定', '疑问'];
 export const EXPAND_NOTE = {
   en: '英语修饰语大多放在名词后面（on the table、that my mother bought），句子往右边长。',
   ja: '日语所有修饰语都放在名词前面，句子往左边长，动词永远在最后。',
-  es: '西语形容词一般放在名词后面（la manzana grande），从句用 que / porque 接在后面。'
+  es: '西语形容词一般放在名词后面（la manzana grande），从句用 que / porque 接在后面。',
+  pt: '葡语形容词一般放在名词后面（a maçã grande），从句用 que / porque 接在后面。'
 };
 
 export const drillKey = (lang, id, kind, a, b) =>
@@ -622,6 +631,192 @@ export const DRILLS = {
         ['+ 时间', 'Ahora no puedo comer toda la manzana.', '我现在吃不了一整个苹果。'],
         ['+ 原因从句', 'Ahora no puedo comer toda la manzana porque estoy lleno.', '我现在吃不了一整个苹果，因为我饱了。'],
         ['+ 更长的从句', 'Ahora no puedo comer toda la manzana porque acabo de almorzar con mis amigos.', '我现在吃不了一整个苹果，因为我刚和朋友吃过午饭。']
+      ]
+    }
+  },
+  pt: {
+    1: {
+      tenses: [
+        ['present', [['A maçã é vermelha.', '苹果是红的。'], ['A maçã não é vermelha.', '苹果不是红的。'], ['A maçã é vermelha?', '苹果是红的吗？']]],
+        ['imperfect', [['A maçã era vermelha.', '苹果以前是红的。'], ['A maçã não era vermelha.', '苹果以前不是红的。'], ['A maçã era vermelha?', '苹果以前是红的吗？']]],
+        ['future', [['A maçã vai ficar vermelha logo.', '苹果很快就会红了。'], ['A maçã não vai ficar vermelha.', '苹果不会变红。'], ['A maçã vai ficar vermelha?', '苹果会变红吗？']]],
+        ['progressive', [['A maçã está ficando vermelha.', '苹果正在变红。'], ['A maçã não está ficando vermelha.', '苹果没在变红。'], ['A maçã está ficando vermelha?', '苹果正在变红吗？']]]
+      ],
+      note: '本来的样子用 ser（é vermelha）；“变红”用 ficar（vai ficar vermelha）。否定只要在动词前加 não；问句语序不变，句尾升调。',
+      expand: [
+        ['基本句', 'A maçã é vermelha.', '苹果是红的。'],
+        ['+ 形容词', 'A maçã grande é vermelha.', '那个大苹果是红的。'],
+        ['+ 地点', 'A maçã grande da mesa é vermelha.', '桌上的大苹果是红的。'],
+        ['+ 程度', 'A maçã grande da mesa é muito vermelha.', '桌上的大苹果非常红。'],
+        ['+ 原因从句', 'A maçã grande da mesa é muito vermelha porque está madura.', '桌上的大苹果非常红，因为它熟了。']
+      ]
+    },
+    2: {
+      tenses: [
+        ['present', [['É a maçã do João.', '那是若昂的苹果。'], ['Não é a maçã do João.', '那不是若昂的苹果。'], ['É a maçã do João?', '那是若昂的苹果吗？']]],
+        ['imperfect', [['Era a maçã do João.', '那以前是若昂的苹果。'], ['Não era a maçã do João.', '那以前不是若昂的苹果。'], ['Era a maçã do João?', '那以前是若昂的苹果吗？']]],
+        ['future', [['Vai ser a maçã do João.', '那会是若昂的苹果。'], ['Não vai ser a maçã do João.', '那不会是若昂的苹果。'], ['Vai ser a maçã do João?', '那会是若昂的苹果吗？']]]
+      ],
+      note: '葡语用 de 表示“…的”：de + o = do（a maçã do João），de + a = da（a maçã da Maria）。',
+      expand: [
+        ['基本句', 'É a maçã do João.', '那是若昂的苹果。'],
+        ['+ 形容词', 'É a maçã vermelha do João.', '那是若昂的红苹果。'],
+        ['+ 定语从句', 'É a maçã vermelha que o João comprou.', '那是若昂买的红苹果。'],
+        ['+ 时间地点', 'É a maçã vermelha que o João comprou ontem na feira.', '那是若昂昨天在集市买的红苹果。'],
+        ['+ 主句 Acho que', 'Acho que é a maçã vermelha que o João comprou ontem na feira.', '我想那是若昂昨天在集市买的红苹果。']
+      ]
+    },
+    3: {
+      tenses: [
+        ['present', [['Eu dou a maçã para o João.', '我把苹果给若昂。'], ['Eu não dou a maçã para o João.', '我不把苹果给若昂。'], ['Eu dou a maçã para o João?', '我要把苹果给若昂吗？']]],
+        ['past', [['Eu dei a maçã para o João.', '我把苹果给了若昂。'], ['Eu não dei a maçã para o João.', '我没把苹果给若昂。'], ['Você deu a maçã para o João?', '你把苹果给若昂了吗？']]],
+        ['future', [['Eu vou dar a maçã para o João.', '我要把苹果给若昂。'], ['Eu não vou dar a maçã para o João.', '我不会把苹果给若昂。'], ['Você vai dar a maçã para o João?', '你要把苹果给若昂吗？']]],
+        ['progressive', [['Eu estou dando a maçã para o João.', '我正在把苹果给若昂。'], ['Eu não estou dando a maçã para o João.', '我没在把苹果给若昂。'], ['Você está dando a maçã para o João?', '你正在把苹果给若昂吗？']]]
+      ],
+      note: 'dar 的变化：dou（我给）→ dei（我给了）→ vou dar（我要给）→ estou dando（我正在给）。巴西口语里 para 常说成 pra。',
+      expand: [
+        ['基本句', 'Eu dou a maçã para o João.', '我把苹果给若昂。'],
+        ['+ 形容词', 'Eu dou a maçã vermelha para o João.', '我把红苹果给若昂。'],
+        ['+ 时间', 'Eu dou a maçã vermelha para o João todas as manhãs.', '我每天早上把红苹果给若昂。'],
+        ['+ 地点', 'Eu dou a maçã vermelha para o João na escola todas as manhãs.', '我每天早上在学校把红苹果给若昂。'],
+        ['+ 原因从句', 'Eu dou a maçã vermelha para o João na escola todas as manhãs porque ele gosta de fruta.', '我每天早上在学校把红苹果给若昂，因为他喜欢水果。']
+      ]
+    },
+    4: {
+      tenses: [
+        ['present', [['Nós damos a maçã para ele.', '我们把苹果给他。'], ['Nós não damos a maçã para ele.', '我们不把苹果给他。'], ['Nós damos a maçã para ele?', '我们把苹果给他吗？']]],
+        ['past', [['Nós demos a maçã para ele.', '我们把苹果给了他。'], ['Nós não demos a maçã para ele.', '我们没把苹果给他。'], ['Nós demos a maçã para ele?', '我们把苹果给他了吗？']]],
+        ['future', [['Nós vamos dar a maçã para ele.', '我们要把苹果给他。'], ['Nós não vamos dar a maçã para ele.', '我们不会把苹果给他。'], ['Nós vamos dar a maçã para ele?', '我们要把苹果给他吗？']]],
+        ['progressive', [['Nós estamos dando a maçã para ele.', '我们正在把苹果给他。'], ['Nós não estamos dando a maçã para ele.', '我们没在把苹果给他。'], ['Nós estamos dando a maçã para ele?', '我们正在把苹果给他吗？']]]
+      ],
+      note: '动词词尾就说明了主语：damos = 我们给，demos = 我们给了，所以 nós 常常省略。口语也说 a gente dá。',
+      expand: [
+        ['基本句', 'Nós damos a maçã para ele.', '我们把苹果给他。'],
+        ['+ 最高级', 'Nós damos a maior maçã para ele.', '我们把最大的苹果给他。'],
+        ['+ 范围', 'Nós damos a maior maçã da caixa para ele.', '我们把箱子里最大的苹果给他。'],
+        ['+ 时间', 'Depois do almoço, nós damos a maior maçã da caixa para ele.', '午饭后，我们把箱子里最大的苹果给他。'],
+        ['+ 原因从句', 'Depois do almoço, nós damos a maior maçã para ele porque ele nos ajudou.', '午饭后我们把最大的苹果给他，因为他帮了我们。']
+      ]
+    },
+    5: {
+      tenses: [
+        ['present', [['Ele a dá para o João.', '他把它给若昂。'], ['Ele não a dá para o João.', '他不把它给若昂。'], ['Ele a dá para o João?', '他会把它给若昂吗？']]],
+        ['past', [['Ele a deu para o João.', '他把它给了若昂。'], ['Ele não a deu para o João.', '他没把它给若昂。'], ['Ele a deu para o João?', '他把它给若昂了吗？']]],
+        ['future', [['Ele vai dá-la para o João.', '他要把它给若昂。'], ['Ele não vai dá-la para o João.', '他不会把它给若昂。'], ['Ele vai dá-la para o João?', '他要把它给若昂吗？']]]
+      ],
+      note: '代词 a（它）放在变位动词前面：a dá、a deu；接在原形后面时 dar 去掉 r：dá-la。口语里常直接省掉“它”：Ele dá pro João。',
+      expand: [
+        ['基本句', 'Ele a dá para o João.', '他把它给若昂。'],
+        ['换成名词', 'Ele dá o livro para o João.', '他把书给若昂。'],
+        ['+ 方式', 'Ele dá o livro para o João rapidamente.', '他很快把书交给若昂。'],
+        ['+ 地点时间', 'Ele dá o livro para o João na porta antes da aula.', '上课前他在门口把书交给若昂。'],
+        ['+ 目的从句', 'Ele dá o livro para o João antes da aula para que ele possa lê-lo.', '上课前他把书交给若昂，好让他能读。']
+      ]
+    },
+    6: {
+      tenses: [
+        ['present', [['Ela a dá para ele.', '她把它给他。'], ['Ela não a dá para ele.', '她不把它给他。'], ['Ela a dá para ele?', '她会把它给他吗？']]],
+        ['past', [['Ela a deu para ele.', '她把它给了他。'], ['Ela não a deu para ele.', '她没把它给他。'], ['Ela a deu para ele?', '她把它给他了吗？']]],
+        ['future', [['Ela vai dá-la para ele.', '她要把它给他。'], ['Ela não vai dá-la para ele.', '她不会把它给他。'], ['Ela vai dá-la para ele?', '她要把它给他吗？']]]
+      ],
+      note: '“它”用 a 放在动词前，“给他”用 para ele 放在后面，两个代词不叠在一起。',
+      expand: [
+        ['基本句', 'Ela a dá para ele.', '她把它给他。'],
+        ['换成名词', 'Ela dá a carta para ele.', '她把信给他。'],
+        ['+ 方式', 'Ela dá a carta para ele com um sorriso.', '她笑着把信给他。'],
+        ['+ 地点', 'Ela dá a carta para ele com um sorriso na estação.', '她在车站笑着把信给他。'],
+        ['+ 并列句', 'Ela dá a carta para ele na estação, e ele a lê no trem.', '她在车站把信给他，他在火车上读。']
+      ]
+    },
+    7: {
+      forms: ['一般疑问', '特殊疑问', '否定疑问'],
+      tenses: [
+        ['present', [['A maçã é vermelha?', '苹果是红的吗？'], ['De que cor é a maçã?', '苹果是什么颜色？'], ['A maçã não é vermelha?', '苹果不是红的吗？']]],
+        ['imperfect', [['A maçã era vermelha?', '苹果以前是红的吗？'], ['De que cor era a maçã?', '苹果以前是什么颜色？'], ['A maçã não era vermelha?', '苹果以前不是红的吗？']]],
+        ['future', [['A maçã vai ficar vermelha?', '苹果会变红吗？'], ['Quando a maçã vai ficar vermelha?', '苹果什么时候会变红？'], ['A maçã não vai ficar vermelha?', '苹果不会变红吗？']]]
+      ],
+      note: '巴西葡语问句一般不倒装，只把句尾语调升高；疑问词放在最前面：De que cor…? Quando…?',
+      expand: [
+        ['基本句', 'A maçã é vermelha?', '苹果是红的吗？'],
+        ['+ 形容词', 'A maçã grande é vermelha?', '那个大苹果是红的吗？'],
+        ['+ 地点', 'A maçã grande da caixa é vermelha?', '箱子里的大苹果是红的吗？'],
+        ['+ 还', 'A maçã grande da caixa ainda está vermelha?', '箱子里的大苹果还是红的吗？'],
+        ['+ 定语从句', 'A maçã que você comprou ontem ainda está vermelha?', '你昨天买的苹果还是红的吗？']
+      ]
+    },
+    8: {
+      tenses: [
+        ['present', [['As maçãs são vermelhas.', '这些苹果是红的。'], ['As maçãs não são vermelhas.', '这些苹果不是红的。'], ['As maçãs são vermelhas?', '这些苹果是红的吗？']]],
+        ['imperfect', [['As maçãs eram vermelhas.', '这些苹果以前是红的。'], ['As maçãs não eram vermelhas.', '这些苹果以前不是红的。'], ['As maçãs eram vermelhas?', '这些苹果以前是红的吗？']]],
+        ['future', [['As maçãs vão ficar vermelhas.', '这些苹果会变红。'], ['As maçãs não vão ficar vermelhas.', '这些苹果不会变红。'], ['As maçãs vão ficar vermelhas?', '这些苹果会变红吗？']]]
+      ],
+      note: '复数时冠词、名词、形容词、动词全部一起变：a maçã é vermelha → as maçãs são vermelhas。',
+      expand: [
+        ['基本句', 'As maçãs são vermelhas.', '这些苹果是红的。'],
+        ['+ todas', 'Todas as maçãs são vermelhas.', '所有的苹果都是红的。'],
+        ['+ 地点', 'Todas as maçãs desta cesta são vermelhas.', '这个篮子里的苹果都是红的。'],
+        ['+ 并列形容词', 'Todas as maçãs desta cesta são vermelhas e doces.', '这个篮子里的苹果都又红又甜。'],
+        ['+ 原因从句', 'Todas as maçãs desta cesta são vermelhas e doces porque cresceram no sol.', '这个篮子里的苹果都又红又甜，因为它们是在阳光下长大的。']
+      ]
+    },
+    9: {
+      tenses: [
+        ['present', [['Eu tenho que dá-la a ele.', '我必须把它给他。'], ['Eu não tenho que dá-la a ele.', '我不必把它给他。'], ['Eu tenho que dá-la a ele?', '我必须把它给他吗？']]],
+        ['past', [['Eu tive que dá-la a ele.', '我当时不得不把它给他。'], ['Eu não tive que dá-la a ele.', '我当时不必把它给他。'], ['Você teve que dá-la a ele?', '你当时必须把它给他吗？']]],
+        ['future', [['Eu vou ter que dá-la a ele.', '我到时候得把它给他。'], ['Eu não vou ter que dá-la a ele.', '我到时候不用把它给他。'], ['Você vai ter que dá-la a ele?', '你到时候得把它给他吗？']]]
+      ],
+      note: 'ter que + 原形 = 必须；“不必”是 não ter que，“不应该”是 não dever。代词接在原形后面：dar + a = dá-la。',
+      expand: [
+        ['基本句', 'Eu tenho que dá-la a ele.', '我必须把它给他。'],
+        ['换成名词', 'Eu tenho que dar a chave para ele.', '我必须把钥匙给他。'],
+        ['+ 时间', 'Hoje eu tenho que dar a chave para ele.', '我今天必须把钥匙给他。'],
+        ['+ 时间从句', 'Hoje eu tenho que dar a chave para ele antes que ele vá embora.', '他走之前，我今天必须把钥匙给他。'],
+        ['+ 目的地', 'Hoje eu tenho que dar a chave para ele antes que ele vá para Tóquio.', '他去东京之前，我今天必须把钥匙给他。']
+      ]
+    },
+    10: {
+      tenses: [
+        ['present', [['Eu quero dá-la a ela.', '我想把它给她。'], ['Eu não quero dá-la a ela.', '我不想把它给她。'], ['Você quer dá-la a ela?', '你想把它给她吗？']]],
+        ['imperfect', [['Eu queria dá-la a ela.', '我当时想把它给她。'], ['Eu não queria dá-la a ela.', '我当时不想把它给她。'], ['Você queria dá-la a ela?', '你当时想把它给她吗？']]],
+        ['polite', [['Eu gostaria de dá-la a ela.', '我想把它给她（更礼貌）。'], ['Eu não gostaria de dá-la a ela.', '我不太想把它给她。'], ['Você gostaria de dá-la a ela?', '你想不想把它给她？']]]
+      ],
+      note: 'quero 后面直接接动词原形，变时态只变 quero → queria。说得更客气用 gostaria de + 原形（注意要加 de）。',
+      expand: [
+        ['基本句', 'Eu quero dá-la a ela.', '我想把它给她。'],
+        ['换成名词', 'Eu quero dar este livro para ela.', '我想把这本书给她。'],
+        ['+ 时间', 'Amanhã eu quero dar este livro para ela.', '我想明天把这本书给她。'],
+        ['+ 地点', 'Amanhã eu quero dar este livro para ela na festa.', '我想明天在聚会上把这本书给她。'],
+        ['+ 原因从句', 'Amanhã eu quero dar este livro para ela na festa porque ela adora histórias.', '我想明天在聚会上把这本书给她，因为她特别喜欢故事。']
+      ]
+    },
+    11: {
+      tenses: [
+        ['future', [['Eu vou dá-la a ele amanhã.', '我明天要把它给他。'], ['Eu não vou dá-la a ele amanhã.', '我明天不打算把它给他。'], ['Você vai dá-la a ele amanhã?', '你明天要把它给他吗？']]],
+        ['present', [['Eu a dou a ele amanhã.', '我明天把它给他。'], ['Eu não a dou a ele amanhã.', '我明天不给他。'], ['Você a dá a ele amanhã?', '你明天把它给他吗？']]],
+        ['past', [['Eu a dei a ele ontem.', '我昨天把它给他了。'], ['Eu não a dei a ele ontem.', '我昨天没把它给他。'], ['Você a deu a ele ontem?', '你昨天把它给他了吗？']]]
+      ],
+      note: '口语里最常用 ir + 动词原形 表示将来（vou dar，中间不加 a）；现在时加上 amanhã 也能表示将来。',
+      expand: [
+        ['基本句', 'Eu vou dá-la a ele amanhã.', '我明天要把它给他。'],
+        ['换成名词', 'Eu vou dar o dinheiro para ele amanhã.', '我明天要把钱给他。'],
+        ['+ 具体时间', 'Eu vou dar o dinheiro para ele amanhã de manhã.', '我明天上午要把钱给他。'],
+        ['+ 地点', 'Eu vou dar o dinheiro para ele amanhã de manhã no banco.', '我明天上午要在银行把钱给他。'],
+        ['+ 条件从句', 'Se ele estiver livre, eu vou dar o dinheiro para ele amanhã de manhã no banco.', '如果他有空，我明天上午要在银行把钱给他。']
+      ]
+    },
+    12: {
+      tenses: [
+        ['present', [['Eu posso comer a maçã.', '我能吃这个苹果。'], ['Eu não posso comer a maçã.', '我不能吃这个苹果。'], ['Eu posso comer a maçã?', '我能吃这个苹果吗？']]],
+        ['past', [['Eu pude comer a maçã.', '我（终于）吃上了那个苹果。'], ['Eu não pude comer a maçã.', '我当时没能吃那个苹果。'], ['Você pôde comer a maçã?', '你吃上那个苹果了吗？']]],
+        ['future', [['Eu vou poder comer a maçã.', '我到时候就能吃这个苹果了。'], ['Eu não vou poder comer a maçã.', '我到时候吃不了这个苹果。'], ['Você vai poder comer a maçã?', '你到时候能吃这个苹果吗？']]]
+      ],
+      note: 'poder 是不规则动词：posso → pude（他是 pôde）；将来用 vou poder。',
+      expand: [
+        ['基本句', 'Eu não posso comer a maçã.', '我不能吃这个苹果。'],
+        ['+ inteira', 'Eu não posso comer a maçã inteira.', '我吃不了一整个苹果。'],
+        ['+ 时间', 'Agora eu não posso comer a maçã inteira.', '我现在吃不了一整个苹果。'],
+        ['+ 原因从句', 'Agora eu não posso comer a maçã inteira porque estou cheio.', '我现在吃不了一整个苹果，因为我饱了。'],
+        ['+ 更长的从句', 'Agora eu não posso comer a maçã inteira porque acabei de almoçar com meus amigos.', '我现在吃不了一整个苹果，因为我刚和朋友吃过午饭。']
       ]
     }
   }

@@ -11,7 +11,7 @@ A free, open-source tool for **anyone learning a foreign language from zero**: s
 | 日本語 (Japanese) | English, Spanish (Beta) |
 | Español (Spanish) | English, Japanese (Beta) |
 
-Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome. Brazilian Portuguese is being built step by step, with Chinese explanations only for now: the pronunciation page and the 3,000 words are ready; the 12 key sentences and the board game come next.
+Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome. Brazilian Portuguese is being built step by step, with Chinese explanations only for now: the language map, the pronunciation page, the 3,000 words and the 12 key sentences (with tense and expansion drills) are ready; everyday sentences and the board game come next.
 
 - Use it online: <https://mmdn814.github.io/deconstruction-dozen/> (on a phone, “Add to Home Screen” to use it like an app)
 - Anyone may adapt this repository into whatever they like. **The only requirements are credit and sharing it the same way**; see “License” below.
@@ -56,7 +56,7 @@ The learning approach draws on these people and books:
 | Tatoeba sentence data | Only used to find recordings that match a sentence exactly; not included in the repository | CC BY 2.0 FR |
 | [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel | Kana stroke order, tracing and handwriting checks (`src/data/kanaStrokes.js`, path data only) | CC BY-SA 3.0 |
 | Azure AI Speech neural voices | Word pronunciation (`public/audio/words/`) and the 45 IPA isolations (`public/audio/ipa/*_isolation.mp3`) | Pre-generated synthetic speech on the Free (F0) tier: en-US-JennyNeural (English words), ja-JP-NanamiNeural (Japanese words; the 2,330 words written with kanji were regenerated from their kana reading with the same voice via edge-tts, because the kanji alone was sometimes read wrongly), es-ES-ElviraNeural (Spanish words and `rr`), en-GB-SoniaNeural (44 English IPA isolations). This repository does not license these files; see `LICENSE-CONTENT.md` |
-| Microsoft neural voice via edge-tts | Brazilian Portuguese words, sounds and minimal-pair sentences (`public/audio/words/pt/`, `phonemes/pt/`, `zerotoone/pt/`) | Synthetic speech, pt-BR-FranciscaNeural, generated with `scripts/pt-audio.py`. This repository does not license these files; see `LICENSE-CONTENT.md` |
+| Microsoft neural voice via edge-tts | Brazilian Portuguese words, sounds, minimal-pair sentences, the 12 key sentences, drills and map sentences (`words/pt/`, `phonemes/pt/`, `zerotoone/pt/`, `core/pt/`, `drills/pt/`, `map/pt/` under `public/audio/`) | Synthetic speech, pt-BR-FranciscaNeural, generated with `scripts/pt-audio.py`. This repository does not license these files; see `LICENSE-CONTENT.md` |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B, run locally with [mlx-audio](https://github.com/Blaizzy/mlx-audio) | Skeleton sentences on the English and Spanish boards (`public/audio/skeletons/`) | Synthetic speech, generated with `scripts/skeleton-audio.py`; the model is Apache-2.0. See `LICENSE-CONTENT.md` |
 | Microsoft neural voices (generated with edge-tts) | Sentences without a human recording | Not open content; this repository does not license these files. Planned to be regenerated through Azure Speech |
 

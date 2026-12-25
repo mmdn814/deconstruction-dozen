@@ -8,7 +8,7 @@ import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 import { useI18n, getNative } from '../i18n/index.js';
 
 // 给 AI 的提示词用英文写，回答语言跟着学习者的母语走
-const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish' };
+const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish', pt: 'Brazilian Portuguese' };
 
 const STORE_KEY = 'dd_reading_texts_v1';
 

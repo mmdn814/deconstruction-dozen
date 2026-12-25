@@ -5,7 +5,7 @@ import { personasByLang } from '../data/personas.js';
 import { useI18n, getNative } from '../i18n/index.js';
 import { personasFor } from '../i18n/content.js';
 
-const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish' };
+const TARGET_AI_NAME = { en: 'English', ja: 'Japanese', es: 'Spanish', pt: 'Brazilian Portuguese' };
 
 export const TabScenario = ({ targetLang }) => {
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
