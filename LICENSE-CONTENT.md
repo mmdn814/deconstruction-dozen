@@ -36,6 +36,9 @@ Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_is
 `public/audio/skeletons/`（英语、西语棋盘的骨架句）也不是微软语音：它们是用开源模型 Qwen3-TTS 1.7B（模型授权 Apache-2.0）在本机合成的，脚本是 `scripts/skeleton-audio.py`。英语用模型预设的声音 aiden；西语的声音由文字描述设计，不是模仿某个真人。
 `public/audio/skeletons/` (skeleton sentences on the English and Spanish boards) is not Microsoft speech either: it was synthesized locally with the open Qwen3-TTS 1.7B model (model license Apache-2.0) using `scripts/skeleton-audio.py`. English uses the model's preset voice aiden; the Spanish voice was designed from a text description and does not imitate a real person.
 
+这些骨架句录音和本仓库其他内容一样，按 CC BY-SA 4.0 提供。
+Like the rest of this repository's content, these skeleton-sentence recordings are provided under CC BY-SA 4.0.
+
 ## 4. 单词发音与音标单音 · Word pronunciation and IPA isolations — Azure AI Speech 合成语音 · synthetic
 
 `public/audio/words/en/`、`public/audio/words/ja/`、`public/audio/words/es/` 里的单词录音，以及 `public/audio/ipa/*_isolation.mp3`（44 个英语音标单音和西语 `rr_isolation.mp3`），是用 Microsoft Azure AI Speech 的预置神经网络语音预先生成的静态文件。网站直接播放这些文件，不再从有道词典在线拉单词发音。
