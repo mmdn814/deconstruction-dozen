@@ -251,7 +251,7 @@ export const SentenceLadder = ({ targetLang, getReadCount, onIncrementReadCount 
         <div className="text-xs font-black text-slate-800">
           {t('ladder.lessonHead', { n: lessonIdx + 1, total: LADDER_LESSONS.length, title: localized(lesson.title, native) })}
         </div>
-        <p className="text-[11px] text-slate-600">💡 {localized(lesson.note, native)}</p>
+        <p className="text-[11px] text-slate-600">💡 {(targetLang === 'pt' && lesson.notePt) || localized(lesson.note, native)}</p>
       </div>
 
       {STAGE_SCENES[lesson.id] && (

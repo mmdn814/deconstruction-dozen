@@ -92,6 +92,19 @@ async def main():
             jobs.append(tts(x['text'], x['out']))
             if x.get('drill'):
                 drills.append(x['drill'])
+    # 常用句子 400 句、小人图 61 句、飞行棋骨架句
+    ladder = json.load(open('src/data/ladder/pt.json', encoding='utf-8'))
+    ladder_keys = []
+    for lid, lesson in ladder.items():
+        for i, text in enumerate(lesson['s']):
+            ladder_keys.append(f'{lid}_{i}')
+            jobs.append(tts(text, f'public/audio/ladder/pt/{lid}_{i}.mp3'))
+    for i, text in enumerate(json.load(open('src/data/picturesPt.json', encoding='utf-8'))):
+        jobs.append(tts(text, f'public/audio/stages/pt/scene_{i}.mp3'))
+    skel = json.loads(subprocess.run(['node', 'scripts/skeleton-sentences.mjs'], capture_output=True, text=True, check=True).stdout)
+    for r in skel:
+        if r['lang'] == 'pt':
+            jobs.append(tts(r['text'], f"public/audio/skeletons/pt/{r['slug']}.mp3"))
     for i, s in enumerate(d['pairs']):
         jobs.append(tts(s, f'public/audio/zerotoone/pt/pair_{i}.mp3'))
     print(f'{len(index)} 个单词，{len(d["phon"])} 个单音，{len(d["pairs"])} 个句子', flush=True)
@@ -111,6 +124,13 @@ async def main():
             man[k] = {'src': 'tts', 'voice': VOICE}
     json.dump(dict(sorted(man.items())), open(man_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(man_path, 'a').write('\n')
+    lad_path = 'src/data/ladder/audio.json'
+    lad = json.load(open(lad_path, encoding='utf-8'))
+    for k in ladder_keys:
+        if os.path.exists(f'public/audio/ladder/pt/{k}.mp3'):
+            lad.setdefault(k, {})['pt'] = {'src': 'tts', 'voice': VOICE}
+    json.dump(lad, open(lad_path, 'w', encoding='utf-8'), ensure_ascii=False, indent=1, sort_keys=True)
+    open(lad_path, 'a').write('\n')
     print('失败', len(fails), fails[:5])
 
 asyncio.run(main())

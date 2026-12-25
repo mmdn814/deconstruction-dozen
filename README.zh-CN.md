@@ -6,12 +6,12 @@
 
 | 你的母语 | 可以学的语言 |
 |---|---|
-| 中文 | 英语、日语、西班牙语、巴西葡萄牙语（建设中） |
+| 中文 | 英语、日语、西班牙语、巴西葡萄牙语 |
 | English | 日语、西班牙语 |
 | 日本語 | 英语、西班牙语（Beta） |
 | Español | 英语、日语（Beta） |
 
-标 Beta 的母语内容已经齐全，但还没有经过母语者审核，欢迎指正。巴西葡萄牙语正在分阶段建设，目前只有中文讲解：语言地图、发音页、3000 个单词和 12 金句（含变时态、扩句练习）和 30 格飞行棋已经可以用，常用句子随后上线。
+标 Beta 的母语内容已经齐全，但还没有经过母语者审核，欢迎指正。巴西葡萄牙语的页面已经齐全（语言地图、发音、3000 个单词、12 金句、400 句常用句子、场景实战、短文和 30 格飞行棋），但讲解目前只有中文，所以暂时只对中文母语开放。
 
 - 在线使用：<https://mmdn814.github.io/deconstruction-dozen/>（手机上可以「添加到主屏幕」，像 App 一样使用）
 - 任何人都可以把这个仓库改造成自己想要的样子，**唯一的要求是署名，并且用同样的方式开源**，详见下面的「授权」。
@@ -56,7 +56,7 @@
 | Tatoeba 句库数据 | 只用于查找和句子完全一致的录音，不包含在仓库里 | CC BY 2.0 FR |
 | [KanjiVG](https://kanjivg.tagaini.net)（Ulrich Apel） | 五十音的笔顺动画、描红和手写检查（`src/data/kanaStrokes.js`，只取了路径数据） | CC BY-SA 3.0 |
 | Azure AI Speech 神经网络语音 | 单词发音（`public/audio/words/`）和 45 个音标单音（`public/audio/ipa/*_isolation.mp3`） | 在免费层 F0 预先生成的合成语音：英语单词 en-US-JennyNeural，日语单词 ja-JP-NanamiNeural（其中带汉字的 2330 个词按假名读音用同一个声音经 edge-tts 重新生成，因为只给汉字时常常读错），西语单词和 `rr` 为 es-ES-ElviraNeural，44 个英语音标为 en-GB-SoniaNeural。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
-| 微软神经网络语音（经 edge-tts） | 巴西葡语的单词、单音、最小对立句、12 金句、变时态 / 扩句练习和语言地图的句子（`public/audio/` 下的 `words/pt/`、`phonemes/pt/`、`zerotoone/pt/`、`core/pt/`、`drills/pt/`、`map/pt/`） | 合成语音，声音为 pt-BR-FranciscaNeural，用 `scripts/pt-audio.py` 生成。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
+| 微软神经网络语音（经 edge-tts） | 巴西葡语的全部录音：单词、单音、12 金句、变时态 / 扩句、语言地图、常用句子、小人图和飞行棋骨架句（`public/audio/` 下各个 `pt/` 文件夹） | 合成语音，声音为 pt-BR-FranciscaNeural，用 `scripts/pt-audio.py` 生成。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B，用 [mlx-audio](https://github.com/Blaizzy/mlx-audio) 在本机运行 | 英语、西语棋盘的骨架句（`public/audio/skeletons/`） | 合成语音，由 `scripts/skeleton-audio.py` 生成；模型为 Apache-2.0，见 `LICENSE-CONTENT.md` |
 | 微软神经网络语音（通过 edge-tts 生成） | 没有真人录音的句子 | 不属于开源内容，本仓库不对这些音频授权，计划改用 Azure 语音服务正式生成 |
 

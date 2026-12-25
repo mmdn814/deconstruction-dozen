@@ -30,6 +30,9 @@ const SAMPLES = {
   },
   es: {
     body: 'Me llamo Ana. Vivo en un pueblo pequeño cerca del mar. Todas las mañanas, paseo a mi perro por la playa. Después, tomo café y leo las noticias. Los fines de semana, visito a mis padres. Ellos tienen un jardín grande con muchas flores.'
+  },
+  pt: {
+    body: 'Eu me chamo Ana. Eu moro em uma cidade pequena perto do mar. Todas as manhãs, eu passeio com o meu cachorro na praia. Depois, eu tomo café e leio as notícias. Nos fins de semana, eu visito os meus pais. Eles têm um jardim grande com muitas flores.'
   }
 };
 

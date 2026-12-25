@@ -30,14 +30,14 @@ Files in `public/audio/ladder/` and `public/audio/drills/` that are marked as re
 
 The remaining `.mp3` files under `public/audio/` (`core/`, `map/`, `phonemes/`, `stages/`, `zerotoone/`, and files marked as synthesized in `ladder/` and `drills/`) were generated with Microsoft neural voices via edge-tts. This repository grants no rights to them; they are planned to be regenerated with the Azure Speech service.
 
-巴西葡语的单词录音（`public/audio/words/pt/`）也属于这一组：和其他语言的单词不同，它们不是 Azure 生成的，而是用 edge-tts 的 `pt-BR-FranciscaNeural` 生成，脚本是 `scripts/pt-audio.py`。
-The Brazilian Portuguese word recordings (`public/audio/words/pt/`) also belong to this group: unlike the other languages' words, they were not made with Azure but with the `pt-BR-FranciscaNeural` voice via edge-tts, using `scripts/pt-audio.py`.
+巴西葡语的单词录音（`public/audio/words/pt/`）也属于这一组：和其他语言的单词不同，它们不是 Azure 生成的，而是用 edge-tts 的 `pt-BR-FranciscaNeural` 生成，脚本是 `scripts/pt-audio.py`。葡语的其他录音也一样，包括 `ladder/pt/` 和飞行棋骨架句 `skeletons/pt/`。
+The Brazilian Portuguese word recordings (`public/audio/words/pt/`) also belong to this group: unlike the other languages' words, they were not made with Azure but with the `pt-BR-FranciscaNeural` voice via edge-tts, using `scripts/pt-audio.py`. The same goes for every other Portuguese recording, including `ladder/pt/` and the skeleton sentences in `skeletons/pt/`.
 
 单词发音（`public/audio/words/`）和音标单音（`public/audio/ipa/*_isolation.mp3`）不在本组，见第 4 节。
 Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_isolation.mp3` are not part of this group; see section 4.
 
-`public/audio/skeletons/`（英语、西语棋盘的骨架句）也不是微软语音：它们是用开源模型 Qwen3-TTS 1.7B（模型授权 Apache-2.0）在本机合成的，脚本是 `scripts/skeleton-audio.py`。英语用模型预设的声音 aiden；西语的声音由文字描述设计，不是模仿某个真人。
-`public/audio/skeletons/` (skeleton sentences on the English and Spanish boards) is not Microsoft speech either: it was synthesized locally with the open Qwen3-TTS 1.7B model (model license Apache-2.0) using `scripts/skeleton-audio.py`. English uses the model's preset voice aiden; the Spanish voice was designed from a text description and does not imitate a real person.
+`public/audio/skeletons/en/` 和 `es/`（英语、西语棋盘的骨架句）不是微软语音：它们是用开源模型 Qwen3-TTS 1.7B（模型授权 Apache-2.0）在本机合成的，脚本是 `scripts/skeleton-audio.py`。英语用模型预设的声音 aiden；西语的声音由文字描述设计，不是模仿某个真人。
+`public/audio/skeletons/en/` and `es/` (skeleton sentences on the English and Spanish boards) are not Microsoft speech: it was synthesized locally with the open Qwen3-TTS 1.7B model (model license Apache-2.0) using `scripts/skeleton-audio.py`. English uses the model's preset voice aiden; the Spanish voice was designed from a text description and does not imitate a real person.
 
 这些骨架句录音和本仓库其他内容一样，按 CC BY-SA 4.0 提供。
 Like the rest of this repository's content, these skeleton-sentence recordings are provided under CC BY-SA 4.0.

@@ -49,5 +49,25 @@ export const personasByLang = {
       scaffoldHint: '可套用第 1 句 (Sí, el contrato está listo) 或第 11 句 (Voy a enviárselo mañana)',
       sampleReply: 'Sí, el contrato está listo. Voy a enviárselo mañana.'
     }
+  ],
+  pt: [
+    {
+      id: 'rafael',
+      name: '💼 圣保罗商务洽谈 (Rafael)',
+      role: '热情直爽的巴西项目经理',
+      opening: 'Oi! Que bom falar com você. Olha, eu vi os dados do projeto. O contrato final está pronto para hoje?',
+      openingCn: '嗨！很高兴和你聊。我看了项目的数据。最终合同今天能准备好吗？',
+      scaffoldHint: '可套用第 1 句 (Sim, o contrato está pronto) 或第 11 句 (Eu vou enviá-lo amanhã)',
+      sampleReply: 'Sim, o contrato está pronto. Eu vou enviá-lo amanhã.'
+    },
+    {
+      id: 'ana',
+      name: '☕ 里约咖啡馆偶遇 (Ana)',
+      role: '爱聊天的里约设计师朋友',
+      opening: 'Nossa, que surpresa! Senta aqui! Ei, que livro é esse na sua mão? É o livro novo do João?',
+      openingCn: '哇，真巧！坐这儿吧！嘿，你手里那本是什么书？是若昂的新书吗？',
+      scaffoldHint: '可套用第 2 句 (É o livro do João) 或第 10 句 (Eu quero dá-lo a ela)',
+      sampleReply: 'É, sim! É o livro do João. Eu quero dá-lo para a minha irmã amanhã.'
+    }
   ]
 };

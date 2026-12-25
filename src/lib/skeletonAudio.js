@@ -11,4 +11,4 @@ export const skeletonSlug = (text) =>
     .replace(/^-|-$/g, '') + (/\?$/.test(text) ? '-q' : '');
 
 /** 骨架句的录音地址；日语骨架还没有录音，返回 null */
-export const skeletonAudio = (text, lang) => (text && (lang === 'en' || lang === 'es') ? `/audio/skeletons/${lang}/${skeletonSlug(text)}.mp3` : null);
+export const skeletonAudio = (text, lang) => (text && ['en', 'es', 'pt'].includes(lang) ? `/audio/skeletons/${lang}/${skeletonSlug(text)}.mp3` : null);

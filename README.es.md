@@ -6,12 +6,12 @@ Una herramienta gratuita y de código abierto para **cualquier persona que apren
 
 | Tu lengua materna | Idiomas que puedes aprender |
 |---|---|
-| 中文 (chino) | inglés, japonés, español, portugués de Brasil (en construcción) |
+| 中文 (chino) | inglés, japonés, español, portugués de Brasil |
 | English (inglés) | japonés, español |
 | 日本語 (japonés) | inglés, español (Beta) |
 | Español | inglés, japonés (Beta) |
 
-Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones. El portugués de Brasil se está construyendo por etapas y por ahora solo tiene explicaciones en chino: ya están el mapa del idioma, la página de pronunciación, las 3000 palabras y las 12 frases clave (con ejercicios de tiempos y ampliación) y el tablero de 30 casillas; las frases de uso diario llegarán después.
+Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones. El portugués de Brasil ya tiene todas las páginas (mapa del idioma, sonidos, 3000 palabras, 12 frases clave, 400 frases de uso diario, escenarios, textos cortos y el tablero de 30 casillas), pero sus explicaciones solo están en chino, así que por ahora se ofrece solo a hablantes de chino.
 
 - Úsala en línea: <https://mmdn814.github.io/deconstruction-dozen/> (en el móvil, «Añadir a pantalla de inicio» para usarla como una app)
 - Cualquiera puede adaptar este repositorio como quiera. **Los únicos requisitos son citar la fuente y compartirlo de la misma forma**; consulta «Licencia» más abajo.

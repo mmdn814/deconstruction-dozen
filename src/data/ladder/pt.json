@@ -1,0 +1,602 @@
+{
+ "l01": {
+  "note": "葡语 ser 要跟人称变：sou / é / somos / são；主语常常省略。",
+  "s": [
+   "Eu sou estudante.",
+   "Você é professor.",
+   "Ele é médico.",
+   "Ela é enfermeira.",
+   "Nós somos amigos.",
+   "Eles são estudantes.",
+   "Eu sou chinês.",
+   "Você é japonês?",
+   "Sim, sou.",
+   "Não, não sou."
+  ]
+ },
+ "l02": {
+  "note": "表示位置用 estar：estou / está / estamos / estão。",
+  "s": [
+   "Eu estou aqui.",
+   "Ele está ali.",
+   "Ela também está aqui.",
+   "O livro está aqui.",
+   "A bolsa está ali.",
+   "Onde você está?",
+   "Estou por aqui.",
+   "Vem cá.",
+   "Espera ali.",
+   "O Tom está aqui?"
+  ]
+ },
+ "l03": {
+  "note": "葡语指示词分三层：este / esta（这），esse / essa（那），aquele / aquela（那边）；isto / isso 指不知道是什么的东西。",
+  "s": [
+   "Isto é uma caneta.",
+   "Isso é um livro.",
+   "Este é meu chapéu.",
+   "Essa é sua bolsa.",
+   "O que é isto?",
+   "O que é isso?",
+   "Esta é uma mesa.",
+   "Essa é uma cadeira.",
+   "Este é seu livro?",
+   "Não, é dele."
+  ]
+ },
+ "l04": {
+  "note": "名词变复数一般加 -s；冠词、指示词、形容词和动词都要跟着变。",
+  "s": [
+   "Estas são maçãs.",
+   "Essas são laranjas.",
+   "Estes livros são meus.",
+   "Esses sapatos são novos.",
+   "Eu tenho dois gatos.",
+   "Tem três caixas.",
+   "Estas são minhas mãos.",
+   "Esses são os amigos dele.",
+   "Estes são seus?",
+   "Sim, são meus."
+  ]
+ },
+ "l05": {
+  "note": "meu / minha 跟着东西变阴阳；「他的、她的」常用 dele / dela，放在名词后面。",
+  "s": [
+   "Este é meu quarto.",
+   "Esse é o carro dela.",
+   "O nome dele é Tom.",
+   "Como você se chama?",
+   "Eu me chamo Mary.",
+   "Nossa casa é pequena.",
+   "O cachorro deles é grande.",
+   "De quem é esta bolsa?",
+   "É minha.",
+   "Esta caneta é sua."
+  ]
+ },
+ "l06": {
+  "note": "问句语序不变，句尾升调；否定把 não 放在动词前面。",
+  "s": [
+   "É vermelho?",
+   "Sim, é vermelho.",
+   "Não, é azul.",
+   "Eu não estou cansado.",
+   "Ele não está em casa.",
+   "Este não é meu guarda-chuva.",
+   "Você está ocupado?",
+   "Eu não estou ocupado.",
+   "Ela é sua irmã?",
+   "A porta está aberta?"
+  ]
+ },
+ "l07": {
+  "note": "冠词和形容词要跟名词的阴阳性一致：o carro vermelho，a maçã vermelha；颜色放在名词后面。",
+  "s": [
+   "A maçã é vermelha.",
+   "O céu é azul.",
+   "A grama é verde.",
+   "A neve é branca.",
+   "Eu tenho um gato preto.",
+   "Ela tem um vestido amarelo.",
+   "De que cor é o seu carro?",
+   "É branco.",
+   "Eu gosto do azul.",
+   "O cachorro é um animal."
+  ]
+ },
+ "l08": {
+  "note": "方位词后面常有 de，并和冠词合成一个词：em cima da mesa（de + a）、atrás do banco（de + o）。",
+  "s": [
+   "O livro está em cima da mesa.",
+   "O gato está embaixo da mesa.",
+   "A caneta está na caixa.",
+   "Onde está minha chave?",
+   "Está no seu bolso.",
+   "O quadro está na parede.",
+   "O cachorro está na frente da porta.",
+   "A estação fica atrás do banco.",
+   "A xícara está ao lado do prato.",
+   "A bola está entre as caixas."
+  ]
+ },
+ "l09": {
+  "note": "um / uma、dois / duas 要分阴阳性；问数量用 quantos / quantas。",
+  "s": [
+   "Um, dois, três.",
+   "Eu tenho um irmão.",
+   "Quantas pessoas tem?",
+   "Tem cinco pessoas.",
+   "Quantos anos você tem?",
+   "Eu tenho vinte anos.",
+   "Eu tenho dez dólares.",
+   "Uma semana tem sete dias.",
+   "Quantas maçãs você quer?",
+   "Três, por favor."
+  ]
+ },
+ "l10": {
+  "note": "ter = 有：tenho / tem / temos / têm；巴西口语里「那里有」也常用 tem。",
+  "s": [
+   "Eu tenho um carro.",
+   "Ela tem cabelo comprido.",
+   "Você tem uma caneta?",
+   "Sim, tenho uma.",
+   "Eu não tenho tempo.",
+   "Ele tem muitos livros.",
+   "Nós temos um jardim grande.",
+   "Você tem alguma pergunta?",
+   "Eu estou resfriado.",
+   "Eles têm dois filhos."
+  ]
+ },
+ "l11": {
+  "note": "说身体部位常用定冠词而不是「我的」：Estou com dor de cabeça（我头疼）、Lave as mãos（洗手）。",
+  "s": [
+   "Esta é minha cabeça.",
+   "Estes são meus olhos.",
+   "Eu tenho duas mãos.",
+   "Estou com a mão direita levantada.",
+   "Abra a boca.",
+   "Feche os olhos.",
+   "Estou com dor de cabeça.",
+   "Lave as mãos.",
+   "Ele tem os pés grandes.",
+   "Ela tem olhos azuis."
+  ]
+ },
+ "l12": {
+  "note": "葡语不分哥哥弟弟：irmão 是兄弟，irmã 是姐妹，要说清楚就加 mais velho / mais nova。",
+  "s": [
+   "Este é meu pai.",
+   "Esta é minha mãe.",
+   "Eu tenho uma irmã mais velha.",
+   "Meu irmão mais velho é estudante.",
+   "Quantas pessoas tem na sua família?",
+   "Na minha família somos quatro.",
+   "Meus pais moram em Tóquio.",
+   "Você tem irmãos?",
+   "Minha avó tem oitenta anos.",
+   "Eu amo muito a minha família."
+  ]
+ },
+ "l13": {
+  "note": "正在进行：estar + -ando / -endo / -indo，巴西口语非常爱用：Estou lendo（我正在读）。",
+  "s": [
+   "Estou pegando o livro.",
+   "Estou colocando na mesa.",
+   "Ele está dando uma flor para ela.",
+   "Ela está abrindo a janela.",
+   "Me passa a xícara, por favor.",
+   "Coloque sua bolsa aqui.",
+   "Pega isto.",
+   "O que você está fazendo?",
+   "Estou lendo um livro.",
+   "Ele está escrevendo uma carta."
+  ]
+ },
+ "l14": {
+  "note": "同一个动作的三个时间点：vou + 原形（要）→ estou + -ndo（正在）→ 简单过去时（已经）。",
+  "s": [
+   "Eu vou abrir a porta.",
+   "Estou abrindo a porta.",
+   "Eu abri a porta.",
+   "Ela vai se sentar.",
+   "Ela está sentada.",
+   "Ela se sentou.",
+   "Ele vai comer uma maçã.",
+   "Ele está comendo uma maçã.",
+   "Ele comeu a maçã.",
+   "Você já comeu?"
+  ]
+ },
+ "l15": {
+  "note": "去哪里用 para 或 a；从哪里来用 de（do、da）；「从…到…」是 de … até …。",
+  "s": [
+   "Eu vou para a escola todos os dias.",
+   "Ele é da Espanha.",
+   "De onde você é?",
+   "Eu sou da China.",
+   "Ela está indo para a estação.",
+   "Vem comigo.",
+   "Eu andei do parque até a estação.",
+   "Quando você vai voltar?",
+   "Eu volto amanhã.",
+   "Vamos para casa."
+  ]
+ },
+ "l16": {
+  "note": "「打开、关上」用 abrir / fechar；电器用 ligar / desligar（开 / 关）。",
+  "s": [
+   "Abra a janela, por favor.",
+   "Feche a porta, por favor.",
+   "O quarto está limpo.",
+   "Tem uma cama no meu quarto.",
+   "Acenda a luz.",
+   "Desligue a televisão.",
+   "A janela está aberta.",
+   "A porta está fechada.",
+   "Tem alguém na porta.",
+   "Entre, por favor."
+  ]
+ },
+ "l17": {
+  "note": "问时间：Que horas são?；一点用单数 É uma hora，其余用 São … horas；「半」是 e meia。",
+  "s": [
+   "Que horas são?",
+   "São três horas.",
+   "São sete e meia.",
+   "São nove e dez.",
+   "Eu me levanto às seis.",
+   "A loja abre às dez.",
+   "O filme começa às oito.",
+   "Desculpa o atraso.",
+   "Nós temos muito tempo.",
+   "Está na hora de ir."
+  ]
+ },
+ "l18": {
+  "note": "巴西把星期一到五叫 segunda-feira（第二天）到 sexta-feira；星期和月份首字母小写。",
+  "s": [
+   "Hoje é segunda-feira.",
+   "Amanhã é sábado.",
+   "Ontem foi domingo.",
+   "Que dia é hoje?",
+   "Eu trabalho de segunda a sexta.",
+   "Meu aniversário é em maio.",
+   "Até a semana que vem.",
+   "Na semana passada eu estive ocupado.",
+   "Que dia do mês é hoje?",
+   "Neste fim de semana estou livre."
+  ]
+ },
+ "l19": {
+  "note": "「我饿了 / 渴了」常说 Estou com fome / Estou com sede（我和饿在一起）。",
+  "s": [
+   "Estou com fome.",
+   "Estou com sede.",
+   "Vamos comer.",
+   "Eu tomo café todas as manhãs.",
+   "Isto está delicioso.",
+   "Quer um pouco de chá?",
+   "Um copo de água, por favor.",
+   "Eu não como carne.",
+   "O que você quer comer?",
+   "Estou satisfeito."
+  ]
+ },
+ "l20": {
+  "note": "想要东西或想做事都用 querer：Quero um café / Quero dormir；更客气用 Eu gostaria de…。",
+  "s": [
+   "Eu quero um celular novo.",
+   "Eu quero ir para o Japão.",
+   "O que você quer?",
+   "Eu queria um café.",
+   "Eu quero dormir.",
+   "Ela quer ser médica.",
+   "Eu não quero ir.",
+   "Você quer vir?",
+   "Eu gostaria de experimentar isto.",
+   "Nós queremos ajudar você."
+  ]
+ },
+ "l21": {
+  "note": "葡语 gostar 后面要加 de：Eu gosto de música；de + o = do（Eu gosto do azul）。",
+  "s": [
+   "Eu gosto de música.",
+   "Eu não gosto de frio.",
+   "Você gosta de gatos?",
+   "Eu adoro cachorros.",
+   "De que esportes você gosta?",
+   "Eu gosto de jogar tênis.",
+   "Ela gosta de ler.",
+   "Minha cor favorita é verde.",
+   "Eu odeio acordar cedo.",
+   "De qual você gosta mais?"
+  ]
+ },
+ "l22": {
+  "note": "「会（技能）」用 saber：Sei nadar；「能、可以」用 poder；「会说某种语言」直接用 falar。",
+  "s": [
+   "Eu sei nadar.",
+   "Eu não sei dirigir.",
+   "Você fala inglês?",
+   "Eu falo um pouco de japonês.",
+   "Você pode me ajudar?",
+   "Posso me sentar aqui?",
+   "Não pode fumar aqui.",
+   "Não estou ouvindo você.",
+   "Você está vendo aquele pássaro?",
+   "Eu consigo fazer isso."
+  ]
+ },
+ "l23": {
+  "note": "比较：mais … (do) que；「最…」是 o / a mais …；注意 maior（更大）、menor（更小）。",
+  "s": [
+   "Esta caixa é grande.",
+   "Essa é pequena.",
+   "Este rio é comprido.",
+   "Meu cabelo é curto.",
+   "Ele é mais alto do que eu.",
+   "Isto é mais barato do que isso.",
+   "Tóquio é maior do que Osaka.",
+   "Ela é a mais nova da família.",
+   "Esta bolsa é pesada demais.",
+   "O que é mais rápido, o ônibus ou o trem?"
+  ]
+ },
+ "l24": {
+  "note": "天气常用 estar 和 fazer：Está quente（天热）、Está frio（天冷）、Faz sol（出太阳）；下雨是 está chovendo。",
+  "s": [
+   "Hoje está quente.",
+   "Está frio lá fora.",
+   "Está chovendo.",
+   "Está nevando.",
+   "Hoje o tempo está bom.",
+   "Está ventando muito.",
+   "Leve um guarda-chuva.",
+   "Vai chover amanhã?",
+   "A água está morna.",
+   "O verão é quente e o inverno é frio."
+  ]
+ },
+ "l25": {
+  "note": "巴西的一楼叫 térreo，「楼上」是 lá em cima；「洗手间」是 banheiro。",
+  "s": [
+   "Esta é minha casa.",
+   "A cozinha fica no térreo.",
+   "Meu quarto fica lá em cima.",
+   "Onde fica o banheiro?",
+   "Nós comemos na sala de jantar.",
+   "Tem um sofá na sala.",
+   "Estou limpando meu quarto.",
+   "A casa tem o telhado vermelho.",
+   "Eu moro em um apartamento.",
+   "Fique à vontade."
+  ]
+ },
+ "l26": {
+  "note": "在巴西对店员也常用 você；更客气可以加 o senhor / a senhora（您）。",
+  "s": [
+   "Quanto custa isto?",
+   "São quinhentos ienes.",
+   "É caro demais.",
+   "Tem um menor?",
+   "Vou levar este.",
+   "Posso pagar com cartão?",
+   "Só estou olhando.",
+   "Onde posso comprar uma passagem?",
+   "Eu comprei uma camisa nova.",
+   "Aqui está o seu troco."
+  ]
+ },
+ "l27": {
+  "note": "坐什么交通工具用 de：de ônibus、de trem；出租车常说 de táxi。",
+  "s": [
+   "Onde fica a estação?",
+   "Este trem vai para Kyoto.",
+   "A que horas sai o ônibus?",
+   "Eu vou de táxi.",
+   "Uma passagem para Osaka, por favor.",
+   "Quanto tempo demora?",
+   "Demora mais ou menos uma hora.",
+   "Eu perdi o trem.",
+   "Estou viajando com meu amigo.",
+   "Boa viagem!"
+  ]
+ },
+ "l28": {
+  "note": "问路先说 Com licença 或 Por favor，再问地点；「在哪里」常用 Onde fica…?",
+  "s": [
+   "Com licença, onde fica o correio?",
+   "Siga em frente.",
+   "Vire à direita na esquina.",
+   "Vire à esquerda no segundo semáforo.",
+   "Fica à sua esquerda.",
+   "É longe daqui?",
+   "Fica perto da estação.",
+   "Estou perdido.",
+   "Pode me mostrar no mapa?",
+   "Fica do outro lado da rua."
+  ]
+ },
+ "l29": {
+  "note": "「在某处工作」用 trabalhar em：Trabalho em um banco；问职业：O que você faz?",
+  "s": [
+   "Eu trabalho em um banco.",
+   "O que você faz?",
+   "Eu sou engenheiro.",
+   "Eu estudo inglês na escola.",
+   "Eu tenho uma reunião às duas.",
+   "A aula começa às nove.",
+   "Eu terminei a lição de casa.",
+   "Ele é um bom professor.",
+   "Estou cansado depois do trabalho.",
+   "Vamos fazer uma pausa."
+  ]
+ },
+ "l30": {
+  "note": "葡语也有很多反身动词：me levanto、me deito；巴西口语里 me 放在动词前面。",
+  "s": [
+   "Eu acordo às sete.",
+   "Eu tomo banho de manhã.",
+   "Eu escovo os dentes.",
+   "Eu tomo café da manhã às oito.",
+   "Eu vou para o trabalho de ônibus.",
+   "Eu chego em casa às seis.",
+   "Eu preparo o jantar.",
+   "Eu vejo televisão depois do jantar.",
+   "Eu me deito às onze.",
+   "Boa noite."
+  ]
+ },
+ "l31": {
+  "note": "形容词要跟说话人的性别一致：cansado（男）/ cansada（女）；心情常用 estar。",
+  "s": [
+   "Estou feliz.",
+   "Estou triste.",
+   "Estou cansado.",
+   "Você está bem?",
+   "Estou bem, obrigado.",
+   "Estou preocupado com ele.",
+   "Ela parece brava.",
+   "Estou entediado.",
+   "Estou com medo.",
+   "Que bom ver você."
+  ]
+ },
+ "l32": {
+  "note": "「必须」用 ter que + 原形；「不必」是 não precisar；「应该」用 dever（deveria 更委婉）。",
+  "s": [
+   "Eu tenho que ir agora.",
+   "Você tem que tomar cuidado.",
+   "Amanhã eu tenho que trabalhar.",
+   "Você não precisa vir.",
+   "Nós temos que nos apressar.",
+   "Você deveria ir ao médico.",
+   "Você não deveria comer demais.",
+   "Eu tenho que pagar agora?",
+   "Eu preciso de mais tempo.",
+   "Não esqueça o seu passaporte."
+  ]
+ },
+ "l33": {
+  "note": "简单过去时最常用：fui（我去了）、vi（我看了）、comprei（我买了）；ir 和 ser 的过去形一样。",
+  "s": [
+   "Ontem eu fui ao parque.",
+   "Ontem à noite eu vi um filme.",
+   "Ela me ligou hoje de manhã.",
+   "Nós jogamos futebol depois da escola.",
+   "Eu morei em Paris por dois anos.",
+   "Ele não veio à festa.",
+   "Aonde você foi?",
+   "O que você comprou?",
+   "Eu esqueci o nome dele.",
+   "Foi um dia bom."
+  ]
+ },
+ "l34": {
+  "note": "这一课的句子最常用，建议整句背下来。男生说 obrigado，女生说 obrigada。",
+  "s": [
+   "Com licença.",
+   "Muito obrigado.",
+   "De nada.",
+   "Desculpa.",
+   "Pode repetir?",
+   "Fale mais devagar, por favor.",
+   "Eu não entendo.",
+   "Socorro!",
+   "Chame uma ambulância, por favor.",
+   "Posso usar o banheiro?"
+  ]
+ },
+ "l35": {
+  "note": "葡语疑问词不带重音符号（por quê 在句尾时除外）：o que、quem、quando、onde、como。",
+  "s": [
+   "Quem é aquele homem?",
+   "O que você está comendo?",
+   "Por que você está rindo?",
+   "Como se diz isto em inglês?",
+   "Quando é o seu aniversário?",
+   "Qual é o seu?",
+   "Como vai você?",
+   "Onde você mora?",
+   "O que significa esta palavra?",
+   "O aeroporto fica a que distância?"
+  ]
+ },
+ "l36": {
+  "note": "「有」在巴西口语里常用 tem（书面用 há），单复数通用：Tem um gato / Tem muitas pessoas。",
+  "s": [
+   "Tem um gato no telhado.",
+   "Tem muita gente no parque.",
+   "Tem um banco perto daqui?",
+   "Não tem leite.",
+   "Tem um problema.",
+   "Tem dois quartos.",
+   "Tem alguém aqui?",
+   "Não tem nada na caixa.",
+   "Tem um rio perto da minha casa.",
+   "Aos domingos não tem ônibus."
+  ]
+ },
+ "l37": {
+  "note": "「穿着」用 estar com 或 usar；「穿上 / 脱下」是 colocar / tirar。",
+  "s": [
+   "Estou com uma camisa branca.",
+   "Coloque o casaco.",
+   "Tire os sapatos.",
+   "Ela está de chapéu.",
+   "Estes sapatos são pequenos demais.",
+   "Este vestido fica bem em você.",
+   "Eu preciso de uma jaqueta nova.",
+   "Ele usa óculos.",
+   "Que tamanho você usa?",
+   "Minhas meias estão molhadas."
+  ]
+ },
+ "l38": {
+  "note": "频率副词：sempre（总是）、normalmente（通常）、às vezes（有时）、nunca（从不），一般放在动词前。",
+  "s": [
+   "Eu sempre acordo cedo.",
+   "Normalmente eu vou a pé para o trabalho.",
+   "Às vezes eu cozinho.",
+   "Ele nunca toma café da manhã.",
+   "Com que frequência você faz exercício?",
+   "Eu corro duas vezes por semana.",
+   "Ela visita a avó com frequência.",
+   "Nós quase nunca saímos.",
+   "Eu leio todas as noites.",
+   "Você vem sempre aqui?"
+  ]
+ },
+ "l39": {
+  "note": "初次见面说 Muito prazer；巴西人见面常说 Oi 或 Tudo bem?",
+  "s": [
+   "Olá.",
+   "Bom dia.",
+   "Muito prazer.",
+   "Eu sou Li Ming.",
+   "Eu sou de Xangai.",
+   "Eu trabalho em Tóquio.",
+   "Este é meu amigo Ken.",
+   "Onde você trabalha?",
+   "Até logo.",
+   "Tchau."
+  ]
+ },
+ "l40": {
+  "note": "约人常说 Vamos…?（我们……好吗？）；「我们见面吧」是 A gente se vê…。",
+  "s": [
+   "O que você vai fazer amanhã?",
+   "Eu vou visitar meus pais.",
+   "Vamos almoçar juntos?",
+   "Parece ótimo.",
+   "A gente se vê na estação.",
+   "Desculpa, não posso.",
+   "Quem sabe na próxima vez.",
+   "A que horas a gente se encontra?",
+   "Eu ligo para você hoje à noite.",
+   "Estou ansioso por isso."
+  ]
+ }
+}
