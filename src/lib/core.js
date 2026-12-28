@@ -391,6 +391,62 @@ const playBuffer = (buf, from = 0, to = buf.duration) =>
  * spellUrl：分音节录音（没有就传 null，只放整词）；cuts：音节停顿位置；wordUrl：整词录音。
  * only：只放第几个音节。onSegment(i)：开始读第 i 个音节；-1 表示在读整词。
  */
+/**
+ * 英语拼读：整词放慢读一遍（音调不变），按 cuts 依次高亮音节，停一下再正常读一遍。
+ * 英语不分开念，是因为弱读音节单独念出来一定走样。only：只放第几个音节（慢速）。
+ */
+export const playSlowWord = async (wordUrl, cuts, { rate = 0.6, only = null, pause = 450, onSegment, onDone } = {}) => {
+  stopAllAudio();
+  const run = spellRun;
+  const alive = () => run === spellRun;
+  const timers = [];
+  const playEl = (from, to, r) =>
+    new Promise((resolve) => {
+      const a = new Audio(resolveAudioUrl(wordUrl));
+      a.preservesPitch = true;
+      a.mozPreservesPitch = true;
+      a.webkitPreservesPitch = true;
+      a.playbackRate = r;
+      currentActiveAudio = a;
+      let stopT = null;
+      const end = () => {
+        clearTimeout(stopT);
+        a.pause();
+        resolve();
+      };
+      a.onended = end;
+      a.onerror = end;
+      a.onpause = () => resolve();
+      const start = () => {
+        if (!alive()) return end();
+        a.currentTime = from;
+        a.play().catch(end);
+        if (to !== null) stopT = setTimeout(end, ((to - from) / r) * 1000);
+      };
+      if (a.readyState >= 1) start();
+      else a.onloadedmetadata = start;
+    });
+  try {
+    if (only !== null && cuts) {
+      await playEl(cuts[only] / 1000, cuts[only + 1] / 1000, rate);
+      return;
+    }
+    if (cuts && onSegment) cuts.slice(0, -1).forEach((c, i) => timers.push(setTimeout(() => alive() && onSegment(i), Math.max(0, (c - cuts[0]) / rate))));
+    await playEl(cuts ? cuts[0] / 1000 : 0, null, rate);
+    timers.forEach(clearTimeout);
+    if (!alive()) return;
+    await new Promise((r) => setTimeout(r, pause));
+    if (!alive()) return;
+    if (onSegment) onSegment(-1);
+    await playEl(0, null, 1);
+  } catch {
+    // 放不了就算了
+  } finally {
+    timers.forEach(clearTimeout);
+    if (alive() && onDone) onDone();
+  }
+};
+
 export const playSpell = async (spellUrl, cuts, wordUrl, { only = null, pause = 500, onSegment, onDone } = {}) => {
   stopAllAudio();
   const run = spellRun;

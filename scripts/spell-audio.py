@@ -5,6 +5,7 @@
     node scripts/syllable-units.mjs > /tmp/spell.json   # 列出要录的词和文字（英语用音标转写，见脚本说明）
     python3 scripts/spell-audio.py /tmp/spell.json       # 生成缺的录音，并写 src/data/spellCuts.json
 
+英语不录分音节（见 syllable-units.mjs），切点算在整词录音上，用来慢读时高亮。
 spellCuts.json：{ 语言: { 文件名: [开始, 切点1, …, 结束] } }（毫秒）。切点落在音节之间的停顿正中，
 用来在播放时高亮正在读的音节，也用来单独播放某一个音节。改了词表或拆音节的规则后重跑这两步；
 文字变了的词要先删掉旧录音（--redo 会全部重录）。代理从环境变量 HTTPS_PROXY 读取。需要 ffmpeg 和 numpy。
@@ -54,7 +55,7 @@ async def make(row, sem, fails):
     return True
 
 
-def cuts_for(path, n):
+def cuts_for(path, n, min_depth=6):
     raw = subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-i', path, '-ac', '1', '-ar', str(SR), '-f', 's16le', '-'], capture_output=True, check=True).stdout
     x = np.frombuffer(raw, dtype=np.int16).astype(np.float32) / 32768
     hop = SR // 100
@@ -70,7 +71,7 @@ def cuts_for(path, n):
     for i in range(a + 8, b - 7):
         if env[i] <= env[i - 1] and env[i] < env[i + 1]:
             depth = min(env[a:i].max(), env[i + 1 : b + 1].max()) - env[i]
-            if depth > 6:
+            if depth > min_depth:
                 cands.append((depth, i))
     mids = []
     for depth, i in sorted(cands, reverse=True):
@@ -84,6 +85,11 @@ def cuts_for(path, n):
     return [a * 10] + [m * 10 for m in mids] + [(b + 1) * 10]
 
 
+def even_cuts(path, n):
+    d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', path], capture_output=True, text=True).stdout or 0) * 1000
+    return [int(d * i / n) for i in range(n + 1)] if d else None
+
+
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('rows')
@@ -92,7 +98,7 @@ async def main():
     rows = json.load(open(args.rows, encoding='utf-8'))
     texts = {} if args.redo or not os.path.exists(TEXTS) else json.load(open(TEXTS, encoding='utf-8'))
     key = lambda r: f"{r['lang']}/{r['file']}"
-    todo = [r for r in rows if texts.get(key(r)) != r['text'] or not os.path.exists(os.path.join(ROOT, 'public/audio/spell', key(r)))]
+    todo = [r for r in rows if not r.get('word') and (texts.get(key(r)) != r['text'] or not os.path.exists(os.path.join(ROOT, 'public/audio/spell', key(r))))]
     print(f'共 {len(rows)} 条，要录 {len(todo)} 条', flush=True)
     sem, fails = asyncio.Semaphore(6), []
     for i in range(0, len(todo), 200):
@@ -107,8 +113,11 @@ async def main():
     out, miss = {}, []
     from concurrent.futures import ThreadPoolExecutor
     def work(r):
-        path = os.path.join(ROOT, 'public/audio/spell', key(r))
-        return r, (cuts_for(path, r['n']) if os.path.exists(path) else None)
+        path = os.path.join(ROOT, 'public/audio/words' if r.get('word') else 'public/audio/spell', key(r))
+        c = cuts_for(path, r['n'], 3 if r.get('word') else 6) if os.path.exists(path) else None
+        if not c and r.get('word') and os.path.exists(path):
+            c = even_cuts(path, r['n'])  # 整词里找不到低谷就平均分，只影响高亮
+        return r, c
     with ThreadPoolExecutor(8) as ex:
         for r, c in ex.map(work, rows):
             if c:
@@ -118,7 +127,7 @@ async def main():
     # 声音偶尔把短音节连成一个词读（"ma. lo." 读成 malo），找不到停顿就换更强的分隔符重录
     byk = {key(r): r for r in rows}
     for sep in ['.\n', '...\n']:
-        retry = [byk[k] for k in miss if k in byk]
+        retry = [byk[k] for k in miss if k in byk and not byk[k].get('word')]
         if not retry:
             break
         print(f'用分隔符 {sep!r} 重录 {len(retry)} 条', flush=True)

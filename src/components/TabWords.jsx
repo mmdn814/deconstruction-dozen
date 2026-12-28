@@ -22,6 +22,7 @@ import {
   playPurePhoneme,
   stopAllAudio,
   playSpell,
+  playSlowWord,
   getWordAudioUrl,
   callGemini,
   loadFromStorage,
@@ -238,6 +239,8 @@ export const TabWords = ({ targetLang }) => {
     const cuts = spellCuts[targetLang]?.[file];
     const n = units.filter((u) => !u.gap).length;
     if (!cuts || cuts.length - 1 !== n) return n > 1 ? null : { wordUrl, spellUrl: null, cuts: null };
+    // 英语：切点在整词录音上，拼读时整词放慢读（见 playSlowWord）
+    if (targetLang === 'en') return { wordUrl, slow: true, cuts };
     return { wordUrl, spellUrl: `/audio/spell/${targetLang}/${encodeURIComponent(file)}`, cuts };
   };
 
@@ -276,10 +279,9 @@ export const TabWords = ({ targetLang }) => {
     if (clip) {
       // 先放分音节慢读（逐个高亮），停一下，再放整词
       markRead(item);
-      playSpell(clip.spellUrl, clip.cuts, clip.wordUrl, {
-        onSegment: (idx) => setSpelling({ id: wordId(item), idx }),
-        onDone: () => setSpelling(null)
-      });
+      const opts = { onSegment: (idx) => setSpelling({ id: wordId(item), idx }), onDone: () => setSpelling(null) };
+      if (clip.slow) playSlowWord(clip.wordUrl, clip.cuts, opts);
+      else playSpell(clip.spellUrl, clip.cuts, clip.wordUrl, opts);
       return;
     }
     stopAllAudio();
@@ -553,7 +555,8 @@ export const TabWords = ({ targetLang }) => {
                           disabled={!m.step || !!m.note}
                           onClick={() => {
                             const clip = m.seg !== undefined && spellClipFor(item, mora);
-                            if (clip?.spellUrl) playSpell(clip.spellUrl, clip.cuts, null, { only: m.seg });
+                            if (clip?.slow) playSlowWord(clip.wordUrl, clip.cuts, { only: m.seg });
+                            else if (clip?.spellUrl) playSpell(clip.spellUrl, clip.cuts, null, { only: m.seg });
                             else if (clip) playSpell(null, null, clip.wordUrl);
                             else playStep(m.step, null, false);
                           }}
