@@ -8,7 +8,7 @@
     python3 scripts/en-audio.py --only words # 只做一组：words core drills ladder map zerotoone stages skeletons
     python3 scripts/en-audio.py --list       # 只列出要生成的条目数
 
-代理从环境变量 HTTPS_PROXY 读取。换完单词录音后要重算拼读切点（见 scripts/syllable-cuts.py）。
+代理从环境变量 HTTPS_PROXY 读取。拼读用的分音节录音是另外一套（scripts/spell-audio.py），换了声音要一起重录（--redo）。
 """
 import argparse, asyncio, json, os, re, ssl, subprocess, sys
 

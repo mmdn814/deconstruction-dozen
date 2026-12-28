@@ -342,60 +342,85 @@ export const scrollIntoViewComfortably = (el) => {
   el.scrollIntoView({ behavior: 'smooth', block: 'center' });
 };
 
-// ---------- 拼读：把单词录音按音节切点一段一段地放，最后放一遍整词 ----------
-// 切点在 src/data/syllableCuts.json（scripts/syllable-cuts.py 生成），拆开读和整词读是同一条录音。
+// ---------- 拼读：先放「分音节慢读」录音，停一下，再放整词录音 ----------
+// 分音节录音在 public/audio/spell/<语言>/（scripts/spell-audio.py 生成），是同一个声音一口气念的
+// "ne, ce, si, to."，不是从整词里切出来的，所以听起来连贯。cuts 是音节之间停顿的位置（毫秒，
+// src/data/spellCuts.json），用来高亮正在读的音节，也用来单独放某一个音节。
 let spellCtx = null;
 let spellRun = 0; // 每次开始拼读加 1，旧的拼读看到编号变了就停
 const spellBuffers = new Map();
+const spellSources = new Set();
 const stopSpell = () => {
   spellRun += 1;
+  spellSources.forEach((src) => {
+    try {
+      src.stop();
+    } catch {}
+  });
+  spellSources.clear();
 };
-export const playSegmented = async (url, cuts, { gap = 450, pause = 650, whole = true, onSegment, onDone } = {}) => {
+const loadBuffer = async (url) => {
+  const full = resolveAudioUrl(url);
+  if (!spellBuffers.has(full)) {
+    const data = await (await fetch(full)).arrayBuffer();
+    spellBuffers.set(full, await spellCtx.decodeAudioData(data));
+  }
+  return spellBuffers.get(full);
+};
+const playBuffer = (buf, from = 0, to = buf.duration) =>
+  new Promise((resolve) => {
+    const src = spellCtx.createBufferSource();
+    const gain = spellCtx.createGain();
+    src.buffer = buf;
+    src.connect(gain).connect(spellCtx.destination);
+    const t0 = spellCtx.currentTime + 0.02;
+    const dur = Math.max(0.05, to - from);
+    // 两头各淡入淡出 10 毫秒，不会有「咔」的声音
+    gain.gain.setValueAtTime(0, t0);
+    gain.gain.linearRampToValueAtTime(1, t0 + 0.01);
+    gain.gain.setValueAtTime(1, t0 + dur - 0.01);
+    gain.gain.linearRampToValueAtTime(0, t0 + dur);
+    src.onended = () => {
+      spellSources.delete(src);
+      resolve();
+    };
+    spellSources.add(src);
+    src.start(t0, from, dur);
+  });
+/**
+ * spellUrl：分音节录音（没有就传 null，只放整词）；cuts：音节停顿位置；wordUrl：整词录音。
+ * only：只放第几个音节。onSegment(i)：开始读第 i 个音节；-1 表示在读整词。
+ */
+export const playSpell = async (spellUrl, cuts, wordUrl, { only = null, pause = 500, onSegment, onDone } = {}) => {
   stopAllAudio();
   const run = spellRun;
-  const done = () => run === spellRun && onDone && onDone();
+  const alive = () => run === spellRun;
+  const timers = [];
   try {
     spellCtx = spellCtx || new (window.AudioContext || window.webkitAudioContext)();
     if (spellCtx.state === 'suspended') await spellCtx.resume();
-    const full = resolveAudioUrl(url);
-    let buf = spellBuffers.get(full);
-    if (!buf) {
-      const data = await (await fetch(full)).arrayBuffer();
-      buf = await spellCtx.decodeAudioData(data);
-      spellBuffers.set(full, buf);
+    const spell = spellUrl ? await loadBuffer(spellUrl) : null;
+    if (!alive()) return;
+    if (only !== null) {
+      if (spell && cuts) await playBuffer(spell, cuts[only] / 1000, cuts[only + 1] / 1000);
+      return;
     }
-    if (run !== spellRun) return;
-    const playPart = (from, to) =>
-      new Promise((resolve) => {
-        const src = spellCtx.createBufferSource();
-        const gain = spellCtx.createGain();
-        src.buffer = buf;
-        src.connect(gain).connect(spellCtx.destination);
-        const t0 = spellCtx.currentTime + 0.02;
-        const dur = Math.max(0.05, to - from);
-        // 两头各淡入淡出 15 毫秒，切开的地方不会有「咔」的声音
-        gain.gain.setValueAtTime(0, t0);
-        gain.gain.linearRampToValueAtTime(1, t0 + 0.015);
-        gain.gain.setValueAtTime(1, t0 + dur - 0.015);
-        gain.gain.linearRampToValueAtTime(0, t0 + dur);
-        src.onended = resolve;
-        src.start(t0, from, dur);
-      });
-    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-    for (let i = 0; i < cuts.length - 1; i += 1) {
-      if (run !== spellRun) return;
-      if (onSegment) onSegment(i);
-      await playPart(cuts[i] / 1000, cuts[i + 1] / 1000);
-      if (i < cuts.length - 2 || whole) await wait(i < cuts.length - 2 ? gap : pause);
+    if (spell) {
+      // 整条连着放，按停顿的位置切换高亮
+      if (cuts && onSegment) cuts.slice(0, -1).forEach((c, i) => timers.push(setTimeout(() => alive() && onSegment(i), Math.max(0, c - cuts[0]))));
+      await playBuffer(spell, cuts ? cuts[0] / 1000 : 0, cuts ? cuts[cuts.length - 1] / 1000 + 0.05 : spell.duration);
+      if (!alive()) return;
+      await new Promise((r) => setTimeout(r, pause));
     }
-    if (run !== spellRun) return;
-    if (whole) {
-      if (onSegment) onSegment(-1);
-      await playPart(0, buf.duration);
-    }
-    done();
+    const word = wordUrl ? await loadBuffer(wordUrl) : null;
+    if (!alive()) return;
+    if (onSegment) onSegment(-1);
+    if (word) await playBuffer(word);
   } catch {
-    done();
+    // 录音放不了就算了
+  } finally {
+    timers.forEach(clearTimeout);
+    if (alive() && onDone) onDone();
   }
 };
 

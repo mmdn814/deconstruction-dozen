@@ -21,7 +21,7 @@ import {
   speakWord,
   playPurePhoneme,
   stopAllAudio,
-  playSegmented,
+  playSpell,
   getWordAudioUrl,
   callGemini,
   loadFromStorage,
@@ -224,17 +224,21 @@ export const TabWords = ({ targetLang }) => {
     return [];
   };
 
-  // 拼读切点：每条单词录音在哪里分开（src/data/syllableCuts.json，用到时才加载）
-  const [syllableCuts, setSyllableCuts] = useState(null);
+  // 拼读：分音节录音的停顿位置（src/data/spellCuts.json，用到时才加载）
+  const [spellCuts, setSpellCuts] = useState(null);
   useEffect(() => {
-    if (['en', 'es', 'pt', 'de'].includes(targetLang) && !syllableCuts) import('../data/syllableCuts.json').then((m) => setSyllableCuts(m.default));
-  }, [targetLang, syllableCuts]);
-  const [spelling, setSpelling] = useState(null); // { id, idx }：拼读时正在读的音节
-  const cutsFor = (item, units) => {
-    const url = getWordAudioUrl(cleanWord(item.w), targetLang);
-    const cuts = url && syllableCuts?.[targetLang]?.[decodeURIComponent(url.split('/').pop())];
+    if (['en', 'es', 'pt', 'de'].includes(targetLang) && !spellCuts) import('../data/spellCuts.json').then((m) => setSpellCuts(m.default));
+  }, [targetLang, spellCuts]);
+  const [spelling, setSpelling] = useState(null); // { id, idx }：拼读时正在读的音节，-1 是整词
+  // 这个词的拼读录音：{ wordUrl, spellUrl, cuts }。单音节词没有分音节录音，只放整词
+  const spellClipFor = (item, units) => {
+    const wordUrl = getWordAudioUrl(cleanWord(item.w), targetLang);
+    if (!wordUrl || !spellCuts) return null;
+    const file = decodeURIComponent(wordUrl.split('/').pop());
+    const cuts = spellCuts[targetLang]?.[file];
     const n = units.filter((u) => !u.gap).length;
-    return cuts && cuts.length - 1 === n ? { url, cuts } : null;
+    if (!cuts || cuts.length - 1 !== n) return n > 1 ? null : { wordUrl, spellUrl: null, cuts: null };
+    return { wordUrl, spellUrl: `/audio/spell/${targetLang}/${encodeURIComponent(file)}`, cuts };
   };
 
   const playStep = (step, onEnd, fast = false) => {
@@ -268,11 +272,11 @@ export const TabWords = ({ targetLang }) => {
 
   // 拼读：逐个读音素或音节，停顿后再读整词的预生成录音。没有整词录音时，整词不播放。
   const spellOut = (item, units) => {
-    const clip = cutsFor(item, units);
+    const clip = spellClipFor(item, units);
     if (clip) {
-      // 一个音节一个音节地放录音（中间停顿），再放一遍整词
+      // 先放分音节慢读（逐个高亮），停一下，再放整词
       markRead(item);
-      playSegmented(clip.url, clip.cuts, {
+      playSpell(clip.spellUrl, clip.cuts, clip.wordUrl, {
         onSegment: (idx) => setSpelling({ id: wordId(item), idx }),
         onDone: () => setSpelling(null)
       });
@@ -548,8 +552,9 @@ export const TabWords = ({ targetLang }) => {
                           type="button"
                           disabled={!m.step || !!m.note}
                           onClick={() => {
-                            const clip = m.seg !== undefined && cutsFor(item, mora);
-                            if (clip) playSegmented(clip.url, clip.cuts.slice(m.seg, m.seg + 2), { whole: false });
+                            const clip = m.seg !== undefined && spellClipFor(item, mora);
+                            if (clip?.spellUrl) playSpell(clip.spellUrl, clip.cuts, null, { only: m.seg });
+                            else if (clip) playSpell(null, null, clip.wordUrl);
                             else playStep(m.step, null, false);
                           }}
                           className={`min-w-[1.5rem] px-1 rounded text-center leading-none py-0.5 transition-colors ${
