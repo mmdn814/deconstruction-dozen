@@ -332,8 +332,66 @@ export const scrollIntoViewComfortably = (el) => {
   el.scrollIntoView({ behavior: 'smooth', block: 'center' });
 };
 
+// ---------- 拼读：把单词录音按音节切点一段一段地放，最后放一遍整词 ----------
+// 切点在 src/data/syllableCuts.json（scripts/syllable-cuts.py 生成），拆开读和整词读是同一条录音。
+let spellCtx = null;
+let spellRun = 0; // 每次开始拼读加 1，旧的拼读看到编号变了就停
+const spellBuffers = new Map();
+const stopSpell = () => {
+  spellRun += 1;
+};
+export const playSegmented = async (url, cuts, { gap = 450, pause = 650, whole = true, onSegment, onDone } = {}) => {
+  stopAllAudio();
+  const run = spellRun;
+  const done = () => run === spellRun && onDone && onDone();
+  try {
+    spellCtx = spellCtx || new (window.AudioContext || window.webkitAudioContext)();
+    if (spellCtx.state === 'suspended') await spellCtx.resume();
+    const full = resolveAudioUrl(url);
+    let buf = spellBuffers.get(full);
+    if (!buf) {
+      const data = await (await fetch(full)).arrayBuffer();
+      buf = await spellCtx.decodeAudioData(data);
+      spellBuffers.set(full, buf);
+    }
+    if (run !== spellRun) return;
+    const playPart = (from, to) =>
+      new Promise((resolve) => {
+        const src = spellCtx.createBufferSource();
+        const gain = spellCtx.createGain();
+        src.buffer = buf;
+        src.connect(gain).connect(spellCtx.destination);
+        const t0 = spellCtx.currentTime + 0.02;
+        const dur = Math.max(0.05, to - from);
+        // 两头各淡入淡出 15 毫秒，切开的地方不会有「咔」的声音
+        gain.gain.setValueAtTime(0, t0);
+        gain.gain.linearRampToValueAtTime(1, t0 + 0.015);
+        gain.gain.setValueAtTime(1, t0 + dur - 0.015);
+        gain.gain.linearRampToValueAtTime(0, t0 + dur);
+        src.onended = resolve;
+        src.start(t0, from, dur);
+      });
+    const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+    for (let i = 0; i < cuts.length - 1; i += 1) {
+      if (run !== spellRun) return;
+      if (onSegment) onSegment(i);
+      await playPart(cuts[i] / 1000, cuts[i + 1] / 1000);
+      if (i < cuts.length - 2 || whole) await wait(i < cuts.length - 2 ? gap : pause);
+    }
+    if (run !== spellRun) return;
+    if (whole) {
+      if (onSegment) onSegment(-1);
+      await playPart(0, buf.duration);
+    }
+    done();
+  } catch {
+    done();
+  }
+};
+
 export const stopAllAudio = () => {
   if (typeof window === 'undefined') return;
+  stopSpell();
   if (currentActiveAudio) {
     currentActiveAudio.pause();
     currentActiveAudio.currentTime = 0;

@@ -21,6 +21,7 @@ import {
   speakWord,
   playPurePhoneme,
   stopAllAudio,
+  playSegmented,
   getWordAudioUrl,
   callGemini,
   loadFromStorage,
@@ -31,18 +32,13 @@ import {
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { WORD_THEMES, CORE_THEME_ID, parseWordFile } from '../data/wordThemes.js';
 import { splitMora, moraSpeakUnits } from '../lib/kana.js';
-import { splitIpa, splitEsSyllables } from '../lib/spell.js';
+import { splitEnSyllables, splitEsSyllables } from '../lib/spell.js';
 import wordIndex from '../data/words/index.json';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
 import { ContinuousPlayerBar } from './ContinuousPlayerBar.jsx';
 
 // 每个主题舱是一个独立的小文件，点开才加载，首页不受 3000 词拖累
 const wordFiles = import.meta.glob('../data/words/*/*.txt', { query: '?raw', import: 'default', eager: true });
-
-// 英语音标 → 「发音与辨音」里的单音发音
-const EN_SOUNDS = Object.fromEntries(
-  (zeroToOneDataByLang.en.phoneticCategories || []).flatMap((c) => c.items.map((it) => [it.char.split(' ')[0], it.sound]))
-);
 
 const READ_KEY = 'dd_words_read_v1';
 const EXTRA_KEY = 'dd_words_extra_v1';
@@ -219,31 +215,26 @@ export const TabWords = ({ targetLang }) => {
         return { k: m.k, r: m.note ? tr(`mora.${m.note}`) : m.r, note: m.note, step };
       });
     }
-    if (targetLang === 'en') {
-      return splitIpa(item.r).map((u) => {
-        if (u.gap) return u;
-        const normalizedKey = u.k === 'oʊ' ? 'əʊ' : u.k === 'g' ? 'ɡ' : u.k;
-        const key = `/${normalizedKey}/`;
-        const soundTip = EN_SOUNDS[key] || EN_SOUNDS[`/${u.k}/`] || u.k;
-        return {
-          ...u,
-          r: soundTip !== u.k ? soundTip : '',
-          step: { phoneme: [key, soundTip] }
-        };
-      });
-    }
-    if (targetLang === 'es') {
-      const raw = cleanWord(item.w);
-      // 剥离西语名词前置冠词 (el / la / los / las / un / una)，只对核心词进行音节拆分
-      const cleanEs = raw.replace(/^(el|la|los|las|un|una)\s+/i, '');
-      return splitEsSyllables(cleanEs).map((u) => (u.gap ? u : { ...u, step: { text: u.k } }));
-    }
-    if (targetLang === 'pt') {
-      // 葡语同理：去掉冠词 o / a / os / as / um / uma 再拆音节
-      const cleanPt = cleanWord(item.w).replace(/^(o|a|os|as|um|uma)\s+/i, '');
-      return splitEsSyllables(cleanPt, 'pt').map((u) => (u.gap ? u : { ...u, step: { text: u.k } }));
-    }
+    // 英语、西语、葡语按音节拆（英语显示音标音节）。冠词也算一个音节，因为录音里有它；
+    // seg 是这个音节在录音切点里的序号，拼读时直接放录音的那一段
+    let seg = 0;
+    const withSeg = (u) => (u.gap ? u : { ...u, seg: seg++, step: { text: u.k } });
+    if (targetLang === 'en') return splitEnSyllables(item.r).map(withSeg);
+    if (targetLang === 'es' || targetLang === 'pt') return splitEsSyllables(cleanWord(item.w), targetLang).map(withSeg);
     return [];
+  };
+
+  // 拼读切点：每条单词录音在哪里分开（src/data/syllableCuts.json，用到时才加载）
+  const [syllableCuts, setSyllableCuts] = useState(null);
+  useEffect(() => {
+    if (['en', 'es', 'pt'].includes(targetLang) && !syllableCuts) import('../data/syllableCuts.json').then((m) => setSyllableCuts(m.default));
+  }, [targetLang, syllableCuts]);
+  const [spelling, setSpelling] = useState(null); // { id, idx }：拼读时正在读的音节
+  const cutsFor = (item, units) => {
+    const url = getWordAudioUrl(cleanWord(item.w), targetLang);
+    const cuts = url && syllableCuts?.[targetLang]?.[decodeURIComponent(url.split('/').pop())];
+    const n = units.filter((u) => !u.gap).length;
+    return cuts && cuts.length - 1 === n ? { url, cuts } : null;
   };
 
   const playStep = (step, onEnd, fast = false) => {
@@ -277,6 +268,16 @@ export const TabWords = ({ targetLang }) => {
 
   // 拼读：逐个读音素或音节，停顿后再读整词的预生成录音。没有整词录音时，整词不播放。
   const spellOut = (item, units) => {
+    const clip = cutsFor(item, units);
+    if (clip) {
+      // 一个音节一个音节地放录音（中间停顿），再放一遍整词
+      markRead(item);
+      playSegmented(clip.url, clip.cuts, {
+        onSegment: (idx) => setSpelling({ id: wordId(item), idx }),
+        onDone: () => setSpelling(null)
+      });
+      return;
+    }
     stopAllAudio();
     const steps = units.map((u) => u.step).filter(Boolean);
     let i = 0;
@@ -292,7 +293,7 @@ export const TabWords = ({ targetLang }) => {
       }
       const cur = steps[i];
       i += 1;
-      playStep(cur, next, true);
+      playStep(cur, next, false);
     };
     next();
   };
@@ -546,9 +547,15 @@ export const TabWords = ({ targetLang }) => {
                           key={mi}
                           type="button"
                           disabled={!m.step || !!m.note}
-                          onClick={() => playStep(m.step, null, false)}
-                          className={`min-w-[1.5rem] px-1 rounded text-center leading-none py-0.5 ${
-                            m.note
+                          onClick={() => {
+                            const clip = m.seg !== undefined && cutsFor(item, mora);
+                            if (clip) playSegmented(clip.url, clip.cuts.slice(m.seg, m.seg + 2), { whole: false });
+                            else playStep(m.step, null, false);
+                          }}
+                          className={`min-w-[1.5rem] px-1 rounded text-center leading-none py-0.5 transition-colors ${
+                            spelling?.id === wordId(item) && (spelling.idx === -1 || spelling.idx === m.seg)
+                              ? 'bg-blue-600 text-white'
+                              : m.note
                               ? 'bg-amber-100 text-amber-800'
                               : m.hot
                                 ? 'bg-rose-100 text-rose-700 active:bg-rose-200'

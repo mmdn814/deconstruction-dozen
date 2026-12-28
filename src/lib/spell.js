@@ -31,6 +31,86 @@ export const splitIpa = (ipa) => {
   return out;
 };
 
+// ---------- 英语：把音标拆成音节（拼读时一个音节一个音节地读）----------
+// 元音（含双元音）是音节核；两个元音之间的辅音尽量给后一个音节（英语允许的辅音组合才一起给）
+const EN_ONSETS = new Set(['pl', 'pr', 'bl', 'br', 'tr', 'dr', 'kl', 'kr', 'gl', 'gr', 'ɡl', 'ɡr', 'fl', 'fr', 'θr', 'ʃr', 'sp', 'st', 'sk', 'sm', 'sn', 'sl', 'sw', 'tw', 'kw', 'dw', 'pj', 'bj', 'kj', 'fj', 'mj', 'nj', 'hj', 'vj', 'spr', 'str', 'skr', 'spl', 'skw']);
+const enUnits = (ipa) => {
+  const s = String(ipa || '').split(',')[0].replace(/[/[\]()]/g, '').trim();
+  const out = [];
+  let stress = false;
+  let brk = false; // 音标里写了「.」：前后一定分开
+  for (let i = 0; i < s.length; ) {
+    const c = s[i];
+    if (c === 'ˈ' || c === 'ˌ') {
+      stress = stress || c === 'ˈ';
+      brk = true;
+      i += 1;
+    } else if (c === '.' || c === '-') {
+      brk = true;
+      i += 1;
+    } else if (c === ' ') {
+      out.push({ gap: true });
+      brk = false;
+      i += 1;
+    } else if (c === 'ː' || c === 'ʳ') {
+      if (out.length) out[out.length - 1].t += c;
+      i += 1;
+    } else {
+      const unit = IPA_UNITS.find((u) => s.startsWith(u, i)) || c;
+      out.push({ t: unit, v: IPA_VOWEL.test(unit), stress, brk });
+      stress = false;
+      brk = false;
+      i += unit.length;
+    }
+  }
+  return out;
+};
+/** @returns {{ k: string, hot?: boolean, gap?: boolean }[]} 英语单词按音节拆开（显示音标），多个词之间用 gap 隔开 */
+export const splitEnSyllables = (ipa) => {
+  const units = enUnits(ipa);
+  const words = [[]];
+  units.forEach((u) => (u.gap ? words.push([]) : words[words.length - 1].push(u)));
+  const out = [];
+  words.forEach((w, wi) => {
+    if (!w.length) return;
+    if (wi > 0 && out.length) out.push({ k: '', gap: true });
+    // 1) 找音节核：相邻的元音算一个核，除非中间写了分隔号
+    const nuclei = [];
+    w.forEach((u, i) => {
+      if (!u.v) return;
+      const prev = nuclei[nuclei.length - 1];
+      if (prev && prev.end === i - 1 && !u.brk) prev.end = i;
+      else nuclei.push({ start: i, end: i });
+    });
+    if (!nuclei.length) {
+      out.push({ k: w.map((u) => u.t).join('') });
+      return;
+    }
+    // 2) 两个核之间的辅音：有分隔号就按分隔号，否则尽量多给后一个音节
+    const cuts = [0];
+    for (let n = 1; n < nuclei.length; n += 1) {
+      const a = nuclei[n - 1].end + 1;
+      const b = nuclei[n].start;
+      let cut = b;
+      const marked = w.slice(a, b + 1).findIndex((u) => u.brk);
+      if (marked >= 0) cut = a + marked;
+      else if (b - a >= 2) {
+        const cs = w.slice(a, b).map((u) => u.t);
+        let keep = 1; // 留给后一个音节的辅音个数
+        for (let k = Math.min(3, cs.length); k >= 2; k -= 1) if (EN_ONSETS.has(cs.slice(-k).join(''))) { keep = k; break; }
+        cut = b - keep;
+      } else if (b - a === 1) cut = a;
+      cuts.push(cut);
+    }
+    cuts.push(w.length);
+    for (let n = 0; n < nuclei.length; n += 1) {
+      const seg = w.slice(cuts[n], cuts[n + 1]);
+      out.push({ k: seg.map((u) => u.t).join(''), hot: seg.some((u) => u.stress) && nuclei.length > 1 });
+    }
+  });
+  return out;
+};
+
 // ---------- 西班牙语：按规则拆音节并找出重音 ----------
 const ES_STRONG = 'aeoáéóíú';
 const ES_VOWELS = 'aeiouáéíóúü';
