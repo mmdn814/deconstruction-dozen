@@ -36,8 +36,8 @@ The Brazilian Portuguese word recordings (`public/audio/words/pt/`) also belong 
 单词发音（`public/audio/words/`）和音标单音（`public/audio/ipa/*_isolation.mp3`）不在本组，见第 4 节。
 Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_isolation.mp3` are not part of this group; see section 4.
 
-`public/audio/skeletons/en/` 和 `es/`（英语、西语棋盘的骨架句）不是微软语音：它们是用开源模型 Qwen3-TTS 1.7B（模型授权 Apache-2.0）在本机合成的，脚本是 `scripts/skeleton-audio.py`。英语用模型预设的声音 aiden；西语的声音由文字描述设计，不是模仿某个真人。
-`public/audio/skeletons/en/` and `es/` (skeleton sentences on the English and Spanish boards) are not Microsoft speech: it was synthesized locally with the open Qwen3-TTS 1.7B model (model license Apache-2.0) using `scripts/skeleton-audio.py`. English uses the model's preset voice aiden; the Spanish voice was designed from a text description and does not imitate a real person.
+`public/audio/skeletons/es/`（西语棋盘的骨架句）不是微软语音：它是用开源模型 Qwen3-TTS 1.7B（模型授权 Apache-2.0）在本机合成的，脚本是 `scripts/skeleton-audio.py`。声音由文字描述设计，不是模仿某个真人。英语骨架句 `public/audio/skeletons/en/` 已改用微软语音 `en-US-AvaMultilingualNeural` 生成（`scripts/en-audio.py`）。
+`public/audio/skeletons/es/` (skeleton sentences on the Spanish board) is not Microsoft speech: it was synthesized locally with the open Qwen3-TTS 1.7B model (model license Apache-2.0) using `scripts/skeleton-audio.py`. The voice was designed from a text description and does not imitate a real person. The English skeleton sentences in `public/audio/skeletons/en/` are now generated with the Microsoft voice `en-US-AvaMultilingualNeural` (`scripts/en-audio.py`).
 
 这些骨架句录音和本仓库其他内容一样，按 CC BY-SA 4.0 提供。
 Like the rest of this repository's content, these skeleton-sentence recordings are provided under CC BY-SA 4.0.
@@ -50,7 +50,7 @@ The word recordings in `public/audio/words/en/`, `public/audio/words/ja/` and `p
 
 使用的语音 · Voices used:
 
-- 英语单词 · English words: `en-US-JennyNeural`
+- 英语单词 · English words: `en-US-AvaMultilingualNeural`（`scripts/en-audio.py`；英语的句子合成录音也用这个声音 · also used for all synthetic English sentences）
 - 日语单词 · Japanese words: `ja-JP-NanamiNeural`
 - 西语单词和 `rr_isolation.mp3` · Spanish words and `rr_isolation.mp3`: `es-ES-ElviraNeural`
 

@@ -8,7 +8,7 @@ import subprocess
 import edge_tts
 
 VOICES = {
-    'en': 'en-US-JennyNeural',
+    'en': 'en-US-AvaMultilingualNeural',
     'ja': 'ja-JP-NanamiNeural',
     'es': 'es-MX-DaliaNeural'
 }
