@@ -1,0 +1,75 @@
+hallo||你好
+hi||嗨
+guten Morgen||早上好
+guten Tag||下午好
+guten Abend||晚上好 / 晚安
+auf Wiedersehen||再见
+tschüss||拜拜
+bis später||回头见
+bis morgen||明天见
+bis gleich||一会儿见
+danke||谢谢
+vielen Dank||非常感谢
+bitte schön||不客气
+bitte||请
+Entschuldigung||对不起
+es tut mir leid||很抱歉
+entschuldigen Sie||劳驾 / 打扰一下
+kein Problem||没问题
+ja||是
+nein||不
+okay||好的
+natürlich||当然
+vielleicht||也许
+genau||对的
+ach so||原来如此 / 懂了
+wirklich||真的
+ich verstehe||我明白
+ich verstehe nicht||我不明白
+ich weiß nicht||我不知道
+freut mich||很高兴认识你
+wie geht es dir||你好吗
+mir geht es gut||我很好
+und dir||你呢
+wie heißt du||你叫什么名字
+ich heiße||我叫…
+willkommen||欢迎
+herein||请进
+herzlichen Glückwunsch||恭喜
+alles Gute zum Geburtstag||生日快乐
+viel Glück||祝你好运
+prost||干杯
+guten Appetit||用餐愉快
+pass auf dich auf||保重
+Vorsicht||小心
+gute Besserung||早日康复
+Hilfe||救命
+einen Moment||等一下
+noch einmal||再一次
+langsamer, bitte||请慢一点
+kannst du mir helfen||能帮我吗
+wie viel kostet das||多少钱
+wo ist||在哪里
+was ist das||这是什么
+wie spät ist es||几点了
+ich möchte||我想要
+ich brauche||我需要
+ich mag||我喜欢
+ich mag nicht||我不喜欢
+alles klar||可以 / 没事
+egal||没关系
+los geht's||走吧
+komm her||过来
+schau mal||你看
+hey||听着 / 喂
+also||嗯 / 那么
+wow||哇
+super||太棒了
+schade||真遗憾
+lange nicht gesehen||好久不见
+gute Nacht||晚安（睡前）
+einen schönen Tag noch||祝你今天愉快
+ich auch||我也是
+ich auch nicht||我也不
+sprichst du Englisch||你会说英语吗
+ich spreche ein bisschen||我会说一点

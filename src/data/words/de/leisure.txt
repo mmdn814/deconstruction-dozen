@@ -1,0 +1,90 @@
+das Hobby||爱好
+die Freizeit||空闲时间
+die Reise||旅行
+der Tourismus||旅游
+die Fahrt||旅途
+der Ausflug||游览
+der Fremdenführer||导游
+der Reiseführer||旅游指南
+die Unterkunft||住宿
+das Einchecken||入住登记
+das Auschecken||退房
+das Einzelzimmer||单人间
+das Doppelzimmer||双人间
+mit Frühstück||含早餐
+das freie Zimmer||空房
+die Eintrittskarte||门票
+der Souvenirladen||纪念品店
+das Fest||节日 / 派对
+das Feuerwerk||烟花
+die Veranstaltung||活动
+das Konzert||音乐会
+die Aufführung||演出
+der Film||电影
+die Serie||电视剧
+der Zeichentrickfilm||动画片
+die Fernsehsendung||电视节目
+die Nachrichten||新闻
+das Spiel||游戏
+das Videospiel||电子游戏
+das Lied||歌
+das Karaoke||卡拉 OK
+der Tanz||舞蹈
+das Klavier||钢琴
+die Gitarre||吉他
+das Instrument||乐器
+das Lesen||阅读
+die Malerei||绘画
+die Fotografie||摄影
+die Ausstellung||展览
+der Sport||运动
+das Spiel (Wettkampf)||比赛
+der Spieler||运动员
+der Fußball||足球
+der Basketball||篮球
+das Tennis||网球
+der Baseball||棒球
+der Volleyball||排球
+das Schwimmen||游泳
+das Laufen||跑步
+das Radfahren||骑行
+das Yoga||瑜伽
+das Skifahren||滑雪
+das Wandern||徒步
+das Camping||露营
+das Angeln||钓鱼
+das Klettern||攀岩
+der Spaziergang||散步
+das Picknick||野餐
+die Feier||聚会
+das Date||约会
+die Erholung||休息
+das Nickerchen||午睡
+der Spaß||乐趣
+die Erinnerung||回忆
+der Meister||冠军
+der Fan||粉丝
+die Spielregel||规则
+der Schiedsrichter||裁判
+der Trainer||教练
+der Musiker||音乐家
+der Maler||画家
+die Figur||角色
+die Geschichte||故事
+der Witz||笑话
+das Schach||国际象棋
+die Spielkarten||扑克牌
+das Lotto||彩票
+spazieren gehen||去散步
+verreisen||去旅行
+Urlaub machen||度假
+ein Zimmer buchen||订房间
+Sehenswürdigkeiten besichtigen||观光
+Spaß haben||玩得开心
+sich entspannen||放松
+Sport treiben||做运动
+ein Instrument spielen||演奏乐器
+fernsehen||看电视
+ins Kino gehen||去看电影
+mit Freunden ausgehen||和朋友出去玩
+Briefmarken sammeln||集邮

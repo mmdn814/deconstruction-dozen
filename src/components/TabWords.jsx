@@ -220,14 +220,14 @@ export const TabWords = ({ targetLang }) => {
     let seg = 0;
     const withSeg = (u) => (u.gap ? u : { ...u, seg: seg++, step: { text: u.k } });
     if (targetLang === 'en') return splitEnSyllables(item.r).map(withSeg);
-    if (targetLang === 'es' || targetLang === 'pt') return splitEsSyllables(cleanWord(item.w), targetLang).map(withSeg);
+    if (['es', 'pt', 'de'].includes(targetLang)) return splitEsSyllables(cleanWord(item.w), targetLang).map(withSeg);
     return [];
   };
 
   // 拼读切点：每条单词录音在哪里分开（src/data/syllableCuts.json，用到时才加载）
   const [syllableCuts, setSyllableCuts] = useState(null);
   useEffect(() => {
-    if (['en', 'es', 'pt'].includes(targetLang) && !syllableCuts) import('../data/syllableCuts.json').then((m) => setSyllableCuts(m.default));
+    if (['en', 'es', 'pt', 'de'].includes(targetLang) && !syllableCuts) import('../data/syllableCuts.json').then((m) => setSyllableCuts(m.default));
   }, [targetLang, syllableCuts]);
   const [spelling, setSpelling] = useState(null); // { id, idx }：拼读时正在读的音节
   const cutsFor = (item, units) => {

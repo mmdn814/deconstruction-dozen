@@ -1,0 +1,118 @@
+die Politik||政治
+die Regierung||政府
+das Gesetz||法律
+die Vorschrift||规定
+das Recht||权利
+die Pflicht||义务
+die Wahlen||选举
+der Präsident||总统
+der Premierminister||首相
+der Bürgermeister||市长
+der König||国王
+die Königin||女王
+die Bevölkerung||人口
+der Frieden||和平
+der Krieg||战争
+die Armee||军队
+das Verbrechen||犯罪
+der Dieb||小偷
+der Raub||抢劫
+der Betrug||诈骗
+die Polizei||警方
+das Gericht (Justiz)||法院
+der Richter||法官
+das Gefängnis||监狱
+das Opfer||受害者
+der Zeuge||证人
+die Reportage||新闻报道
+die Medien||媒体
+die Sendung (Rundfunk)||广播
+das Thema||话题
+das Gerücht||谣言
+die Tatsache||事实
+die Wahrheit||真相
+die Lüge||谎言
+das Geheimnis||秘密
+der Einfluss||影响
+der gesellschaftliche Wandel||变化
+die Krise||危机
+die Lebenshaltungskosten||物价
+die Inflation||通货膨胀
+die Aktien||股票
+die Investition||投资
+die Rente||养老金
+die Versicherung||保险
+die Sozialhilfe||福利
+die Armut||贫困
+der Reichtum||财富
+das Verfahren||手续
+das Formular||表格
+der Antrag||申请表
+die Bescheinigung||证明
+der Personalausweis||身份证
+die Aufenthaltserlaubnis||居留许可
+die Arbeitserlaubnis||工作许可
+die Anmeldung||登记
+das Ablaufdatum||到期日
+gültig||有效的
+abgelaufen||过期的
+die persönlichen Daten||个人信息
+das Geburtsdatum||出生日期
+der vollständige Name||全名
+die Postleitzahl||邮编
+die Briefpost||邮件
+das Einschreiben||挂号信
+die Überweisung||银行转账
+die Provision||手续费
+der Kontostand||余额
+die Steuererklärung||报税
+der Verstoß||违规
+das Verbot||禁止
+die Genehmigung||许可
+die Warnung||警告
+Zutritt verboten||禁止入内
+Rauchen verboten||禁止吸烟
+die guten Manieren||礼貌
+der Brauch||习俗
+die Gewohnheit||习惯
+die Tradition||传统
+die Religion||宗教
+der Gott||神
+der Freiwillige||志愿者
+die Organisation||组织
+der Verein||协会
+der Vertreter||代表
+die Mehrheit||多数人
+die Minderheit||少数
+die Freiheit||自由
+die Gleichheit||平等
+die Gerechtigkeit||正义
+die Sicherheit||安全
+die Gewalt||暴力
+der Protest||抗议
+die Demonstration||游行示威
+der Einwanderer||移民
+der Flüchtling||难民
+die Epoche||时代
+ausfüllen||填写
+einreichen||提交
+verlängern||续办
+sich anmelden||登记
+Anzeige erstatten||报案
+Steuern zahlen||纳税
+die Stimme (Wahl)||选票
+die Partei||政党
+die Demokratie||民主
+das Parlament||议会
+der Minister||部长
+der Botschafter||大使
+die Nation||国家 / 民族
+die Flagge||旗帜
+die Nationalhymne||国歌
+die Grenzkontrolle||边境检查
+die Notrufnummer||紧急电话
+die Fundsachen||遗失物品
+die Wohltätigkeitsorganisation||慈善机构
+die Spende||捐款
+der Obdachlose||无家可归者
+der Generalstreik||大罢工

@@ -1,0 +1,169 @@
+essen||吃
+trinken||喝
+sehen||看见
+schauen||看
+beobachten||观看
+hören||听见
+zuhören||听
+lesen||读
+schreiben||写
+sprechen||说话
+sagen||说
+erzählen||告诉
+fragen||问
+antworten||回答
+kaufen||买
+verkaufen||卖
+bezahlen||付钱
+benutzen||用
+herstellen||制作
+schlafen||睡觉
+aufwachen||醒来
+aufstehen||起床
+sich setzen||坐
+stehen||站
+zu Fuß gehen||走路
+rennen||跑
+springen||跳
+schwimmen||游泳
+spielen||玩
+arbeiten||工作
+lernen||学习
+leben||生活 / 住
+waschen||洗
+putzen||打扫
+kochen||做饭
+anhaben||穿着
+anziehen||穿上
+ausziehen||脱下
+sich anziehen||穿衣服
+baden||洗澡
+bürsten||刷
+kämmen||梳
+sich rasieren||刮胡子
+halten||拿着
+nehmen||拿 / 取
+legen||放
+geben||给
+bekommen||收到
+erhalten||得到
+bringen||带来
+tragen||搬 / 提
+schicken||寄 / 发送
+leihen||借出
+ausleihen||借入
+zurückgeben||归还
+behalten||保留
+öffnen||打开
+schließen||关上
+anmachen||打开（电器）
+ausmachen||关掉（电器）
+schieben||推
+ziehen||拉
+drücken||按
+schneiden||切 / 剪
+zerbrechen||打破
+reparieren||修理
+bauen||建造
+zeichnen||画
+malen||涂色 / 油漆
+singen||唱歌
+tanzen||跳舞
+abwarten||等候
+sich treffen||见面
+besuchen||拜访 / 参观
+rufen||打电话 / 叫
+einladen||邀请
+helfen||帮助
+unterrichten||教
+erlernen||学
+üben||练习
+sich erinnern||记得
+vergessen||忘记
+suchen||寻找
+finden||找到
+zeigen||展示
+versuchen||尝试
+wählen||选择
+entscheiden||决定
+beginnen||开始
+stoppen||停止
+weitermachen||继续
+bestellen||点餐 / 订购
+reservieren||预订
+vorbereiten||准备
+prüfen||检查
+erklären||解释
+vorstellen||介绍
+grüßen||打招呼
+sich bedanken||感谢
+sich entschuldigen||道歉
+rauchen||抽烟
+beißen||咬
+berühren||摸
+umarmen||拥抱
+küssen||亲吻
+werfen||扔
+fangen||接住
+aufheben||捡起 / 接人
+einpacken||包
+binden||系
+aufhängen||挂
+falten||折叠
+füllen||装满
+leeren||倒空
+gießen||倒
+mischen||搅拌
+aufkochen||煮开
+braten||煎 / 炸
+backen||烘烤
+aufwärmen||加热
+abkühlen||冷却
+probieren||尝
+riechen||闻
+füttern||喂
+die Blumen gießen||浇水
+pflanzen||种植
+anbauen||种
+großziehen||养育
+sich kümmern||照顾
+aufräumen||整理
+bügeln||熨
+nähen||缝
+abschließen||锁上
+anklopfen||敲门
+klingeln||响
+schreien||喊
+flüstern||低声说
+sich hinlegen||躺下
+sich hinstellen||站起来
+Platz nehmen||坐下
+ins Bett gehen||上床睡觉
+frühstücken||吃早饭
+zu Mittag essen||吃午饭
+zu Abend essen||吃晚饭
+einkaufen gehen||去购物
+duschen||冲澡
+Zähne putzen||刷牙
+Hände waschen||洗手
+den Tisch decken||摆餐具
+schälen||削皮
+hacken||切碎
+umrühren||搅动
+servieren||上菜 / 服务
+schlucken||吞
+kauen||嚼
+lecken||舔
+gähnen||打哈欠
+schnarchen||打鼾
+träumen von||梦见
+anstarren||盯着看
+zeigen auf||指
+winken||挥手
+nicken||点头
+klatschen||鼓掌
+treten||踢
+schlagen||打
+auspressen||挤 / 捏
+kratzen||挠
+reiben||擦 / 揉

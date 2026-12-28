@@ -6,12 +6,12 @@ Una herramienta gratuita y de código abierto para **cualquier persona que apren
 
 | Tu lengua materna | Idiomas que puedes aprender |
 |---|---|
-| 中文 (chino) | inglés, japonés, español, portugués de Brasil |
+| 中文 (chino) | inglés, japonés, español, portugués de Brasil, alemán (en construcción) |
 | English (inglés) | japonés, español, portugués de Brasil |
 | 日本語 (japonés) | inglés, español, portugués de Brasil (Beta) |
 | Español | inglés, japonés, portugués de Brasil (Beta) |
 
-Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones. El portugués de Brasil es el idioma más reciente y su contenido tampoco lo han revisado aún hablantes nativos.
+Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones. El portugués de Brasil es el idioma más reciente y su contenido tampoco lo han revisado aún hablantes nativos. El alemán está en construcción: por ahora tiene la tabla de sonidos y 3011 palabras, y solo pueden elegirlo los hablantes de chino.
 
 - Úsala en línea: <https://mmdn814.github.io/deconstruction-dozen/> (en el móvil, «Añadir a pantalla de inicio» para usarla como una app)
 - Cualquiera puede adaptar este repositorio como quiera. **Los únicos requisitos son citar la fuente y compartirlo de la misma forma**; consulta «Licencia» más abajo.
@@ -147,8 +147,10 @@ El chino es la base: las explicaciones en chino están escritas directamente en 
 | Idioma | Palabras incluidas | Se descompone por |
 |---|---|---|
 | Japonés | 3112 | moras |
-| Inglés | 3011 | fonemas |
+| Inglés | 3011 | sílabas (AFI), con el acento marcado |
 | Español | 3011 | sílabas, con el acento marcado |
+| Portugués de Brasil | 3011 | sílabas, con el acento marcado |
+| Alemán | 3011 | sílabas, con el acento marcado |
 
 Las listas están en `src/data/words/<idioma>/<tema>.txt`, una `palabra|lectura|chino` por línea. Después de editarlas, ejecuta:
 

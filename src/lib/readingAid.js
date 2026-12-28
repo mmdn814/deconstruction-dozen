@@ -4,7 +4,7 @@
 // - 西语：每个词拆音节，标出重读音节
 import { createContext, useContext } from 'react';
 import { splitMora } from './kana.js';
-import { syllabifyEsWord, syllabifyPtWord } from './spell.js';
+import { syllabifyEsWord, syllabifyPtWord, syllabifyDeWord } from './spell.js';
 import enIpaExtra from '../data/enIpaExtra.json';
 
 export const ReadingAidContext = createContext({ show: true, setShow: () => {} });
@@ -239,5 +239,6 @@ export const tokenizeForReading = (text, lang, kana) => {
   if (lang === 'ja') return jaTokens(text, kana);
   if (lang === 'es') return esTokens(text);
   if (lang === 'pt') return esTokens(text, syllabifyPtWord);
+  if (lang === 'de') return esTokens(text, syllabifyDeWord);
   return enTokens(text);
 };

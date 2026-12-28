@@ -1,0 +1,125 @@
+die Stadt||城市
+die Kleinstadt||城镇
+das Dorf||村庄
+die Hauptstadt||首都
+das Land||国家
+die ländliche Gegend||乡下
+die Region||地区
+der Bundesstaat||州 / 国家
+die Provinz||省
+das Viertel||街区
+die Innenstadt||市中心
+der Stadtrand||郊区
+die Welt||世界
+der Kontinent||洲
+Asien||亚洲
+Europa||欧洲
+Amerika||美洲
+Afrika||非洲
+China||中国
+Japan||日本
+Spanien||西班牙
+Mexiko||墨西哥
+die USA||美国
+England||英格兰
+Frankreich||法国
+Deutschland||德国
+das Gebäude||建筑
+das Haus||房子
+das Zuhause||家
+das Apartment||公寓
+das Büro||办公室
+die Firma||公司
+die Fabrik||工厂
+die Schule||学校
+die Universität||大学
+das Krankenhaus||医院
+die Arztpraxis||诊所
+die Post||邮局
+die Polizeiwache||警察局
+die Feuerwache||消防站
+das Rathaus||市政厅
+die Botschaft||大使馆
+die Bibliothek||图书馆
+das Museum||博物馆
+die Galerie||画廊
+das Theater||剧院
+das Kino||电影院
+der Park||公园
+der Platz (Stadt)||广场
+der Zoo||动物园
+das Aquarium||水族馆
+der Freizeitpark||游乐园
+das Stadion||体育场
+das Fitnessstudio||健身房
+das Schwimmbad||游泳池
+die Kirche||教堂
+der Tempel||寺庙
+die Burg||城堡
+der Palast||宫殿
+der Turm||塔
+das Denkmal||纪念碑
+das Hotel||酒店
+die Jugendherberge||青年旅舍
+der Friseur||理发店
+die Wäscherei||洗衣店
+der Bauernhof||农场
+der Garten||花园
+der Strand||海滩
+das Meer||海
+der Ozean||海洋
+der Berg||山
+der Hügel||小山
+der Fluss||河
+der See||湖
+die Insel||岛
+der Wald||森林
+die Wüste||沙漠
+das Tal||山谷
+die Küste||海岸
+die Wiese||田野
+die Höhle||洞穴
+der Wasserfall||瀑布
+die Rezeption||前台
+die Lobby||大厅
+die Treppe||楼梯
+der Flur||走廊
+das Stockwerk||楼层
+das Erdgeschoss||一楼
+der Keller||地下室
+das Dach||屋顶
+der Notausgang||紧急出口
+die Toiletten||厕所
+das Wahrzeichen||地标
+die Sehenswürdigkeit||旅游景点
+die Aussicht||景色
+die Landschaft||风景
+die Grenze||边境
+die Zone||区域
+der Raum||空间
+der Standort||位置
+die Heimatstadt||家乡
+Italien||意大利
+Portugal||葡萄牙
+Russland||俄罗斯
+Indien||印度
+Korea||韩国
+Brasilien||巴西
+Argentinien||阿根廷
+Kanada||加拿大
+Australien||澳大利亚
+London||伦敦
+Madrid||马德里
+New York||纽约
+Tokio||东京
+Peking||北京
+der Zeitungskiosk||报刊亭
+der Spielplatz||儿童游乐场
+der Friedhof||墓地
+der Marktplatz||集市广场
+der Hafen||码头
+der Leuchtturm||灯塔
+der Brunnen||喷泉
+die Statue||雕像
+die Ruinen||遗迹
+die Altstadt||老城区

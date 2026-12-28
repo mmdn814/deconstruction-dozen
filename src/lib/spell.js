@@ -203,13 +203,68 @@ const syllabify = (word, L) => {
 export const syllabifyEsWord = (word) => syllabify(word, ES);
 export const syllabifyPtWord = (word) => syllabify(word, PT);
 
+// ---------- 德语：按书写拆音节，重音一般在第一个音节 ----------
+// 元音组（aa ee oo ie ei ai eu äu au）算一个音节核；sch ch ck ph pf tz qu 这些辅音组合不拆开
+const DE_VOWEL_GROUPS = ['eau', 'aa', 'ee', 'oo', 'ie', 'ei', 'ai', 'ey', 'ay', 'eu', 'äu', 'au', 'oi'];
+const DE_CONS_GROUPS = ['tsch', 'sch', 'ch', 'ck', 'ph', 'pf', 'th', 'tz', 'qu', 'ng'];
+const DE_ONSETS = ['schl', 'schm', 'schn', 'schr', 'schw', 'spr', 'str', 'pl', 'pr', 'bl', 'br', 'tr', 'dr', 'kl', 'kr', 'gl', 'gr', 'fl', 'fr', 'sp', 'st', 'zw', 'chr'];
+const DE_VOWELS = 'aeiouäöüy';
+const DE_UNSTRESSED = /^(be|ge|ver|zer|ent|emp|miss|er(?!d|nst|st|nte|nt))(?=[^aeiouäöü])/i;
+export const syllabifyDeWord = (word) => {
+  const lw = word.toLowerCase();
+  const units = [];
+  for (let i = 0; i < lw.length; ) {
+    // -tion / -sion 里的 io 读成一个音节（Infor·ma·tion）
+    const vg = DE_VOWELS.includes(lw[i]) && (lw.startsWith('ion', i) && 'ts'.includes(lw[i - 1]) ? 'io' : DE_VOWEL_GROUPS.find((g) => lw.startsWith(g, i)));
+    const cg = !DE_VOWELS.includes(lw[i]) && DE_CONS_GROUPS.find((g) => lw.startsWith(g, i));
+    const len = vg ? vg.length : cg ? cg.length : 1;
+    units.push({ t: word.slice(i, i + len), v: DE_VOWELS.includes(lw[i]) });
+    i += len;
+  }
+  // 元音后的 h 只表示长音，跟着前面的元音走（gehen → ge·hen 里第二个 h 在两个元音之间，照常归后一个音节）
+  const groups = [];
+  let pending = [];
+  units.forEach((u) => {
+    if (u.v) {
+      groups.push({ c: pending, v: u.t });
+      pending = [];
+    } else pending.push(u.t);
+  });
+  if (!groups.length) return { syllables: [word], stress: 0 };
+  const syl = groups.map((g) => ({ head: [], nucleus: g.v, coda: [] }));
+  syl[0].head = groups[0].c;
+  for (let i = 1; i < groups.length; i += 1) {
+    const cs = groups[i].c;
+    let keep = cs.length <= 1 ? 0 : cs.length - 1; // 留给前一个音节的辅音个数
+    for (let k = Math.min(cs.length, 3); k >= 2; k -= 1) {
+      if (DE_ONSETS.includes(cs.slice(-k).join('').toLowerCase())) {
+        keep = cs.length - k;
+        break;
+      }
+    }
+    syl[i - 1].coda = cs.slice(0, keep);
+    syl[i].head = cs.slice(keep);
+  }
+  syl[syl.length - 1].coda = [...syl[syl.length - 1].coda, ...pending];
+  const syllables = syl.map((x) => x.head.join('') + x.nucleus + x.coda.join(''));
+  // 重音：一般在第一个音节；be- ge- ver- 等前缀不重读；-ieren、-ion、-tät、-ei 等外来词尾重读
+  let stress = 0;
+  const n = syllables.length;
+  if (n > 1) {
+    if (/ieren$/.test(lw)) stress = n - 2;
+    else if (/(ion|tät|ei|ur|ent|ant|ist|ie)$/.test(lw) && !/(ung|chen|lein)$/.test(lw)) stress = n - 1;
+    else if (DE_UNSTRESSED.test(lw)) stress = 1;
+  }
+  return { syllables, stress };
+};
+
 /** @returns {{ k: string, hot?: boolean, gap?: boolean }[]} 多个词之间用 gap 隔开 */
 export const splitEsSyllables = (text, lang = 'es') => {
-  const words = String(text || '').replace(/[¿?¡!.,]/g, '').split(/[\s/]+/).filter(Boolean);
+  const words = String(text || '').replace(/[¿?¡!.,…]/g, '').split(lang === 'de' ? /[\s/-]+/ : /[\s/]+/).filter(Boolean);
   const out = [];
   words.forEach((word, wi) => {
     if (wi > 0) out.push({ k: '', gap: true });
-    const { syllables, stress } = (lang === 'pt' ? syllabifyPtWord : syllabifyEsWord)(word);
+    const { syllables, stress } = (lang === 'pt' ? syllabifyPtWord : lang === 'de' ? syllabifyDeWord : syllabifyEsWord)(word);
     const mark = syllables.length > 1 || words.length === 1;
     syllables.forEach((k, i) => out.push({ k, hot: mark && i === stress }));
   });

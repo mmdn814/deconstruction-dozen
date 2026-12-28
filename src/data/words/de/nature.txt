@@ -1,0 +1,128 @@
+das Wetter||天气
+der Wetterbericht||天气预报
+die Sonne||太阳
+der Regen||雨
+der Schnee||雪
+der Wind||风
+die Wolke||云
+der Sturm||暴风雨
+der Donner||雷
+der Blitz||闪电
+der Nebel||雾
+der Regenbogen||彩虹
+der Hurrikan||飓风
+die Überschwemmung||洪水
+die Dürre||干旱
+das Klima||气候
+die Luftfeuchtigkeit||湿度
+sonnig||晴朗的
+bewölkt||多云的
+regnerisch||下雨的
+windig||刮风的
+feucht||潮湿的
+der Himmel||天空
+der Mond||月亮
+der Stern||星星
+der Planet||行星
+die Erde||地球 / 土地
+das Universum||宇宙
+die Luft||空气
+das Feuer||火
+der Rauch||烟
+der Erdboden||土壤
+der Stein||石头
+der Fels||岩石
+der Sand||沙子
+die Welle||波浪
+die Natur||自然
+die Umwelt||环境
+die Verschmutzung||污染
+die Pflanze||植物
+der Baum||树
+die Blume||花
+das Gras||草
+das Blatt||叶子
+der Zweig||树枝
+die Wurzel||根
+der Samen||种子
+die Rose||玫瑰
+die Kiefer||松树
+der Bambus||竹子
+das Tier||动物
+der Hund||狗
+die Katze||猫
+der Vogel||鸟
+das Pferd||马
+die Kuh||奶牛
+das Schwein||猪
+das Schaf||绵羊
+die Ziege||山羊
+das Huhn||母鸡
+die Ente||鸭子
+das Kaninchen||兔子
+die Maus||老鼠
+der Affe||猴子
+der Bär||熊
+der Wolf||狼
+der Fuchs||狐狸
+der Hirsch||鹿
+der Elefant||大象
+der Löwe||狮子
+der Tiger||老虎
+der Panda||熊猫
+die Schlange||蛇
+der Frosch||青蛙
+die Schildkröte||乌龟
+der Wal||鲸鱼
+der Delfin||海豚
+der Hai||鲨鱼
+das Insekt||昆虫
+die Mücke||蚊子
+die Fliege||苍蝇
+die Biene||蜜蜂
+der Schmetterling||蝴蝶
+die Ameise||蚂蚁
+die Spinne||蜘蛛
+die Kakerlake||蟑螂
+das Haustier||宠物
+der Flügel||翅膀
+der Schwanz||尾巴
+blühen||开花
+verwelken||枯萎
+bellen||（狗）叫
+die Katastrophe||灾害
+die Energie (Ressource)||能源
+das Metall||金属
+das Eisen||铁
+das Gold||金
+das Silber||银
+das Glas (Material)||玻璃
+das Plastik||塑料
+das Holz||木头
+der Sonnenaufgang||日出
+der Sonnenuntergang||日落
+der Schatten||影子
+die Hitze||炎热
+die Kälte||寒冷
+das Eis (Natur)||冰（自然）
+der Frost||霜
+der Hagel||冰雹
+die Brise||微风
+die Gezeiten||潮汐
+der Vulkan||火山
+der Dschungel||丛林
+der Sumpf||沼泽
+der Bach||小溪
+der Teich||池塘
+die Klippe||悬崖
+der Gipfel||山峰
+der Schlamm||泥
+die Feder||羽毛
+das Fell||毛皮
+das Horn||角
+das Nest||鸟巢
+der Käfig||笼子
+der Obstbaum||果树
+der Strauch||灌木
+der Dorn||刺
+die Ernte||收成

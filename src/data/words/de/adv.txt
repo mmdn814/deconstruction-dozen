@@ -1,0 +1,111 @@
+sehr||非常
+ziemlich||相当
+wirklich (adv.)||真的 / 确实
+so viel||这么多
+allzu||太
+fast||几乎
+beinahe||差一点
+ungefähr||大约
+genau (adv.)||正好
+mindestens||至少
+höchstens||最多
+besonders (adv.)||特别是
+vor allem||主要
+generell||一般来说
+wahrscheinlich||大概
+vielleicht (adv.)||或许
+bestimmt||当然 / 肯定
+ohne Zweifel||一定
+absolut||绝对
+eigentlich||其实
+tatsächlich||事实上
+zum Beispiel||例如
+erstens||首先
+zweitens||其次
+schließlich||最后终于
+am Ende||最终
+am Anfang||起初
+danach||然后
+schnell (adv.)||快速地
+langsam (adv.)||慢慢地
+vorsichtig (adv.)||小心地
+leicht (adv.)||容易地
+gut (adv.)||好
+schlecht (adv.)||糟糕地
+besser||更好
+schlechter||更差
+am besten||最好
+am schlechtesten||最差
+gemeinsam||共同
+getrennt||分别
+ganz allein||独自
+direkt||直接
+gerade||笔直
+deutlich||清楚地
+einfach (adv.)||简单地
+natürlich (adv.)||自然地
+frei (adv.)||自由地
+völlig||完全
+teilweise||部分地
+kaum||几乎不
+überhaupt nicht||一点也不
+noch nicht||还没有
+nicht mehr||不再
+nie mehr||再也不
+wie immer||像往常一样
+absichtlich||故意
+zufällig||偶然
+übrigens||顺便说一下
+sowieso||反正
+jedoch||然而
+deshalb (adv.)||因此
+zusätzlich||另外
+abgesehen davon||除此之外
+sonst||否则
+stattdessen||反而
+andererseits||另一方面
+mit anderen Worten||换句话说
+zusammenfassend||总之
+selbst wenn||即使
+sobald||一…就
+solange||只要
+für alle Fälle||以防万一
+damit||以便
+es sei denn||除非
+ob||是否
+jederzeit||无论何时
+egal wo||无论哪里
+egal was||无论什么
+egal wer||无论是谁
+irgendwie||不知怎么地
+eines Tages||某个时候
+ein weiteres Mal||再一次
+Schritt für Schritt||一步一步
+mehr oder weniger||差不多
+mittelmäßig||一般般
+zum Glück||幸好
+leider||不幸的是
+ehrlich gesagt||说实话
+im Ernst||认真地
+persönlich||就我个人
+im Allgemeinen||通常
+ursprünglich||原本
+grundsätzlich||基本上
+offensichtlich (adv.)||显然
+anscheinend||看来
+in der Tat||确实
+im Ausland||在国外
+zu Hause||在家
+oben||楼上
+unten||楼下
+vorne||前面
+rückwärts||向后
+vorwärts||向前
+in der Nähe||附近
+weit weg||远处
+beiseite||在一边
+in der Mitte||在中间
+zu Fuß||步行
+auswendig||凭记忆
+laut (Stimme)||大声
+leise (Stimme)||小声

@@ -1,0 +1,119 @@
+null||零
+eins||一
+zwei||二
+drei||三
+vier||四
+fünf||五
+sechs||六
+sieben||七
+acht||八
+neun||九
+zehn||十
+elf||十一
+zwölf||十二
+dreizehn||十三
+vierzehn||十四
+fünfzehn||十五
+sechzehn||十六
+siebzehn||十七
+achtzehn||十八
+neunzehn||十九
+zwanzig||二十
+einundzwanzig||二十一
+dreißig||三十
+vierzig||四十
+fünfzig||五十
+sechzig||六十
+siebzig||七十
+achtzig||八十
+neunzig||九十
+hundert||一百
+zweihundert||两百
+fünfhundert||五百
+tausend||一千
+zehntausend||一万
+eine Million||百万
+eine Milliarde||十亿
+erste||第一
+zweite||第二
+dritte||第三
+vierte||第四
+fünfte||第五
+sechste||第六
+siebte||第七
+achte||第八
+neunte||第九
+zehnte||第十
+letzte||最后
+nächste||下一个
+die Zahl||数字 / 号码
+die Menge||数量
+die Summe||总计
+die Hälfte||一半
+ein Viertel||四分之一
+das Doppelte||两倍
+das Paar||一对
+das Dutzend||一打
+Prozent||百分之
+das Stück||块 / 片
+die Scheibe||一片（面包）
+die Tasse||杯
+das Glas||玻璃杯
+die Flasche||瓶
+die Dose||罐
+die Schachtel||盒
+die Tüte||袋
+das Paket||包
+das Kilo||公斤
+das Gramm||克
+der Liter||升
+der Meter||米
+der Kilometer||公里
+der Zentimeter||厘米
+die Meile||英里
+die Größe||大小 / 尺寸
+das Gewicht||重量
+die Länge||长度
+die Höhe||高度
+die Breite||宽度
+die Entfernung||距离
+die Geschwindigkeit||速度
+die Temperatur||温度
+das Grad||度
+viele||许多（可数）
+viel||许多（不可数）
+wenige||很少（可数）
+wenig||很少（不可数）
+ein bisschen||一点
+eine Menge||很多
+mehr||更多
+weniger||更少
+die meisten||大多数
+das Minimum||最少
+genug||足够
+zu viel||太多
+mehrere||几个
+ganz||整个
+beide||两个都
+keiner||一个也没有
+einzig||单一的
+plus||加
+minus||减
+mal||乘
+geteilt durch||除以
+gleich||等于
+zählen||数数
+addieren||加
+rechnen||计算
+messen||测量
+wiegen||称重
+einmal||一次
+zweimal||两次
+der Preis||价格
+der Dollar||美元
+der Euro||欧元
+der Cent||分
+der Real||雷亚尔（巴西货币）
+die Münze||硬币
+der Geldschein||纸币
+das Wechselgeld||零钱

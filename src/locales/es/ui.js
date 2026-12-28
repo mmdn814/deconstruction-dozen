@@ -6,10 +6,11 @@ export default {
   'lang.ja': 'japonés',
   'lang.es': 'español',
   'lang.pt': 'portugués',
+  'lang.de': 'alemán',
 
   // Cabecera
   'app.tagline': 'El método de las 12 frases de Tim Ferriss · {lang} desde cero, hasta la memoria muscular',
-  'app.partial': 'El {lang} está en construcción: ya están el mapa del idioma, los sonidos, las palabras, las 12 frases clave y el tablero; las frases de uso diario llegarán después.',
+  'app.partial': 'El {lang} está en construcción: por ahora puedes aprender los sonidos y las palabras; las frases y el tablero llegarán después.',
   'app.mastery': 'frases clave dominadas',
   'app.masteryRule': 'una frase se domina tras {n} repeticiones en voz alta',
   'app.native': 'Mi lengua',

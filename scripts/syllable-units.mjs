@@ -6,7 +6,7 @@ import { splitEnSyllables, splitEsSyllables } from '../src/lib/spell.js';
 const index = JSON.parse(fs.readFileSync('src/data/wordAudioIndex.json', 'utf8'));
 const clean = (w) => String(w || '').split('(')[0].split('（')[0].replace(/[.,!?;:"'~]/g, '').trim();
 const rows = [];
-for (const lang of ['en', 'es', 'pt']) {
+for (const lang of ['en', 'es', 'pt', 'de']) {
   const dir = `src/data/words/${lang}`;
   const seen = new Set();
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.txt'))) {

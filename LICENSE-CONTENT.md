@@ -33,6 +33,9 @@ The remaining `.mp3` files under `public/audio/` (`core/`, `map/`, `phonemes/`, 
 巴西葡语的单词录音（`public/audio/words/pt/`）也属于这一组：和其他语言的单词不同，它们不是 Azure 生成的，而是用 edge-tts 的 `pt-BR-FranciscaNeural` 生成，脚本是 `scripts/pt-audio.py`。葡语的其他录音也一样，包括 `ladder/pt/` 和飞行棋骨架句 `skeletons/pt/`。
 The Brazilian Portuguese word recordings (`public/audio/words/pt/`) also belong to this group: unlike the other languages' words, they were not made with Azure but with the `pt-BR-FranciscaNeural` voice via edge-tts, using `scripts/pt-audio.py`. The same goes for every other Portuguese recording, including `ladder/pt/` and the skeleton sentences in `skeletons/pt/`.
 
+德语的全部录音（`public/audio/` 下各个 `de/` 文件夹）同样不是 Azure 生成的：它们用 edge-tts 的 `de-DE-SeraphinaMultilingualNeural` 生成，脚本是 `scripts/de-audio.py`。
+All German recordings (the `de/` folders under `public/audio/`) were likewise not made with Azure: they use the `de-DE-SeraphinaMultilingualNeural` voice via edge-tts, generated with `scripts/de-audio.py`.
+
 单词发音（`public/audio/words/`）和音标单音（`public/audio/ipa/*_isolation.mp3`）不在本组，见第 4 节。
 Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_isolation.mp3` are not part of this group; see section 4.
 

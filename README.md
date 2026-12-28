@@ -6,12 +6,12 @@ A free, open-source tool for **anyone learning a foreign language from zero**: s
 
 | Your native language | Languages you can learn |
 |---|---|
-| 中文 (Chinese) | English, Japanese, Spanish, Brazilian Portuguese |
+| 中文 (Chinese) | English, Japanese, Spanish, Brazilian Portuguese, German (in progress) |
 | English | Japanese, Spanish, Brazilian Portuguese |
 | 日本語 (Japanese) | English, Spanish, Brazilian Portuguese (Beta) |
 | Español (Spanish) | English, Japanese, Brazilian Portuguese (Beta) |
 
-Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome. Brazilian Portuguese is the newest target language; its content has not yet been reviewed by native speakers either.
+Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome. Brazilian Portuguese is the newest target language; its content has not yet been reviewed by native speakers either. German is being built: for now it has the sound chart and 3,011 words, and only Chinese speakers can choose it.
 
 - Use it online: <https://mmdn814.github.io/deconstruction-dozen/> (on a phone, “Add to Home Screen” to use it like an app)
 - Anyone may adapt this repository into whatever they like. **The only requirements are credit and sharing it the same way**; see “License” below.
@@ -57,6 +57,7 @@ The learning approach draws on these people and books:
 | [KanjiVG](https://kanjivg.tagaini.net) by Ulrich Apel | Kana stroke order, tracing and handwriting checks (`src/data/kanaStrokes.js`, path data only) | CC BY-SA 3.0 |
 | Azure AI Speech neural voices | Word pronunciation (`public/audio/words/`) and the 45 IPA isolations (`public/audio/ipa/*_isolation.mp3`) | Pre-generated synthetic speech on the Free (F0) tier: en-US-AvaMultilingualNeural (English words and all synthetic English sentences), ja-JP-NanamiNeural (Japanese words; the 2,330 words written with kanji were regenerated from their kana reading with the same voice via edge-tts, because the kanji alone was sometimes read wrongly), es-ES-ElviraNeural (Spanish words and `rr`), en-GB-SoniaNeural (44 English IPA isolations). This repository does not license these files; see `LICENSE-CONTENT.md` |
 | Microsoft neural voice via edge-tts | All Brazilian Portuguese audio: words, sounds, the 12 key sentences, drills, map, everyday sentences, picture scenes and board skeleton sentences (the `pt/` folders under `public/audio/`) | Synthetic speech, pt-BR-FranciscaNeural, generated with `scripts/pt-audio.py`. This repository does not license these files; see `LICENSE-CONTENT.md` |
+| Microsoft neural voice via edge-tts | All German audio (the `de/` folders under `public/audio/`) | Synthetic speech, de-DE-SeraphinaMultilingualNeural, generated with `scripts/de-audio.py`. This repository does not license these files; see `LICENSE-CONTENT.md` |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B, run locally with [mlx-audio](https://github.com/Blaizzy/mlx-audio) | Skeleton sentences on the Spanish board (`public/audio/skeletons/`) | Synthetic speech, generated with `scripts/skeleton-audio.py`; the model is Apache-2.0. See `LICENSE-CONTENT.md` |
 | Microsoft neural voices (generated with edge-tts) | Sentences without a human recording | Not open content; this repository does not license these files. Planned to be regenerated through Azure Speech |
 
@@ -148,9 +149,10 @@ Chinese is the base: the Chinese explanations are written directly in `src/data/
 | Language | Built-in words | Sounded out by |
 |---|---|---|
 | Japanese | 3112 | mora |
-| English | 3011 | phoneme |
+| English | 3011 | syllable (IPA), stress marked |
 | Spanish | 3011 | syllable, stress marked |
 | Brazilian Portuguese | 3011 | syllable, stress marked |
+| German | 3011 | syllable, stress marked |
 
 Word lists live in `src/data/words/<language>/<theme>.txt`, one `word|reading|Chinese` per line. After editing, run:
 

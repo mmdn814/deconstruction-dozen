@@ -1,0 +1,113 @@
+die Familie||家庭
+die Eltern||父母
+der Vater||父亲
+die Mutter||母亲
+der Papa||爸爸
+die Mama||妈妈
+der Sohn||儿子
+die Tochter||女儿
+die Kinder||孩子们
+der Bruder||兄弟
+die Schwester||姐妹
+der ältere Bruder||哥哥
+die jüngere Schwester||妹妹
+der Großvater||祖父
+die Großmutter||祖母
+die Großeltern||祖父母
+der Enkel||孙子
+die Enkelin||孙女
+der Onkel||叔叔 / 舅舅
+die Tante||阿姨 / 姑姑
+der Cousin||堂表兄弟姐妹
+der Neffe||侄子 / 外甥
+die Nichte||侄女 / 外甥女
+der Ehemann||丈夫
+die Ehefrau||妻子
+das Paar (Ehepaar)||夫妻 / 一对
+der Freund (Partner)||男朋友
+die Freundin (Partnerin)||女朋友
+der Verlobte||未婚夫
+der Verwandte||亲戚
+der Schwiegervater||岳父 / 公公
+die Schwiegermutter||岳母 / 婆婆
+der Zwilling||双胞胎
+das Baby||婴儿
+das Kind||小孩
+der Junge||男孩
+das Mädchen||女孩
+der Jugendliche||青少年
+der junge Mensch||年轻人
+der Erwachsene||成年人
+der alte Mensch||老人
+der Mann||男人
+die Frau||女人
+der Herr||先生
+die Dame||女士
+das Fräulein||小姐
+die Person||人
+die Leute||人们
+der Mensch||人类
+der Freund||朋友
+der beste Freund||最好的朋友
+der Nachbar||邻居
+der Mitschüler||同学
+der Mitbewohner||室友
+der Partner||伙伴
+der Fremde||陌生人
+der Gast||客人
+der Gastgeber||主人
+der Kunde||顾客
+der Ausländer||外国人
+der Tourist||游客
+der Bürger||公民
+der Lehrer||老师
+der Student||学生
+der Arzt||医生
+die Krankenschwester||护士
+der Polizist||警察
+der Feuerwehrmann||消防员
+der Fahrer||司机
+der Kellner||服务员
+der Koch||厨师
+der Verkäufer||店员
+der Bauer||农民
+der Ingenieur||工程师
+der Anwalt||律师
+der Künstler||艺术家
+der Sänger||歌手
+der Schauspieler||演员
+der Schriftsteller||作家
+der Journalist||记者
+der Wissenschaftler||科学家
+der Soldat||士兵
+der Arbeiter||工人
+der Chef||老板
+der Besitzer||主人 / 业主
+der Vermieter||房东
+der Vorname||名字
+der Nachname||姓
+der Spitzname||外号
+das Geschlecht||性别
+die Staatsangehörigkeit||国籍
+die Adresse||地址
+der Geburtsort||出生地
+ledig||单身
+verheiratet||已婚
+geschieden||离婚的
+die Hochzeit||婚礼
+die Ehe||婚姻
+die Beziehung||关系
+die Freundschaft||友谊
+die Generation||一代
+der Vorfahr||祖先
+das Waisenkind||孤儿
+die Witwe||寡妇
+die Gruppe||群体
+die Menschenmenge||人群
+das Mitglied||成员
+die Gesellschaft||社会
+die Gemeinde||社区
+Herr (Anrede)||先生（尊称，如 seu João）
+zusammen||一起
+allein||独自
+einander||彼此

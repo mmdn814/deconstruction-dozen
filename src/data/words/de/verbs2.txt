@@ -1,0 +1,128 @@
+gehen||去
+kommen||来
+zurückkommen||回来
+zurückkehren||回去
+ankommen||到达
+weggehen||离开
+hinausgehen||出去
+hineingehen||进入
+hinaufgehen||上去
+hinuntergehen||下去
+vorbeigehen||经过
+überqueren||穿过
+abbiegen||转弯
+folgen||跟随
+bewegen||移动
+umziehen||搬家
+bleiben||留下
+verbleiben||保持
+reisen||旅行
+Auto fahren||开车
+reiten||骑
+fliegen||飞
+segeln||航行
+einsteigen||上车
+aussteigen||下车
+umsteigen||换乘
+klettern||爬
+fallen||掉落
+fallen lassen||弄掉
+ausrutschen||滑倒
+fliehen||逃跑
+verfolgen||追
+eilen||赶快
+sich verlaufen||迷路
+sich nähern||靠近
+sich entfernen||远离
+versammeln||聚集
+auseinandergehen||分开
+ändern||改变
+werden||变成
+erhöhen||增加
+verringern||减少
+wachsen||成长
+schrumpfen||缩小
+erscheinen||出现
+verschwinden||消失
+geboren werden||出生
+sterben||死
+geschehen||发生
+existieren||存在
+andauern||持久
+zu Ende gehen||结束
+verlieren||丢失 / 输
+gewinnen||赢 / 赚
+verpassen||错过
+erreichen||够到 / 达到
+heben||举起
+senken||降低
+steigen||提高
+schütteln||摇
+sich drehen||旋转
+rollen||滚动
+fließen||流动
+treiben||漂浮
+sinken||下沉
+brennen||燃烧
+schmelzen||融化
+gefrieren||结冰
+trocknen||弄干
+nass werden||弄湿
+schmutzig werden||弄脏
+verschütten||洒出
+zerreißen||撕
+sich bücken||弯曲
+dehnen||伸展
+ausbreiten||展开
+bedecken||盖住
+verstecken||藏
+glänzen||发光
+regnen||下雨
+schneien||下雪
+wehen||吹
+verbessern||改善
+sich verschlechtern||恶化
+wiederherstellen||修复
+zerstören||破坏
+beschädigen||损坏
+scheitern||失败 / 出故障
+Erfolg haben||成功
+passen||装得下 / 合适
+zusammenpassen||相配
+sich unterscheiden||不同
+ähneln||像
+gehören||属于
+enthalten||包含
+einschließen||包括
+fehlen||缺少
+reichen||足够
+übrig bleiben||剩下
+kosten||花费
+Zeit brauchen||花时间
+abhängen||取决于
+aussehen||看起来
+klingen||听起来
+sich verwandeln||转变
+entwickeln||发展
+vorankommen||前进
+zurückweichen||后退
+stehen bleiben||停下
+parken||停车
+liefern||送达
+sammeln||收集
+beladen||装载
+entladen||卸下
+vereinen||连接 / 加入
+kleben||粘贴
+entfernen||去掉
+ersetzen||替换
+tauschen||交换
+teilen||分享
+aufteilen||分
+sparen||节省 / 存
+verschwenden||浪费
+ausgeben||花（钱）
+Geld verdienen||挣钱
+schulden||欠
+mieten||租
+besitzen||拥有

@@ -1,0 +1,81 @@
+die Kleidung||衣服
+die Uniform||制服
+der Anzug||西装
+das Hemd||衬衫
+das T-Shirt||T 恤
+die Bluse||女式衬衫
+der Pullover||毛衣
+der Kapuzenpullover||卫衣
+die Jacke||夹克
+der Mantel||大衣
+der Regenmantel||雨衣
+die Weste||背心
+die Unterwäsche||内衣
+der Schlafanzug||睡衣
+die Hose||裤子
+die Jeans||牛仔裤
+die kurze Hose||短裤
+der Rock||裙子
+das Kleid||连衣裙
+der Badeanzug||泳衣
+die Schuhe||鞋子
+die Socken||袜子
+die Turnschuhe||运动鞋
+die Sandalen||凉鞋
+die Stiefel||靴子
+die Hausschuhe||拖鞋
+die High Heels||高跟鞋
+der Hut||帽子
+die Mütze||鸭舌帽
+die Handschuhe||手套
+der Schal||围巾
+die Krawatte||领带
+der Gürtel||腰带
+der Ring||戒指
+die Halskette||项链
+die Ohrringe||耳环
+das Armband||手镯
+der Schmuck||首饰
+die Tasche (Kleidung)||口袋
+der Ärmel||袖子
+der Kragen||衣领
+der Reißverschluss||拉链
+langärmelig||长袖
+kurzärmelig||短袖
+der Stoff||布料
+die Baumwolle||棉
+die Seide||丝绸
+die Wolle||羊毛
+das Leder||皮革
+das Muster||花纹
+gestreift||条纹的
+einfarbig||纯色的
+der Stil||风格
+die Mode||时尚
+Größe S||小号
+Größe M||中号
+Größe L||大号
+rot||红色
+blau||蓝色
+weiß||白色
+schwarz||黑色
+gelb||黄色
+grün||绿色
+braun||棕色
+lila||紫色
+grau||灰色
+rosa||粉色
+orange||橙色
+golden||金色
+silbern||银色
+beige||米色
+dunkelblau||藏青色
+hellblau||浅蓝色
+dunkel||深色
+hell||浅色
+bunt||彩色的
+elegant||优雅的
+locker||休闲的
+formell||正式的
+gut stehen||合适 / 相称
+sich umziehen||换衣服

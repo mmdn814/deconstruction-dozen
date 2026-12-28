@@ -6,10 +6,11 @@ export default {
   'lang.ja': 'Japanese',
   'lang.es': 'Spanish',
   'lang.pt': 'Portuguese',
+  'lang.de': 'German',
 
   // Header
   'app.tagline': 'Tim Ferriss’s 12-sentence method · {lang} from zero, built into muscle memory',
-  'app.partial': '{lang} is under construction: the language map, sounds, words, the 12 key sentences and the board game are ready; everyday sentences come later.',
+  'app.partial': '{lang} is under construction: for now you can learn the sounds and words; sentences and the board game come later.',
   'app.mastery': 'key sentences mastered',
   'app.masteryRule': 'A sentence counts as mastered after {n} shadowing reps',
   'app.native': 'My language',

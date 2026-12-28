@@ -1,0 +1,113 @@
+der Körper||身体
+der Kopf||头
+das Gesicht||脸
+die Haare||头发
+das Auge||眼睛
+das Ohr||耳朵
+die Nase||鼻子
+der Mund||嘴
+die Lippe||嘴唇
+der Zahn||牙齿
+die Zunge||舌头
+der Hals||脖子
+die Kehle||喉咙
+die Schulter||肩膀
+die Brust||胸
+der Rücken||后背
+der Magen||胃 / 肚子
+der Bauch||肚子
+die Taille||腰
+der Arm||手臂
+der Ellbogen||手肘
+die Hand||手
+der Finger||手指
+der Fingernagel||指甲
+das Bein||腿
+das Knie||膝盖
+der Fuß||脚
+der Zeh||脚趾
+die Haut||皮肤
+der Knochen||骨头
+das Blut||血
+das Herz||心脏
+das Gehirn||大脑
+die Lunge||肺
+der Muskel||肌肉
+die Stimme||嗓音
+der Atem||呼吸
+der Schweiß||汗
+die Träne||眼泪
+der Bart||胡子
+das Gefühl||感情
+die Emotion||情绪
+die Laune||心情
+der Geist||头脑
+die Seele||灵魂
+die Gesundheit||健康
+die Kraft||力气
+die Energie||精力
+glücklich||幸福的
+froh||高兴的
+traurig||伤心的
+wütend||生气的
+erschrocken||害怕的
+besorgt||担心的
+nervös||紧张的
+ruhig||平静的
+müde||累的
+schläfrig||困的
+hungrig||饿的
+durstig||渴的
+krank||生病的
+gesund||健康的
+stark||强壮的
+schwach||虚弱的
+überrascht||惊讶的
+aufgeregt||兴奋的
+gelangweilt||无聊的
+einsam||孤独的
+stolz||骄傲的
+beschämt||羞愧的
+eifersüchtig||嫉妒的
+verwirrt||困惑的
+enttäuscht||失望的
+zufrieden||满意的
+entspannt||放松的
+gestresst||有压力的
+bequem||舒服的
+wund||疼的
+die Liebe||爱
+der Hass||恨
+die Angst||恐惧
+die Freude||喜悦
+die Traurigkeit||悲伤
+die Wut||愤怒
+die Hoffnung||希望
+der Traum||梦 / 梦想
+der Schmerz||疼痛
+der Stress||压力
+das Lächeln||微笑
+lachen||笑
+weinen||哭
+fühlen||感觉
+lieben||爱
+mögen||喜欢
+hassen||讨厌
+fürchten||害怕
+sich Sorgen machen||担心
+sich ärgern||生气
+müde werden||累了
+sich ausruhen||休息
+atmen||呼吸
+wehtun||疼
+groß||高的
+klein||矮的
+dick||胖的
+dünn||瘦的
+jung||年轻的
+alt||老的
+schön||美丽的
+hübsch||帅的
+hässlich||丑的
+die Persönlichkeit||性格
+das Aussehen||外表

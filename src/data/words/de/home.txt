@@ -1,0 +1,107 @@
+das Zimmer||房间
+die Wohnung||公寓（套房）
+das Einzimmerapartment||单间公寓
+die Miete||房租
+der Mieter||租客
+der Vertrag||合同
+die Kaution||押金
+der Makler||房产中介
+möbliert||带家具的
+die Nebenkosten||水电煤
+der Umzug||搬家
+das Wohnzimmer||客厅
+das Schlafzimmer||卧室
+das Esszimmer||餐厅（家里）
+das Badezimmer||浴室
+der Balkon||阳台
+die Garage||车库
+der Hof||院子
+der Dachboden||阁楼
+die Tür||门
+das Fenster||窗户
+die Wand||墙
+der Boden||地板
+die Decke (Zimmer)||天花板
+der Schlüssel||钥匙
+das Schloss||锁
+die Klingel||门铃
+der Briefkasten||信箱
+die Möbel||家具
+der Schreibtisch||书桌
+der Stuhl||椅子
+das Sofa||沙发
+der Sessel||扶手椅
+das Bett||床
+die Matratze||床垫
+das Kissen||枕头
+die Decke||毯子
+das Bettlaken||床单
+der Kleiderschrank||衣柜
+die Schublade||抽屉
+das Regal||架子
+das Bücherregal||书架
+der Spiegel||镜子
+die Lampe||灯
+das Licht||灯光 / 电
+der Vorhang||窗帘
+der Teppich||地毯
+das Bild||画
+die Vase||花瓶
+der Lichtschalter||开关
+die Steckdose||插座
+die Batterie||电池
+das Haushaltsgerät||家电
+der Kühlschrank||冰箱
+der Gefrierschrank||冷冻柜
+der Backofen||烤箱
+der Herd||炉灶
+die Waschmaschine||洗衣机
+der Trockner||烘干机
+die Spülmaschine||洗碗机
+der Staubsauger||吸尘器
+die Klimaanlage||空调
+die Heizung||暖气
+der Ventilator||电风扇
+der Fernseher||电视
+der Föhn||吹风机
+das Bügeleisen||熨斗
+die Spüle||水槽
+der Wasserhahn||水龙头
+die Badewanne||浴缸
+die Dusche||淋浴
+das Klo||马桶
+das Gas||煤气
+der Strom||电
+die Wasserrechnung||水费单
+der Müll||垃圾
+der Mülleimer||垃圾桶
+das Recycling||回收
+die Hausarbeit||家务
+das Putzen||清洁
+die Schmutzwäsche||待洗衣物
+der Staub||灰尘
+der Lärm||噪音
+das Leck||漏水
+die Störung||故障
+der Stromausfall||停电
+der Brand||火灾
+das Erdbeben||地震
+der Klempner||水管工
+der Elektriker||电工
+der Pförtner||门卫
+der Hausverwalter||物业管理员
+der Nachbar von oben||楼上邻居
+allein wohnen||独居
+in einer WG wohnen||合租
+einziehen||搬进
+fegen||扫地
+wischen||拖地
+abwaschen||洗碗
+Wäsche waschen||洗衣服
+Wäsche aufhängen||晾衣服
+das Bett machen||铺床
+den Müll rausbringen||倒垃圾
+gemütlich||温馨的
+geräumig||宽敞的
+laut||吵闹的
+hell (Zimmer)||采光好的

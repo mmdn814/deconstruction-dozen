@@ -1,0 +1,121 @@
+jetzt||现在
+heute||今天
+morgen||明天
+gestern||昨天
+übermorgen||后天
+vorgestern||前天
+heute Abend||今晚
+der Morgen||早上
+der Mittag||中午
+der Nachmittag||下午
+der frühe Abend||傍晚
+die Nacht||夜晚
+die Mitternacht||午夜
+die Morgendämmerung||黎明
+der Tag||天
+die Woche||周
+der Monat||月
+das Jahr||年
+das Wochenende||周末
+der Werktag||工作日
+diese Woche||这周
+nächste Woche||下周
+letzte Woche||上周
+diesen Monat||这个月
+nächsten Monat||下个月
+letzten Monat||上个月
+dieses Jahr||今年
+nächstes Jahr||明年
+letztes Jahr||去年
+jeden Tag||每天
+Montag||星期一
+Dienstag||星期二
+Mittwoch||星期三
+Donnerstag||星期四
+Freitag||星期五
+Samstag||星期六
+Sonntag||星期日
+Januar||一月
+Februar||二月
+März||三月
+April||四月
+Mai||五月
+Juni||六月
+Juli||七月
+August||八月
+September||九月
+Oktober||十月
+November||十一月
+Dezember||十二月
+der Frühling||春天
+der Sommer||夏天
+der Herbst||秋天
+der Winter||冬天
+die Jahreszeit||季节
+die Stunde||小时
+die Minute||分钟
+die Sekunde||秒
+der Augenblick||片刻
+die Zeit||时间
+Punkt (Uhrzeit)||…点整
+halb||…点半
+Viertel nach||…点一刻
+die Uhr||钟表
+der Kalender||日历
+das Datum||日期
+der Geburtstag||生日
+der Feiertag||节日
+die Ferien||假期
+der Jahrestag||纪念日
+Weihnachten||圣诞节
+Neujahr||新年
+der Fahrplan||时间表
+der Termin||预约 / 约会
+die Frist||截止日期
+die Vergangenheit||过去
+die Gegenwart||现在
+die Zukunft||将来
+das Jahrhundert||世纪
+das Alter||年龄
+der Zeitraum||时期
+der Anfang||开始
+das Ende||结束
+früh||早
+spät||晚
+bald||很快
+später||待会儿
+vorher||以前
+nachher||之后
+neulich||最近
+vor langer Zeit||很久以前
+gerade eben||刚才
+sofort||马上
+immer||总是
+normalerweise||通常
+oft||经常
+manchmal||有时
+selten||很少
+täglich||每天地
+jede Woche||每周
+jeden Monat||每月
+jedes Jahr||每年
+für immer||永远
+vor (Zeit)||…之前
+lange||很长时间
+den ganzen Tag||一整天
+pünktlich||准时
+in Eile||匆忙
+gleichzeitig||同时
+inzwischen||与此同时
+endlich||终于
+plötzlich||突然
+unverzüglich||立刻
+nach und nach||渐渐
+anfangen||开始
+aufhören||结束
+dauern||持续
+warten||等
+zu spät kommen||迟到
+sich beeilen||赶紧
+verbringen||度过
+verschieben||推迟

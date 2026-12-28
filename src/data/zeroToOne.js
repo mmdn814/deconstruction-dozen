@@ -1245,5 +1245,258 @@ export const zeroToOneDataByLang = {
         { w: "mas", pron: "/mas/", cn: "但是" }
       ]
     }
+  },
+  de: {
+    subtitle: "德语发音全景表 + 长短元音 / 变音 ä ö ü / ch 和 r + 同尾词族串烧",
+    alphabetTitle: "🗺️ 德语发音体系全表 (第一行听单音 · 第三行听例词)",
+    phoneticCategories: [
+      {
+        id: 'de_vowels',
+        name: '① 元音：长短要分清 (后面跟一个辅音多半长，跟两个辅音多半短)',
+        desc: '德语元音分长短，长短不同意思就不同。规律：元音后面写 h、双写元音（aa、ee），或只跟一个辅音，一般读长音；后面跟两个辅音（包括 ck、ss）一般读短音。点第一行听单音，点第三行听例词：',
+        isGrid5: true,
+        items: [
+          { char: '长 a', sound: 'Bahn', sub: '/aː/ (啊—)', tip: '嘴张大，拉长的“啊”', sample: 'Name', sampleCn: '名字' },
+          { char: '短 a', sound: 'Mann', sub: '/a/ (啊)', tip: '短促的“啊”', sample: 'Stadt', sampleCn: '城市' },
+          { char: '长 e', sound: 'See', sub: '/eː/ (诶—)', tip: '嘴角向两边拉，紧的长“诶”', sample: 'Tee', sampleCn: '茶' },
+          { char: '短 e', sound: 'Bett', sub: '/ɛ/ (哎)', tip: '嘴张得大一点的短“哎”', sample: 'Geld', sampleCn: '钱' },
+          { char: '长 i / ie', sound: 'Liebe', sub: '/iː/ (衣—)', tip: 'ie 永远读长“衣”', sample: 'Bier', sampleCn: '啤酒' },
+          { char: '短 i', sound: 'Kind', sub: '/ɪ/ (衣)', tip: '放松的短“衣”', sample: 'bitte', sampleCn: '请' },
+          { char: '长 o', sound: 'Brot', sub: '/oː/ (哦—)', tip: '圆唇，嘴唇收紧的长“哦”', sample: 'groß', sampleCn: '大的' },
+          { char: '短 o', sound: 'Sonne', sub: '/ɔ/ (哦)', tip: '嘴张大的短“哦”', sample: 'kommen', sampleCn: '来' },
+          { char: '长 u', sound: 'Schuh', sub: '/uː/ (乌—)', tip: '嘴唇往前噘的长“乌”', sample: 'gut', sampleCn: '好的' },
+          { char: '词尾 -e / -er', sound: 'Danke', sub: '/ə/ /ɐ/', tip: '词尾 -e 读轻“呃”，-er 读轻“啊”', sample: 'Lehrer', sampleCn: '老师' }
+        ]
+      },
+      {
+        id: 'de_umlaut',
+        name: '② 变音 ä ö ü 和双元音 (ei · ie · eu · au)',
+        desc: '头上两点的变音是德语的标志。ö 是嘴唇圆着说“诶”，ü 是嘴唇圆着说“衣”（就是汉语拼音的 ü）。双元音最容易错的是 ei 读“爱”、ie 读“衣”：',
+        isGrid5: true,
+        items: [
+          { char: 'Ä ä', sound: 'Käse', sub: '/ɛː/ (哎)', tip: '和 e 差不多，开口的“哎”', sample: 'Mädchen', sampleCn: '女孩' },
+          { char: 'Ö ö (长)', sound: 'schön', sub: '/øː/', tip: '舌头说“诶”，嘴唇圆成“哦”', sample: 'hören', sampleCn: '听' },
+          { char: 'Ö ö (短)', sound: 'können', sub: '/œ/', tip: '短而开的圆唇“诶”', sample: 'zwölf', sampleCn: '十二' },
+          { char: 'Ü ü (长)', sound: 'über', sub: '/yː/ (迂)', tip: '就是拼音 ü，长音', sample: 'Tür', sampleCn: '门' },
+          { char: 'Ü ü (短)', sound: 'fünf', sub: '/ʏ/', tip: '短的 ü', sample: 'Glück', sampleCn: '运气 / 幸福' },
+          { char: 'ei / ai', sound: 'nein', sub: '/aɪ/ (爱)', tip: 'ei 读“爱”，不读“诶衣”', sample: 'Wein', sampleCn: '葡萄酒' },
+          { char: 'ie', sound: 'wie', sub: '/iː/ (衣)', tip: 'ie 读长“衣”（和 ei 正好相反）', sample: 'vier', sampleCn: '四' },
+          { char: 'eu / äu', sound: 'neu', sub: '/ɔʏ/ (奥伊)', tip: '从“哦”滑到“伊”', sample: 'Freund', sampleCn: '朋友' },
+          { char: 'au', sound: 'Haus', sub: '/aʊ/ (奥)', tip: '像汉语的“奥”', sample: 'Frau', sampleCn: '女人 / 太太' },
+          { char: 'ß', sound: 'Straße', sub: '/s/', tip: 'ß 就是两个 s，前面的元音读长', sample: 'heißen', sampleCn: '叫作' }
+        ]
+      },
+      {
+        id: 'de_special',
+        name: '③ 12 个德语辅音规则 (和英语最不一样的地方)',
+        desc: '德语基本“怎么写就怎么读”，学会下面这些规则，就能读出绝大多数单词：',
+        items: [
+          { char: 'ich-Laut', sound: 'ich', sub: '/ç/ (希)', tip: 'e i ä ö ü 和辅音后的 ch：舌面贴近上颚，轻轻的“希”', sample: 'Milch', sampleCn: '牛奶' },
+          { char: 'ach-Laut', sound: 'Bach', sub: '/x/ (喝)', tip: 'a o u au 后的 ch：喉咙里的“喝”', sample: 'Buch', sampleCn: '书' },
+          { char: 'sch', sound: 'Schule', sub: '/ʃ/ (师)', tip: '像英语 sh', sample: 'Tisch', sampleCn: '桌子' },
+          { char: '词首 sp / st', sound: 'Sport', sub: '/ʃp/ /ʃt/', tip: '词首的 s 读成 sch：“师普 / 师特”', sample: 'Stunde', sampleCn: '小时' },
+          { char: 'z / tz', sound: 'Zeit', sub: '/ts/ (次)', tip: 'z 读“次”，不读英语的 z', sample: 'zehn', sampleCn: '十' },
+          { char: 'w', sound: 'Wasser', sub: '/v/', tip: 'w 读英语的 v', sample: 'Wort', sampleCn: '词' },
+          { char: 'v', sound: 'Vater', sub: '/f/', tip: '德语词里的 v 一般读 f', sample: 'viel', sampleCn: '很多' },
+          { char: 'j', sound: 'ja', sub: '/j/ (呀)', tip: 'j 读“呀”的声母，像英语 y', sample: 'Jahr', sampleCn: '年' },
+          { char: '元音前的 s', sound: 'Sonne', sub: '/z/', tip: '元音前的 s 读 z（带声）', sample: 'sagen', sampleCn: '说' },
+          { char: '词尾 b d g', sound: 'Tag', sub: '读 p t k', tip: '词尾的 b、d、g 变清音：Tag 读“塔克”', sample: 'Hund', sampleCn: '狗' },
+          { char: 'r', sound: 'rot', sub: '喉音 / 词尾读“啊”', tip: '元音前是喉咙里的小舌音；词尾 -r、-er 读轻“啊”', sample: 'hier', sampleCn: '这里' },
+          { char: 'h / -ig', sound: 'gehen', sub: '元音后 h 不读', tip: '元音后的 h 只表示长音；词尾 -ig 读“衣希”', sample: 'zwanzig', sampleCn: '二十' }
+        ]
+      }
+    ],
+    soundClusters: [
+      {
+        title: "🎯 1. 英语秒变德语：「-ung」家族 (对应英文 -ing / -tion)",
+        rule: "动词词干加 -ung 就变成名词，全都是阴性（die），重音在前面：",
+        words: [
+          { w: "Zeitung", pron: "TSAI-tung", cn: "报纸" },
+          { w: "Wohnung", pron: "VOH-nung", cn: "公寓" },
+          { w: "Meinung", pron: "MAI-nung", cn: "意见" },
+          { w: "Rechnung", pron: "REÇ-nung", cn: "账单" },
+          { w: "Übung", pron: "Ü-bung", cn: "练习" }
+        ]
+      },
+      {
+        title: "🎯 2. 「ei」读爱、「ie」读衣",
+        rule: "最常见的错误：ei 读“爱”，ie 读长“衣”。记法：读第二个字母的英文字母名：",
+        words: [
+          { w: "mein", pron: "MAIN", cn: "我的" },
+          { w: "Bein", pron: "BAIN", cn: "腿" },
+          { w: "Biene", pron: "BII-nə", cn: "蜜蜂" },
+          { w: "Brief", pron: "BRIIF", cn: "信" },
+          { w: "Zeit", pron: "TSAIT", cn: "时间" }
+        ]
+      },
+      {
+        title: "🎯 3. 「ich / ach」两种 ch",
+        rule: "a o u au 后面的 ch 是喉咙里的“喝”，其他位置是舌面的“希”：",
+        words: [
+          { w: "ich", pron: "IÇ", cn: "我" },
+          { w: "nicht", pron: "NIÇT", cn: "不" },
+          { w: "Nacht", pron: "NAXT", cn: "夜晚" },
+          { w: "auch", pron: "AUX", cn: "也" },
+          { w: "Küche", pron: "KÜ-çə", cn: "厨房" }
+        ]
+      },
+      {
+        title: "🎯 4. 词首 st / sp 读「师特 / 师普」",
+        rule: "词首（和复合词的每一节开头）的 st、sp，s 读成 sch：",
+        words: [
+          { w: "Stadt", pron: "SHTAT", cn: "城市" },
+          { w: "Straße", pron: "SHTRA-sə", cn: "街道" },
+          { w: "sprechen", pron: "SHPRE-çən", cn: "说" },
+          { w: "spielen", pron: "SHPII-lən", cn: "玩" },
+          { w: "verstehen", pron: "fer-SHTEE-ən", cn: "理解" }
+        ]
+      },
+      {
+        title: "🎯 5. 「-chen」小词家族 (都是中性 das)",
+        rule: "加 -chen 表示“小”，元音常常变音，名词一律是中性：",
+        words: [
+          { w: "Mädchen", pron: "MÄT-çən", cn: "女孩" },
+          { w: "Brötchen", pron: "BRÖT-çən", cn: "小面包" },
+          { w: "Häuschen", pron: "HOIS-çən", cn: "小房子" },
+          { w: "Kätzchen", pron: "KETS-çən", cn: "小猫" },
+          { w: "bisschen", pron: "BIS-çən", cn: "一点儿" }
+        ]
+      },
+      {
+        title: "🎯 6. 词尾「-er」读轻「啊」",
+        rule: "词尾的 -er 不卷舌，读成很轻的“啊”：",
+        words: [
+          { w: "Vater", pron: "FAA-tɐ", cn: "爸爸" },
+          { w: "Mutter", pron: "MU-tɐ", cn: "妈妈" },
+          { w: "Wasser", pron: "VA-sɐ", cn: "水" },
+          { w: "Lehrer", pron: "LEE-rɐ", cn: "老师" },
+          { w: "aber", pron: "AA-bɐ", cn: "但是" }
+        ]
+      },
+      {
+        title: "🎯 7. 动词原形：「-en」结尾",
+        rule: "德语动词原形几乎都以 -en 结尾，e 读得很轻，重音在前面的词干：",
+        words: [
+          { w: "machen", pron: "MA-xən", cn: "做" },
+          { w: "kaufen", pron: "KAU-fən", cn: "买" },
+          { w: "essen", pron: "E-sən", cn: "吃" },
+          { w: "trinken", pron: "TRIN-kən", cn: "喝" },
+          { w: "schlafen", pron: "SHLAA-fən", cn: "睡觉" }
+        ]
+      },
+      {
+        title: "🎯 8. 英语秒变德语：「-tät」家族 (对应英文 -ty)",
+        rule: "英文 -ty 结尾的名词，德语常变成 -tät（阴性），重音在最后：",
+        words: [
+          { w: "Universität", pron: "u-ni-ver-si-TÄT", cn: "university (大学)" },
+          { w: "Qualität", pron: "kva-li-TÄT", cn: "quality (质量)" },
+          { w: "Realität", pron: "re-a-li-TÄT", cn: "reality (现实)" },
+          { w: "Nationalität", pron: "na-tsjo-na-li-TÄT", cn: "nationality (国籍)" },
+          { w: "Aktivität", pron: "ak-ti-vi-TÄT", cn: "activity (活动)" }
+        ]
+      }
+    ],
+    rules: [
+      { title: "长音和短音", desc: "元音后面只跟一个辅音、写了 h 或双写元音，一般读长音（Name、Bahn、Tee）；跟两个辅音一般读短音（Mann、Bett）。" },
+      { title: "ei 读爱，ie 读衣", desc: "mein（我的）读“迈恩”，Biene（蜜蜂）读“比呢”。看第二个字母：ei 看 i（英文字母名“爱”），ie 看 e（英文字母名“衣”）。" },
+      { title: "w 读 v，v 读 f，z 读 ts", desc: "Wasser 读“瓦色”，Vater 读“发特”，Zeit 读“蔡特”。这三个和英语最容易混。" },
+      { title: "名词大写，词尾变清音", desc: "所有名词第一个字母都大写（der Tisch）；词尾的 b d g 读成 p t k（Tag 读“塔克”）。" }
+    ],
+    minimalPairs: [
+      {
+        tag: "1. 短 a vs 长 a",
+        w1: "Stadt",
+        ipa1: "/ʃtat/ (城市 - 短)",
+        w2: "Staat",
+        ipa2: "/ʃtaːt/ (国家 - 长)",
+        tip: "双写的 aa 读长音。长短不同就是两个词。",
+        sentence: "Berlin ist eine Stadt in einem großen Staat.",
+        sentenceCn: "柏林是一个大国里的一座城市。"
+      },
+      {
+        tag: "2. u vs ü",
+        w1: "Mutter",
+        ipa1: "/ˈmʊtɐ/ (妈妈 - 圆唇“乌”)",
+        w2: "Mütter",
+        ipa2: "/ˈmʏtɐ/ (妈妈们 - 圆唇“迂”)",
+        tip: "加两点就从“乌”变成“迂”，这里还从单数变成了复数。",
+        sentence: "Meine Mutter spricht mit anderen Müttern.",
+        sentenceCn: "我妈妈在和其他妈妈们说话。"
+      },
+      {
+        tag: "3. ich-Laut vs ach-Laut",
+        w1: "Kirche",
+        ipa1: "/ˈkɪʁçə/ (教堂 - 舌面“希”)",
+        w2: "Kuchen",
+        ipa2: "/ˈkuːxn̩/ (蛋糕 - 喉咙“喝”)",
+        tip: "i e 后面的 ch 轻、靠前；a o u 后面的 ch 重、靠后。",
+        sentence: "Nach der Kirche essen wir Kuchen.",
+        sentenceCn: "从教堂出来以后我们吃蛋糕。"
+      },
+      {
+        tag: "4. ei vs ie",
+        w1: "Wein",
+        ipa1: "/vaɪn/ (葡萄酒 - “爱”)",
+        w2: "Wien",
+        ipa2: "/viːn/ (维也纳 - “衣”)",
+        tip: "字母顺序一反，读音完全不同。",
+        sentence: "In Wien trinken wir Wein.",
+        sentenceCn: "在维也纳我们喝葡萄酒。"
+      },
+      {
+        tag: "5. 短 o vs 长 o / ö",
+        w1: "schon",
+        ipa1: "/ʃoːn/ (已经 - 长“哦”)",
+        w2: "schön",
+        ipa2: "/ʃøːn/ (漂亮 - 圆唇“诶”)",
+        tip: "两点让嘴唇圆着、舌头却往前，说“诶”。",
+        sentence: "Das Wetter ist schon schön.",
+        sentenceCn: "天气已经很好了。"
+      }
+    ],
+    legoWords: {
+      verbs: [
+        { w: "gebe", pron: "/ˈɡeːbə/", cn: "我给 (geben)" },
+        { w: "möchte", pron: "/ˈmœçtə/", cn: "我想要" },
+        { w: "brauche", pron: "/ˈbʁaʊxə/", cn: "我需要" },
+        { w: "habe", pron: "/ˈhaːbə/", cn: "我有" },
+        { w: "werde", pron: "/ˈveːɐdə/", cn: "我将要" },
+        { w: "kann", pron: "/kan/", cn: "我能 / 可以" },
+        { w: "muss", pron: "/mʊs/", cn: "我必须" },
+        { w: "kaufen", pron: "/ˈkaʊfn̩/", cn: "买 (原形)" },
+        { w: "essen", pron: "/ˈɛsn̩/", cn: "吃 (原形)" },
+        { w: "schicken", pron: "/ˈʃɪkn̩/", cn: "发送 (原形)" },
+        { w: "wissen", pron: "/ˈvɪsn̩/", cn: "知道 (原形)" },
+        { w: "helfen", pron: "/ˈhɛlfn̩/", cn: "帮助 (原形)" }
+      ],
+      nouns: [
+        { w: "das Geld", pron: "/ɡɛlt/", cn: "钱 (中)" },
+        { w: "das Wasser", pron: "/ˈvasɐ/", cn: "水 (中)" },
+        { w: "die Fahrkarte", pron: "/ˈfaːɐkaʁtə/", cn: "车票 (阴)" },
+        { w: "das Hotel", pron: "/hoˈtɛl/", cn: "酒店 (中)" },
+        { w: "die Toilette", pron: "/toaˈlɛtə/", cn: "洗手间 (阴)" },
+        { w: "der Bericht", pron: "/bəˈʁɪçt/", cn: "报告 (阳)" },
+        { w: "der Kunde", pron: "/ˈkʊndə/", cn: "客户 (阳)" },
+        { w: "der Bahnhof", pron: "/ˈbaːnhoːf/", cn: "火车站 (阳)" },
+        { w: "die Rechnung", pron: "/ˈʁɛçnʊŋ/", cn: "账单 (阴)" },
+        { w: "die Hilfe", pron: "/ˈhɪlfə/", cn: "帮助 (阴)" },
+        { w: "heute", pron: "/ˈhɔʏtə/", cn: "今天" },
+        { w: "morgen", pron: "/ˈmɔʁɡn̩/", cn: "明天" }
+      ],
+      modifiers: [
+        { w: "gut", pron: "/ɡuːt/", cn: "好的" },
+        { w: "fertig", pron: "/ˈfɛʁtɪç/", cn: "准备好的 / 完成的" },
+        { w: "teuer", pron: "/ˈtɔʏɐ/", cn: "昂贵的" },
+        { w: "billig", pron: "/ˈbɪlɪç/", cn: "便宜的" },
+        { w: "kostenlos", pron: "/ˈkɔstn̩loːs/", cn: "免费的" },
+        { w: "dringend", pron: "/ˈdʁɪŋənt/", cn: "紧急的" },
+        { w: "sehr", pron: "/zeːɐ/", cn: "非常 / 很" },
+        { w: "jetzt", pron: "/jɛtst/", cn: "现在" },
+        { w: "hier", pron: "/hiːɐ/", cn: "这里" },
+        { w: "wo?", pron: "/voː/", cn: "在哪里？" },
+        { w: "weil", pron: "/vaɪl/", cn: "因为" },
+        { w: "aber", pron: "/ˈaːbɐ/", cn: "但是" }
+      ]
+    }
   }
 };

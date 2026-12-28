@@ -1,0 +1,102 @@
+das Restaurant||餐厅
+das Café||咖啡馆
+die Bar||酒吧
+das Fast Food||快餐
+die Bäckerei||面包店
+der Imbissstand||小吃摊
+die Kantine||食堂
+die Speisekarte||菜单
+das Gericht||菜 / 盘子
+die Vorspeise||前菜
+das Hauptgericht||主菜
+das Tagesgericht||今日套餐
+das Menü||套餐
+die Spezialität||招牌菜
+die Bestellung||订单
+der Tisch||桌子
+der Platz||座位
+die Reservierung||预订
+ein Tisch für zwei||两人桌
+die Kellnerin||女服务员
+der Küchenchef||主厨
+die Rechnung||账单
+das Trinkgeld||小费
+die Quittung||收据
+das Bargeld||现金
+die Karte||卡
+zum Mitnehmen||外带
+zum Essen hier||堂食
+die Lieferung||外卖配送
+die Gabel||叉子
+das Messer||刀
+der Löffel||勺子
+die Stäbchen||筷子
+der Teller||平盘
+die Schüssel||碗
+die Serviette||餐巾纸
+der Strohhalm||吸管
+das Tablett||托盘
+der Zahnstocher||牙签
+das Heißgetränk||热饮
+das Kaltgetränk||冷饮
+mit Eis||加冰
+ohne Eis||去冰
+mit Milch||加奶
+ohne Zucker||无糖
+der schwarze Kaffee||黑咖啡
+der Milchkaffee||拿铁
+das Leitungswasser||自来水
+das Sprudelwasser||气泡水
+das stille Wasser||无气水
+der Rotwein||红葡萄酒
+der Weißwein||白葡萄酒
+das Bier vom Fass||生啤
+der Cocktail||鸡尾酒
+der Whisky||威士忌
+das alkoholfreie Getränk||软饮料
+die Nachfüllung||续杯
+groß (Portion)||大份
+mittel||中份
+klein (Portion)||小份
+extra||加量的
+die halbe Portion||半份
+blutig||三分熟
+medium||五分熟
+durchgebraten||全熟
+die Allergie||过敏
+glutenfrei||无麸质
+vegan||纯素的
+die Empfehlung||推荐
+der Raucherbereich||吸烟区
+Nichtraucher||禁烟
+die Terrasse||露台座位
+die Theke||吧台
+die Küche||厨房
+geöffnet||营业中
+geschlossen||已关门
+die Öffnungszeiten||营业时间
+ausgebucht||客满
+die Warteliste||等位名单
+die Happy Hour||优惠时段
+der Trinkspruch||祝酒
+der Kater||宿醉
+betrunken||喝醉的
+die Rechnung teilen||分摊账单
+ich lade dich ein||我请客
+stimmt so||不用找了
+der Supermarkt||超市
+der Kiosk||便利店
+die Kasse||收银台
+die Plastiktüte||塑料袋
+die Mikrowelle||微波炉
+das Fertiggericht||即食餐
+die Konserve||罐头食品
+die Instantnudeln||方便面
+der Kaugummi||口香糖
+die Zigarette||香烟
+das Feuerzeug||打火机
+die Zeitung||报纸
+die Zeitschrift||杂志
+die Briefmarke||邮票
+der Geldautomat||取款机
+die Toilette||洗手间

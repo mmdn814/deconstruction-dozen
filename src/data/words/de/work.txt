@@ -1,0 +1,128 @@
+die Stelle||工作（职位）
+die Arbeit||工作
+die Karriere||职业生涯
+der Beruf||职业
+der Arbeitsplatz||工作场所
+die Zentrale||总部
+die Filiale||分公司
+die Abteilung||部门
+der Vertrieb||销售
+das Marketing||市场营销
+die Personalabteilung||人力资源
+die Buchhaltung||会计
+der Angestellte||员工
+der Arbeitgeber||雇主
+der Kollege||同事
+der Manager||经理
+der Direktor||总监 / 主任
+der Sekretär||秘书
+der Assistent||助理
+der Praktikant||实习生
+das Team||团队
+der Geschäftskunde||客户
+der Lieferant||供应商
+der Teilzeitjob||兼职
+Vollzeit||全职
+die Besprechung||会议
+die Konferenz||大会
+die Präsentation||演示
+das Projekt||项目
+die Aufgabe||任务
+das Dokument||文件
+der Bericht||报告
+der Vorschlag||提案
+der Plan||计划
+die Strategie||策略
+die Zielsetzung||目标
+das Ergebnis||结果
+die Ursache||原因
+das Problem||问题
+die Lösung||解决办法
+die Entscheidung||决定
+die Meinung||意见
+die Idee||主意
+der Fortschritt||进展
+die Situation||情况
+der Terminkalender||日程
+die Schicht||班次
+die Überstunden||加班
+die Dienstreise||出差
+der freie Tag||休息日
+der Urlaub||请假
+der Arbeitsweg||通勤
+das Homeoffice||远程办公
+das Vorstellungsgespräch||面试
+der Lebenslauf||简历
+die Bewerbung||申请
+die Einstellung||招聘
+die Schulung||培训
+die Erfahrung||经验
+die Fähigkeit||技能
+die Kompetenz||能力
+die Verantwortung||责任
+die Rolle||角色
+die Position||职位
+die Beförderung||升职
+die Gehaltserhöhung||加薪
+der Bonus||奖金
+die Vergütung||薪水
+der Ruhestand||退休
+die Arbeitslosigkeit||失业
+die Kündigung||辞职
+die Entlassung||解雇
+der Streik||罢工
+die Gewerkschaft||工会
+die Unterschrift||签名
+die Kopie||复印件
+die Akte||文件 / 档案
+die Daten||数据
+die E-Mail||电子邮件
+der Anhang||附件
+der Anruf||电话
+die Nachricht||留言 / 消息
+eilig||紧急的
+das Geschäft||生意
+die Industrie||产业
+die Wirtschaft||经济
+der Handel||贸易
+der Export||出口
+der Import||进口
+die Produktion||生产
+die Entwicklung||开发
+die Technologie||技术
+der Wettbewerb||竞争
+der Erfolg||成功
+der Misserfolg||失败
+der Vorteil||优势
+der Nachteil||劣势
+die Chance||机会
+das Risiko||风险
+die Mühe||努力
+einstellen||雇用
+entlassen||解雇
+kündigen||辞职
+in Rente gehen||退休
+sich bewerben||申请
+unterschreiben||签字
+drucken||打印
+kopieren||复印
+eine E-Mail schreiben||发邮件
+an einer Besprechung teilnehmen||开会
+zuständig sein||负责
+Überstunden machen||加班
+eine Pause machen||休息一下
+verhandeln||谈判
+investieren||投资
+produzieren||生产
+auf den Markt bringen||推出
+einen Termin vereinbaren||安排
+der Liefertermin||交付期限
+das Projektbudget||项目预算
+der Kostenvoranschlag||报价
+die Vereinbarung||协议
+der Geschäftspartner||合伙人
+der Aktionär||股东
+die Kundenzufriedenheit||客户满意度
+die Arbeitsbelastung||工作量
+die Leistung||业绩
+das Feedback||反馈

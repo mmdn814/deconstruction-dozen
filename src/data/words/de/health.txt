@@ -1,0 +1,81 @@
+die Krankheit||疾病
+die Erkältung||感冒
+die Grippe||流感
+das Fieber||发烧
+der Husten||咳嗽
+das Niesen||喷嚏
+die Kopfschmerzen||头痛
+die Bauchschmerzen||胃痛
+die Zahnschmerzen||牙痛
+die Halsschmerzen||喉咙痛
+der Durchfall||腹泻
+die Übelkeit||恶心
+der Schwindel||头晕
+die Verletzung||受伤
+die Wunde||伤口
+die Verbrennung||烧伤
+der Knochenbruch||骨折
+die allergische Reaktion||过敏反应
+das Virus||病毒
+die Infektion||感染
+das Symptom||症状
+der Gesundheitszustand||身体状况
+der Blutdruck||血压
+das Fieberthermometer||体温计
+der Gesundheitscheck||体检
+die Untersuchung||检查
+das Röntgenbild||X 光
+die Spritze||打针
+die Operation||手术
+die Behandlung||治疗
+die Vorbeugung||预防
+die Impfung||疫苗
+das Medikament||药
+die Tablette||药片
+das Schmerzmittel||止痛药
+das Antibiotikum||抗生素
+die Salbe||药膏
+der Verband||绷带
+das Pflaster||创可贴
+das Rezept (Arzt)||处方
+die Nebenwirkung||副作用
+die Dosis||剂量
+die Krankenversicherung||医疗保险
+der Notfall||紧急情况
+die Notaufnahme||急诊
+der Krankenwagen||救护车
+der Patient||病人
+der Zahnarzt||牙医
+der Chirurg||外科医生
+der Apotheker||药剂师
+das Wartezimmer||候诊室
+der Arzttermin||就诊预约
+die Schwangerschaft||怀孕
+die Behinderung||残疾
+das Leben||生命 / 生活
+der Tod||死亡
+der Krebs||癌症
+der Diabetes||糖尿病
+die Depression||抑郁症
+die Schlaflosigkeit||失眠
+die Erschöpfung||疲劳
+die Ernährung||饮食
+das Vitamin||维生素
+die Bewegung||锻炼
+der Schlaf||睡眠
+krank werden||生病
+sich erkälten||感冒
+husten||咳嗽
+niesen||打喷嚏
+sich übergeben||呕吐
+bluten||流血
+anschwellen||肿
+sich erholen||康复
+heilen||治愈
+Medizin nehmen||吃药
+zum Arzt gehen||看医生
+im Krankenhaus liegen||住院
+abnehmen||减肥
+zunehmen||发胖
+schwindlig sein||头晕
+es tut hier weh||我这里疼

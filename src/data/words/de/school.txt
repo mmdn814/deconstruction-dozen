@@ -1,0 +1,113 @@
+das Lernen||学习
+die Bildung||教育
+der Kindergarten||幼儿园
+die Grundschule||小学
+die weiterführende Schule||中学
+die Hochschule||学院
+die Sprachschule||语言学校
+das Klassenzimmer||教室
+der Unterricht||课
+die Lektion||一课
+der Kurs||课程
+die Hausaufgaben||作业
+die Prüfung||考试
+der Test||小测验
+die Note||成绩
+die Punktzahl||分数
+bestehen||及格
+durchfallen||不及格
+die Frage||问题
+die Antwort||答案
+die Übungsaufgabe||练习题
+die Wiederholung||复习
+die Forschung||研究
+die Doktorarbeit||论文
+der Aufsatz||短文
+der Abschluss||毕业
+der akademische Grad||学位
+das Diplom||文凭
+das Stipendium||奖学金
+die Studiengebühr||学费
+der Austauschschüler||交换生
+der Schüler||学生（中小学）
+der Professor||教授
+der Schulleiter||校长
+das Semester||学期
+das Schuljahr||学年
+der Stundenplan||课程表
+die Anwesenheit||出勤
+das Fehlen||缺席
+das Lehrbuch||教科书
+das Wörterbuch||词典
+das Buch||书
+der Roman||小说
+der Comic||漫画
+die Seite||页
+das Kapitel||章
+der Satz||句子
+der Absatz||段落
+der Text||文本
+die Grammatik||语法
+der Wortschatz||词汇
+das Wort||单词
+der Buchstabe||字母
+das Alphabet||字母表
+die Sprache||语言
+die Bedeutung||意思
+die Aussprache||发音
+der Akzent||口音 / 重音
+die Rechtschreibung||拼写
+das Gespräch||对话
+der Schulaufsatz||作文
+die Übersetzung||翻译
+der Dolmetscher||口译员
+der Dialekt||方言
+Englisch||英语
+Spanisch||西班牙语
+Chinesisch||中文
+Japanisch||日语
+die Fremdsprache||外语
+die Muttersprache||母语
+das Fach||科目
+die Mathematik||数学
+die Naturwissenschaft||科学
+die Physik||物理
+die Chemie||化学
+die Biologie||生物
+Geschichte (Fach)||历史
+die Erdkunde||地理
+die Literatur||文学
+die Kunst||艺术
+die Musik||音乐
+der Sportunterricht||体育
+die Kultur||文化
+das Wissen||知识
+die Information||信息
+die Erklärung||解释
+das Beispiel||例子
+der Inhalt||内容
+die Methode||方法
+der Grund||理由
+der Zweck||目的
+die Theorie||理论
+das Niveau||水平
+der Anfänger||初学者
+Mittelstufe||中级
+fortgeschritten||高级
+die Tafel||黑板
+die Kreide||粉笔
+das Lineal||尺子
+der Schulranzen||书包
+die Pause||课间休息
+die AG||社团
+eine Prüfung schreiben||参加考试
+Notizen machen||记笔记
+auswendig lernen||背诵
+den Stoff wiederholen||复习
+den Abschluss machen||毕业
+sich einschreiben||注册入学
+schwänzen||逃课
+sich melden||举手
+nachschlagen||查阅
+unterstreichen||划线
+zusammenfassen||总结

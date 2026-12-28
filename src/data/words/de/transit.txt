@@ -1,0 +1,105 @@
+der Bahnhof||车站
+der Zug||火车
+die U-Bahn||地铁
+der ICE||高铁
+der Bus||公交车
+der Reisebus||长途客车
+die Straßenbahn||有轨电车
+das Taxi||出租车
+das Auto||汽车
+das Fahrrad||自行车
+das Motorrad||摩托车
+der Lkw||卡车
+das Flugzeug||飞机
+das Schiff||船
+die Fähre||渡轮
+der Flughafen||机场
+der Hafen (Schiffe)||港口
+die Bushaltestelle||公交站
+der Bahnsteig||站台
+das Gleis||轨道 / 站台号
+die Fahrkarte||车票
+der Fahrkartenschalter||售票处
+der Fahrkartenautomat||售票机
+einfache Fahrt||单程
+hin und zurück||往返
+die Monatskarte||月票 / 通票
+der Fahrpreis||车费
+der reservierte Platz||对号座
+der Fensterplatz||靠窗座
+der Gangplatz||靠过道座
+erste Klasse||头等舱
+der Zugfahrplan||时刻表
+die Abfahrt||出发
+die Ankunft||到达
+die Verspätung||延误
+der Ausfall||取消
+das Umsteigen||换乘
+die Linie||线路
+die Route||路线
+die Richtung||方向
+das Ziel||目的地
+das Terminal||航站楼 / 终点站
+die nächste Haltestelle||下一站
+der letzte Zug||末班车
+die Hauptverkehrszeit||高峰时段
+der Fahrgast||乘客
+der Kontrolleur||检票员
+der Pilot||飞行员
+der Flug||航班
+das Boarding||登机
+die Bordkarte||登机牌
+das Gate||登机口
+der Reisepass||护照
+das Visum||签证
+der Zoll||海关
+die Passkontrolle||入境检查
+die Gepäckausgabe||行李提取
+das Handgepäck||随身行李
+der Koffer||行李箱
+der Rucksack||背包
+das Schließfach||储物柜
+das Fundbüro||失物招领
+die Landstraße||公路
+die Straße||街道
+die Allee||大道
+die Autobahn||高速公路
+die Kreuzung||十字路口
+die Ampel||红绿灯
+der Zebrastreifen||人行横道
+die Ecke||拐角
+die Brücke||桥
+der Tunnel||隧道
+der Gehweg||人行道
+der Parkplatz||停车场
+die Tankstelle||加油站
+die Landkarte||地图
+der Norden||北
+der Süden||南
+der Osten||东
+der Westen||西
+geradeaus||一直往前
+links abbiegen||左转
+rechts abbiegen||右转
+ganz hinten||在尽头
+die Abkürzung||近路
+unterwegs||在路上
+der Verkehr||交通
+der Stau||堵车
+der Unfall||事故
+der Führerschein||驾照
+der Sicherheitsgurt||安全带
+der Mietwagen||租的车
+das Benzin||汽油
+das Rad||轮子
+der Motor||发动机
+die Bremse||刹车
+der Helm||头盔
+der Fußgänger||行人
+die Geschwindigkeitsbegrenzung||限速
+der Strafzettel||罚款
+wie komme ich zu||怎么去…
+ist es weit||远吗
+ins Auto steigen||上车
+ein Taxi nehmen||打车
+den Bus verpassen||错过公交

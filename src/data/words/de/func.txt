@@ -1,0 +1,147 @@
+ich||我
+du||你
+er||他
+sie||她
+es||它（物）
+wir||我们
+sie (Plural)||他们
+ihr||你们
+mich||我（宾格）
+ihn||他（宾格）
+sie (Akkusativ)||她（宾格）
+uns||我们（宾格）
+sie (Akkusativ Plural)||他们（宾格）
+mein||我的
+dein||你的
+sein / ihr||他的 / 她的
+unser||我们的
+ihr (Plural)||他们的
+meiner||我的（东西）
+deiner||你的（东西）
+ich selbst||我自己
+alle||大家
+jemand||某人
+niemand||没有人
+etwas||某物
+nichts||什么都没有
+alles||一切
+irgendetwas||任何东西
+dies||这个
+das (Demonstrativ)||那个
+diese||这些
+jene||那些
+hier||这里
+da||那里
+dort||那边
+irgendwo||某处
+überall||到处
+nirgendwo||哪里都不
+was||什么
+wer||谁
+wo||哪里
+wann||什么时候
+warum||为什么
+wie||怎么
+welcher||哪个
+wessen||谁的
+wie viel||多少
+wie viele||多少个
+der / die / das||定冠词（那个）
+ein / eine||不定冠词（一个）
+einige||一些
+irgendein||任何
+jeder||每个
+jeder Einzelne||每一个
+alle beide||两个都
+der ganze||全部的
+andere||其他的
+noch ein||另一个
+derselbe||同样的
+solch||这样的
+und||和
+oder||或者
+aber||但是
+weil||因为
+deshalb||所以
+wenn||如果
+als||当…的时候
+während||当… / 而
+obwohl||虽然
+als (Vergleich)||比
+wie (Vergleich)||像 / 作为
+dass||…这件事（连接句子）
+dann||那么 / 然后
+auch||也
+außerdem||也 / 而且
+auch nicht||也不
+nicht||不
+nie||从不
+nur||只
+eben||刚刚 / 只是
+sogar||甚至
+noch||仍然
+schon||已经
+immer noch||还
+wieder||又 / 再
+in||在…里
+auf||在…上
+an||在（某点）
+zu||往
+ab||从
+von||…的
+mit||和 / 用
+ohne||没有
+für||为了 / 给
+per||由 / 乘
+bezüglich||关于
+zwischen||在…之间
+inmitten||在…当中
+bevor||在…之前
+nach||在…之后
+im Laufe von||在…期间
+bis||直到
+seit||自从
+gegen||反对 / 靠着
+durch||穿过
+gegenüber||横过 / 在对面
+hinein in||进入…里面
+aus||从…出来
+nach oben||向上
+nach unten||向下
+oberhalb||在…上方
+unter||在…下面
+nahe bei||靠近
+weit von||离…远
+neben||在…旁边
+vor (Ort)||在…前面
+hinter||在…后面
+drinnen||里面
+draußen||外面
+um … herum||在…周围
+entlang||沿着
+in Richtung||朝着
+gemäß||根据
+statt||代替
+wegen||由于
+sein||是
+sich befinden||在 / 处于
+haben||有
+machen||做
+können||能
+müssen||必须
+wollen||想要
+brauchen||需要
+es gibt||有（存在）
+das Ding||东西 / 事情
+die Art und Weise||方式
+der Ort||地方
+der Teil||部分
+die Art||种类
+die Seite (Richtung)||边
+die Spitze||顶部
+das untere Ende||底部
+die Mitte||中间
+die Vorderseite||前面
+die Rückseite||后面
+links||左
+rechts||右

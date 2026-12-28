@@ -57,6 +57,16 @@ export const LANGUAGE_CONFIG = {
     name: '葡萄牙语',
     flag: '🇧🇷',
     title: 'Português'
+  },
+  // 德语（建设中）：目前只有发音和单词，讲解只写了中文，所以只给中文母语开放
+  de: {
+    code: 'de',
+    speechLang: 'de-DE',
+    name: '德语',
+    flag: '🇩🇪',
+    title: 'Deutsch',
+    natives: ['zh'],
+    tabs: ['zero', 'words']
   }
 };
 /** 某个母语能不能学这门语言（没写 natives 的语言所有母语都能学） */
@@ -302,7 +312,7 @@ export const getWordAudioUrl = (word, langCode = 'en') => {
     return KANA_AUDIO_MAP[clean];
   }
 
-  if (!['en', 'ja', 'es', 'pt'].includes(shortLang)) return null;
+  if (!['en', 'ja', 'es', 'pt', 'de'].includes(shortLang)) return null;
   const file = wordAudioIndex[shortLang]?.[clean];
   if (!file) return null;
   return resolveAudioUrl(`audio/words/${shortLang}/${file}`);
@@ -425,6 +435,10 @@ export const detectLang = (text, fallbackLang = 'en-US') => {
     return 'ja-JP';
   }
   // 葡语：学葡语时一律按葡语读（葡语也有 á é ó，不能当成西语）；ã õ ç 只有葡语有
+  // 德语：学德语时一律按德语读；ä ö ü ß 只有德语有
+  if ((fallbackLang && fallbackLang.toLowerCase().startsWith('de')) || /[äöüßÄÖÜ]/.test(str)) {
+    return 'de-DE';
+  }
   if ((fallbackLang && fallbackLang.toLowerCase().startsWith('pt')) || /[ãõçÃÕÇ]/.test(str)) {
     return 'pt-BR';
   }
