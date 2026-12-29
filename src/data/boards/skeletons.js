@@ -116,10 +116,10 @@ const S1 = {
     },
     {
       add: { zh: '加上「大学的」：大学の 放在 学生 前面', en: 'Add "university": 大学の goes before 学生', es: 'Añade «de la universidad»: 大学の va antes de 学生' },
-      base: `${R('私', 'わたし')}は${R('学生', 'がくせい')}です。`,
-      good: `${R('私', 'わたし')}は${R('大学', 'だいがく')}の${R('学生', 'がくせい')}です。`,
-      bad: [`${R('私', 'わたし')}は${R('学生', 'がくせい')}の${R('大学', 'だいがく')}です。`, `${R('大学', 'だいがく')}は${R('私', 'わたし')}の${R('学生', 'がくせい')}です。`],
-      meaning: { zh: '我是大学生。', en: 'I am a university student.', es: 'Soy estudiante universitario.' }
+      base: `${R('彼', 'かれ')}は${R('学生', 'がくせい')}です。`,
+      good: `${R('彼', 'かれ')}は${R('大学', 'だいがく')}の${R('学生', 'がくせい')}です。`,
+      bad: [`${R('彼', 'かれ')}は${R('学生', 'がくせい')}の${R('大学', 'だいがく')}です。`, `${R('大学', 'だいがく')}は${R('彼', 'かれ')}の${R('学生', 'がくせい')}です。`],
+      meaning: { zh: '他是大学生。', en: 'He is a university student.', es: 'Él es estudiante universitario.' }
     },
     {
       add: { zh: '加上「日语的」：日本語の 放在 先生 前面', en: 'Add "Japanese (subject)": 日本語の goes before 先生', es: 'Añade «de japonés»: 日本語の va antes de 先生' },
@@ -213,10 +213,10 @@ const S7 = {
     },
     {
       add: { zh: '加上「大学的」', en: 'Add "university"', es: 'Añade «de la universidad»' },
-      base: `あなたは${R('学生', 'がくせい')}ですか？`,
-      good: `あなたは${R('大学', 'だいがく')}の${R('学生', 'がくせい')}ですか？`,
-      bad: [`あなたは${R('学生', 'がくせい')}の${R('大学', 'だいがく')}ですか？`, `${R('大学', 'だいがく')}はあなたの${R('学生', 'がくせい')}ですか？`],
-      meaning: { zh: '你是大学生吗？', en: 'Are you a university student?', es: '¿Eres estudiante universitario?' }
+      base: `${R('彼女', 'かのじょ')}は${R('学生', 'がくせい')}ですか？`,
+      good: `${R('彼女', 'かのじょ')}は${R('大学', 'だいがく')}の${R('学生', 'がくせい')}ですか？`,
+      bad: [`${R('彼女', 'かのじょ')}は${R('学生', 'がくせい')}の${R('大学', 'だいがく')}ですか？`, `${R('大学', 'だいがく')}は${R('彼女', 'かのじょ')}の${R('学生', 'がくせい')}ですか？`],
+      meaning: { zh: '她是大学生吗？', en: 'Is she a university student?', es: '¿Ella es estudiante universitaria?' }
     },
     {
       add: { zh: '换成「那个人」：あの人 做主题', en: 'Use "that person": あの人 as the topic', es: 'Usa «esa persona»: あの人 como tema' },
@@ -341,10 +341,10 @@ const S2 = {
     },
     {
       add: { zh: '问「谁的？」：だれ 放在 の 前面', en: 'Ask "whose?": だれ goes before の', es: 'Pregunta «¿de quién?»: だれ va antes de の' },
-      base: `これは${R('私', 'わたし')}の${R('本', 'ほん')}です。`,
-      good: `これはだれの${R('本', 'ほん')}ですか？`,
-      bad: [`これはだれ${R('本', 'ほん')}のですか？`, `だれはこれの${R('本', 'ほん')}ですか？`],
-      meaning: { zh: '这是谁的书？', en: 'Whose book is this?', es: '¿De quién es este libro?' }
+      base: `これは${R('私', 'わたし')}のかばんです。`,
+      good: `これはだれのかばんですか？`,
+      bad: [`これはだれかばんのですか？`, `だれはこれのかばんですか？`],
+      meaning: { zh: '这是谁的包？', en: 'Whose bag is this?', es: '¿De quién es este bolso?' }
     },
     {
       add: { zh: '问「哪个是你的？」：どれですか', en: 'Ask "which one is yours?": どれですか', es: 'Pregunta «¿cuál es el tuyo?»: どれですか' },
@@ -403,8 +403,8 @@ const SUBJECTS = [
   { id: 'eiga', t: '映画', k: 'えいが', rd: 'eiga', zh: '电影', en: 'the movie', es: 'la película', f: true, adj: ['tanoshii', 'muzukashii'] },
   { id: 'tesuto', t: 'テスト', rd: 'tesuto', zh: '考试', en: 'the test', es: 'el examen', adj: ['muzukashii'] },
   { id: 'raamen', t: 'ラーメン', rd: 'raamen', zh: '拉面', en: 'the ramen', es: 'el ramen', adj: ['oishii', 'yasui', 'takai'] },
-  { id: 'kore', t: 'これ', rd: 'kore', zh: '这个', en: 'this', es: 'esto', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai'] },
-  { id: 'sore', t: 'それ', rd: 'sore', zh: '那个', en: 'that', es: 'eso', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai'] },
+  { id: 'kore', t: 'これ', rd: 'kore', zh: '这个', en: 'this', es: 'esto', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai', 'atarashii', 'furui', 'muzukashii'] },
+  { id: 'sore', t: 'それ', rd: 'sore', zh: '那个', en: 'that', es: 'eso', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai', 'atarashii', 'furui', 'muzukashii'] },
   { id: 'heya', t: '部屋', k: 'へや', rd: 'heya', zh: '房间', en: 'the room', es: 'la habitación', f: true, adj: ['hiroi', 'semai', 'atarashii', 'furui', 'samui', 'atsui'] },
   { id: 'eki', t: '駅', k: 'えき', rd: 'eki', zh: '车站', en: 'the station', es: 'la estación', f: true, adj: ['chikai', 'tooi', 'ookii', 'atarashii', 'furui'] },
   { id: 'shigoto', t: '仕事', k: 'しごと', rd: 'shigoto', zh: '工作', en: 'work', es: 'el trabajo', adj: ['isogashii', 'tanoshii', 'muzukashii'] },

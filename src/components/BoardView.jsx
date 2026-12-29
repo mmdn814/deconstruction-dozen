@@ -29,7 +29,7 @@ import {
   mistakeQuestions,
   qKey,
   MASTER_STREAK,
-  newSession,
+  newSession, markSentence,
   freshQuestions
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
@@ -344,7 +344,7 @@ const TenseExamples = ({ spec, native, lang }) => {
 };
 
 // ---------- 换词造句：看意思，按顺序点积木拼句子；至少造对 N 个不同的句子 ----------
-const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
+const Workshop = ({ sq, native, rng, onDone, lang = 'ja', session = null }) => {
   const { t } = useI18n();
   const def = SKELETONS[sq.skel];
   const forms = def.forms[sq.part];
@@ -355,7 +355,9 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
       const c = def.combo(rng);
       const form = forms[Math.floor(rng() * forms.length)];
       const x = def.make(c, form);
-      if (!done.includes(x.ja) || k === 39) {
+      const plain = String(x.ja).replace(/〔([^|〕]+)\|[^〕]+〕/g, '$1').trim();
+      if ((!done.includes(x.ja) && !session?.sents.has(plain)) || k === 39) {
+        markSentence(session, x.ja);
         const tl = def.tiles(c, form, rng);
         const pool = shuffle(
           [...tl.answer, ...tl.extra].map((text, id) => ({ text, id })),
@@ -476,6 +478,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
   const [writing, setWriting] = useState(null);
+  const [know, setKnow] = useState(false);
   const rng = useMemo(() => seededRng(`${board.id}|${index}|${Date.now()}`), [board.id, index]);
   // v2 棋盘：这一次学习里出过的题不再出，上次学这一格出过的也尽量避开，题目由易到难
   const [session] = useState(() => newSession(seen));
@@ -543,6 +546,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
   return (
     <div className="max-w-xl mx-auto">
       {writing && <KanaDetailModal ch={writing} onClose={() => setWriting(null)} onGrade={onGrade} />}
+      {know && <KnowledgeView board={board} upTo={index} start={index} native={native} onClose={() => setKnow(false)} />}
       <div className="flex items-center justify-between mb-3">
         <div className="flex gap-1 flex-wrap items-center">
           <span className="text-xs font-black text-slate-700 mr-1">
@@ -556,6 +560,9 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
           {review && <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-amber-100 text-amber-700">{t('board.reviewTag')}</span>}
           {revisit && <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-sky-100 text-sky-700">{t('board.revisitTag')}</span>}
         </div>
+        <button type="button" onClick={() => setKnow(true)} className="ml-auto mr-1 px-2 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs font-black shrink-0" data-open-knowledge>
+          📚 {t('knowledge.button')}
+        </button>
         <button type="button" onClick={onExit} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
           <X className="w-4 h-4" />
         </button>
@@ -602,7 +609,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
                 <QuizRunner key={`check-${ci}`} questions={checkQs} scored={false} onDone={afterCard} onAnswer={answerHook} />
               </div>
             )}
-            {page === 'workshop' && <Workshop sq={sq} native={native} rng={rng} onDone={afterCard} lang={board.lang} />}
+            {page === 'workshop' && <Workshop sq={sq} native={native} rng={rng} onDone={afterCard} lang={board.lang} session={board.v2 ? session : null} />}
             {page === 'words' && (
               <div>
                 <p className="text-sm font-bold text-slate-800 mb-2">{t('board.lessonWords', { n: words.length })}</p>
@@ -758,6 +765,116 @@ const MistakeItem = ({ w, mastered = false }) => {
   );
 };
 
+// ---------- 知识点：每一格教的音、单词、句子，随时能打开看（不用答错题才看到） ----------
+const KnowledgeView = ({ board, upTo, start, native, onClose }) => {
+  const { t } = useI18n();
+  const [idx, setIdx] = useState(start);
+  const sq = board.squares[idx];
+  const objectives = useMemo(() => objectivesFor(board, idx, native, t), [board, idx, native, t]);
+  const words = useMemo(() => lessonWords(board, idx, native), [board, idx, native]);
+  const { all: learned, fresh } = useMemo(() => learnedKana(board, idx), [board, idx]);
+  // 句子：用这一格的骨架换词造几个例句（不重复），再加上扩句
+  const sentences = useMemo(() => {
+    const def = sq.skel && SKELETONS[sq.skel];
+    if (!def) return { made: [], expand: [] };
+    const rng = seededRng(`${board.id}|know|${idx}`);
+    const forms = def.forms[sq.part] || Object.values(def.forms).flat();
+    const seen = new Set();
+    const made = [];
+    for (let k = 0; k < 200 && made.length < 8; k++) {
+      const x = def.make(def.combo(rng), forms[k % forms.length]);
+      const text = x.text ?? x.ja;
+      if (seen.has(text)) continue;
+      seen.add(text);
+      made.push({ text, meaning: localized(x.meaning, native) });
+    }
+    const expand = sq.part === 'B' || sq.part === undefined ? def.expansions.map((e) => ({ text: e.good, meaning: localized(e.meaning, native) })) : [];
+    return { made, expand };
+  }, [board.id, idx, sq, native]);
+  const say = (text) => playJa(stripRuby(text), skeletonAudio(text, board.lang));
+  const Sentence = ({ s }) => (
+    <button type="button" onClick={() => say(s.text)} className="w-full text-left rounded-xl border border-slate-200 p-2 flex items-start gap-2" data-know-sentence>
+      <Volume2 className="w-4 h-4 text-blue-500 mt-1 shrink-0" />
+      <span>
+        <span className="block text-base font-bold text-slate-900">
+          <RubyText text={s.text} />
+        </span>
+        <span className="block text-xs text-slate-500">{s.meaning}</span>
+      </span>
+    </button>
+  );
+  const sounds = sq.type === 'kana' ? fresh : sq.type === 'checkpoint' && !sq.scope ? learned : [];
+  return (
+    <div className="fixed inset-0 z-40 bg-black/30 flex justify-center overflow-y-auto p-2 sm:p-6" data-knowledge>
+      <div className="bg-white rounded-2xl w-full max-w-xl h-fit p-3 md:p-4">
+        <div className="flex items-center justify-between mb-2">
+          <p className="text-sm font-black text-slate-900">📚 {t('knowledge.title')}</p>
+          <button type="button" onClick={onClose} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('common.close')}>
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+        <div className="flex flex-wrap gap-1 mb-3">
+          {board.squares.slice(0, upTo + 1).map((s, i) =>
+            s.type === 'coming' ? null : (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setIdx(i)}
+                className={`w-8 h-8 rounded-lg text-xs font-black border ${i === idx ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white text-slate-600 border-slate-200'}`}
+                data-know-square={i + 1}
+              >
+                {i + 1}
+              </button>
+            )
+          )}
+        </div>
+        <h3 className="text-base font-black text-slate-900 mb-2">
+          {t('board.square', { n: idx + 1 })} · {localized(sq.title, native)}
+        </h3>
+        {objectives.length > 0 && <Objectives items={objectives} title={t('board.objectives')} />}
+        {sounds.length > 0 && (
+          <div className="mb-3">
+            <p className="text-xs font-black text-slate-700 mb-1.5">{t('knowledge.sounds')}</p>
+            <KanaTiles kana={sounds} big={sq.type === 'kana'} />
+          </div>
+        )}
+        {words.length > 0 && (
+          <div className="mb-3">
+            <p className="text-xs font-black text-slate-700 mb-1.5">{t('knowledge.words', { n: words.length })}</p>
+            <WordList words={words} />
+          </div>
+        )}
+        {sentences.made.length > 0 && (
+          <div className="mb-3 space-y-1.5">
+            <p className="text-xs font-black text-slate-700">{t('knowledge.sentences')}</p>
+            {sentences.made.map((s) => (
+              <Sentence key={s.text} s={s} />
+            ))}
+          </div>
+        )}
+        {sentences.expand.length > 0 && (
+          <div className="mb-3 space-y-1.5">
+            <p className="text-xs font-black text-slate-700">{t('knowledge.expand')}</p>
+            {sentences.expand.map((s) => (
+              <Sentence key={s.text} s={s} />
+            ))}
+          </div>
+        )}
+        {(sq.cards || []).length > 0 && (
+          <div className="space-y-2">
+            <p className="text-xs font-black text-slate-700">{t('knowledge.points')}</p>
+            {sq.cards.map((card, ci) => (
+              <div key={ci} className="rounded-xl border border-slate-100 bg-slate-50/50 p-2">
+                <ExplainCard card={card} native={native} skel={sq.skel} lang={board.lang} />
+              </div>
+            ))}
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
 const MistakeBook = ({ board, bs, native, zone, onZone, onPractice, onOpenSquare, onExit }) => {
   const { t } = useI18n();
   const [showMastered, setShowMastered] = useState(false);
@@ -892,6 +1009,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
   const [practice, setPractice] = useState(null);
   // 回看：正在看的已过关格子（null 表示在学当前格）
   const [viewIdx, setViewIdx] = useState(null);
+  const [know, setKnow] = useState(false);
   const sq = board.squares[bs.pos];
   // 一章学完：这一区里所有（不是「制作中」的）格子都过关了
   const zoneDone = (z) => zoneSquares(board, z).every(({ i }) => bs.passed?.[i]);
@@ -1121,11 +1239,16 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     );
   }
 
+  const knowUpTo = Math.min(board.squares.length - 1, Math.max(bs.pos, ...Object.keys(bs.passed || {}).map(Number)));
   return (
     <div className="space-y-3">
+      {know && <KnowledgeView board={board} upTo={knowUpTo} start={Math.min(bs.pos, board.squares.length - 1)} native={native} onClose={() => setKnow(false)} />}
       <div className="rounded-2xl border border-slate-200 p-3 md:p-4">
         <div className="flex items-center justify-between gap-2">
           <p className="text-[11px] font-bold text-slate-500">{localized(board.title, native)}</p>
+          <button type="button" onClick={() => setKnow(true)} className="ml-auto shrink-0 px-2.5 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs font-black" data-open-knowledge>
+            📚 {t('knowledge.button')}
+          </button>
           {(wrongList.length > 0 || (bs.mastered || []).length > 0) && (
             <button type="button" onClick={() => openBook()} className="shrink-0 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-xs font-black" data-open-mistakes>
               📕 {t('mistakes.button', { n: wrongList.length })}

@@ -578,7 +578,19 @@ const KIND_RANK = {
   expand: 5
 };
 export const kindRank = (q) => KIND_RANK[q.kind] || 3;
-export const newSession = (seen = []) => ({ keys: new Set(), shows: new Set(), seen: new Set(seen) });
+export const newSession = (seen = []) => ({ keys: new Set(), shows: new Set(), sents: new Set(), seen: new Set(seen) });
+// 题里出现的目标语言句子（题面、正确选项）：去掉振假名标记后比较；太短的（假名、单词）不算句子
+const plainText = (x) => String(x || '').replace(/〔([^|〕]+)\|[^〕]+〕/g, '$1').trim();
+const isSentence = (x) => {
+  const s = plainText(x);
+  return /[\u3040-\u30ff\u4e00-\u9fff]/.test(s) ? s.length >= 5 : s.split(/\s+/).length >= 3;
+};
+export const sentencesOf = (q) => {
+  const right = Array.isArray(q.options) ? q.options[typeof q.answer === 'number' ? q.answer : q.options.indexOf(q.answer)] : null;
+  return [q.show, q.speak, typeof right === 'string' ? right : null].filter((x) => typeof x === 'string' && isSentence(x)).map(plainText);
+};
+/** 把一个句子记进本次学习（换词造句里造过的句子，练和考就不再出） */
+export const markSentence = (session, text) => session?.sents.add(plainText(text));
 /**
  * 从 make() 生成的题里挑出不重复的：保持原来每个目标的题数，重复的题换成同目标的新题。
  * make：每次调用生成一组题（会多调几次来凑备选）。easyFirst：按难度从易到难排。
@@ -586,8 +598,10 @@ export const newSession = (seen = []) => ({ keys: new Set(), shows: new Set(), s
 export const freshQuestions = (session, make, { easyFirst = true, stage = new Set() } = {}) => {
   const target = make();
   const pool = [...target];
-  for (let k = 0; k < 6; k++) pool.push(...make());
+  for (let k = 0; k < 12; k++) pool.push(...make());
+  // 同一个句子在这一格的讲、练、考里只出现一次：骨架相同，换别的词
   const cost = (q) =>
+    sentencesOf(q).filter((s) => session.sents.has(s)).length * 600 +
     (session.keys.has(qKey(q)) ? 1000 : 0) +
     (stage.has(qKey(q)) ? 1000 : 0) +
     (showKey(q) && stage.has(`s:${showKey(q)}`) ? 300 : 0) +
@@ -608,6 +622,7 @@ export const freshQuestions = (session, make, { easyFirst = true, stage = new Se
     const q = best === null ? t : pool[best];
     if (best !== null) used.add(best);
     session.keys.add(qKey(q));
+    sentencesOf(q).forEach((s) => session.sents.add(s));
     stage.add(qKey(q));
     if (showKey(q)) {
       session.shows.add(showKey(q));
