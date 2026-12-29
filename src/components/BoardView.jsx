@@ -189,11 +189,12 @@ const KanaTiles = ({ kana, big = true }) => {
 };
 
 // ---------- 练 / 考：选择题 ----------
-export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
+export const QuizRunner = ({ questions, scored, onDone, onAnswer, start = null, onProgress }) => {
   const { t } = useI18n();
-  const [i, setI] = useState(0);
+  // start：中途关掉后接着做（从下一道没答的题开始）
+  const [i, setI] = useState(start?.i || 0);
   const [picked, setPicked] = useState(null);
-  const [correct, setCorrect] = useState(0);
+  const [correct, setCorrect] = useState(start?.correct || 0);
   const q = questions[i];
   useEffect(() => {
     if (q?.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound')) {
@@ -213,6 +214,8 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
     if (done) return;
     setPicked(idx);
     onAnswer?.(q, idx === q.answer, idx);
+    // 一选就记下进度：关掉再回来从下一题开始，不能重答这一题
+    onProgress?.({ i: i + 1, correct: correct + (idx === q.answer ? 1 : 0) });
     if (idx === q.answer) setCorrect((c) => c + 1);
     else if (q.audio) setTimeout(() => playJa(q.speak, q.audio), 250);
   };
@@ -468,7 +471,7 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
 };
 
 // ---------- 一格的完整流程：讲（一张卡 + 当场 2 题）→ 本课单词 → 练 → 复习 → 考 ----------
-const SquareLesson = ({ board, index, review, revisit = false, native, cards, seen = [], onGrade, onFinish, onExit, onAnswer }) => {
+const SquareLesson = ({ board, index, review, revisit = false, native, cards, seen = [], resume = null, onProgress, onGrade, onFinish, onExit, onAnswer }) => {
   const { t } = useI18n();
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
@@ -489,13 +492,19 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
     s.push('exam');
     return s;
   }, [review, revisit, reviewIds.length]);
-  const [si, setSi] = useState(0);
+  // 接着上次：resume 里记着做到哪一步、第几张卡、题目和答到第几题
+  const [si, setSi] = useState(() => {
+    if (!resume) return 0;
+    const at = steps.indexOf(resume.step);
+    if (at >= 0) return at;
+    return resume.step === 'review' ? steps.indexOf('exam') : 0;
+  });
   const step = steps[si];
   const next = () => setSi((x) => Math.min(x + 1, steps.length - 1));
 
   // 讲：一张卡一张卡来，每张后面当场 2 题
   const lessonCards = sq.cards || [];
-  const [ci, setCi] = useState(0);
+  const [ci, setCi] = useState(() => (resume && resume.step === 'explain' ? resume.ci || 0 : 0));
   const [checking, setChecking] = useState(false);
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const checkQs = useMemo(() => fresh2(() => cardCheckQuestions(board, index, ci, native, rng), new Set()), [board, index, ci, native, rng]);
@@ -512,9 +521,22 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
   const card = lessonCards[ci];
   const cardWords = sq.groups && card ? words.filter((w) => w.obj === card.obj) : [];
 
-  const [practiceQs] = useState(() => fresh2(() => practiceQuestions(board, index, native, rng), new Set()));
-  const [practiceDone, setPracticeDone] = useState(false);
-  const [examQs, setExamQs] = useState(null);
+  const [practiceQs] = useState(() => resume?.practiceQs || fresh2(() => practiceQuestions(board, index, native, rng), new Set()));
+  const [practiceDone, setPracticeDone] = useState(() => !!resume?.practiceDone || (resume?.practiceProg?.i || 0) >= practiceQs.length);
+  const [practiceProg, setPracticeProg] = useState(() => resume?.practiceProg || null);
+  const [examQs, setExamQs] = useState(() => resume?.examQs || null);
+  const [examProg, setExamProg] = useState(() => resume?.examProg || null);
+  // 每一步变化都存一下，中途关掉也能接着做
+  useEffect(() => {
+    onProgress?.({ step, ci, practiceQs, practiceDone, practiceProg, examQs, examProg });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [step, ci, practiceDone, practiceProg, examQs, examProg]);
+  const finishExam = (score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh: [...fresh, ...fresh.map(toKata)] });
+  // 上次关掉时考试最后一题已经答完：直接出成绩
+  useEffect(() => {
+    if (examQs && examProg && examProg.i >= examQs.length) finishExam(examProg.correct);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const examPreview = useMemo(() => examQuestions(board, index, native, rng), [board, index, native, rng]);
   const countByObj = examPreview.reduce((m, q) => ({ ...m, [q.obj]: (m[q.obj] || 0) + 1 }), {});
 
@@ -609,7 +631,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
               </div>
             )}
             {!practiceDone ? (
-              <QuizRunner questions={practiceQs} scored={false} onDone={() => setPracticeDone(true)} onAnswer={answerHook} />
+              <QuizRunner questions={practiceQs} scored={false} start={practiceProg} onProgress={setPracticeProg} onDone={() => setPracticeDone(true)} onAnswer={answerHook} />
             ) : (
               <div className="text-center py-2">
                 <p className="text-sm font-bold text-slate-700">{t('board.practiceDone')}</p>
@@ -623,12 +645,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
         {step === 'review' && <CardDeck ids={reviewIds} lang={board.lang} native={native} mode="review" onGrade={onGrade} onDone={next} />}
         {step === 'exam' &&
           (examQs ? (
-            <QuizRunner
-              questions={examQs}
-              scored
-              onAnswer={answerHook}
-              onDone={(score) => onFinish({ score, total: examQs.length, learnedWords: words.filter((w) => w.id.startsWith('w:')).map((w) => w.id), fresh: [...fresh, ...fresh.map(toKata)] })}
-            />
+            <QuizRunner questions={examQs} scored start={examProg} onProgress={setExamProg} onAnswer={answerHook} onDone={finishExam} />
           ) : (
             <div className="py-2">
               <p className="text-sm font-black text-slate-800 mb-2">{t('board.examScope')}</p>
@@ -913,6 +930,15 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     [setStudy, board.lang]
   );
 
+  // 中途进度：cur 是当前格，view 是正在回看的格子；做完一格就清掉
+  const resumeFor = (key, sqIdx, isReview) => {
+    const r = bs.resume?.[key];
+    return r && r.sq === sqIdx && !!r.review === !!isReview && r.native === native ? r : null;
+  };
+  const saveResume = (key, sqIdx, isReview) => (state) =>
+    saveBoard((b) => ({ ...b, resume: { ...(b.resume || {}), [key]: { ...state, sq: sqIdx, review: !!isReview, native } } }));
+  const clearResume = (key) => saveBoard((b) => ({ ...b, resume: { ...(b.resume || {}), [key]: null } }));
+
   // 回看结束：只更新最好成绩，不前进也不退格
   const finishRevisit = ({ score, total }) => {
     const from = viewIdx;
@@ -920,6 +946,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     setViewIdx(null);
     saveBoard((b) => ({
       ...b,
+      resume: { ...(b.resume || {}), view: null },
       passed: { ...b.passed, [from]: Math.max(score, b.passed?.[from] || 0) },
       history: [...(b.history || []).slice(-50), { square: from, score, total, passed: score >= passMark(total, board.passRate), revisit: true, date: dateKey() }]
     }));
@@ -944,6 +971,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     const to = passed ? from + 1 : Math.max(0, from - 1);
     saveBoard((b) => ({
       ...b,
+      resume: { ...(b.resume || {}), cur: null },
       pos: to,
       review: !passed && from > 0,
       passed: passed ? { ...b.passed, [from]: Math.max(score, b.passed?.[from] || 0) } : b.passed,
@@ -969,6 +997,15 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     setRunning(true);
   };
   const wrongList = bs.wrong || [];
+  // 「继续上次」按钮上写做到哪儿了
+  const curResume = sq ? resumeFor('cur', bs.pos, bs.review) : null;
+  const resumeWhere = (r) => {
+    const quiz = r.step === 'exam' ? r.examQs && r.examProg : r.step === 'practice' && !r.practiceDone ? r.practiceProg : null;
+    const qs = r.step === 'exam' ? r.examQs : r.practiceQs;
+    if (quiz) return `${t(`board.step.${r.step}`)} ${Math.min(quiz.i + 1, qs.length)}/${qs.length}`;
+    if (r.step === 'explain') return `${t('board.step.explain')} ${(r.ci || 0) + 1}`;
+    return t(`board.step.${r.step}`);
+  };
   const openBook = (zoneFilter = null) => {
     setResult(null);
     setBook({ zone: zoneFilter });
@@ -1052,6 +1089,8 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
         native={native}
         cards={cards}
         seen={bs.seen?.[viewIdx] || []}
+        resume={resumeFor('view', viewIdx, false)}
+        onProgress={saveResume('view', viewIdx, false)}
         onGrade={grade}
         onFinish={finishRevisit}
         onAnswer={onAnswer}
@@ -1072,6 +1111,8 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
         native={native}
         cards={cards}
         seen={bs.seen?.[bs.pos] || []}
+        resume={resumeFor('cur', bs.pos, bs.review)}
+        onProgress={saveResume('cur', bs.pos, bs.review)}
         onGrade={grade}
         onFinish={finish}
         onAnswer={onAnswer}
@@ -1153,8 +1194,13 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
               }}
               className="mt-3 px-5 py-2.5 rounded-xl bg-indigo-600 text-white text-base font-black shadow-sm"
             >
-              {bs.review ? t('board.startReview') : t('board.start')}
+              {curResume ? t('board.resume', { where: resumeWhere(curResume) }) : bs.review ? t('board.startReview') : t('board.start')}
             </button>
+            {curResume && (
+              <button type="button" onClick={() => clearResume('cur')} className="ml-3 text-xs font-bold text-slate-500 underline" data-restart>
+                {t('board.restart')}
+              </button>
+            )}
           </div>
         )}
       </div>

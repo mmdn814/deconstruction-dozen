@@ -539,6 +539,8 @@ export default {
   "board.rule": "规则：每格考试答对 {pct}% 过关，前进一格；考不过退回上一格（复习版），学过的内容和复习都保留。",
   "board.start": "▶ 开始这一课",
   "board.startReview": "▶ 复习后重新考试",
+  "board.resume": "▶ 继续上次（{where}）",
+  "board.restart": "从头开始",
   "board.reviewTag": "复习版",
   "board.coming": "这一格还在制作中。你已经走到了目前的最前面！可以先用「2 分钟复习」巩固学过的内容。",
   "board.step.explain": "讲",

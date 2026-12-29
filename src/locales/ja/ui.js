@@ -540,6 +540,8 @@ export default {
   "board.rule": "ルール：各マスのテストで {pct}% 正解すると 1 マス進みます。届かなければ 1 マス戻ります（復習版）。学んだ内容と復習はそのまま残ります。",
   "board.start": "▶ このレッスンを始める",
   "board.startReview": "▶ 復習して再テスト",
+  "board.resume": "▶ 続きから（{where}）",
+  "board.restart": "最初から",
   "board.reviewTag": "復習版",
   "board.coming": "このマスはまだ準備中です。今の最前線まで来ました！「2 分の復習」で学んだことを固めましょう。",
   "board.step.explain": "説明",

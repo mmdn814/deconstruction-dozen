@@ -540,6 +540,8 @@ export default {
   "board.rule": "Rule: get {pct}% on a square's test to move forward one square. If not, you go back one square (review version). Everything you learned and your reviews are kept.",
   "board.start": "▶ Start this lesson",
   "board.startReview": "▶ Review and retake",
+  "board.resume": "▶ Continue ({where})",
+  "board.restart": "Start over",
   "board.reviewTag": "review",
   "board.coming": "This square is still being made. You have reached the front for now! Use the 2-minute review to strengthen what you learned.",
   "board.step.explain": "Learn",

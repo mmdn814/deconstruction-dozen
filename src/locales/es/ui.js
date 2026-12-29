@@ -540,6 +540,8 @@ export default {
   "board.rule": "Regla: acierta el {pct}% del examen de una casilla para avanzar una. Si no, retrocedes una casilla (versión de repaso). Lo aprendido y tus repasos se conservan.",
   "board.start": "▶ Empezar esta lección",
   "board.startReview": "▶ Repasar y volver a examinarse",
+  "board.resume": "▶ Continuar ({where})",
+  "board.restart": "Empezar de nuevo",
   "board.reviewTag": "repaso",
   "board.coming": "Esta casilla todavía se está preparando. ¡Has llegado al final por ahora! Usa el repaso de 2 minutos para afianzar lo aprendido.",
   "board.step.explain": "Aprende",
