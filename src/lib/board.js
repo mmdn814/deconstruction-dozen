@@ -39,7 +39,8 @@ const vocabItem = (lang, x, native, obj) => {
   const info = wordIndex(lang).get(x.w);
   let gloss = x.gloss ? localized(x.gloss, native) || String(x.gloss) : '';
   if (!gloss && info) gloss = native === 'zh' ? info.cn : wordGlossesFor(native, lang, info.theme)?.(x.w, info.idx) || info.cn;
-  const kana = x.kana || x.w;
+  // 日语：没写读音时用词表里的读音（今日 → きょう）
+  const kana = x.kana || (lang === 'ja' && info?.r) || x.w;
   return {
     id: info && !x.audio ? `w:${info.theme}:${info.idx}` : `v:${x.w}`,
     ...(obj ? { obj } : {}),

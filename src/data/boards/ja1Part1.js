@@ -5,6 +5,7 @@
 // 规划见 docs/ja-board-plan.md。原来 30 格的进度按 OLD_TO_NEW 搬到新位置。
 import { LADDER_LESSONS, getLadderAudio } from '../ladder/index.js';
 import { alignRuby } from '../../lib/furigana.js';
+import { SENTENCE_SQUARE_WORDS } from './ja1SentenceWords.js';
 
 const L = (zh, en, es) => ({ zh, en, es });
 const R = (t, k) => (k && k !== t ? `〔${t}|${k}〕` : t);
@@ -169,7 +170,32 @@ const doB = (id, title, body, ex, forms) =>
     }
   ]);
 
-export const buildPart1 = (old) => {
+// 常用句子格加一张「本格新词」卡和一条目标；词的读音、释义、录音从 3000 词词表里取
+const withWords = (sq, n) => {
+  const list = SENTENCE_SQUARE_WORDS[n];
+  if (sq.type !== 'sentences' || !list?.length) return sq;
+  return {
+    ...sq,
+    groups: { words: list.map((w) => ({ w })) },
+    objectives: [{ id: 'words', text: L(`听懂、读懂这一格句子里的 ${list.length} 个新词`, `Hear and read the ${list.length} new words in these sentences`, `Oír y leer las ${list.length} palabras nuevas de estas frases`) }, ...sq.objectives],
+    cards: [
+      {
+        obj: 'words',
+        title: L('先认识本格的新词', 'First, the new words', 'Primero, las palabras nuevas'),
+        body: L(
+          '这些词都在下面的常用句子里。点一下听读音，看看意思，再去读句子就容易多了。',
+          'All of these words appear in the sentences that follow. Tap to hear each one; the sentences will be much easier after.',
+          'Todas estas palabras aparecen en las frases que siguen. Toca para oír cada una; luego las frases serán mucho más fáciles.'
+        )
+      },
+      ...sq.cards
+    ]
+  };
+};
+
+export const buildPart1 = (old) => buildSquares(old).map((sq, i) => withWords(sq, i + 1));
+
+const buildSquares = (old) => {
   // old：原来的 30 格（下标 0–29）
   const S = (n) => old[n - 1];
   const final = {
