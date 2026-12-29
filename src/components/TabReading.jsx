@@ -219,12 +219,31 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
 
   const onFile = async (e) => {
     const file = e.target.files?.[0];
-    if (!file) return;
-    const body = await file.text();
-    setDraftTitle(file.name.replace(/\.[^.]+$/, ''));
-    setDraftBody(body.slice(0, 5000));
-    setEditing(true);
     e.target.value = '';
+    if (!file) return;
+    let body = '';
+    if (/\.pdf$/i.test(file.name) || file.type === 'application/pdf') {
+      // PDF：在浏览器里取出文字，取不出（扫描件）就提示
+      setBusy('pdf');
+      try {
+        const { pdfToText } = await import('../lib/pdfText.js');
+        const r = await pdfToText(file);
+        if (r.empty) {
+          alert(t('read.pdfEmpty'));
+          return;
+        }
+        if (r.truncated) alert(t('read.pdfLong'));
+        body = r.text;
+      } catch {
+        alert(t('read.pdfError'));
+        return;
+      } finally {
+        setBusy('');
+      }
+    } else body = (await file.text()).slice(0, 5000);
+    setDraftTitle(file.name.replace(/\.[^.]+$/, ''));
+    setDraftBody(body);
+    setEditing(true);
   };
 
   const removeCurrent = () => {
@@ -339,9 +358,9 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
           onClick={() => fileRef.current?.click()}
           className="flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold border border-slate-200 text-slate-600 bg-white"
         >
-          <Upload className="w-3.5 h-3.5" /> {t('read.upload')}
+          <Upload className="w-3.5 h-3.5" /> {busy === 'pdf' ? t('read.pdfBusy') : t('read.upload')}
         </button>
-        <input ref={fileRef} type="file" accept=".txt,text/plain" className="hidden" onChange={onFile} />
+        <input ref={fileRef} type="file" accept=".txt,.pdf,text/plain,application/pdf" className="hidden" onChange={onFile} />
         {current.id !== 'sample' && !editing && (
           <button type="button" onClick={removeCurrent} className="ml-auto p-1.5 rounded-lg text-slate-400 hover:text-rose-600 hover:bg-rose-50" title={t('read.delete')}>
             <Trash2 className="w-4 h-4" />
