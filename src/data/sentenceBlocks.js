@@ -201,5 +201,26 @@ const pt = {
   12: [pEu, b('aux', 'não posso', P('不能', "can't", '〜られない', 'no puedo')), b('verb', 'comer', P('吃', 'eat', '食べる', 'comer')), b('obj', 'a maçã.', P('这个苹果', 'the apple', 'そのりんごを', 'la manzana'))]
 };
 
-export const SENTENCE_BLOCKS = { ja, en, es, pt };
+// ---------- 德语：释义写给中 / 英 / 日 / 西四种母语 ----------
+const dIch = b('subj', 'Ich', P('我', 'I', '私は', 'yo'));
+const dIhn = b('obj', 'ihn', P('它（阳性宾格，指苹果）', 'it (masculine accusative: the apple)', 'それを（男性・対格：りんご）', 'lo (masculino, acusativo)'));
+const dGeben = b('verb', 'geben.', P('给（原形放在句末）', 'give (infinitive goes last)', 'あげる（不定形は文末）', 'dar (el infinitivo va al final)'));
+const dApfel = b('obj', 'den Apfel.', P('这个苹果（宾格：der → den）', 'the apple (accusative: der → den)', 'そのりんごを（対格：der → den）', 'la manzana (acusativo: der → den)'));
+
+const de = {
+  1: [b('subj', 'Der Apfel', P('这个苹果（阳性 der）', 'the apple (masculine der)', 'そのりんごは（男性 der）', 'la manzana (masculino der)')), b('be', 'ist', P('是', 'is', 'です', 'es')), b('comp', 'rot.', P('红的（放在 ist 后面不加词尾）', 'red (no ending after ist)', '赤い（ist の後ろは語尾なし）', 'roja (sin terminación tras ist)'))],
+  2: [b('subj', 'Das', P('那', 'that', 'それは', 'eso')), b('be', 'ist', P('是', 'is', 'です', 'es')), b('attr', 'Johanns', P('约翰的（-s，放在前面）', "Johann's (-s, comes first)", 'ヨハンの（-s、前に置く）', 'de Johann (-s, va delante)')), b('comp', 'Apfel.', P('苹果', 'apple', 'りんご', 'manzana'))],
+  3: [dIch, b('verb', 'gebe', P('给（第二位）', 'give (second place)', 'あげる（2 番目）', 'doy (segunda posición)')), b('recv', 'Johann', P('给约翰（与格：给谁）', 'to Johann (dative: to whom)', 'ヨハンに（与格：だれに）', 'a Johann (dativo)')), dApfel],
+  4: [b('subj', 'Wir', P('我们', 'we', '私たちは', 'nosotros')), b('verb', 'geben', P('给', 'give', 'あげる', 'damos')), b('recv', 'ihm', P('给他（与格）', 'to him (dative)', '彼に（与格）', 'le (dativo)')), dApfel],
+  5: [b('subj', 'Er', P('他', 'he', '彼は', 'él')), b('verb', 'gibt', P('给（er 用 gibt）', 'gives (gibt with er)', 'あげる（er なら gibt）', 'da (con er: gibt)')), dIhn, b('recv', 'Johann.', P('给约翰', 'to Johann', 'ヨハンに', 'a Johann'))],
+  6: [b('subj', 'Sie', P('她', 'she', '彼女は', 'ella')), b('verb', 'gibt', P('给', 'gives', 'あげる', 'da')), dIhn, b('recv', 'ihm.', P('给他（两个代词：宾格在前）', 'to him (two pronouns: accusative first)', '彼に（代名詞 2 つ：対格が先）', 'a él (dos pronombres: primero el acusativo)'))],
+  7: [b('be', 'Ist', P('是……吗？（动词放句首）', 'is…? (verb goes first)', '〜ですか？（動詞が文頭）', '¿es…? (el verbo va primero)')), b('subj', 'der Apfel', P('这个苹果', 'the apple', 'そのりんごは', 'la manzana')), b('comp', 'rot?', P('红的', 'red', '赤い', 'roja'))],
+  8: [b('subj', 'Die Äpfel', P('这些苹果（复数一律用 die）', 'the apples (plural always die)', 'そのりんご（複数は必ず die）', 'las manzanas (el plural siempre es die)')), b('be', 'sind', P('是（复数）', 'are', 'です（複数）', 'son')), b('comp', 'rot.', P('红的', 'red', '赤い', 'rojas'))],
+  9: [dIch, b('aux', 'muss', P('必须（第二位）', 'must (second place)', '〜なければならない（2 番目）', 'debo (segunda posición)')), dIhn, b('recv', 'ihm', P('给他', 'to him', '彼に', 'a él')), dGeben],
+  10: [dIch, b('aux', 'will', P('想要（不是“将要”！）', 'want to (not "will"!)', '〜たい（「〜だろう」ではない）', 'quiero (¡no es futuro!)')), dIhn, b('recv', 'ihr', P('给她', 'to her', '彼女に', 'a ella')), dGeben],
+  11: [dIch, b('aux', 'werde', P('将要（werden + 原形）', 'will (werden + infinitive)', '〜するつもり（werden + 不定形）', 'voy a (werden + infinitivo)')), dIhn, b('recv', 'ihm', P('给他', 'to him', '彼に', 'a él')), b('time', 'morgen', P('明天（放在中间）', 'tomorrow (goes in the middle)', '明日（真ん中に置く）', 'mañana (va en medio)')), dGeben],
+  12: [dIch, b('aux', 'kann', P('能', 'can', '〜できる', 'puedo')), b('obj', 'den Apfel', P('这个苹果', 'the apple', 'そのりんごを', 'la manzana')), b('aux', 'nicht', P('不（放在后面、原形前）', 'not (late, before the infinitive)', '〜ない（後ろ、不定形の前）', 'no (al final, antes del infinitivo)')), b('verb', 'essen.', P('吃（原形放最后）', 'eat (infinitive last)', '食べる（不定形は最後）', 'comer (infinitivo al final)'))]
+};
+
+export const SENTENCE_BLOCKS = { ja, en, es, pt, de };
 export const blocksFor = (lang, id) => SENTENCE_BLOCKS[lang]?.[id] || null;

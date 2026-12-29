@@ -43,6 +43,14 @@ export const TENSE_LABELS = {
     future: '将来（ir + 原形）',
     progressive: '进行时（estar + -ndo）',
     polite: '礼貌说法（gostaria de）'
+  },
+  de: {
+    present: '现在时',
+    perfect: '现在完成时（haben + 过去分词，口语说过去）',
+    praeteritum: '过去时（war / musste / konnte）',
+    future: '将来时（werden + 原形）',
+    should: '应该（sollte）',
+    polite: '客气说法（möchte）'
   }
 };
 
@@ -52,7 +60,8 @@ export const EXPAND_NOTE = {
   en: '英语修饰语大多放在名词后面（on the table、that my mother bought），句子往右边长。',
   ja: '日语所有修饰语都放在名词前面，句子往左边长，动词永远在最后。',
   es: '西语形容词一般放在名词后面（la manzana grande），从句用 que / porque 接在后面。',
-  pt: '葡语形容词一般放在名词后面（a maçã grande），从句用 que / porque 接在后面。'
+  pt: '葡语形容词一般放在名词后面（a maçã grande），从句用 que / porque 接在后面。',
+  de: '德语形容词放在名词前面，还要加词尾（der rote Apfel）；weil、dass 这些从句里，动词跑到最后（…, weil er reif ist）。'
 };
 
 export const drillKey = (lang, id, kind, a, b) =>
@@ -817,6 +826,189 @@ export const DRILLS = {
         ['+ 时间', 'Agora eu não posso comer a maçã inteira.', '我现在吃不了一整个苹果。'],
         ['+ 原因从句', 'Agora eu não posso comer a maçã inteira porque estou cheio.', '我现在吃不了一整个苹果，因为我饱了。'],
         ['+ 更长的从句', 'Agora eu não posso comer a maçã inteira porque acabei de almoçar com meus amigos.', '我现在吃不了一整个苹果，因为我刚和朋友吃过午饭。']
+      ]
+    }
+  },
+  de: {
+    1: {
+      tenses: [
+        ['present', [['Der Apfel ist rot.', '苹果是红的。'], ['Der Apfel ist nicht rot.', '苹果不是红的。'], ['Ist der Apfel rot?', '苹果是红的吗？']]],
+        ['praeteritum', [['Der Apfel war rot.', '苹果以前是红的。'], ['Der Apfel war nicht rot.', '苹果以前不是红的。'], ['War der Apfel rot?', '苹果以前是红的吗？']]],
+        ['future', [['Der Apfel wird bald rot.', '苹果很快就会红了。'], ['Der Apfel wird nicht rot.', '苹果不会变红。'], ['Wird der Apfel rot?', '苹果会变红吗？']]]
+      ],
+      note: '本来的样子用 sein（ist / war）；“变红”用 werden（wird rot）。否定把 nicht 放在形容词前面；问句把动词放到句首。',
+      expand: [
+        ['基本句', 'Der Apfel ist rot.', '苹果是红的。'],
+        ['+ 形容词', 'Der große Apfel ist rot.', '那个大苹果是红的。'],
+        ['+ 地点', 'Der große Apfel auf dem Tisch ist rot.', '桌上的大苹果是红的。'],
+        ['+ 程度', 'Der große Apfel auf dem Tisch ist sehr rot.', '桌上的大苹果非常红。'],
+        ['+ 原因从句', 'Der große Apfel auf dem Tisch ist sehr rot, weil er reif ist.', '桌上的大苹果非常红，因为它熟了。']
+      ]
+    },
+    2: {
+      tenses: [
+        ['present', [['Das ist Johanns Apfel.', '那是约翰的苹果。'], ['Das ist nicht Johanns Apfel.', '那不是约翰的苹果。'], ['Ist das Johanns Apfel?', '那是约翰的苹果吗？']]],
+        ['praeteritum', [['Das war Johanns Apfel.', '那以前是约翰的苹果。'], ['Das war nicht Johanns Apfel.', '那以前不是约翰的苹果。'], ['War das Johanns Apfel?', '那以前是约翰的苹果吗？']]],
+        ['future', [['Das wird Johanns Apfel sein.', '那大概是约翰的苹果。'], ['Das wird nicht Johanns Apfel sein.', '那大概不是约翰的苹果。'], ['Wird das Johanns Apfel sein?', '那会是约翰的苹果吗？']]]
+      ],
+      note: '“谁的”：人名加 -s 放在名词前面（Johanns Apfel），也可以说 der Apfel von Johann。werden + sein 在这里表示推测：“大概是”。',
+      expand: [
+        ['基本句', 'Das ist Johanns Apfel.', '那是约翰的苹果。'],
+        ['+ 形容词', 'Das ist Johanns roter Apfel.', '那是约翰的红苹果。'],
+        ['+ 定语从句', 'Das ist der rote Apfel, den Johann gekauft hat.', '那是约翰买的红苹果。'],
+        ['+ 时间地点', 'Das ist der rote Apfel, den Johann gestern auf dem Markt gekauft hat.', '那是约翰昨天在市场买的红苹果。'],
+        ['+ 主句 Ich glaube', 'Ich glaube, das ist der rote Apfel, den Johann gestern auf dem Markt gekauft hat.', '我想那是约翰昨天在市场买的红苹果。']
+      ]
+    },
+    3: {
+      tenses: [
+        ['present', [['Ich gebe Johann den Apfel.', '我把苹果给约翰。'], ['Ich gebe Johann den Apfel nicht.', '我不把苹果给约翰。'], ['Gibst du Johann den Apfel?', '你把苹果给约翰吗？']]],
+        ['perfect', [['Ich habe Johann den Apfel gegeben.', '我把苹果给了约翰。'], ['Ich habe Johann den Apfel nicht gegeben.', '我没把苹果给约翰。'], ['Hast du Johann den Apfel gegeben?', '你把苹果给约翰了吗？']]],
+        ['future', [['Ich werde Johann den Apfel geben.', '我要把苹果给约翰。'], ['Ich werde Johann den Apfel nicht geben.', '我不会把苹果给约翰。'], ['Wirst du Johann den Apfel geben?', '你要把苹果给约翰吗？']]]
+      ],
+      note: '口语里说过去的事用现在完成时：haben + 过去分词，gegeben 放在最后。nicht 放在句子最后（Ich gebe ihm den Apfel nicht）。',
+      expand: [
+        ['基本句', 'Ich gebe Johann den Apfel.', '我把苹果给约翰。'],
+        ['+ 形容词', 'Ich gebe Johann den roten Apfel.', '我把红苹果给约翰。'],
+        ['+ 时间', 'Ich gebe Johann jeden Morgen den roten Apfel.', '我每天早上把红苹果给约翰。'],
+        ['+ 地点', 'Ich gebe Johann jeden Morgen in der Schule den roten Apfel.', '我每天早上在学校把红苹果给约翰。'],
+        ['+ 原因从句', 'Ich gebe Johann jeden Morgen in der Schule den roten Apfel, weil er gern Obst isst.', '我每天早上在学校把红苹果给约翰，因为他喜欢吃水果。']
+      ]
+    },
+    4: {
+      tenses: [
+        ['present', [['Wir geben ihm den Apfel.', '我们把苹果给他。'], ['Wir geben ihm den Apfel nicht.', '我们不把苹果给他。'], ['Geben wir ihm den Apfel?', '我们要把苹果给他吗？']]],
+        ['perfect', [['Wir haben ihm den Apfel gegeben.', '我们把苹果给了他。'], ['Wir haben ihm den Apfel nicht gegeben.', '我们没把苹果给他。'], ['Haben wir ihm den Apfel gegeben?', '我们把苹果给他了吗？']]],
+        ['future', [['Wir werden ihm den Apfel geben.', '我们要把苹果给他。'], ['Wir werden ihm den Apfel nicht geben.', '我们不会把苹果给他。'], ['Werden wir ihm den Apfel geben?', '我们会把苹果给他吗？']]]
+      ],
+      note: 'geben 跟着主语变：ich gebe、du gibst、er gibt、wir geben、ihr gebt、sie geben。du 和 er 的 e 变成 i。',
+      expand: [
+        ['基本句', 'Wir geben ihm den Apfel.', '我们把苹果给他。'],
+        ['+ 最高级', 'Wir geben ihm den größten Apfel.', '我们把最大的苹果给他。'],
+        ['+ 范围', 'Wir geben ihm den größten Apfel aus der Kiste.', '我们把箱子里最大的苹果给他。'],
+        ['+ 时间（动词仍在第二位）', 'Nach dem Mittagessen geben wir ihm den größten Apfel aus der Kiste.', '午饭后，我们把箱子里最大的苹果给他。'],
+        ['+ 原因从句', 'Nach dem Mittagessen geben wir ihm den größten Apfel, weil er uns geholfen hat.', '午饭后我们把最大的苹果给他，因为他帮了我们。']
+      ]
+    },
+    5: {
+      tenses: [
+        ['present', [['Er gibt ihn Johann.', '他把它给约翰。'], ['Er gibt ihn Johann nicht.', '他不把它给约翰。'], ['Gibt er ihn Johann?', '他把它给约翰吗？']]],
+        ['perfect', [['Er hat ihn Johann gegeben.', '他把它给了约翰。'], ['Er hat ihn Johann nicht gegeben.', '他没把它给约翰。'], ['Hat er ihn Johann gegeben?', '他把它给约翰了吗？']]],
+        ['future', [['Er wird ihn Johann geben.', '他会把它给约翰。'], ['Er wird ihn Johann nicht geben.', '他不会把它给约翰。'], ['Wird er ihn Johann geben?', '他会把它给约翰吗？']]]
+      ],
+      note: '“它”要看名词的性：der Apfel → ihn，die Birne → sie，das Buch → es。代词宾语放在名词前面。',
+      expand: [
+        ['基本句', 'Er gibt ihn Johann.', '他把它给约翰。'],
+        ['换成名词', 'Er gibt Johann den Schlüssel.', '他把钥匙给约翰。'],
+        ['+ 时间', 'Er gibt Johann heute den Schlüssel.', '他今天把钥匙给约翰。'],
+        ['+ 地点', 'Er gibt Johann heute im Büro den Schlüssel.', '他今天在办公室把钥匙给约翰。'],
+        ['+ 目的从句', 'Er gibt Johann heute im Büro den Schlüssel, damit er die Tür öffnen kann.', '他今天在办公室把钥匙给约翰，好让他能开门。']
+      ]
+    },
+    6: {
+      tenses: [
+        ['present', [['Sie gibt ihn ihm.', '她把它给他。'], ['Sie gibt ihn ihm nicht.', '她不把它给他。'], ['Gibt sie ihn ihm?', '她把它给他吗？']]],
+        ['perfect', [['Sie hat ihn ihm gegeben.', '她把它给了他。'], ['Sie hat ihn ihm nicht gegeben.', '她没把它给他。'], ['Hat sie ihn ihm gegeben?', '她把它给他了吗？']]],
+        ['future', [['Sie wird ihn ihm geben.', '她会把它给他。'], ['Sie wird ihn ihm nicht geben.', '她不会把它给他。'], ['Wird sie ihn ihm geben?', '她会把它给他吗？']]]
+      ],
+      note: '两个代词：宾格（ihn 它）在前，与格（ihm 给他）在后。sie 既是“她”也是“他们”，看动词：sie gibt（她）/ sie geben（他们）。',
+      expand: [
+        ['基本句', 'Sie gibt ihn ihm.', '她把它给他。'],
+        ['+ 副词', 'Sie gibt ihn ihm sofort.', '她马上把它给他。'],
+        ['+ 时间', 'Sie gibt ihn ihm sofort nach dem Treffen.', '会议一结束她就把它给他。'],
+        ['换成名词', 'Sie gibt ihrem Chef sofort nach dem Treffen den Bericht.', '会议一结束她就把报告给她的老板。'],
+        ['+ 原因从句', 'Sie gibt ihrem Chef sofort nach dem Treffen den Bericht, weil er ihn braucht.', '会议一结束她就把报告给老板，因为他需要它。']
+      ]
+    },
+    7: {
+      forms: ['一般疑问', '特殊疑问', '否定疑问'],
+      tenses: [
+        ['present', [['Ist der Apfel rot?', '苹果是红的吗？'], ['Welche Farbe hat der Apfel?', '苹果是什么颜色的？'], ['Ist der Apfel nicht rot?', '苹果不是红的吗？']]],
+        ['praeteritum', [['War der Apfel rot?', '苹果以前是红的吗？'], ['Welche Farbe hatte der Apfel?', '苹果以前是什么颜色？'], ['War der Apfel nicht rot?', '苹果以前不是红的吗？']]],
+        ['future', [['Wird der Apfel rot?', '苹果会变红吗？'], ['Wann wird der Apfel rot?', '苹果什么时候会变红？'], ['Wird der Apfel nicht rot?', '苹果不会变红吗？']]]
+      ],
+      note: '一般疑问句把动词放在句首；特殊疑问词（welche、wann）放在最前面，动词紧跟在后。回答否定问句“不，是红的”要说 Doch!',
+      expand: [
+        ['基本句', 'Ist der Apfel rot?', '苹果是红的吗？'],
+        ['+ 时间', 'Ist der Apfel jetzt rot?', '苹果现在红了吗？'],
+        ['+ 程度', 'Ist der Apfel jetzt sehr rot?', '苹果现在很红了吗？'],
+        ['+ 疑问词', 'Warum ist der Apfel jetzt so rot?', '苹果现在为什么这么红？'],
+        ['+ 间接问句（动词到最后）', 'Weißt du, warum der Apfel jetzt so rot ist?', '你知道苹果现在为什么这么红吗？']
+      ]
+    },
+    8: {
+      tenses: [
+        ['present', [['Die Äpfel sind rot.', '这些苹果是红的。'], ['Die Äpfel sind nicht rot.', '这些苹果不是红的。'], ['Sind die Äpfel rot?', '这些苹果是红的吗？']]],
+        ['praeteritum', [['Die Äpfel waren rot.', '这些苹果以前是红的。'], ['Die Äpfel waren nicht rot.', '这些苹果以前不是红的。'], ['Waren die Äpfel rot?', '这些苹果以前是红的吗？']]],
+        ['future', [['Die Äpfel werden bald rot.', '这些苹果很快就会红了。'], ['Die Äpfel werden nicht rot.', '这些苹果不会变红。'], ['Werden die Äpfel rot?', '这些苹果会变红吗？']]]
+      ],
+      note: '复数：冠词 die，动词 sind / waren / werden。Apfel 的复数 Äpfel 只加变音点，名词复数要一个一个记。',
+      expand: [
+        ['基本句', 'Die Äpfel sind rot.', '这些苹果是红的。'],
+        ['+ 全部', 'Alle Äpfel sind rot.', '所有苹果都是红的。'],
+        ['+ 地点', 'Alle Äpfel auf dem Tisch sind rot.', '桌上所有的苹果都是红的。'],
+        ['+ 程度', 'Alle Äpfel auf dem Tisch sind sehr rot.', '桌上所有的苹果都非常红。'],
+        ['+ 原因从句', 'Alle Äpfel auf dem Tisch sind sehr rot, weil sie reif sind.', '桌上所有的苹果都非常红，因为它们熟了。']
+      ]
+    },
+    9: {
+      tenses: [
+        ['present', [['Ich muss ihn ihm geben.', '我必须把它给他。'], ['Ich muss ihn ihm nicht geben.', '我不必把它给他。'], ['Muss ich ihn ihm geben?', '我必须把它给他吗？']]],
+        ['praeteritum', [['Ich musste ihn ihm geben.', '我当时必须把它给他。'], ['Ich musste ihn ihm nicht geben.', '我当时不必把它给他。'], ['Musstest du ihn ihm geben?', '你当时必须把它给他吗？']]],
+        ['should', [['Ich sollte ihn ihm geben.', '我应该把它给他。'], ['Ich sollte ihn ihm nicht geben.', '我不应该把它给他。'], ['Sollte ich ihn ihm geben?', '我应该把它给他吗？']]]
+      ],
+      note: '情态动词说过去一般用过去时 musste。注意 nicht müssen 是“不必”，不是“不准”（不准是 nicht dürfen）。',
+      expand: [
+        ['基本句', 'Ich muss ihn ihm geben.', '我必须把它给他。'],
+        ['换成名词', 'Ich muss Johann das Geld geben.', '我必须把钱给约翰。'],
+        ['+ 时间', 'Ich muss Johann heute das Geld geben.', '我今天必须把钱给约翰。'],
+        ['+ 原因从句', 'Ich muss Johann heute das Geld geben, weil ich es ihm versprochen habe.', '我今天必须把钱给约翰，因为我答应过他。'],
+        ['+ 更长的从句', 'Ich muss Johann heute das Geld geben, weil ich es ihm letzte Woche versprochen habe.', '我今天必须把钱给约翰，因为我上周答应过他。']
+      ]
+    },
+    10: {
+      tenses: [
+        ['present', [['Ich will ihn ihr geben.', '我想把它给她。'], ['Ich will ihn ihr nicht geben.', '我不想把它给她。'], ['Willst du ihn ihr geben?', '你想把它给她吗？']]],
+        ['praeteritum', [['Ich wollte ihn ihr geben.', '我当时想把它给她。'], ['Ich wollte ihn ihr nicht geben.', '我当时不想把它给她。'], ['Wolltest du ihn ihr geben?', '你当时想把它给她吗？']]],
+        ['polite', [['Ich möchte ihn ihr geben.', '我想把它给她（客气）。'], ['Ich möchte ihn ihr nicht geben.', '我不想把它给她（客气）。'], ['Möchtest du ihn ihr geben?', '你想把它给她吗（客气）？']]]
+      ],
+      note: 'will = 想要（很直接），möchte = 想要（客气）；wollte 是过去：我当时想。',
+      expand: [
+        ['基本句', 'Ich will ihn ihr geben.', '我想把它给她。'],
+        ['换成名词', 'Ich will Maria ein Geschenk geben.', '我想给玛丽亚一个礼物。'],
+        ['+ 形容词', 'Ich will Maria ein kleines Geschenk geben.', '我想给玛丽亚一个小礼物。'],
+        ['+ 时间', 'Ich will Maria zum Geburtstag ein kleines Geschenk geben.', '我想在玛丽亚生日时给她一个小礼物。'],
+        ['+ 原因从句', 'Ich will Maria zum Geburtstag ein kleines Geschenk geben, weil sie mir oft hilft.', '我想在玛丽亚生日时给她一个小礼物，因为她经常帮我。']
+      ]
+    },
+    11: {
+      tenses: [
+        ['future', [['Ich werde ihn ihm morgen geben.', '我明天要把它给他。'], ['Ich werde ihn ihm morgen nicht geben.', '我明天不会把它给他。'], ['Wirst du ihn ihm morgen geben?', '你明天会把它给他吗？']]],
+        ['present', [['Ich gebe ihn ihm morgen.', '我明天把它给他。'], ['Ich gebe ihn ihm morgen nicht.', '我明天不把它给他。'], ['Gibst du ihn ihm morgen?', '你明天把它给他吗？']]],
+        ['perfect', [['Ich habe ihn ihm gestern gegeben.', '我昨天把它给他了。'], ['Ich habe ihn ihm gestern nicht gegeben.', '我昨天没把它给他。'], ['Hast du ihn ihm gestern gegeben?', '你昨天把它给他了吗？']]]
+      ],
+      note: '德语说将来，很多时候直接用现在时加时间词（Ich gebe ihn ihm morgen）；werden + 原形更正式，或表示决心、推测。',
+      expand: [
+        ['基本句', 'Ich werde ihn ihm morgen geben.', '我明天要把它给他。'],
+        ['换成名词', 'Ich werde ihm morgen das Geld geben.', '我明天要把钱给他。'],
+        ['+ 具体时间', 'Ich werde ihm morgen früh das Geld geben.', '我明天上午要把钱给他。'],
+        ['+ 地点', 'Ich werde ihm morgen früh in der Bank das Geld geben.', '我明天上午要在银行把钱给他。'],
+        ['+ 条件从句', 'Wenn er Zeit hat, werde ich ihm morgen früh in der Bank das Geld geben.', '如果他有空，我明天上午要在银行把钱给他。']
+      ]
+    },
+    12: {
+      tenses: [
+        ['present', [['Ich kann den Apfel essen.', '我能吃这个苹果。'], ['Ich kann den Apfel nicht essen.', '我不能吃这个苹果。'], ['Kann ich den Apfel essen?', '我能吃这个苹果吗？']]],
+        ['praeteritum', [['Ich konnte den Apfel essen.', '我当时能吃那个苹果。'], ['Ich konnte den Apfel nicht essen.', '我当时没能吃那个苹果。'], ['Konntest du den Apfel essen?', '你当时吃得了那个苹果吗？']]],
+        ['future', [['Ich werde den Apfel essen können.', '我到时候就能吃这个苹果了。'], ['Ich werde den Apfel nicht essen können.', '我到时候吃不了这个苹果。'], ['Wirst du den Apfel essen können?', '你到时候能吃这个苹果吗？']]]
+      ],
+      note: 'können 的过去是 konnte。将来时两个原形连在一起放最后：essen können。',
+      expand: [
+        ['基本句', 'Ich kann den Apfel nicht essen.', '我不能吃这个苹果。'],
+        ['+ ganz', 'Ich kann den ganzen Apfel nicht essen.', '我吃不了一整个苹果。'],
+        ['+ 时间（动词仍在第二位）', 'Jetzt kann ich den ganzen Apfel nicht essen.', '我现在吃不了一整个苹果。'],
+        ['+ 原因从句', 'Jetzt kann ich den ganzen Apfel nicht essen, weil ich satt bin.', '我现在吃不了一整个苹果，因为我饱了。'],
+        ['+ 更长的从句', 'Jetzt kann ich den ganzen Apfel nicht essen, weil ich gerade mit meinen Freunden zu Mittag gegessen habe.', '我现在吃不了一整个苹果，因为我刚和朋友吃过午饭。']
       ]
     }
   }

@@ -10,7 +10,7 @@ export default {
 
   // Header
   'app.tagline': 'Tim Ferriss’s 12-sentence method · {lang} from zero, built into muscle memory',
-  'app.partial': '{lang} is under construction: for now you can learn the sounds and words; sentences and the board game come later.',
+  'app.partial': '{lang} is under construction: the language map, sounds, words and the 12 key sentences are ready; everyday sentences and the board game come later.',
   'app.mastery': 'key sentences mastered',
   'app.masteryRule': 'A sentence counts as mastered after {n} shadowing reps',
   'app.native': 'My language',
@@ -583,6 +583,8 @@ export default {
   "blocks.hint.ja": "The red underline marks a particle: it tells you the job of the word before it.",
   "blocks.hint.es": "A dashed box is a subject Spanish leaves out: the verb ending already says who. Underlined parts are other pieces joined into the same word.",
   "blocks.hint.en": "Underlined parts are another piece joined into the same word, like I'm = I + am.",
+  "blocks.hint.pt": "A dashed box is a subject Portuguese leaves out: the verb ending already says who. Underlined parts are pieces joined into one word, like dá-la = dá + la.",
+  "blocks.hint.de": "German verbs form a frame: the conjugated verb sits in second place, the infinitive or participle goes last, and everything else goes in between.",
   "blocks.role.topic": "Topic · who/what",
   "blocks.role.subj": "Subject · who",
   "blocks.role.verb": "Verb · action",

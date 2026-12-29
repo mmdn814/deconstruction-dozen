@@ -209,7 +209,7 @@ const DE_VOWEL_GROUPS = ['eau', 'aa', 'ee', 'oo', 'ie', 'ei', 'ai', 'ey', 'ay', 
 const DE_CONS_GROUPS = ['tsch', 'sch', 'ch', 'ck', 'ph', 'pf', 'th', 'tz', 'qu', 'ng'];
 const DE_ONSETS = ['schl', 'schm', 'schn', 'schr', 'schw', 'spr', 'str', 'pl', 'pr', 'bl', 'br', 'tr', 'dr', 'kl', 'kr', 'gl', 'gr', 'fl', 'fr', 'sp', 'st', 'zw', 'chr'];
 const DE_VOWELS = 'aeiouäöüy';
-const DE_UNSTRESSED = /^(be|ge|ver|zer|ent|emp|miss|er(?!d|nst|st|nte|nt))(?=[^aeiouäöü])/i;
+const DE_UNSTRESSED = /^(be(?!tt|st)|ge(?!stern|ld|lb|rn|nau|gen)|ver|zer|ent|emp|miss|er(?!d|nst|st|nte|nt))(?=[^aeiouäöü])/i;
 export const syllabifyDeWord = (word) => {
   const lw = word.toLowerCase();
   const units = [];
@@ -252,8 +252,13 @@ export const syllabifyDeWord = (word) => {
   const n = syllables.length;
   if (n > 1) {
     if (/ieren$/.test(lw)) stress = n - 2;
-    else if (/(ion|tät|ei|ur|ent|ant|ist|ie)$/.test(lw) && !/(ung|chen|lein)$/.test(lw)) stress = n - 1;
+    else if (/(ion|tät|ei|ur|ent|ant|ist|[^ln]ie)$/.test(lw) && !/(ung|chen|lein)$/.test(lw)) stress = n - 1;
+    else if (/[ln]ie$/.test(lw) && n > 2) stress = n - 2; // Familie、Linie：-ie 读轻音
     else if (DE_UNSTRESSED.test(lw)) stress = 1;
+    // 只有轻读 e 的词尾（-en -er -el -e -em -es）不会重读：geben、gehen、besser 的 ge / be 不是前缀
+    const weak = (x) => /^[^aeiouäöüy]*e[^aeiouäöüy]*$/i.test(x) && /e([nrlms]|)$/i.test(x);
+    if (stress === n - 1 && weak(syllables[n - 1])) stress = Math.max(0, n - 2);
+    if (stress === 1 && n === 2 && weak(syllables[1])) stress = 0;
   }
   return { syllables, stress };
 };

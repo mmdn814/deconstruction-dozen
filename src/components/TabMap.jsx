@@ -5,6 +5,7 @@ import { say, SlowToggle, WholeLine, Poster, SubTitle, DataMap } from './mapKit.
 import { MAP_EN } from '../data/langMapEn.js';
 import { MAP_ES } from '../data/langMapEs.js';
 import { MAP_PT } from '../data/langMapPt.js';
+import { MAP_DE } from '../data/langMapDe.js';
 import { LANGUAGE_CONFIG, KANA_AUDIO_MAP, IPA_AUDIO_MAP, getIpaAudioUrl, getWordAudioUrl, scrollIntoViewComfortably } from '../lib/core.js';
 import { zeroToOneDataByLang } from '../data/zeroToOne.js';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
@@ -387,6 +388,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
   const esSpec = useMemo(() => applyOverlay(MAP_ES, getPack(native, 'langMap')?.es), [native]);
   const enSpec = useMemo(() => applyOverlay(MAP_EN, getPack(native, 'langMap')?.en), [native]);
   const ptSpec = useMemo(() => applyOverlay(MAP_PT, getPack(native, 'langMap')?.pt), [native]);
+  const deSpec = useMemo(() => applyOverlay(MAP_DE, getPack(native, 'langMap')?.de), [native]);
   const zData = useMemo(() => localizeData(zeroToOneDataByLang, 'zeroToOne', native), [native]);
   const mapCtx = useMemo(() => ({ J, t }), [J, t]);
   const langConfig = LANGUAGE_CONFIG[targetLang] || LANGUAGE_CONFIG.en;
@@ -478,7 +480,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     });
 
     // 2.2 一分钟看懂句子 (5 阶)
-    const spec = targetLang === 'es' ? esSpec : targetLang === 'pt' ? ptSpec : enSpec;
+    const spec = { es: esSpec, pt: ptSpec, de: deSpec }[targetLang] || enSpec;
     const ladderBlock = spec.posters.flatMap((p) => p.blocks).find((b) => b.t === 'ladder');
     if (ladderBlock) {
       ladderBlock.lines.forEach((line, li) => {
@@ -495,7 +497,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
     }
 
     return list;
-  }, [targetLang, langConfig.speechLang, J, esSpec, enSpec, ptSpec, zData, t]);
+  }, [targetLang, langConfig.speechLang, J, esSpec, enSpec, ptSpec, deSpec, zData, t]);
 
   useEffect(() => {
     if (player.isPlaying && player.currentItem) {
@@ -578,6 +580,7 @@ export const TabMap = ({ targetLang, onNavigate }) => {
       {targetLang === 'en' && <DataMap spec={enSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'es' && <DataMap spec={esSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'pt' && <DataMap spec={ptSpec} activeId={player.currentItem?.id} />}
+      {targetLang === 'de' && <DataMap spec={deSpec} activeId={player.currentItem?.id} />}
       {targetLang === 'ja' && (
         <MapCtx.Provider value={mapCtx}>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-3 items-start">

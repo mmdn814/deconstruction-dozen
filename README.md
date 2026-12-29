@@ -11,7 +11,7 @@ A free, open-source tool for **anyone learning a foreign language from zero**: s
 | 日本語 (Japanese) | English, Spanish, Brazilian Portuguese (Beta) |
 | Español (Spanish) | English, Japanese, Brazilian Portuguese (Beta) |
 
-Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome. Brazilian Portuguese is the newest target language; its content has not yet been reviewed by native speakers either. German is being built: for now it has the sound chart and 3,011 words, and only Chinese speakers can choose it.
+Beta languages are complete but have not yet been reviewed by native speakers; corrections are very welcome. Brazilian Portuguese is the newest target language; its content has not yet been reviewed by native speakers either. German is being built: for now it has the language map, sound chart, 3,011 words and the 12 key sentences with tense and expansion drills, and only Chinese speakers can choose it.
 
 - Use it online: <https://mmdn814.github.io/deconstruction-dozen/> (on a phone, “Add to Home Screen” to use it like an app)
 - Anyone may adapt this repository into whatever they like. **The only requirements are credit and sharing it the same way**; see “License” below.

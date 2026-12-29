@@ -311,7 +311,7 @@ export const TabWords = ({ targetLang }) => {
     }
     setAiState({ loading: true, error: '' });
     const known = words.map((x) => x.w).join(', ');
-    const targetAi = { en: 'English', ja: 'Japanese', es: 'Spanish' }[targetLang];
+    const targetAi = { en: 'English', ja: 'Japanese', es: 'Spanish', pt: 'Brazilian Portuguese', de: 'German' }[targetLang];
     const nativeAi = getNative(native).aiName;
     const topic = isCore ? 'the most common everyday words' : themeName(theme);
     const readingHint =

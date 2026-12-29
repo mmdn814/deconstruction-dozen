@@ -10,7 +10,7 @@ export default {
 
   // 页面顶部
   'app.tagline': 'Tim Ferriss 12句解构法 · {lang}从零破冰与肌肉记忆引擎',
-  'app.partial': '{lang}正在建设中：目前可以学发音和单词，句子和飞行棋之后上线。',
+  'app.partial': '{lang}正在建设中：语言地图、发音、单词和 12 金句可以用了，常用句子和飞行棋之后上线。',
   'app.mastery': '句已掌握',
   'app.masteryRule': '每句跟读满 {n} 遍算掌握',
   'app.native': '我的母语',
@@ -582,6 +582,8 @@ export default {
   "blocks.hint.ja": "红色下划线是助词：它告诉你前面那个词在句子里是什么角色。",
   "blocks.hint.es": "虚线框是西语省略掉的主语：动词词尾已经说明了是谁。下划线是合在同一个词里的其他成分。",
   "blocks.hint.en": "下划线是合在同一个词里的另一个成分，比如 I'm = I + am。",
+  "blocks.hint.pt": "虚线框是葡语省略掉的主语：动词词尾已经说明了是谁。下划线是合在同一个词里的其他成分，比如 dá-la = dá + la。",
+  "blocks.hint.de": "德语的动词像一个框：变位的动词放在第二位，原形或过去分词放在句子最后，其他成分夹在中间。",
   "blocks.role.topic": "主题 · 说谁",
   "blocks.role.subj": "主语 · 谁",
   "blocks.role.verb": "动词 · 做什么",

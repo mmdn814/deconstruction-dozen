@@ -10,7 +10,7 @@ export default {
 
   // Cabecera
   'app.tagline': 'El método de las 12 frases de Tim Ferriss · {lang} desde cero, hasta la memoria muscular',
-  'app.partial': 'El {lang} está en construcción: por ahora puedes aprender los sonidos y las palabras; las frases y el tablero llegarán después.',
+  'app.partial': 'El {lang} está en construcción: ya están el mapa del idioma, los sonidos, las palabras y las 12 frases clave; las frases de uso diario y el tablero llegarán después.',
   'app.mastery': 'frases clave dominadas',
   'app.masteryRule': 'una frase se domina tras {n} repeticiones en voz alta',
   'app.native': 'Mi lengua',
@@ -583,6 +583,8 @@ export default {
   "blocks.hint.ja": "El subrayado rojo marca una partícula: indica la función de la palabra anterior.",
   "blocks.hint.es": "El recuadro discontinuo es el sujeto que el español omite: la terminación del verbo ya dice quién. Lo subrayado son otras piezas unidas en la misma palabra.",
   "blocks.hint.en": "Lo subrayado es otra pieza unida en la misma palabra, como I'm = I + am.",
+  "blocks.hint.pt": "El recuadro discontinuo es el sujeto que el portugués omite: la terminación del verbo ya dice quién. Lo subrayado son piezas unidas en una palabra, como dá-la = dá + la.",
+  "blocks.hint.de": "El verbo alemán forma un marco: el verbo conjugado va en segunda posición, el infinitivo o el participio al final, y lo demás en medio.",
   "blocks.role.topic": "Tema · de qué se habla",
   "blocks.role.subj": "Sujeto · quién",
   "blocks.role.verb": "Verbo · acción",

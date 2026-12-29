@@ -11,7 +11,7 @@ Una herramienta gratuita y de código abierto para **cualquier persona que apren
 | 日本語 (japonés) | inglés, español, portugués de Brasil (Beta) |
 | Español | inglés, japonés, portugués de Brasil (Beta) |
 
-Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones. El portugués de Brasil es el idioma más reciente y su contenido tampoco lo han revisado aún hablantes nativos. El alemán está en construcción: por ahora tiene la tabla de sonidos y 3011 palabras, y solo pueden elegirlo los hablantes de chino.
+Las lenguas en Beta ya están completas, pero aún no las han revisado hablantes nativos; se agradecen las correcciones. El portugués de Brasil es el idioma más reciente y su contenido tampoco lo han revisado aún hablantes nativos. El alemán está en construcción: por ahora tiene el mapa del idioma, la tabla de sonidos, 3011 palabras y las 12 frases clave con tiempos y ampliaciones, y solo pueden elegirlo los hablantes de chino.
 
 - Úsala en línea: <https://mmdn814.github.io/deconstruction-dozen/> (en el móvil, «Añadir a pantalla de inicio» para usarla como una app)
 - Cualquiera puede adaptar este repositorio como quiera. **Los únicos requisitos son citar la fuente y compartirlo de la misma forma**; consulta «Licencia» más abajo.

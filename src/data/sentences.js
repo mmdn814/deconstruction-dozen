@@ -664,6 +664,44 @@ export const sentencesByLang = {
     { id: 12, en: ['Eu', 'não', 'posso', 'comer', 'a', 'maçã.'], lit: ['我', '不', '能', '吃', '这', '苹果'], nat: ['我', '不能', '吃', '这个', '苹果。'],
       mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 1 }, { enIdx: 2, litIdx: 2, natIdx: 1 }, { enIdx: 3, litIdx: 3, natIdx: 2 }, { enIdx: 4, litIdx: 4, natIdx: 3 }, { enIdx: 5, litIdx: 5, natIdx: 4 }],
       trap: '葡语否定很简单：把 não 放在动词前面就行。', workplace: 'Eu não posso aceitar esta oferta.', workplaceCn: '我无法接受这份报价。' }
+  ],
+  de: [
+    { id: 1, en: ['Der', 'Apfel', 'ist', 'rot.'], lit: ['这(阳)', '苹果(阳)', '是', '红色的'], nat: ['苹果', '是', '红色的。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: null }, { enIdx: 1, litIdx: 1, natIdx: 0 }, { enIdx: 2, litIdx: 2, natIdx: 1 }, { enIdx: 3, litIdx: 3, natIdx: 2 }],
+      trap: '德语名词分阳性、阴性、中性：Apfel 是阳性，冠词用 der。形容词放在 ist 后面不加词尾（rot），放在名词前面才要变：der rote Apfel。', workplace: 'Der Finanzbericht ist fertig.', workplaceCn: '财务报告已经准备好了。' },
+    { id: 2, en: ['Das', 'ist', 'Johanns', 'Apfel.'], lit: ['那/这', '是', '约翰的(-s)', '苹果'], nat: ['那是', '约翰的', '苹果。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 0 }, { enIdx: 2, litIdx: 2, natIdx: 1 }, { enIdx: 3, litIdx: 3, natIdx: 2 }],
+      trap: '人名加 -s 放在名词前面表示“…的”（Johanns Apfel），没有撇号，名词前也不再加冠词。口语里也常说 der Apfel von Johann。', workplace: 'Das ist die endgültige Entscheidung des Kunden.', workplaceCn: '这是客户的最终决定。' },
+    { id: 3, en: ['Ich', 'gebe', 'Johann', 'den', 'Apfel.'], lit: ['我', '给', '约翰(给谁)', '这(阳·宾格)', '苹果'], nat: ['我', '把', '苹果', '给', '约翰。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 3 }, { enIdx: 2, litIdx: 2, natIdx: 4 }, { enIdx: 3, litIdx: 3, natIdx: 1 }, { enIdx: 4, litIdx: 4, natIdx: 2 }],
+      trap: '两个宾语都是名词时，“给谁”（与格）在前，“给什么”（宾格）在后。der Apfel 做宾语时冠词变成 den：只有阳性会变。', workplace: 'Ich schicke der Personalabteilung den aktualisierten Lebenslauf.', workplaceCn: '我把更新后的简历发给人事部。' },
+    { id: 4, en: ['Wir', 'geben', 'ihm', 'den', 'Apfel.'], lit: ['我们', '给', '他(给谁)', '这(宾格)', '苹果'], nat: ['我们', '把', '苹果', '给', '他。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 3 }, { enIdx: 2, litIdx: 2, natIdx: 4 }, { enIdx: 3, litIdx: 3, natIdx: 1 }, { enIdx: 4, litIdx: 4, natIdx: 2 }],
+      trap: '动词跟着主语变：ich gebe、du gibst、er gibt、wir geben。“给他”是 ihm（与格），代词放在名词宾语前面。', workplace: 'Wir zeigen ihnen die Zahlen des dritten Quartals.', workplaceCn: '我们向他们展示第三季度的数据。' },
+    { id: 5, en: ['Er', 'gibt', 'ihn', 'Johann.'], lit: ['他', '给', '它(阳·宾格)', '约翰'], nat: ['他', '把它', '给', '约翰。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 2 }, { enIdx: 2, litIdx: 2, natIdx: 1 }, { enIdx: 3, litIdx: 3, natIdx: 3 }],
+      trap: 'der Apfel 是阳性，所以“它”要说 ihn，不是 es。代词宾语放在名词前面：ihn Johann。', workplace: 'Sie leitet ihn an den Manager weiter.', workplaceCn: '她把它转发给经理。' },
+    { id: 6, en: ['Sie', 'gibt', 'ihn', 'ihm.'], lit: ['她', '给', '它(宾格)', '他(给谁)'], nat: ['她', '把它', '给', '他。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 2 }, { enIdx: 2, litIdx: 2, natIdx: 1 }, { enIdx: 3, litIdx: 3, natIdx: 3 }],
+      trap: '两个都是代词时，宾格（ihn 它）在前、与格（ihm 给他）在后，和两个名词时的顺序正好相反。', workplace: 'Er übergibt ihn ihr persönlich.', workplaceCn: '他亲手把它交给了她。' },
+    { id: 7, en: ['Ist', 'der', 'Apfel', 'rot?'], lit: ['是', '这', '苹果', '红色的？'], nat: ['苹果', '是', '红色的', '吗？'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 1 }, { enIdx: 0, litIdx: 0, natIdx: 3 }, { enIdx: 1, litIdx: 1, natIdx: null }, { enIdx: 2, litIdx: 2, natIdx: 0 }, { enIdx: 3, litIdx: 3, natIdx: 2 }],
+      trap: '是非问句把动词放到句首：Der Apfel ist rot → Ist der Apfel rot? 回答否定问句时，“不，是红的”要说 doch，不说 ja。', workplace: 'Ist der Vertrag fertig?', workplaceCn: '合同准备好了吗？' },
+    { id: 8, en: ['Die', 'Äpfel', 'sind', 'rot.'], lit: ['这些(复数)', '苹果(复数)', '是(复数)', '红色的'], nat: ['这些苹果', '是', '红色的。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 0 }, { enIdx: 2, litIdx: 2, natIdx: 1 }, { enIdx: 3, litIdx: 3, natIdx: 2 }],
+      trap: '复数冠词一律是 die，动词 ist 变成 sind。Apfel 的复数是 Äpfel：只加变音点，不加词尾，复数要一个一个记。', workplace: 'Die neuen Funktionen sind aktiv.', workplaceCn: '新功能已经上线启用了。' },
+    { id: 9, en: ['Ich', 'muss', 'ihn', 'ihm', 'geben.'], lit: ['我', '必须', '它', '他(给谁)', '给'], nat: ['我', '必须', '把它', '给', '他。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 1 }, { enIdx: 2, litIdx: 2, natIdx: 2 }, { enIdx: 3, litIdx: 3, natIdx: 4 }, { enIdx: 4, litIdx: 4, natIdx: 3 }],
+      trap: '德语的“框架”：情态动词 muss 放在第二位，动词原形 geben 跑到句子最后，中间放宾语。', workplace: 'Ich muss ihn heute abgeben.', workplaceCn: '我今天必须把它交上去。' },
+    { id: 10, en: ['Ich', 'will', 'ihn', 'ihr', 'geben.'], lit: ['我', '想要', '它', '她(给谁)', '给'], nat: ['我', '想要', '把它', '给', '她。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 1 }, { enIdx: 2, litIdx: 2, natIdx: 2 }, { enIdx: 3, litIdx: 3, natIdx: 4 }, { enIdx: 4, litIdx: 4, natIdx: 3 }],
+      trap: '小心：德语 will 是“想要”，不是英语的 will（将要）。说得客气一点用 Ich möchte …。', workplace: 'Ich möchte ihn ihr präsentieren.', workplaceCn: '我想向她做汇报展示。' },
+    { id: 11, en: ['Ich', 'werde', 'ihn', 'ihm', 'morgen', 'geben.'], lit: ['我', '将要', '它', '他(给谁)', '明天', '给'], nat: ['我', '明天', '打算', '把它', '给他。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 2 }, { enIdx: 2, litIdx: 2, natIdx: 3 }, { enIdx: 3, litIdx: 3, natIdx: 4 }, { enIdx: 4, litIdx: 4, natIdx: 1 }, { enIdx: 5, litIdx: 5, natIdx: 4 }],
+      trap: '「werden + 原形」表示将来，原形 geben 还是放在最后。口语里更常直接用现在时加时间词：Ich gebe ihn ihm morgen。', workplace: 'Ich werde ihn morgen schicken.', workplaceCn: '我打算明天把它发出去。' },
+    { id: 12, en: ['Ich', 'kann', 'den', 'Apfel', 'nicht', 'essen.'], lit: ['我', '能', '这', '苹果', '不', '吃'], nat: ['我', '不能', '吃', '这个', '苹果。'],
+      mapping: [{ enIdx: 0, litIdx: 0, natIdx: 0 }, { enIdx: 1, litIdx: 1, natIdx: 1 }, { enIdx: 2, litIdx: 2, natIdx: 3 }, { enIdx: 3, litIdx: 3, natIdx: 4 }, { enIdx: 4, litIdx: 4, natIdx: 1 }, { enIdx: 5, litIdx: 5, natIdx: 2 }],
+      trap: '德语的 nicht 不像中文“不”放在动词前，而是放在句子后面、动词原形前面：Ich kann den Apfel nicht essen。', workplace: 'Ich kann dieses Angebot nicht annehmen.', workplaceCn: '我无法接受这份报价。' }
   ]
 };
 
@@ -818,6 +856,18 @@ export const buildLegoBlocksForSentence = (targetLang, skeletonId, opts = {}) =>
       { word: 'pronto', hint: '准备好的' },
       { word: 'hoje', hint: '今天' },
       { word: 'amanhã', hint: '明天' }
+    ],
+    de: [
+      { word: 'der', hint: '这(阳)' },
+      { word: 'Vertrag', hint: '合同' },
+      { word: 'Bericht', hint: '报告' },
+      { word: 'dem', hint: '给那个(与格)' },
+      { word: 'Kunden', hint: '客户' },
+      { word: 'Manager', hint: '经理' },
+      { word: 'schicken', hint: '发送' },
+      { word: 'fertig', hint: '准备好的' },
+      { word: 'heute', hint: '今天' },
+      { word: 'morgen', hint: '明天' }
     ]
   };
 
