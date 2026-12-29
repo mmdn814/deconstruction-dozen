@@ -1,0 +1,602 @@
+{
+ "l01": {
+  "note": "德语 sein 要跟人称变：bin / bist / ist / sind；说职业、国籍时不加冠词：Ich bin Student。",
+  "s": [
+   "Ich bin Student.",
+   "Du bist Lehrer.",
+   "Er ist Arzt.",
+   "Sie ist Krankenschwester.",
+   "Wir sind Freunde.",
+   "Sie sind Studenten.",
+   "Ich bin Chinese.",
+   "Bist du Japaner?",
+   "Ja, das bin ich.",
+   "Nein, das bin ich nicht."
+  ]
+ },
+ "l02": {
+  "note": "「在」也用 sein：Ich bin hier。hier = 这里，da / dort = 那里；「哪里」是 wo。",
+  "s": [
+   "Ich bin hier.",
+   "Er ist dort.",
+   "Sie ist auch hier.",
+   "Das Buch ist hier.",
+   "Die Tasche ist dort.",
+   "Wo bist du?",
+   "Ich bin hier drüben.",
+   "Komm her.",
+   "Warte dort.",
+   "Ist Tom hier?"
+  ]
+ },
+ "l03": {
+  "note": "「这是 / 那是」都可以说 Das ist …，das 不随名词变；问「这是什么」用 Was ist das?",
+  "s": [
+   "Das ist ein Stift.",
+   "Das ist ein Buch.",
+   "Das ist mein Hut.",
+   "Das ist deine Tasche.",
+   "Was ist das?",
+   "Was ist das dort?",
+   "Das ist ein Tisch.",
+   "Das ist ein Stuhl.",
+   "Ist das dein Buch?",
+   "Nein, das ist seins."
+  ]
+ },
+ "l04": {
+  "note": "复数冠词一律是 die，名词的复数形式要一个一个记（Apfel → Äpfel，Buch → Bücher）；「有」常说 es gibt。",
+  "s": [
+   "Das sind Äpfel.",
+   "Das dort sind Orangen.",
+   "Diese Bücher gehören mir.",
+   "Diese Schuhe sind neu.",
+   "Ich habe zwei Katzen.",
+   "Es gibt drei Kisten.",
+   "Das sind meine Hände.",
+   "Das sind seine Freunde.",
+   "Gehören die dir?",
+   "Ja, die gehören mir."
+  ]
+ },
+ "l05": {
+  "note": "mein / meine 跟着后面的名词变：mein Zimmer，meine Tasche；「她的」是 ihr / ihre，「他们的」也是 ihr。",
+  "s": [
+   "Das ist mein Zimmer.",
+   "Das ist ihr Auto.",
+   "Sein Name ist Tom.",
+   "Wie heißt du?",
+   "Ich heiße Mary.",
+   "Unser Haus ist klein.",
+   "Ihr Hund ist groß.",
+   "Wessen Tasche ist das?",
+   "Das ist meine.",
+   "Dieser Stift gehört dir."
+  ]
+ },
+ "l06": {
+  "note": "问句把动词放到句首：Ist es rot?；否定一般用 nicht，名词前没有冠词或有 ein 时用 kein。",
+  "s": [
+   "Ist es rot?",
+   "Ja, es ist rot.",
+   "Nein, es ist blau.",
+   "Ich bin nicht müde.",
+   "Er ist nicht zu Hause.",
+   "Das ist nicht mein Regenschirm.",
+   "Bist du beschäftigt?",
+   "Ich bin nicht beschäftigt.",
+   "Ist sie deine Schwester?",
+   "Ist die Tür offen?"
+  ]
+ },
+ "l07": {
+  "note": "颜色放在 ist 后面不变（Der Apfel ist rot）；放在名词前面要加词尾（eine schwarze Katze）。",
+  "s": [
+   "Der Apfel ist rot.",
+   "Der Himmel ist blau.",
+   "Das Gras ist grün.",
+   "Schnee ist weiß.",
+   "Ich habe eine schwarze Katze.",
+   "Sie hat ein gelbes Kleid.",
+   "Welche Farbe hat dein Auto?",
+   "Es ist weiß.",
+   "Mir gefällt das blaue.",
+   "Ein Hund ist ein Tier."
+  ]
+ },
+ "l08": {
+  "note": "表示位置的介词（auf、in、unter、vor、hinter、neben、zwischen）后面用与格：auf dem Tisch，in der Kiste。",
+  "s": [
+   "Das Buch liegt auf dem Tisch.",
+   "Die Katze ist unter dem Tisch.",
+   "Der Stift ist in der Kiste.",
+   "Wo ist mein Schlüssel?",
+   "Er ist in deiner Tasche.",
+   "Das Bild hängt an der Wand.",
+   "Der Hund ist vor der Tür.",
+   "Der Bahnhof ist hinter der Bank.",
+   "Die Tasse steht neben dem Teller.",
+   "Der Ball ist zwischen den Kisten."
+  ]
+ },
+ "l09": {
+  "note": "数数时「一」是 eins，在名词前是 ein / eine；问数量用 wie viele，问年龄用 Wie alt bist du?",
+  "s": [
+   "Eins, zwei, drei.",
+   "Ich habe einen Bruder.",
+   "Wie viele Leute sind da?",
+   "Es sind fünf Leute.",
+   "Wie alt bist du?",
+   "Ich bin zwanzig Jahre alt.",
+   "Ich habe zehn Dollar.",
+   "Eine Woche hat sieben Tage.",
+   "Wie viele Äpfel möchtest du?",
+   "Drei, bitte."
+  ]
+ },
+ "l10": {
+  "note": "haben = 有：habe / hast / hat / haben；「有」后面的名词用宾格：einen Stift（阳性 ein → einen）。",
+  "s": [
+   "Ich habe ein Auto.",
+   "Sie hat lange Haare.",
+   "Hast du einen Stift?",
+   "Ja, ich habe einen.",
+   "Ich habe keine Zeit.",
+   "Er hat viele Bücher.",
+   "Wir haben einen großen Garten.",
+   "Habt ihr Fragen?",
+   "Ich bin erkältet.",
+   "Sie haben zwei Kinder."
+  ]
+ },
+ "l11": {
+  "note": "说身体部位常用定冠词：Wasch dir die Hände（洗手）；「我头疼」是 Mir tut der Kopf weh 或 Ich habe Kopfschmerzen。",
+  "s": [
+   "Das ist mein Kopf.",
+   "Das sind meine Augen.",
+   "Ich habe zwei Hände.",
+   "Meine rechte Hand ist oben.",
+   "Mach den Mund auf.",
+   "Mach die Augen zu.",
+   "Mir tut der Kopf weh.",
+   "Wasch dir die Hände.",
+   "Er hat große Füße.",
+   "Sie hat blaue Augen."
+  ]
+ },
+ "l12": {
+  "note": "德语不分哥哥弟弟：Bruder 是兄弟，Schwester 是姐妹，要说清楚就加 älter / jünger。",
+  "s": [
+   "Das ist mein Vater.",
+   "Das ist meine Mutter.",
+   "Ich habe eine ältere Schwester.",
+   "Mein älterer Bruder ist Student.",
+   "Wie viele Personen hat deine Familie?",
+   "Meine Familie hat vier Personen.",
+   "Meine Eltern wohnen in Tokio.",
+   "Hast du Geschwister?",
+   "Meine Großmutter ist achtzig.",
+   "Ich liebe meine Familie."
+  ]
+ },
+ "l13": {
+  "note": "德语没有专门的进行时，用现在时就行，要强调「正在」加 gerade：Ich lese gerade ein Buch。",
+  "s": [
+   "Ich nehme das Buch.",
+   "Ich lege es auf den Tisch.",
+   "Er gibt ihr eine Blume.",
+   "Sie macht das Fenster auf.",
+   "Gib mir bitte die Tasse.",
+   "Stell deine Tasche hierhin.",
+   "Nimm das.",
+   "Was machst du gerade?",
+   "Ich lese gerade ein Buch.",
+   "Er schreibt einen Brief."
+  ]
+ },
+ "l14": {
+  "note": "同一个动作的三个时间点：gleich + 现在时（马上要）→ gerade（正在）→ 现在完成时（已经）。",
+  "s": [
+   "Ich mache gleich die Tür auf.",
+   "Ich mache gerade die Tür auf.",
+   "Ich habe die Tür aufgemacht.",
+   "Sie setzt sich gleich hin.",
+   "Sie sitzt.",
+   "Sie hat sich hingesetzt.",
+   "Er isst gleich einen Apfel.",
+   "Er isst gerade einen Apfel.",
+   "Er hat den Apfel gegessen.",
+   "Hast du gegessen?"
+  ]
+ },
+ "l15": {
+  "note": "去城市、国家用 nach，去人或地方用 zu，「来自」用 aus；表示移动的动词完成时用 sein：Ich bin gegangen。",
+  "s": [
+   "Ich gehe jeden Tag zur Schule.",
+   "Er kommt aus Spanien.",
+   "Woher kommst du?",
+   "Ich komme aus China.",
+   "Sie geht zum Bahnhof.",
+   "Komm mit mir.",
+   "Ich bin vom Park zum Bahnhof gelaufen.",
+   "Wann kommst du zurück?",
+   "Ich komme morgen zurück.",
+   "Lass uns nach Hause gehen."
+  ]
+ },
+ "l16": {
+  "note": "「打开、关上」常说 aufmachen / zumachen（可分动词，auf / zu 放句末）；电器用 einschalten / ausschalten。",
+  "s": [
+   "Mach bitte das Fenster auf.",
+   "Mach bitte die Tür zu.",
+   "Das Zimmer ist sauber.",
+   "In meinem Zimmer steht ein Bett.",
+   "Mach das Licht an.",
+   "Mach den Fernseher aus.",
+   "Das Fenster ist offen.",
+   "Die Tür ist zu.",
+   "Es ist jemand an der Tür.",
+   "Komm bitte herein."
+  ]
+ },
+ "l17": {
+  "note": "问时间：Wie spät ist es?；「半」是 halb + 下一个钟点：halb acht = 七点半（不是八点半）！",
+  "s": [
+   "Wie spät ist es?",
+   "Es ist drei Uhr.",
+   "Es ist halb acht.",
+   "Es ist zehn nach neun.",
+   "Ich stehe um sechs auf.",
+   "Der Laden öffnet um zehn.",
+   "Der Film fängt um acht an.",
+   "Entschuldigung, dass ich zu spät bin.",
+   "Wir haben viel Zeit.",
+   "Es ist Zeit zu gehen."
+  ]
+ },
+ "l18": {
+  "note": "星期前面用 am（am Montag），月份前面用 im（im Mai）；德语里星期和月份都是名词，首字母大写。",
+  "s": [
+   "Heute ist Montag.",
+   "Morgen ist Samstag.",
+   "Gestern war Sonntag.",
+   "Welcher Tag ist heute?",
+   "Ich arbeite von Montag bis Freitag.",
+   "Ich habe im Mai Geburtstag.",
+   "Bis nächste Woche.",
+   "Letzte Woche war ich beschäftigt.",
+   "Der Wievielte ist heute?",
+   "Am Wochenende habe ich frei."
+  ]
+ },
+ "l19": {
+  "note": "「我饿了 / 渴了」说 Ich habe Hunger / Ich habe Durst（我有饿）；「我饱了」是 Ich bin satt。",
+  "s": [
+   "Ich habe Hunger.",
+   "Ich habe Durst.",
+   "Lass uns essen.",
+   "Ich trinke jeden Morgen Kaffee.",
+   "Das ist lecker.",
+   "Möchtest du Tee?",
+   "Ein Glas Wasser, bitte.",
+   "Ich esse kein Fleisch.",
+   "Was möchtest du essen?",
+   "Ich bin satt."
+  ]
+ },
+ "l20": {
+  "note": "想要东西用 möchte / will + 名词，想做事用 möchte / will + 原形（原形放句末）；möchte 更客气。",
+  "s": [
+   "Ich will ein neues Handy.",
+   "Ich will nach Japan fahren.",
+   "Was willst du?",
+   "Ich hätte gern einen Kaffee.",
+   "Ich will schlafen.",
+   "Sie will Ärztin werden.",
+   "Ich will nicht gehen.",
+   "Willst du mitkommen?",
+   "Ich möchte das anprobieren.",
+   "Wir wollen dir helfen."
+  ]
+ },
+ "l21": {
+  "note": "「喜欢」常说 mögen（Ich mag Musik）；喜欢做某事用 gern：Ich spiele gern Tennis；「最喜欢的」是 Lieblings-。",
+  "s": [
+   "Ich mag Musik.",
+   "Ich mag kaltes Wetter nicht.",
+   "Magst du Katzen?",
+   "Ich liebe Hunde.",
+   "Welchen Sport magst du?",
+   "Ich spiele gern Tennis.",
+   "Sie liest gern.",
+   "Meine Lieblingsfarbe ist Grün.",
+   "Ich hasse es, früh aufzustehen.",
+   "Was gefällt dir besser?"
+  ]
+ },
+ "l22": {
+  "note": "können = 能、会：kann / kannst / können，后面的原形放句末；「可以吗」也用 können 或 dürfen。",
+  "s": [
+   "Ich kann schwimmen.",
+   "Ich kann nicht Auto fahren.",
+   "Kannst du Englisch?",
+   "Ich kann ein bisschen Japanisch.",
+   "Kannst du mir helfen?",
+   "Darf ich hier sitzen?",
+   "Hier darf man nicht rauchen.",
+   "Ich kann dich nicht hören.",
+   "Kannst du den Vogel dort sehen?",
+   "Ich schaffe das."
+  ]
+ },
+ "l23": {
+  "note": "比较级加 -er（größer、billiger），常常变音；「比」用 als；最高级是 am …-sten 或 der / die / das …-ste。",
+  "s": [
+   "Diese Kiste ist groß.",
+   "Die dort ist klein.",
+   "Dieser Fluss ist lang.",
+   "Meine Haare sind kurz.",
+   "Er ist größer als ich.",
+   "Das ist billiger als das dort.",
+   "Tokio ist größer als Osaka.",
+   "Sie ist die Jüngste in ihrer Familie.",
+   "Diese Tasche ist zu schwer.",
+   "Was ist schneller, der Bus oder der Zug?"
+  ]
+ },
+ "l24": {
+  "note": "说天气用 es：Es ist heiß、Es regnet、Es schneit；「天气很好」是 Das Wetter ist schön。",
+  "s": [
+   "Heute ist es heiß.",
+   "Draußen ist es kalt.",
+   "Es regnet.",
+   "Es schneit.",
+   "Das Wetter ist heute schön.",
+   "Es ist windig.",
+   "Nimm einen Regenschirm mit.",
+   "Regnet es morgen?",
+   "Das Wasser ist warm.",
+   "Der Sommer ist heiß und der Winter ist kalt."
+  ]
+ },
+ "l25": {
+  "note": "德国的「一楼」是 Erdgeschoss，「二楼」才叫 erster Stock；「在家」是 zu Hause，「回家」是 nach Hause。",
+  "s": [
+   "Das ist mein Haus.",
+   "Die Küche ist im Erdgeschoss.",
+   "Mein Schlafzimmer ist oben.",
+   "Wo ist das Badezimmer?",
+   "Wir essen im Esszimmer.",
+   "Im Wohnzimmer steht ein Sofa.",
+   "Ich räume gerade mein Zimmer auf.",
+   "Das Haus hat ein rotes Dach.",
+   "Ich wohne in einer Wohnung.",
+   "Fühl dich wie zu Hause."
+  ]
+ },
+ "l26": {
+  "note": "问价钱：Was kostet das? / Wie viel kostet das?；「我要这个」常说 Ich nehme das。",
+  "s": [
+   "Was kostet das?",
+   "Das kostet fünfhundert Yen.",
+   "Das ist zu teuer.",
+   "Haben Sie das auch kleiner?",
+   "Ich nehme das.",
+   "Kann ich mit Karte bezahlen?",
+   "Ich schaue nur.",
+   "Wo kann ich eine Fahrkarte kaufen?",
+   "Ich habe ein neues Hemd gekauft.",
+   "Hier ist Ihr Wechselgeld."
+  ]
+ },
+ "l27": {
+  "note": "坐交通工具用 mit + 与格：mit dem Zug、mit dem Taxi；「需要多长时间」是 Wie lange dauert es?",
+  "s": [
+   "Wo ist der Bahnhof?",
+   "Dieser Zug fährt nach Kyoto.",
+   "Wann fährt der Bus ab?",
+   "Ich fahre mit dem Taxi.",
+   "Eine Fahrkarte nach Osaka, bitte.",
+   "Wie lange dauert es?",
+   "Es dauert ungefähr eine Stunde.",
+   "Ich habe den Zug verpasst.",
+   "Ich reise mit meinem Freund.",
+   "Gute Reise!"
+  ]
+ },
+ "l28": {
+  "note": "问路先说 Entschuldigung；「一直走」是 geradeaus，「右转 / 左转」是 rechts / links abbiegen。",
+  "s": [
+   "Entschuldigung, wo ist die Post?",
+   "Gehen Sie geradeaus.",
+   "Biegen Sie an der Ecke rechts ab.",
+   "Biegen Sie an der zweiten Ampel links ab.",
+   "Es ist auf der linken Seite.",
+   "Ist es weit von hier?",
+   "Es ist in der Nähe vom Bahnhof.",
+   "Ich habe mich verlaufen.",
+   "Können Sie es mir auf der Karte zeigen?",
+   "Es ist auf der anderen Straßenseite."
+  ]
+ },
+ "l29": {
+  "note": "在哪里工作用 bei（bei einer Bank）；「你做什么工作」是 Was machst du beruflich?；职业前不加冠词。",
+  "s": [
+   "Ich arbeite bei einer Bank.",
+   "Was machst du beruflich?",
+   "Ich bin Ingenieur.",
+   "Ich lerne in der Schule Englisch.",
+   "Ich habe um zwei ein Meeting.",
+   "Der Unterricht beginnt um neun.",
+   "Ich habe meine Hausaufgaben gemacht.",
+   "Er ist ein guter Lehrer.",
+   "Nach der Arbeit bin ich müde.",
+   "Lass uns eine Pause machen."
+  ]
+ },
+ "l30": {
+  "note": "很多日常动词是可分动词：aufstehen → Ich stehe um sieben auf（前缀 auf 跑到句末）。",
+  "s": [
+   "Ich wache um sieben auf.",
+   "Ich dusche morgens.",
+   "Ich putze mir die Zähne.",
+   "Ich frühstücke um acht.",
+   "Ich fahre mit dem Bus zur Arbeit.",
+   "Ich komme um sechs nach Hause.",
+   "Ich koche das Abendessen.",
+   "Nach dem Abendessen sehe ich fern.",
+   "Ich gehe um elf ins Bett.",
+   "Gute Nacht."
+  ]
+ },
+ "l31": {
+  "note": "说心情多用 sein + 形容词：Ich bin froh；「害怕」是 Ich habe Angst，「无聊」是 Mir ist langweilig。",
+  "s": [
+   "Ich bin froh.",
+   "Ich bin traurig.",
+   "Ich bin müde.",
+   "Alles in Ordnung?",
+   "Mir geht es gut, danke.",
+   "Ich mache mir Sorgen um ihn.",
+   "Sie sieht wütend aus.",
+   "Mir ist langweilig.",
+   "Ich habe Angst.",
+   "Schön, dich zu sehen."
+  ]
+ },
+ "l32": {
+  "note": "müssen = 必须，nicht müssen = 不必；sollen / sollte = 应该；「别忘了」是 Vergiss … nicht。",
+  "s": [
+   "Ich muss jetzt gehen.",
+   "Du musst vorsichtig sein.",
+   "Ich muss morgen arbeiten.",
+   "Du musst nicht kommen.",
+   "Wir müssen uns beeilen.",
+   "Du solltest zum Arzt gehen.",
+   "Du solltest nicht zu viel essen.",
+   "Muss ich jetzt bezahlen?",
+   "Ich brauche mehr Zeit.",
+   "Vergiss deinen Reisepass nicht."
+  ]
+ },
+ "l33": {
+  "note": "口语说过去用现在完成时：haben / sein + 过去分词（gegangen、gesehen），分词放句末；sein 的过去常用 war。",
+  "s": [
+   "Ich bin gestern in den Park gegangen.",
+   "Ich habe gestern Abend einen Film gesehen.",
+   "Sie hat mich heute Morgen angerufen.",
+   "Wir haben nach der Schule Fußball gespielt.",
+   "Ich habe zwei Jahre in Paris gewohnt.",
+   "Er ist nicht zur Party gekommen.",
+   "Wohin bist du gegangen?",
+   "Was hast du gekauft?",
+   "Ich habe seinen Namen vergessen.",
+   "Es war ein schöner Tag."
+  ]
+ },
+ "l34": {
+  "note": "客气地请求用 könnten Sie …?；对陌生人用 Sie，动词放句首就是礼貌的请求。",
+  "s": [
+   "Entschuldigung.",
+   "Vielen Dank.",
+   "Bitte schön.",
+   "Es tut mir leid.",
+   "Könnten Sie das noch einmal sagen?",
+   "Sprechen Sie bitte langsamer.",
+   "Ich verstehe das nicht.",
+   "Hilfe!",
+   "Rufen Sie bitte einen Krankenwagen.",
+   "Darf ich die Toilette benutzen?"
+  ]
+ },
+ "l35": {
+  "note": "疑问词都以 w 开头：wer、was、warum、wie、wann、welcher、wo；疑问词后面紧跟动词。",
+  "s": [
+   "Wer ist der Mann dort?",
+   "Was isst du?",
+   "Warum lachst du?",
+   "Wie sagt man das auf Englisch?",
+   "Wann hast du Geburtstag?",
+   "Welcher gehört dir?",
+   "Wie geht es dir?",
+   "Wo wohnst du?",
+   "Was bedeutet dieses Wort?",
+   "Wie weit ist es zum Flughafen?"
+  ]
+ },
+ "l36": {
+  "note": "「有」用 es gibt + 宾格（Es gibt einen Fluss）；「没有」用 es gibt kein / keine。",
+  "s": [
+   "Auf dem Dach ist eine Katze.",
+   "Im Park sind viele Leute.",
+   "Gibt es hier in der Nähe eine Bank?",
+   "Es gibt keine Milch.",
+   "Es gibt ein Problem.",
+   "Es gibt zwei Schlafzimmer.",
+   "Ist hier jemand?",
+   "In der Kiste ist nichts.",
+   "In der Nähe meines Hauses gibt es einen Fluss.",
+   "Am Sonntag fahren keine Busse."
+  ]
+ },
+ "l37": {
+  "note": "「穿着」用 tragen 或 anhaben，「穿上 / 脱下」用 anziehen / ausziehen；「…很适合你」是 … steht dir gut。",
+  "s": [
+   "Ich trage ein weißes Hemd.",
+   "Zieh deinen Mantel an.",
+   "Zieh die Schuhe aus.",
+   "Sie trägt einen Hut.",
+   "Diese Schuhe sind zu klein.",
+   "Dieses Kleid steht dir gut.",
+   "Ich brauche eine neue Jacke.",
+   "Er trägt eine Brille.",
+   "Welche Größe hast du?",
+   "Meine Socken sind nass."
+  ]
+ },
+ "l38": {
+  "note": "频率副词放在动词后面：Ich stehe immer früh auf；「多久一次」是 Wie oft …?",
+  "s": [
+   "Ich stehe immer früh auf.",
+   "Normalerweise gehe ich zu Fuß zur Arbeit.",
+   "Manchmal koche ich.",
+   "Er frühstückt nie.",
+   "Wie oft treibst du Sport?",
+   "Ich laufe zweimal pro Woche.",
+   "Sie besucht oft ihre Großmutter.",
+   "Wir gehen selten aus.",
+   "Ich lese jeden Abend.",
+   "Kommst du oft hierher?"
+  ]
+ },
+ "l39": {
+  "note": "自我介绍：Ich heiße … / Ich bin …；介绍别人说 Das ist …；「回头见」是 Bis später。",
+  "s": [
+   "Hallo.",
+   "Guten Morgen.",
+   "Freut mich.",
+   "Ich bin Li Ming.",
+   "Ich komme aus Shanghai.",
+   "Ich arbeite in Tokio.",
+   "Das ist mein Freund Ken.",
+   "Wo arbeitest du?",
+   "Bis später.",
+   "Auf Wiedersehen."
+  ]
+ },
+ "l40": {
+  "note": "提议一起做用 Wollen wir …? 或 Lass uns …；「很期待」是 Ich freue mich darauf。",
+  "s": [
+   "Was machst du morgen?",
+   "Ich besuche meine Eltern.",
+   "Wollen wir zusammen zu Mittag essen?",
+   "Das klingt gut.",
+   "Treffen wir uns am Bahnhof.",
+   "Tut mir leid, ich kann nicht.",
+   "Vielleicht nächstes Mal.",
+   "Wann treffen wir uns?",
+   "Ich rufe dich heute Abend an.",
+   "Ich freue mich darauf."
+  ]
+ }
+}

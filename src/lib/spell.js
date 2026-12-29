@@ -254,6 +254,7 @@ export const syllabifyDeWord = (word) => {
     if (/ieren$/.test(lw)) stress = n - 2;
     else if (/(ion|tät|ei|ur|ent|ant|ist|[^ln]ie)$/.test(lw) && !/(ung|chen|lein)$/.test(lw)) stress = n - 1;
     else if (/[ln]ie$/.test(lw) && n > 2) stress = n - 2; // Familie、Linie：-ie 读轻音
+    else if (/(ent|ant|ist|tät|ion)(en|e|in|s)$/.test(lw) && n > 2) stress = n - 2; // 外来词加复数 / 阴性词尾：Studenten、Polizisten
     else if (DE_UNSTRESSED.test(lw)) stress = 1;
     // 只有轻读 e 的词尾（-en -er -el -e -em -es）不会重读：geben、gehen、besser 的 ge / be 不是前缀
     const weak = (x) => /^[^aeiouäöüy]*e[^aeiouäöüy]*$/i.test(x) && /e([nrlms]|)$/i.test(x);

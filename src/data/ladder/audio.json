@@ -1,5 +1,9 @@
 {
  "l01_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 252287,
@@ -24,6 +28,10 @@
   }
  },
  "l01_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 69155,
@@ -48,6 +56,10 @@
   }
  },
  "l01_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 293611,
@@ -72,6 +84,10 @@
   }
  },
  "l01_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 313056,
@@ -93,6 +109,10 @@
   }
  },
  "l01_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -114,6 +134,10 @@
   }
  },
  "l01_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -132,6 +156,10 @@
   }
  },
  "l01_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 335138,
@@ -156,6 +184,10 @@
   }
  },
  "l01_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 515572,
@@ -180,6 +212,10 @@
   }
  },
  "l01_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -198,6 +234,10 @@
   }
  },
  "l01_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -216,6 +256,10 @@
   }
  },
  "l02_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2778806,
@@ -240,6 +284,10 @@
   }
  },
  "l02_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -258,6 +306,10 @@
   }
  },
  "l02_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -276,6 +328,10 @@
   }
  },
  "l02_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1369202,
@@ -300,6 +356,10 @@
   }
  },
  "l02_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -318,6 +378,10 @@
   }
  },
  "l02_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2168,
@@ -342,6 +406,10 @@
   }
  },
  "l02_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2248205,
@@ -363,6 +431,10 @@
   }
  },
  "l02_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 39944,
@@ -384,6 +456,10 @@
   }
  },
  "l02_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -405,6 +481,10 @@
   }
  },
  "l02_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2244603,
@@ -426,6 +506,10 @@
   }
  },
  "l03_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 55842,
@@ -450,6 +534,10 @@
   }
  },
  "l03_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -471,6 +559,10 @@
   }
  },
  "l03_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -489,6 +581,10 @@
   }
  },
  "l03_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -507,6 +603,10 @@
   }
  },
  "l03_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 392210,
@@ -531,6 +631,10 @@
   }
  },
  "l03_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 464592,
@@ -552,6 +656,10 @@
   }
  },
  "l03_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -570,6 +678,10 @@
   }
  },
  "l03_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -588,6 +700,10 @@
   }
  },
  "l03_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 55975,
@@ -609,6 +725,10 @@
   }
  },
  "l03_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -627,6 +747,10 @@
   }
  },
  "l04_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -645,6 +769,10 @@
   }
  },
  "l04_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -663,6 +791,10 @@
   }
  },
  "l04_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 55084,
@@ -687,6 +819,10 @@
   }
  },
  "l04_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -705,6 +841,10 @@
   }
  },
  "l04_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2412739,
@@ -729,6 +869,10 @@
   }
  },
  "l04_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -747,6 +891,10 @@
   }
  },
  "l04_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -765,6 +913,10 @@
   }
  },
  "l04_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -783,6 +935,10 @@
   }
  },
  "l04_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 55038,
@@ -804,6 +960,10 @@
   }
  },
  "l04_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -822,6 +982,10 @@
   }
  },
  "l05_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1273375,
@@ -843,6 +1007,10 @@
   }
  },
  "l05_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 853158,
@@ -864,6 +1032,10 @@
   }
  },
  "l05_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2261899,
@@ -885,6 +1057,10 @@
   }
  },
  "l05_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 70623,
@@ -909,6 +1085,10 @@
   }
  },
  "l05_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -927,6 +1107,10 @@
   }
  },
  "l05_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 12322846,
@@ -948,6 +1132,10 @@
   }
  },
  "l05_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -966,6 +1154,10 @@
   }
  },
  "l05_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 55520,
@@ -987,6 +1179,10 @@
   }
  },
  "l05_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2123592,
@@ -1011,6 +1207,10 @@
   }
  },
  "l05_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1029,6 +1229,10 @@
   }
  },
  "l06_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6887119,
@@ -1053,6 +1257,10 @@
   }
  },
  "l06_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1071,6 +1279,10 @@
   }
  },
  "l06_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1089,6 +1301,10 @@
   }
  },
  "l06_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1110,6 +1326,10 @@
   }
  },
  "l06_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1842272,
@@ -1134,6 +1354,10 @@
   }
  },
  "l06_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3819016,
@@ -1155,6 +1379,10 @@
   }
  },
  "l06_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 68948,
@@ -1179,6 +1407,10 @@
   }
  },
  "l06_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 261730,
@@ -1203,6 +1435,10 @@
   }
  },
  "l06_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 310274,
@@ -1224,6 +1460,10 @@
   }
  },
  "l06_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2780788,
@@ -1245,6 +1485,10 @@
   }
  },
  "l07_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1660412,
@@ -1269,6 +1513,10 @@
   }
  },
  "l07_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 18275,
@@ -1293,6 +1541,10 @@
   }
  },
  "l07_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1311,6 +1563,10 @@
   }
  },
  "l07_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1329,6 +1585,10 @@
   }
  },
  "l07_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5858141,
@@ -1350,6 +1610,10 @@
   }
  },
  "l07_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1368,6 +1632,10 @@
   }
  },
  "l07_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3377175,
@@ -1389,6 +1657,10 @@
   }
  },
  "l07_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 42189,
@@ -1413,6 +1685,10 @@
   }
  },
  "l07_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1431,6 +1707,10 @@
   }
  },
  "l07_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1449,6 +1729,10 @@
   }
  },
  "l08_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2163151,
@@ -1470,6 +1754,10 @@
   }
  },
  "l08_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 801731,
@@ -1491,6 +1779,10 @@
   }
  },
  "l08_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1509,6 +1801,10 @@
   }
  },
  "l08_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1527,6 +1823,10 @@
   }
  },
  "l08_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2647653,
@@ -1548,6 +1848,10 @@
   }
  },
  "l08_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1566,6 +1870,10 @@
   }
  },
  "l08_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1584,6 +1892,10 @@
   }
  },
  "l08_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1602,6 +1914,10 @@
   }
  },
  "l08_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1620,6 +1936,10 @@
   }
  },
  "l08_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1638,6 +1958,10 @@
   }
  },
  "l09_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1656,6 +1980,10 @@
   }
  },
  "l09_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 256071,
@@ -1680,6 +2008,10 @@
   }
  },
  "l09_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5066387,
@@ -1701,6 +2033,10 @@
   }
  },
  "l09_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1719,6 +2055,10 @@
   }
  },
  "l09_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 436243,
@@ -1743,6 +2083,10 @@
   }
  },
  "l09_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1761,6 +2105,10 @@
   }
  },
  "l09_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1779,6 +2127,10 @@
   }
  },
  "l09_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 653114,
@@ -1803,6 +2155,10 @@
   }
  },
  "l09_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 70217,
@@ -1824,6 +2180,10 @@
   }
  },
  "l09_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1842,6 +2202,10 @@
   }
  },
  "l10_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 252272,
@@ -1866,6 +2230,10 @@
   }
  },
  "l10_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 315861,
@@ -1890,6 +2258,10 @@
   }
  },
  "l10_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 33771,
@@ -1911,6 +2283,10 @@
   }
  },
  "l10_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -1929,6 +2305,10 @@
   }
  },
  "l10_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 458023,
@@ -1950,6 +2330,10 @@
   }
  },
  "l10_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3175538,
@@ -1971,6 +2355,10 @@
   }
  },
  "l10_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 8486800,
@@ -1992,6 +2380,10 @@
   }
  },
  "l10_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 25098,
@@ -2016,6 +2408,10 @@
   }
  },
  "l10_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 321954,
@@ -2037,6 +2433,10 @@
   }
  },
  "l10_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2055,6 +2455,10 @@
   }
  },
  "l11_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2073,6 +2477,10 @@
   }
  },
  "l11_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2091,6 +2499,10 @@
   }
  },
  "l11_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2112,6 +2524,10 @@
   }
  },
  "l11_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2130,6 +2546,10 @@
   }
  },
  "l11_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 240551,
@@ -2154,6 +2574,10 @@
   }
  },
  "l11_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 434446,
@@ -2178,6 +2602,10 @@
   }
  },
  "l11_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 456425,
@@ -2202,6 +2630,10 @@
   }
  },
  "l11_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 464330,
@@ -2226,6 +2658,10 @@
   }
  },
  "l11_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2244,6 +2680,10 @@
   }
  },
  "l11_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 472087,
@@ -2268,6 +2708,10 @@
   }
  },
  "l12_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 668099,
@@ -2289,6 +2733,10 @@
   }
  },
  "l12_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 413771,
@@ -2310,6 +2758,10 @@
   }
  },
  "l12_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 9186798,
@@ -2331,6 +2783,10 @@
   }
  },
  "l12_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2349,6 +2805,10 @@
   }
  },
  "l12_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2370,6 +2830,10 @@
   }
  },
  "l12_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 250572,
@@ -2391,6 +2855,10 @@
   }
  },
  "l12_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2409,6 +2877,10 @@
   }
  },
  "l12_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 953192,
@@ -2433,6 +2905,10 @@
   }
  },
  "l12_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2451,6 +2927,10 @@
   }
  },
  "l12_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2184219,
@@ -2472,6 +2952,10 @@
   }
  },
  "l13_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2490,6 +2974,10 @@
   }
  },
  "l13_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2508,6 +2996,10 @@
   }
  },
  "l13_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2526,6 +3018,10 @@
   }
  },
  "l13_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2544,6 +3040,10 @@
   }
  },
  "l13_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2562,6 +3062,10 @@
   }
  },
  "l13_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2580,6 +3084,10 @@
   }
  },
  "l13_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2111479,
@@ -2604,6 +3112,10 @@
   }
  },
  "l13_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 16492,
@@ -2628,6 +3140,10 @@
   }
  },
  "l13_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3314386,
@@ -2649,6 +3165,10 @@
   }
  },
  "l13_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2667,6 +3187,10 @@
   }
  },
  "l14_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2685,6 +3209,10 @@
   }
  },
  "l14_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2703,6 +3231,10 @@
   }
  },
  "l14_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2389573,
@@ -2724,6 +3256,10 @@
   }
  },
  "l14_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2742,6 +3278,10 @@
   }
  },
  "l14_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2760,6 +3300,10 @@
   }
  },
  "l14_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2778,6 +3322,10 @@
   }
  },
  "l14_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2796,6 +3344,10 @@
   }
  },
  "l14_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2814,6 +3366,10 @@
   }
  },
  "l14_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2832,6 +3388,10 @@
   }
  },
  "l14_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 9606050,
@@ -2856,6 +3416,10 @@
   }
  },
  "l15_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1233508,
@@ -2880,6 +3444,10 @@
   }
  },
  "l15_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2898,6 +3466,10 @@
   }
  },
  "l15_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 370703,
@@ -2922,6 +3494,10 @@
   }
  },
  "l15_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2940,6 +3516,10 @@
   }
  },
  "l15_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -2958,6 +3538,10 @@
   }
  },
  "l15_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 434458,
@@ -2982,6 +3566,10 @@
   }
  },
  "l15_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3000,6 +3588,10 @@
   }
  },
  "l15_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 871722,
@@ -3024,6 +3616,10 @@
   }
  },
  "l15_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2546092,
@@ -3045,6 +3641,10 @@
   }
  },
  "l15_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 773455,
@@ -3066,6 +3666,10 @@
   }
  },
  "l16_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 274213,
@@ -3093,6 +3697,10 @@
   }
  },
  "l16_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 495838,
@@ -3114,6 +3722,10 @@
   }
  },
  "l16_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3132,6 +3744,10 @@
   }
  },
  "l16_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3150,6 +3766,10 @@
   }
  },
  "l16_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 9888753,
@@ -3174,6 +3794,10 @@
   }
  },
  "l16_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 39148,
@@ -3195,6 +3819,10 @@
   }
  },
  "l16_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 462988,
@@ -3216,6 +3844,10 @@
   }
  },
  "l16_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1398319,
@@ -3240,6 +3872,10 @@
   }
  },
  "l16_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 40433,
@@ -3264,6 +3900,10 @@
   }
  },
  "l16_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 435705,
@@ -3285,6 +3925,10 @@
   }
  },
  "l17_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 428402,
@@ -3309,6 +3953,10 @@
   }
  },
  "l17_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2714672,
@@ -3333,6 +3981,10 @@
   }
  },
  "l17_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3351,6 +4003,10 @@
   }
  },
  "l17_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3369,6 +4025,10 @@
   }
  },
  "l17_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 321577,
@@ -3393,6 +4053,10 @@
   }
  },
  "l17_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3411,6 +4075,10 @@
   }
  },
  "l17_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3429,6 +4097,10 @@
   }
  },
  "l17_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 277376,
@@ -3453,6 +4125,10 @@
   }
  },
  "l17_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 248793,
@@ -3477,6 +4153,10 @@
   }
  },
  "l17_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 266757,
@@ -3498,6 +4178,10 @@
   }
  },
  "l18_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 516321,
@@ -3522,6 +4206,10 @@
   }
  },
  "l18_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3540,6 +4228,10 @@
   }
  },
  "l18_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 435641,
@@ -3561,6 +4253,10 @@
   }
  },
  "l18_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 476431,
@@ -3585,6 +4281,10 @@
   }
  },
  "l18_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3606,6 +4306,10 @@
   }
  },
  "l18_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3624,6 +4328,10 @@
   }
  },
  "l18_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 32557,
@@ -3645,6 +4353,10 @@
   }
  },
  "l18_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3663,6 +4375,10 @@
   }
  },
  "l18_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 408906,
@@ -3687,6 +4403,10 @@
   }
  },
  "l18_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3705,6 +4425,10 @@
   }
  },
  "l19_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 404096,
@@ -3726,6 +4450,10 @@
   }
  },
  "l19_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1814,
@@ -3747,6 +4475,10 @@
   }
  },
  "l19_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1830543,
@@ -3771,6 +4503,10 @@
   }
  },
  "l19_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6352530,
@@ -3792,6 +4528,10 @@
   }
  },
  "l19_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 463302,
@@ -3816,6 +4556,10 @@
   }
  },
  "l19_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3123338,
@@ -3837,6 +4581,10 @@
   }
  },
  "l19_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 270854,
@@ -3861,6 +4609,10 @@
   }
  },
  "l19_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1550941,
@@ -3885,6 +4637,10 @@
   }
  },
  "l19_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 372015,
@@ -3906,6 +4662,10 @@
   }
  },
  "l19_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 433863,
@@ -3930,6 +4690,10 @@
   }
  },
  "l20_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 8040693,
@@ -3954,6 +4718,10 @@
   }
  },
  "l20_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -3975,6 +4743,10 @@
   }
  },
  "l20_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1622,
@@ -3999,6 +4771,10 @@
   }
  },
  "l20_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5166559,
@@ -4023,6 +4799,10 @@
   }
  },
  "l20_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 321870,
@@ -4044,6 +4824,10 @@
   }
  },
  "l20_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4062,6 +4846,10 @@
   }
  },
  "l20_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1841684,
@@ -4086,6 +4874,10 @@
   }
  },
  "l20_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2011464,
@@ -4110,6 +4902,10 @@
   }
  },
  "l20_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 263549,
@@ -4131,6 +4927,10 @@
   }
  },
  "l20_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2011524,
@@ -4155,6 +4955,10 @@
   }
  },
  "l21_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2318277,
@@ -4176,6 +4980,10 @@
   }
  },
  "l21_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 4890075,
@@ -4197,6 +5005,10 @@
   }
  },
  "l21_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2733074,
@@ -4218,6 +5030,10 @@
   }
  },
  "l21_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2006612,
@@ -4242,6 +5058,10 @@
   }
  },
  "l21_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 36776,
@@ -4263,6 +5083,10 @@
   }
  },
  "l21_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 39427,
@@ -4287,6 +5111,10 @@
   }
  },
  "l21_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4305,6 +5133,10 @@
   }
  },
  "l21_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 10117444,
@@ -4326,6 +5158,10 @@
   }
  },
  "l21_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1436667,
@@ -4350,6 +5186,10 @@
   }
  },
  "l21_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 11038895,
@@ -4374,6 +5214,10 @@
   }
  },
  "l22_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 256178,
@@ -4398,6 +5242,10 @@
   }
  },
  "l22_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1951547,
@@ -4419,6 +5267,10 @@
   }
  },
  "l22_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 26170,
@@ -4440,6 +5292,10 @@
   }
  },
  "l22_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4458,6 +5314,10 @@
   }
  },
  "l22_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 434410,
@@ -4482,6 +5342,10 @@
   }
  },
  "l22_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1537275,
@@ -4509,6 +5373,10 @@
   }
  },
  "l22_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5183308,
@@ -4530,6 +5398,10 @@
   }
  },
  "l22_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 320093,
@@ -4551,6 +5423,10 @@
   }
  },
  "l22_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4569,6 +5445,10 @@
   }
  },
  "l22_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 254742,
@@ -4593,6 +5473,10 @@
   }
  },
  "l23_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4611,6 +5495,10 @@
   }
  },
  "l23_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4629,6 +5517,10 @@
   }
  },
  "l23_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4647,6 +5539,10 @@
   }
  },
  "l23_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 7538293,
@@ -4668,6 +5564,10 @@
   }
  },
  "l23_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4686,6 +5586,10 @@
   }
  },
  "l23_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4704,6 +5608,10 @@
   }
  },
  "l23_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4722,6 +5630,10 @@
   }
  },
  "l23_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4740,6 +5652,10 @@
   }
  },
  "l23_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 4328913,
@@ -4761,6 +5677,10 @@
   }
  },
  "l23_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -4779,6 +5699,10 @@
   }
  },
  "l24_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 242881,
@@ -4803,6 +5727,10 @@
   }
  },
  "l24_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2713743,
@@ -4827,6 +5755,10 @@
   }
  },
  "l24_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 456237,
@@ -4851,6 +5783,10 @@
   }
  },
  "l24_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 448963,
@@ -4875,6 +5811,10 @@
   }
  },
  "l24_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3688260,
@@ -4896,6 +5836,10 @@
   }
  },
  "l24_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 724395,
@@ -4917,6 +5861,10 @@
   }
  },
  "l24_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 10687211,
@@ -4938,6 +5886,10 @@
   }
  },
  "l24_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 475766,
@@ -4962,6 +5914,10 @@
   }
  },
  "l24_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1984000,
@@ -4983,6 +5939,10 @@
   }
  },
  "l24_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5001,6 +5961,10 @@
   }
  },
  "l25_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 955157,
@@ -5022,6 +5986,10 @@
   }
  },
  "l25_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5040,6 +6008,10 @@
   }
  },
  "l25_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5058,6 +6030,10 @@
   }
  },
  "l25_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2136,
@@ -5085,6 +6061,10 @@
   }
  },
  "l25_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5103,6 +6083,10 @@
   }
  },
  "l25_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5121,6 +6105,10 @@
   }
  },
  "l25_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5587198,
@@ -5142,6 +6130,10 @@
   }
  },
  "l25_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5160,6 +6152,10 @@
   }
  },
  "l25_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 252968,
@@ -5184,6 +6180,10 @@
   }
  },
  "l25_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2378,
@@ -5205,6 +6205,10 @@
   }
  },
  "l26_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 925040,
@@ -5226,6 +6230,10 @@
   }
  },
  "l26_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5244,6 +6252,10 @@
   }
  },
  "l26_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 42448,
@@ -5268,6 +6280,10 @@
   }
  },
  "l26_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5286,6 +6302,10 @@
   }
  },
  "l26_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6358457,
@@ -5307,6 +6327,10 @@
   }
  },
  "l26_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 8758473,
@@ -5324,6 +6348,10 @@
   }
  },
  "l26_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 499998,
@@ -5348,6 +6376,10 @@
   }
  },
  "l26_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 24537,
@@ -5369,6 +6401,10 @@
   }
  },
  "l26_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5387,6 +6423,10 @@
   }
  },
  "l26_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2421,
@@ -5408,6 +6448,10 @@
   }
  },
  "l27_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 544611,
@@ -5432,6 +6476,10 @@
   }
  },
  "l27_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5450,6 +6498,10 @@
   }
  },
  "l27_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 35334,
@@ -5471,6 +6523,10 @@
   }
  },
  "l27_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5489,6 +6545,10 @@
   }
  },
  "l27_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5507,6 +6567,10 @@
   }
  },
  "l27_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 36829,
@@ -5528,6 +6592,10 @@
   }
  },
  "l27_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 8656219,
@@ -5549,6 +6617,10 @@
   }
  },
  "l27_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 506844,
@@ -5573,6 +6645,10 @@
   }
  },
  "l27_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5591,6 +6667,10 @@
   }
  },
  "l27_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 339238,
@@ -5615,6 +6695,10 @@
   }
  },
  "l28_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5633,6 +6717,10 @@
   }
  },
  "l28_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6619660,
@@ -5654,6 +6742,10 @@
   }
  },
  "l28_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5672,6 +6764,10 @@
   }
  },
  "l28_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5690,6 +6786,10 @@
   }
  },
  "l28_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 9145953,
@@ -5711,6 +6811,10 @@
   }
  },
  "l28_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1651,
@@ -5735,6 +6839,10 @@
   }
  },
  "l28_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5753,6 +6861,10 @@
   }
  },
  "l28_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 455833,
@@ -5777,6 +6889,10 @@
   }
  },
  "l28_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 434430,
@@ -5798,6 +6914,10 @@
   }
  },
  "l28_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 278384,
@@ -5822,6 +6942,10 @@
   }
  },
  "l29_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5858167,
@@ -5846,6 +6970,10 @@
   }
  },
  "l29_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 17125,
@@ -5870,6 +6998,10 @@
   }
  },
  "l29_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 397588,
@@ -5894,6 +7026,10 @@
   }
  },
  "l29_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5912,6 +7048,10 @@
   }
  },
  "l29_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5930,6 +7070,10 @@
   }
  },
  "l29_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5948,6 +7092,10 @@
   }
  },
  "l29_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5966,6 +7114,10 @@
   }
  },
  "l29_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -5984,6 +7136,10 @@
   }
  },
  "l29_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6002,6 +7158,10 @@
   }
  },
  "l29_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 27533,
@@ -6023,6 +7183,10 @@
   }
  },
  "l30_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6041,6 +7205,10 @@
   }
  },
  "l30_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6059,6 +7227,10 @@
   }
  },
  "l30_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6077,6 +7249,10 @@
   }
  },
  "l30_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6095,6 +7271,10 @@
   }
  },
  "l30_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1828454,
@@ -6119,6 +7299,10 @@
   }
  },
  "l30_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6137,6 +7321,10 @@
   }
  },
  "l30_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6155,6 +7343,10 @@
   }
  },
  "l30_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6173,6 +7365,10 @@
   }
  },
  "l30_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 73354,
@@ -6194,6 +7390,10 @@
   }
  },
  "l30_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 426950,
@@ -6218,6 +7418,10 @@
   }
  },
  "l31_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1872056,
@@ -6242,6 +7446,10 @@
   }
  },
  "l31_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 317741,
@@ -6266,6 +7474,10 @@
   }
  },
  "l31_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1705,
@@ -6287,6 +7499,10 @@
   }
  },
  "l31_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 953106,
@@ -6311,6 +7527,10 @@
   }
  },
  "l31_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 65115,
@@ -6335,6 +7555,10 @@
   }
  },
  "l31_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6353,6 +7577,10 @@
   }
  },
  "l31_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6371,6 +7599,10 @@
   }
  },
  "l31_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 431539,
@@ -6392,6 +7624,10 @@
   }
  },
  "l31_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1111871,
@@ -6416,6 +7652,10 @@
   }
  },
  "l31_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 22588,
@@ -6440,6 +7680,10 @@
   }
  },
  "l32_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 321700,
@@ -6461,6 +7705,10 @@
   }
  },
  "l32_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2547992,
@@ -6485,6 +7733,10 @@
   }
  },
  "l32_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2185169,
@@ -6506,6 +7758,10 @@
   }
  },
  "l32_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2283650,
@@ -6530,6 +7786,10 @@
   }
  },
  "l32_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1893814,
@@ -6554,6 +7814,10 @@
   }
  },
  "l32_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 405716,
@@ -6578,6 +7842,10 @@
   }
  },
  "l32_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6596,6 +7864,10 @@
   }
  },
  "l32_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6614,6 +7886,10 @@
   }
  },
  "l32_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 436863,
@@ -6635,6 +7911,10 @@
   }
  },
  "l32_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 3821582,
@@ -6656,6 +7936,10 @@
   }
  },
  "l33_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 257771,
@@ -6680,6 +7964,10 @@
   }
  },
  "l33_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6698,6 +7986,10 @@
   }
  },
  "l33_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6716,6 +8008,10 @@
   }
  },
  "l33_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6734,6 +8030,10 @@
   }
  },
  "l33_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6752,6 +8052,10 @@
   }
  },
  "l33_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -6770,6 +8074,10 @@
   }
  },
  "l33_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1140034,
@@ -6794,6 +8102,10 @@
   }
  },
  "l33_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 24674,
@@ -6815,6 +8127,10 @@
   }
  },
  "l33_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 490881,
@@ -6839,6 +8155,10 @@
   }
  },
  "l33_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 4234245,
@@ -6863,6 +8183,10 @@
   }
  },
  "l34_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 433504,
@@ -6884,6 +8208,10 @@
   }
  },
  "l34_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1839560,
@@ -6908,6 +8236,10 @@
   }
  },
  "l34_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 403068,
@@ -6929,6 +8261,10 @@
   }
  },
  "l34_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "",
    "id": 4555644,
@@ -6953,6 +8289,10 @@
   }
  },
  "l34_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1060025,
@@ -6974,6 +8314,10 @@
   }
  },
  "l34_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 456627,
@@ -6998,6 +8342,10 @@
   }
  },
  "l34_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 376611,
@@ -7022,6 +8370,10 @@
   }
  },
  "l34_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 435084,
@@ -7046,6 +8398,10 @@
   }
  },
  "l34_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 4571886,
@@ -7067,6 +8423,10 @@
   }
  },
  "l34_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 64409,
@@ -7091,6 +8451,10 @@
   }
  },
  "l35_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 67951,
@@ -7115,6 +8479,10 @@
   }
  },
  "l35_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1097919,
@@ -7139,6 +8507,10 @@
   }
  },
  "l35_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1495862,
@@ -7163,6 +8535,10 @@
   }
  },
  "l35_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7181,6 +8557,10 @@
   }
  },
  "l35_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 16997,
@@ -7202,6 +8582,10 @@
   }
  },
  "l35_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7220,6 +8604,10 @@
   }
  },
  "l35_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 373320,
@@ -7241,6 +8629,10 @@
   }
  },
  "l35_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 370708,
@@ -7265,6 +8657,10 @@
   }
  },
  "l35_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 48085,
@@ -7289,6 +8685,10 @@
   }
  },
  "l35_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 12119173,
@@ -7313,6 +8713,10 @@
   }
  },
  "l36_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7331,6 +8735,10 @@
   }
  },
  "l36_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 240421,
@@ -7355,6 +8763,10 @@
   }
  },
  "l36_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 57186,
@@ -7379,6 +8791,10 @@
   }
  },
  "l36_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7397,6 +8813,10 @@
   }
  },
  "l36_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 4495003,
@@ -7421,6 +8841,10 @@
   }
  },
  "l36_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7439,6 +8863,10 @@
   }
  },
  "l36_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2092619,
@@ -7463,6 +8891,10 @@
   }
  },
  "l36_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6335567,
@@ -7484,6 +8916,10 @@
   }
  },
  "l36_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7502,6 +8938,10 @@
   }
  },
  "l36_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7520,6 +8960,10 @@
   }
  },
  "l37_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7538,6 +8982,10 @@
   }
  },
  "l37_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 62287,
@@ -7562,6 +9010,10 @@
   }
  },
  "l37_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 18096,
@@ -7586,6 +9038,10 @@
   }
  },
  "l37_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1476783,
@@ -7607,6 +9063,10 @@
   }
  },
  "l37_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 413050,
@@ -7631,6 +9091,10 @@
   }
  },
  "l37_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7652,6 +9116,10 @@
   }
  },
  "l37_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5961606,
@@ -7676,6 +9144,10 @@
   }
  },
  "l37_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 809656,
@@ -7700,6 +9172,10 @@
   }
  },
  "l37_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7718,6 +9194,10 @@
   }
  },
  "l37_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 7114496,
@@ -7739,6 +9219,10 @@
   }
  },
  "l38_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 253148,
@@ -7760,6 +9244,10 @@
   }
  },
  "l38_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7778,6 +9266,10 @@
   }
  },
  "l38_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7796,6 +9288,10 @@
   }
  },
  "l38_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7814,6 +9310,10 @@
   }
  },
  "l38_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6024948,
@@ -7835,6 +9335,10 @@
   }
  },
  "l38_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 6008251,
@@ -7856,6 +9360,10 @@
   }
  },
  "l38_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7874,6 +9382,10 @@
   }
  },
  "l38_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2454141,
@@ -7895,6 +9407,10 @@
   }
  },
  "l38_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -7913,6 +9429,10 @@
   }
  },
  "l38_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 4666841,
@@ -7934,6 +9454,10 @@
   }
  },
  "l39_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 373330,
@@ -7958,6 +9482,10 @@
   }
  },
  "l39_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "",
    "id": 329713,
@@ -7982,6 +9510,10 @@
   }
  },
  "l39_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 499617,
@@ -8006,6 +9538,10 @@
   }
  },
  "l39_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8024,6 +9560,10 @@
   }
  },
  "l39_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8042,6 +9582,10 @@
   }
  },
  "l39_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8060,6 +9604,10 @@
   }
  },
  "l39_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8078,6 +9626,10 @@
   }
  },
  "l39_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 38153,
@@ -8099,6 +9651,10 @@
   }
  },
  "l39_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1841588,
@@ -8123,6 +9679,10 @@
   }
  },
  "l39_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 516745,
@@ -8147,6 +9707,10 @@
   }
  },
  "l40_0": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1012692,
@@ -8171,6 +9735,10 @@
   }
  },
  "l40_1": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8189,6 +9757,10 @@
   }
  },
  "l40_2": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8210,6 +9782,10 @@
   }
  },
  "l40_3": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 2250915,
@@ -8231,6 +9807,10 @@
   }
  },
  "l40_4": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 5178590,
@@ -8252,6 +9832,10 @@
   }
  },
  "l40_5": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8270,6 +9854,10 @@
   }
  },
  "l40_6": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 1516119,
@@ -8291,6 +9879,10 @@
   }
  },
  "l40_7": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8309,6 +9901,10 @@
   }
  },
  "l40_8": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "src": "tts",
    "voice": "en-US-AvaMultilingualNeural"
@@ -8327,6 +9923,10 @@
   }
  },
  "l40_9": {
+  "de": {
+   "src": "tts",
+   "voice": "de-DE-SeraphinaMultilingualNeural"
+  },
   "en": {
    "attribution": "http://www.manythings.org/tatoeba",
    "id": 21276,

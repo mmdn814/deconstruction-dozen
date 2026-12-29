@@ -44,6 +44,17 @@ export const TRAVEL = {
       ['🎶', 'Pelourinho, Salvador'], ['🥥', 'Praia do Forte'], ['🏝️', 'Fernando de Noronha'], ['🏰', 'Olinda'], ['🌵', 'Lençóis Maranhenses'],
       ['🏔️', 'Ouro Preto'], ['🍷', 'Serra Gaúcha'], ['🌉', 'Florianópolis'], ['🏛️', 'Lisboa'], ['🍷', 'Porto']
     ]
+  },
+  de: {
+    flag: '🇩🇪',
+    stops: [
+      ['✈️', 'Flughafen Frankfurt'], ['🏙️', 'Römerberg, Frankfurt'], ['🏰', 'Heidelberger Schloss'], ['⛪', 'Kölner Dom'], ['🎡', 'Rhein bei Bonn'],
+      ['🏛️', 'Brandenburger Tor'], ['🏛️', 'Reichstag'], ['🧱', 'East Side Gallery'], ['🖼️', 'Museumsinsel'], ['🌳', 'Tiergarten'],
+      ['⚓', 'Hamburger Hafen'], ['🎻', 'Elbphilharmonie'], ['🏘️', 'Bremer Stadtmusikanten'], ['🎄', 'Nürnberger Christkindlesmarkt'], ['🏯', 'Rothenburg ob der Tauber'],
+      ['🍺', 'Marienplatz, München'], ['🥨', 'Viktualienmarkt'], ['🏰', 'Schloss Neuschwanstein'], ['🏔️', 'Zugspitze'], ['🌲', 'Schwarzwald'],
+      ['🎶', 'Leipzig'], ['🏛️', 'Dresdner Frauenkirche'], ['🏞️', 'Sächsische Schweiz'], ['🚗', 'Stuttgart'], ['🌊', 'Bodensee'],
+      ['🎼', 'Salzburg'], ['☕', 'Wien'], ['🏔️', 'Innsbruck'], ['🧀', 'Zürich'], ['🏔️', 'Matterhorn']
+    ]
   }
 };
 

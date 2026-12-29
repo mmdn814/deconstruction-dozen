@@ -6,6 +6,8 @@ import part1 from './part1.json';
 import part2 from './part2.json';
 // 巴西葡语：每课一个提示（中文）和 10 句，顺序和上面的句子一一对应
 import ptLadder from './pt.json';
+// 德语：同上
+import deLadder from './de.json';
 import audioManifest from './audio.json';
 import { LOCALES } from '../../i18n/index.js';
 
@@ -25,6 +27,7 @@ const withLocales = (lesson) => {
 export const LADDER_LESSONS = [...part1, ...part2].map(withLocales).map((lesson) => ({
   ...lesson,
   notePt: ptLadder[lesson.id]?.note,
+  noteDe: deLadder[lesson.id]?.note,
   sentences: lesson.s.map(([en, zh, ja, kana, es], idx) => ({
     key: `${lesson.id}_${idx}`,
     en,
@@ -32,7 +35,8 @@ export const LADDER_LESSONS = [...part1, ...part2].map(withLocales).map((lesson)
     ja,
     kana,
     es,
-    pt: ptLadder[lesson.id]?.s[idx]
+    pt: ptLadder[lesson.id]?.s[idx],
+    de: deLadder[lesson.id]?.s[idx]
   }))
 }));
 

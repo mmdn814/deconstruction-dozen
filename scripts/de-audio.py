@@ -124,7 +124,7 @@ async def main():
                 jobs.append(tts(text, f'public/audio/ladder/{LANG}/{lid}_{i}.mp3'))
     if os.path.exists('src/data/picturesDe.json'):
         for i, text in enumerate(json.load(open('src/data/picturesDe.json', encoding='utf-8'))):
-            jobs.append(tts(text, f'public/audio/stages/{LANG}/scene_{i}.mp3'))
+            jobs.append(tts(re.sub(r'\s*\(.*?\)', '', text), f'public/audio/stages/{LANG}/scene_{i}.mp3'))
     skel = json.loads(subprocess.run(['node', 'scripts/skeleton-sentences.mjs'], capture_output=True, text=True, check=True).stdout)
     for r in skel:
         if r['lang'] == LANG:

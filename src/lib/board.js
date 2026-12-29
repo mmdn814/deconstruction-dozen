@@ -11,9 +11,10 @@ import { SKELETONS as JA_SKELETONS, FORM_NAMES, answerOptions } from '../data/bo
 import { EN_SKELETONS } from '../data/boards/enSkeletons.js';
 import { ES_SKELETONS } from '../data/boards/esSkeletons.js';
 import { PT_SKELETONS } from '../data/boards/ptSkeletons.js';
+import { DE_SKELETONS } from '../data/boards/deSkeletons.js';
 
 // 所有棋盘的骨架句（日语 s1…、英语 en1…、西语 es1…、葡语 pt1…）
-export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS, ...ES_SKELETONS, ...PT_SKELETONS };
+export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS, ...ES_SKELETONS, ...PT_SKELETONS, ...DE_SKELETONS };
 
 const allWordFiles = import.meta.glob('../data/words/*/*.txt', { query: '?raw', import: 'default', eager: true });
 const wordFiles = Object.fromEntries(Object.entries(allWordFiles).filter(([k]) => k.includes('/words/ja/')));

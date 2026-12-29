@@ -1,5 +1,6 @@
 import React from 'react';
 import picturesPt from './picturesPt.json';
+import picturesDe from './picturesDe.json';
 
 // 看图小人短句：用“看图直接懂”的分级方式组织（由代词指认、空间介词，到核心动词、时态三连图、时间、大小对比与日常场景）。
 // 所有图景均为本项目自绘的轻量 SVG，句子为原创，三语（英、日、西）与中文对齐。
@@ -780,8 +781,11 @@ export const PICTURE_STAGES = [
 {
   let n = 0;
   PICTURE_STAGES.forEach((stg) => stg.scenes.forEach((scene) => {
-    const text = picturesPt[n++];
+    const text = picturesPt[n];
     if (text) scene.pt = { text, say: text };
+    // 德语同理（src/data/picturesDe.json）；「Sie (Plural)」读的时候去掉括号
+    const de = picturesDe[n++];
+    if (de) scene.de = { text: de, say: de.replace(/\s*\(.*?\)/, '') };
   }));
 }
 

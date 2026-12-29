@@ -69,5 +69,25 @@ export const personasByLang = {
       scaffoldHint: '可套用第 2 句 (É o livro do João) 或第 10 句 (Eu quero dá-lo a ela)',
       sampleReply: 'É, sim! É o livro do João. Eu quero dá-lo para a minha irmã amanhã.'
     }
+  ],
+  de: [
+    {
+      id: 'lukas',
+      name: '💼 柏林商务洽谈 (Lukas)',
+      role: '准时、讲效率的德国项目经理',
+      opening: 'Guten Tag! Schön, dass es heute klappt. Ich habe mir die Projektzahlen angesehen. Ist der endgültige Vertrag heute fertig?',
+      openingCn: '您好！很高兴今天能约上。我看过项目的数据了。最终合同今天能准备好吗？',
+      scaffoldHint: '可套用第 1 句 (Ja, der Vertrag ist fertig) 或第 11 句 (Ich werde ihn morgen schicken)',
+      sampleReply: 'Ja, der Vertrag ist fertig. Ich werde ihn Ihnen morgen schicken.'
+    },
+    {
+      id: 'lena',
+      name: '☕ 慕尼黑咖啡馆偶遇 (Lena)',
+      role: '爱聊天的慕尼黑设计师朋友',
+      opening: 'Hey, was für ein Zufall! Setz dich doch! Sag mal, was ist das für ein Buch in deiner Hand? Ist das Johanns neues Buch?',
+      openingCn: '嘿，真巧！快坐！对了，你手里那本是什么书？是约翰的新书吗？',
+      scaffoldHint: '可套用第 2 句 (Das ist Johanns Buch) 或第 10 句 (Ich will es ihr geben)',
+      sampleReply: 'Ja, genau! Das ist Johanns Buch. Ich will es morgen meiner Schwester geben.'
+    }
   ]
 };

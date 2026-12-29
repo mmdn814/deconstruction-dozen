@@ -58,16 +58,14 @@ export const LANGUAGE_CONFIG = {
     flag: '🇧🇷',
     title: 'Português'
   },
-  // 德语（建设中）：目前只有发音和单词，讲解只写了中文，所以只给中文母语开放
+  // 德语：讲解目前只写了中文，所以只给中文母语开放（natives）
   de: {
     code: 'de',
     speechLang: 'de-DE',
     name: '德语',
     flag: '🇩🇪',
     title: 'Deutsch',
-    natives: ['zh'],
-    tabs: ['map', 'zero', 'words', 'sentences'],
-    sentSubs: ['core']
+    natives: ['zh']
   }
 };
 /** 某个母语能不能学这门语言（没写 natives 的语言所有母语都能学） */

@@ -5,6 +5,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import { EN_SKELETONS } from '../src/data/boards/enSkeletons.js';
 import { ES_SKELETONS } from '../src/data/boards/esSkeletons.js';
 import { PT_SKELETONS } from '../src/data/boards/ptSkeletons.js';
+import { DE_SKELETONS } from '../src/data/boards/deSkeletons.js';
 import { skeletonSlug } from '../src/lib/skeletonAudio.js';
 
 // 固定种子的随机数：骨架只提供随机抽词，抽 6 万次足够把几百种组合抽全
@@ -15,7 +16,7 @@ const seeded = (a) => () => {
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
 const rows = [];
-for (const [lang, skeletons] of [['en', EN_SKELETONS], ['es', ES_SKELETONS], ['pt', PT_SKELETONS]]) {
+for (const [lang, skeletons] of [['en', EN_SKELETONS], ['es', ES_SKELETONS], ['pt', PT_SKELETONS], ['de', DE_SKELETONS]]) {
   const rng = seeded(1);
   const seen = new Map();
   const add = (text, skel) => seen.has(text) || seen.set(text, skel);
@@ -38,7 +39,7 @@ for (const [lang, skeletons] of [['en', EN_SKELETONS], ['es', ES_SKELETONS], ['p
 }
 if (process.argv.includes('--check')) {
   let bad = 0;
-  for (const lang of ['en', 'es', 'pt']) {
+  for (const lang of ['en', 'es', 'pt', 'de']) {
     const dir = new URL(`../public/audio/skeletons/${lang}/`, import.meta.url);
     const want = new Set(rows.filter((r) => r.lang === lang).map((r) => `${r.slug}.mp3`));
     const have = new Set(existsSync(dir) ? readdirSync(dir).filter((f) => f.endsWith('.mp3')) : []);
