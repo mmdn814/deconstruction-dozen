@@ -16,7 +16,9 @@ const STORE_KEY = 'dd_reading_texts_v1';
 // 每种语言一篇原创示例短文（日语附假名读音，方便显示罗马音）
 const SAMPLES = {
   en: {
-    body: 'My name is Anna. I live in a small town near the sea. Every morning, I walk my dog on the beach. After that, I drink coffee and read the news. On weekends, I visit my parents. They have a big garden with many flowers.'
+    body: 'My name is Anna. I live in a small town near the sea. Every morning, I walk my dog on the beach. After that, I drink coffee and read the news. On weekends, I visit my parents. They have a big garden with many flowers.',
+    // 每句的中文意思（顺序和分句一致）
+    trans: { zh: ['我叫安娜。', '我住在海边的一个小镇上。', '每天早上，我在海滩上遛狗。', '然后，我喝咖啡、看新闻。', '周末，我去看我的父母。', '他们有一个种着很多花的大花园。'] }
   },
   ja: {
     body: 'わたしの名前はアンナです。海の近くの小さい町に住んでいます。毎朝、浜辺で犬と散歩します。そのあと、コーヒーを飲んでニュースを読みます。週末は両親の家に行きます。両親の家には大きい庭があります。',
@@ -27,16 +29,24 @@ const SAMPLES = {
       'そのあと、コーヒーをのんでニュースをよみます。',
       'しゅうまつはりょうしんのいえにいきます。',
       'りょうしんのいえにはおおきいにわがあります。'
-    ]
+    ],
+    // 每句的中文意思（顺序和分句一致）
+    trans: { zh: ['我叫安娜。', '我住在海边的一个小镇上。', '每天早上，我和狗在海滩上散步。', '然后，我喝咖啡、看新闻。', '周末我去父母家。', '父母家有一个大院子。'] }
   },
   es: {
-    body: 'Me llamo Ana. Vivo en un pueblo pequeño cerca del mar. Todas las mañanas, paseo a mi perro por la playa. Después, tomo café y leo las noticias. Los fines de semana, visito a mis padres. Ellos tienen un jardín grande con muchas flores.'
+    body: 'Me llamo Ana. Vivo en un pueblo pequeño cerca del mar. Todas las mañanas, paseo a mi perro por la playa. Después, tomo café y leo las noticias. Los fines de semana, visito a mis padres. Ellos tienen un jardín grande con muchas flores.',
+    // 每句的中文意思（顺序和分句一致）
+    trans: { zh: ['我叫安娜。', '我住在海边的一个小村子里。', '每天早上，我带狗在海滩上散步。', '然后，我喝咖啡、看新闻。', '周末，我去看我的父母。', '他们有一个种着很多花的大花园。'] }
   },
   pt: {
-    body: 'Eu me chamo Ana. Eu moro em uma cidade pequena perto do mar. Todas as manhãs, eu passeio com o meu cachorro na praia. Depois, eu tomo café e leio as notícias. Nos fins de semana, eu visito os meus pais. Eles têm um jardim grande com muitas flores.'
+    body: 'Eu me chamo Ana. Eu moro em uma cidade pequena perto do mar. Todas as manhãs, eu passeio com o meu cachorro na praia. Depois, eu tomo café e leio as notícias. Nos fins de semana, eu visito os meus pais. Eles têm um jardim grande com muitas flores.',
+    // 每句的中文意思（顺序和分句一致）
+    trans: { zh: ['我叫安娜。', '我住在海边的一座小城里。', '每天早上，我带狗在海滩上散步。', '然后，我喝咖啡、看新闻。', '周末，我去看我的父母。', '他们有一个种着很多花的大花园。'] }
   },
   de: {
-    body: 'Ich heiße Anna. Ich wohne in einem kleinen Dorf am Meer. Jeden Morgen gehe ich mit meinem Hund am Strand spazieren. Danach trinke ich Kaffee und lese die Nachrichten. Am Wochenende besuche ich meine Eltern. Sie haben einen großen Garten mit vielen Blumen.'
+    body: 'Ich heiße Anna. Ich wohne in einem kleinen Dorf am Meer. Jeden Morgen gehe ich mit meinem Hund am Strand spazieren. Danach trinke ich Kaffee und lese die Nachrichten. Am Wochenende besuche ich meine Eltern. Sie haben einen großen Garten mit vielen Blumen.',
+    // 每句的中文意思（顺序和分句一致）
+    trans: { zh: ['我叫安娜。', '我住在海边的一个小村子里。', '每天早上，我带狗在海滩上散步。', '然后，我喝咖啡、看新闻。', '周末，我去看我的父母。', '他们有一个种着很多花的大花园。'] }
   }
 };
 
@@ -252,6 +262,22 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
     setCurrentId('sample');
   };
 
+  const genTrans = async () => {
+    setBusy('trans');
+    const raw = await callAI(
+      `Translate each ${TARGET_AI_NAME[targetLang]} sentence below into natural, simple ${getNative(native).aiName}. Return exactly ${sentences.length} translations, in order:\n${sentences.map((s, i) => `${i + 1}. ${s}`).join('\n')}`,
+      `You are a ${TARGET_AI_NAME[targetLang]} teacher. Output JSON only.`,
+      { type: 'OBJECT', properties: { translations: { type: 'ARRAY', items: { type: 'STRING' } } } }
+    );
+    const data = parseJson(raw);
+    if (data?.translations?.length === sentences.length) {
+      updateTexts((list) => list.map((x) => (x.id === current.id ? { ...x, trans: { ...(x.trans || {}), [native]: data.translations } } : x)));
+    } else {
+      alert(t('read.errTrans'));
+    }
+    setBusy('');
+  };
+
   const genKana = async () => {
     setBusy('kana');
     const raw = await callAI(
@@ -314,6 +340,10 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
   }, [player.currentItem, player.isPlaying]);
 
   const kanaFor = (i) => (targetLang === 'ja' ? current.kana?.[i] : undefined);
+  // 每句的母语意思：示例短文自带（目前是中文），自己的短文用 AI 生成后存起来
+  const transList = current.trans?.[native];
+  const transFor = (i) => (transList?.length === sentences.length ? transList[i] : undefined);
+  const [showTrans, setShowTrans] = useState(true);
 
   return (
     <div className="space-y-3">
@@ -408,6 +438,29 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
               ))}
             </div>
             <div className="flex items-center gap-1.5">
+              {transList?.length === sentences.length ? (
+                <button
+                  type="button"
+                  onClick={() => setShowTrans((v) => !v)}
+                  className="px-2.5 py-1.5 rounded-lg bg-white text-slate-600 border border-slate-200 text-xs font-bold"
+                  data-toggle-trans
+                >
+                  {showTrans ? t('read.hideTrans') : t('read.showTrans')}
+                </button>
+              ) : (
+                current.id !== 'sample' && (
+                  <button
+                    type="button"
+                    onClick={genTrans}
+                    disabled={!!busy}
+                    className="flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-sky-50 text-sky-700 border border-sky-200 text-xs font-bold"
+                    data-gen-trans
+                  >
+                    {busy === 'trans' ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Sparkles className="w-3.5 h-3.5" />}
+                    {t('read.genTrans')}
+                  </button>
+                )
+              )}
               {targetLang === 'ja' && current.id !== 'sample' && !current.kana && (
                 <button
                   type="button"
@@ -454,9 +507,12 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
                   >
                     <div className="flex items-start gap-2">
                       <span className="text-[10.5px] font-bold text-slate-400 mt-1.5">{i + 1}.</span>
-                      <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang, readingAudio(s, targetLang))} className="text-left flex-1 min-w-0">
-                        <ReadingText text={s} lang={targetLang} kana={kanaFor(i)} size="md" />
-                      </button>
+                      <div className="flex-1 min-w-0">
+                        <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang, readingAudio(s, targetLang))} className="text-left w-full">
+                          <ReadingText text={s} lang={targetLang} kana={kanaFor(i)} size="md" />
+                        </button>
+                        {showTrans && transFor(i) && <p className="text-xs text-slate-500 mt-1" data-trans>{transFor(i)}</p>}
+                      </div>
                       <div className="flex items-center gap-1 shrink-0">
                         <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang, readingAudio(s, targetLang))} className="p-1.5 rounded-lg bg-blue-50 text-blue-600">
                           <Volume2 className="w-3.5 h-3.5" />

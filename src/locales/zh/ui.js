@@ -149,6 +149,9 @@ export default {
   'read.mode.check': '🎤 录音纠音',
   'read.mode.qa': '❓ 一问一答',
   'read.genKana': 'AI 生成假名和罗马音',
+  'read.genTrans': 'AI 生成中文翻译',
+  'read.showTrans': '显示中文',
+  'read.hideTrans': '隐藏中文',
   'read.listen': '🎧 连读',
   'read.shadowPlay': '🗣️ 跟读留白',
   'read.record': '录音',
@@ -164,6 +167,7 @@ export default {
   'read.barTitle': '短文 · {title}',
   'read.errNoReply': '没有拿到 AI 的回复，请检查 API 设置后再试。',
   'read.errKana': '没有拿到完整的读音，请检查右上角 API 设置后再试。',
+  'read.errTrans': '没有拿到完整的翻译，请检查右上角 API 设置后再试。',
   'read.errQa': '没有拿到问题，请检查右上角 API 设置后再试。',
 
   // 连读控制条
