@@ -18,13 +18,14 @@ export const SKELETON_RULES = { minSubstitutions: 5 };
 
 import { buildPart1, PART1_ZONES, OLD_TO_NEW } from './ja1Part1.js';
 import { JA_HIDDEN } from './jaHidden.js';
+import { buildPart2 } from './ja2Part2.js';
 
 export const JA_BOARD_1 = {
   id: 'ja-1',
   lang: 'ja',
   // v2：一格之内题目不重复、由易到难（见 board.js 的 freshQuestions）
   v2: true,
-  title: L('日语第一部分：五十音 + 12 个骨架句', 'Japanese part 1: kana + the 12 skeletons', 'Japonés, parte 1: kana + los 12 esqueletos'),
+  title: L('日语：五十音 + 12 个骨架句 + 主题词', 'Japanese: kana, the 12 skeletons and theme words', 'Japonés: kana, los 12 esqueletos y vocabulario por temas'),
   passRate: 0.8,
   zones: [
     { from: 1, to: 1, color: 'violet', name: L('认识日语', 'Meet Japanese', 'Conoce el japonés') },
@@ -1089,6 +1090,12 @@ export const JA_BOARD_1 = {
 // 第一部分 62 格：在原来 30 格上加新课（见 ja1Part1.js）；version 2 的进度按 OLD_TO_NEW 从旧的 30 格搬过来
 JA_BOARD_1.squares = buildPart1(JA_BOARD_1.squares);
 JA_BOARD_1.zones = PART1_ZONES;
+// 第二部分（主题扩词）接在第 62 格后面
+{
+  const part2 = buildPart2(JA_BOARD_1.squares.length);
+  JA_BOARD_1.squares = [...JA_BOARD_1.squares, ...part2.squares];
+  JA_BOARD_1.zones = [...PART1_ZONES, ...part2.zones];
+}
 JA_BOARD_1.version = 2;
 JA_BOARD_1.migrate = OLD_TO_NEW;
 // 每个大关的隐藏题（键是大关的第一格）

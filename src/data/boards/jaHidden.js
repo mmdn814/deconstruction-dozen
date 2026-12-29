@@ -95,6 +95,40 @@ export const JA_HIDDEN = {
       { mean: L('我打算明天学日语。', "I'm going to study Japanese tomorrow.", 'Mañana voy a estudiar japonés.'), tiles: [R('私', 'わたし'), 'は', R('明日', 'あした'), R('日本語', 'にほんご'), 'を', `${R('勉強', 'べんきょう')}するつもりです。`], extra: ['に', `${R('勉強', 'べんきょう')}しつもりです。`] },
       { mean: L('我必须写信。', 'I have to write a letter.', 'Tengo que escribir una carta.'), tiles: [R('私', 'わたし'), 'は', R('手紙', 'てがみ'), 'を', `${R('書', 'か')}かなければなりません。`], extra: ['が', `${R('書', 'か')}きなければなりません。`] }
     ]
+  },
+  63: {
+    id: 'ja-h7',
+    type: 'dialog',
+    emoji: '🏮',
+    title: L('隐藏题 ⑦：在居酒屋点菜', 'Hidden challenge ⑦: Ordering at an izakaya', 'Reto oculto ⑦: Pedir en una izakaya'),
+    intro: L('你和朋友两个人去居酒屋。先听一遍，再选出你该说的话。', 'You and a friend go to an izakaya. Listen first, then choose what to say.', 'Vas a una izakaya con un amigo. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`いらっしゃいませ！${R('何名様', 'なんめいさま')}ですか？`, L('欢迎光临！几位？', 'Welcome! How many people?', '¡Bienvenidos! ¿Cuántas personas?')),
+      ME(`${R('二人', 'ふたり')}です。`, L('两个人。', 'Two.', 'Dos.'), [`${R('二', 'ふた')}つです。`, `${R('二人', 'ふたり')}ですか？`]),
+      A(`こちらへどうぞ。お${R('飲', 'の')}み${R('物', 'もの')}は？`, L('这边请。喝点什么？', 'This way, please. Something to drink?', 'Por aquí. ¿Qué van a beber?')),
+      ME(`とりあえず${R('生', 'なま')}ビールを${R('二', 'ふた')}つ。`, L('先来两杯生啤。', 'Two draft beers to start.', 'Para empezar, dos cañas.'), [`とりあえず${R('生', 'なま')}ビールを${R('二人', 'ふたり')}。`, `とりあえず${R('生', 'なま')}ビールが${R('二', 'ふた')}つですか。`]),
+      A(`はい。お${R('料理', 'りょうり')}は？`, L('好的。要什么菜？', 'Sure. And to eat?', 'Muy bien. ¿Y de comer?')),
+      ME(`${R('枝豆', 'えだまめ')}と${R('焼', 'や')}き${R('鳥', 'とり')}をお${R('願', 'ねが')}いします。`, L('请给我毛豆和烤鸡肉串。', 'Edamame and yakitori, please.', 'Edamame y yakitori, por favor.'), [`${R('枝豆', 'えだまめ')}と${R('焼', 'や')}き${R('鳥', 'とり')}はお${R('願', 'ねが')}いします。`, `${R('枝豆', 'えだまめ')}を${R('焼', 'や')}き${R('鳥', 'とり')}にお${R('願', 'ねが')}いします。`]),
+      A(`ほかに${R('何', 'なに')}かいかがですか？`, L('还要点别的吗？', 'Anything else?', '¿Algo más?')),
+      ME(`じゃあ、${R('唐揚', 'からあ')}げも${R('一', 'ひと')}つください。`, L('那再来一份炸鸡块。', 'Then one karaage too, please.', 'Entonces también un karaage, por favor.'), [`じゃあ、${R('唐揚', 'からあ')}げも${R('一人', 'ひとり')}ください。`, `じゃあ、${R('唐揚', 'からあ')}げを${R('一', 'ひと')}つもください。`])
+    ]
+  },
+  73: {
+    id: 'ja-h8',
+    type: 'dialog',
+    emoji: '👕',
+    title: L('隐藏题 ⑧：买衣服', 'Hidden challenge ⑧: Buying clothes', 'Reto oculto ⑧: Comprar ropa'),
+    intro: L('你在服装店看中一件衬衫。先听一遍，再选出你该说的话。', 'You like a shirt in a clothes shop. Listen first, then choose what to say.', 'Te gusta una camisa en una tienda de ropa. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A('いらっしゃいませ。', L('欢迎光临。', 'Welcome.', 'Bienvenido.')),
+      ME(`すみません、このシャツ、${R('試着', 'しちゃく')}できますか？`, L('不好意思，这件衬衫可以试穿吗？', 'Excuse me, can I try on this shirt?', 'Perdone, ¿puedo probarme esta camisa?'), [`すみません、このシャツ、${R('試着', 'しちゃく')}しますか？`, `すみません、このシャツを${R('試着室', 'しちゃくしつ')}ですか？`]),
+      A(`はい、${R('試着室', 'しちゃくしつ')}はあちらです。`, L('可以，试衣间在那边。', 'Yes, the fitting room is over there.', 'Sí, el probador está por allí.')),
+      ME(`ちょっと${R('大', 'おお')}きいです。Sサイズはありますか？`, L('有点大。有小号吗？', "It's a bit big. Do you have a small?", 'Me queda un poco grande. ¿Tiene talla S?'), [`ちょっと${R('大', 'おお')}きいです。Sサイズがいますか？`, `ちょっと${R('大', 'おお')}きかったです。Sサイズでした。`]),
+      A('はい、こちらはいかがですか？', L('有的，这件怎么样？', 'Yes, how about this one?', 'Sí, ¿qué tal esta?')),
+      ME('ちょうどいいです。これをください。', L('正合适。我要这件。', "It's just right. I'll take it.", 'Me queda perfecta. Me la llevo.'), ['ちょうどいいです。これをくれます。', 'ちょうどいいでした。これをください。']),
+      A(`ありがとうございます。お${R('支払', 'しはら')}いは？`, L('谢谢。怎么付款？', 'Thank you. How would you like to pay?', 'Gracias. ¿Cómo va a pagar?')),
+      ME(`カードでお${R('願', 'ねが')}いします。`, L('刷卡。', 'By card, please.', 'Con tarjeta, por favor.'), [`カードにお${R('願', 'ねが')}いします。`, `カードをお${R('願', 'ねが')}いですか。`])
+    ]
   }
 };
 

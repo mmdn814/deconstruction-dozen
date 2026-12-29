@@ -438,7 +438,7 @@ const tenseQs = (sq, native, obj, n, rng, lang = 'en') => {
 // ---------- 一般课（第 1 格、寒暄、单词、代词、自我介绍）：按目标出题 ----------
 const lessonObjQs = (board, index, obj, n, native, rng) => {
   const sq = board.squares[index];
-  if (sq.type === 'sentences' && (sq.ladder || []).includes(obj)) return ladderObjQs(board, index, obj, n, native, rng);
+  if (sq.type === 'sentences' && ((sq.ladder || []).includes(obj) || obj === 'lines')) return ladderObjQs(board, index, obj, n, native, rng);
   const group = lessonWords(board, index, native).filter((w) => w.obj === obj);
   if (group.length) return shuffle(group, rng).slice(0, n).map((w, i) => vocabQ(w, group, rng, i));
   return shuffle((sq.quiz || []).filter((q) => q.obj === obj), rng)
@@ -450,7 +450,11 @@ const isLesson = (sq) => !!sq.objectives && sq.type !== 'skeleton';
 // ---------- 常用句子格：用句子阶梯（400 句）里的几课出题 ----------
 // 题目文字：日语加整句的假名读音（〔漢字|かな〕），母语意思从阶梯数据里取
 const ladderRuby = (s) => alignRuby(s.ja, s.kana);
-export const ladderItems = (sq, native, lang = 'ja') =>
+// 主题格自己的句子（sq.lines：{ ja, kana, zh, en, es, audio }），目标 id 是 'lines'
+const lineItems = (sq, native) =>
+  (sq.lines || []).map((s, i) => ({ key: `${sq.id || 'line'}_${i}`, obj: 'lines', text: alignRuby(s.ja, s.kana), plain: s.ja, mean: s[native] || s.zh, audio: s.audio || null }));
+export const ladderItems = (sq, native, lang = 'ja') => [...lineItems(sq, native), ...ladderOnly(sq, native, lang)];
+const ladderOnly = (sq, native, lang = 'ja') =>
   (sq.ladder || []).flatMap((id) => {
     const lesson = LADDER_LESSONS.find((l) => l.id === id);
     return (lesson?.sentences || []).map((s) => ({

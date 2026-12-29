@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""隐藏题对话的录音：对方用 ja-JP-KeitaNeural（男声），「我」用 ja-JP-NanamiNeural，按假名读音合成。
+"""隐藏题对话和第二部分主题格句子的录音：对方用 ja-JP-KeitaNeural（男声），「我」和主题格句子用 ja-JP-NanamiNeural，按假名读音合成。
+已经有的文件跳过。
 
     node scripts/hidden-lines.mjs > /tmp/hidden.json
     python3 scripts/hidden-audio.py /tmp/hidden.json
 
-放在 public/audio/hidden/ja/。代理从环境变量 HTTPS_PROXY 读取。需要 ffmpeg。
+放在 public/audio/ 下（每行的 path）。代理从环境变量 HTTPS_PROXY 读取。需要 ffmpeg。
 """
 import asyncio, json, os, ssl, subprocess, sys
 
@@ -26,11 +27,12 @@ FLT = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,ar
 
 async def main():
     rows = json.load(open(sys.argv[1], encoding='utf-8'))
-    out_dir = os.path.join(ROOT, 'public/audio/hidden/ja')
-    os.makedirs(out_dir, exist_ok=True)
     fails = []
     for r in rows:
-        out = os.path.join(out_dir, r['file'])
+        out = os.path.join(ROOT, 'public/audio', r['path'])
+        os.makedirs(os.path.dirname(out), exist_ok=True)
+        if os.path.exists(out) and os.path.getsize(out) > 500:
+            continue
         tmp = out + '.raw.mp3'
         for attempt in range(5):
             try:
