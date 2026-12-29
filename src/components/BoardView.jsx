@@ -30,6 +30,7 @@ import {
   qKey,
   MASTER_STREAK,
   newSession, markSentence,
+  migrateBoard,
   freshQuestions
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
@@ -124,12 +125,21 @@ const ExplainCard = ({ card, native, skel, lang = 'ja' }) => {
       {card.sentences?.length > 0 && (
         <div className="mt-2 flex flex-col gap-1.5">
           {card.sentences.map((x, i) => (
-            <div key={i} className="rounded-lg bg-indigo-50/60 border border-indigo-100 px-2.5 py-1.5">
+            // 有录音的句子（常用句子格）点一下就听
+            <button
+              key={i}
+              type="button"
+              disabled={!x.audio}
+              onClick={() => x.audio && playJa(stripRuby(x.ja), x.audio)}
+              className="text-left rounded-lg bg-indigo-50/60 border border-indigo-100 px-2.5 py-1.5 disabled:cursor-default"
+              data-card-sentence
+            >
               <span className="text-lg font-black text-slate-900 leading-loose">
+                {x.audio && <Volume2 className="inline w-4 h-4 text-indigo-500 mr-1 align-middle" />}
                 <RubyText text={x.ja} />
               </span>
               <span className="block text-xs text-slate-600">{localized(x.g, native)}</span>
-            </div>
+            </button>
           ))}
         </div>
       )}
@@ -197,7 +207,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer, start = null, 
   const [correct, setCorrect] = useState(start?.correct || 0);
   const q = questions[i];
   useEffect(() => {
-    if (q?.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound')) {
+    if (q?.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound' || q.kind === 'listenSentence')) {
       const id = setTimeout(() => playJa(q.speak, q.audio), 250);
       return () => clearTimeout(id);
     }
@@ -250,7 +260,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer, start = null, 
           <PlaySentence text={q.show} url={q.showAudio} />
         </div>
       )}
-      {q.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound') && (
+      {q.audio && (q.kind === 'listenKana' || q.kind === 'listenWord' || q.kind === 'listenSound' || q.kind === 'listenSentence') && (
         <div className="flex justify-center gap-2 my-3">
           <button type="button" onClick={() => playJa(q.speak, q.audio)} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-700 text-sm font-bold">
             <Volume2 className="w-4 h-4" /> {t('game.replay')}
@@ -1029,6 +1039,12 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     // eslint-disable-next-line react-hooks/exhaustive-deps
     []
   );
+  // 棋盘改版（加了格子）：把旧进度搬到新位置，只做一次
+  useEffect(() => {
+    if (!board.version || (bs.v || 1) >= board.version) return;
+    saveBoard((b) => migrateBoard(b, board));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [board.id, board.version]);
   const zone = zoneOf(board, bs.pos + 1);
   const finished = bs.pos >= board.squares.length;
   const cards = study.langs?.[board.lang]?.cards || {};
@@ -1086,7 +1102,9 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
         if (!cards[id]) grade(id, GRADES.good);
       });
     }
-    const to = passed ? from + 1 : Math.max(0, from - 1);
+    // 过关后跳到下一个还没过的格子（棋盘加了新格子以后，后面可能有已经过关的格子）
+    let to = passed ? from + 1 : Math.max(0, from - 1);
+    while (passed && to < board.squares.length && bs.passed?.[to]) to += 1;
     saveBoard((b) => ({
       ...b,
       resume: { ...(b.resume || {}), cur: null },
@@ -1365,7 +1383,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
                 data-square={i + 1}
                 className={`relative aspect-square rounded-xl border flex flex-col items-center justify-center text-center p-0.5 ${ZONE_STYLE[z.color]} ${here ? 'ring-2 ring-indigo-500' : ''} ${!passed && !here ? 'opacity-60 cursor-default' : 'cursor-pointer hover:shadow-md hover:-translate-y-0.5 transition-all'}`}
               >
-                <span className={`text-lg md:text-xl ${passed || here ? '' : 'grayscale'}`}>{/🏆/.test(localized(s.title, native)) ? '🏆' : s.type === 'checkpoint' || /🏁/.test(localized(s.title, native)) ? '🏁' : stops[i]?.[0]}</span>
+                <span className={`text-lg md:text-xl ${passed || here ? '' : 'grayscale'}`}>{/🏆/.test(localized(s.title, native)) ? '🏆' : s.type === 'checkpoint' || /🏁/.test(localized(s.title, native)) ? '🏁' : travelStop(board.lang, i).emoji}</span>
                 <span className="text-[9px] leading-tight text-slate-500 font-bold">{i + 1}</span>
                 {passed && <span className="absolute top-0.5 right-1 text-[10px]">✅</span>}
                 {here && <span className="absolute -top-2 -left-1 text-base">✈️</span>}

@@ -561,6 +561,7 @@ export default {
   "board.q.listenKana": "听一听，是哪个假名？",
   "board.q.kanaRomaji": "这个假名怎么读？",
   "board.q.listenWord": "听一听，是哪个词？",
+  "board.q.listenSentence": "听一听，这句话是什么意思？",
   "board.q.wordMeaning": "这个词是什么意思？",
   "board.answerWas": "正确答案：{a}",
   "board.examIntro": "考试共 {n} 题，答对 {pass} 题就过关。",

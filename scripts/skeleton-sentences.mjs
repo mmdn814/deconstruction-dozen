@@ -20,7 +20,14 @@ const rows = [];
 for (const [lang, skeletons] of [['en', EN_SKELETONS], ['es', ES_SKELETONS], ['pt', PT_SKELETONS], ['de', DE_SKELETONS], ['ja', JA_SKELETONS]]) {
   const rng = seeded(1);
   const seen = new Map();
-  const add = (text, skel) => seen.has(text) || seen.set(text, skel);
+  // 只是振假名标法不同的同一句（〔送り|おくり〕ます / 〔送ります|おくります〕）算一句，用同一个录音
+  const plainSeen = new Set();
+  const plainOf = (x) => String(x).replace(/〔([^|〕]+)\|[^〕]+〕/g, '$1');
+  const add = (text, skel) => {
+    if (seen.has(text) || plainSeen.has(plainOf(text))) return;
+    plainSeen.add(plainOf(text));
+    seen.set(text, skel);
+  };
   for (const s of Object.values(skeletons)) {
     const forms = [...new Set(Object.values(s.forms).flat())];
     for (let i = 0; i < 60000; i++) {

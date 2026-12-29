@@ -562,6 +562,7 @@ export default {
   "board.q.listenKana": "よく聞いて。どのかなでしょう？",
   "board.q.kanaRomaji": "このかなの読み方は？",
   "board.q.listenWord": "よく聞いて。どの単語でしょう？",
+  "board.q.listenSentence": "聞いて、この文の意味は？",
   "board.q.wordMeaning": "この単語の意味は？",
   "board.answerWas": "正解：{a}",
   "board.examIntro": "テストは全 {n} 問。{pass} 問正解で合格です。",

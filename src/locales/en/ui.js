@@ -562,6 +562,7 @@ export default {
   "board.q.listenKana": "Listen. Which kana is it?",
   "board.q.kanaRomaji": "How is this kana read?",
   "board.q.listenWord": "Listen. Which word is it?",
+  "board.q.listenSentence": "Listen: what does this sentence mean?",
   "board.q.wordMeaning": "What does this word mean?",
   "board.answerWas": "Answer: {a}",
   "board.examIntro": "The test has {n} questions. Get {pass} right to pass.",

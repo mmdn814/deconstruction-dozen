@@ -3,6 +3,8 @@
 // 振假名标记：〔漢字|かな〕。色块标记沿用 expandBlocks.js：[助词]。
 // 句子意思按母语写：zh / en / es（日语母语者不学日语）。
 
+import { VERB_SKELETONS, VERB_FORM_NAMES } from './jaVerbSkeletons.js';
+
 const R = (t, k) => (k && k !== t ? `〔${t}|${k}〕` : t);
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : s);
 const pick = (arr, rng) => arr[Math.floor(rng() * arr.length)];
@@ -526,7 +528,7 @@ const S8 = {
   ]
 };
 
-export const SKELETONS = { s1: S1, s7: S7, s2: S2, s8: S8 };
+export const SKELETONS = { s1: S1, s7: S7, s2: S2, s8: S8, ...VERB_SKELETONS };
 
 // 每种句尾形式的名字（考「这是哪种说法」）
 export const FORM_NAMES = {
@@ -536,7 +538,8 @@ export const FORM_NAMES = {
   pastNeg: { zh: '过去否定', en: 'past negative', es: 'pasado negativo', ja: '過去の否定' },
   q: { zh: '疑问', en: 'question', es: 'pregunta', ja: '疑問' },
   pastQ: { zh: '过去疑问', en: 'past question', es: 'pregunta en pasado', ja: '過去の疑問' },
-  negQ: { zh: '否定疑问', en: 'negative question', es: 'pregunta negativa', ja: '否定の疑問' }
+  negQ: { zh: '否定疑问', en: 'negative question', es: 'pregunta negativa', ja: '否定の疑問' },
+  ...VERB_FORM_NAMES
 };
 
 /** 去掉振假名标记，只留正文（〔私|わたし〕→ 私） */

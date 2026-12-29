@@ -16,12 +16,14 @@ const L = (zh, en, es) => ({ zh, en, es });
 
 export const SKELETON_RULES = { minSubstitutions: 5 };
 
+import { buildPart1, PART1_ZONES, OLD_TO_NEW } from './ja1Part1.js';
+
 export const JA_BOARD_1 = {
   id: 'ja-1',
   lang: 'ja',
   // v2：一格之内题目不重复、由易到难（见 board.js 的 freshQuestions）
   v2: true,
-  title: L('棋盘①：30 天读懂日语', 'Board 1: Read Japanese in 30 days', 'Tablero 1: Lee japonés en 30 días'),
+  title: L('日语第一部分：五十音 + 12 个骨架句', 'Japanese part 1: kana + the 12 skeletons', 'Japonés, parte 1: kana + los 12 esqueletos'),
   passRate: 0.8,
   zones: [
     { from: 1, to: 1, color: 'violet', name: L('认识日语', 'Meet Japanese', 'Conoce el japonés') },
@@ -1082,3 +1084,9 @@ export const JA_BOARD_1 = {
     }
   ]
 };
+
+// 第一部分 62 格：在原来 30 格上加新课（见 ja1Part1.js）；version 2 的进度按 OLD_TO_NEW 从旧的 30 格搬过来
+JA_BOARD_1.squares = buildPart1(JA_BOARD_1.squares);
+JA_BOARD_1.zones = PART1_ZONES;
+JA_BOARD_1.version = 2;
+JA_BOARD_1.migrate = OLD_TO_NEW;

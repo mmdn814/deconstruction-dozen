@@ -12,6 +12,8 @@ import { EN_SKELETONS } from '../data/boards/enSkeletons.js';
 import { ES_SKELETONS } from '../data/boards/esSkeletons.js';
 import { PT_SKELETONS } from '../data/boards/ptSkeletons.js';
 import { DE_SKELETONS } from '../data/boards/deSkeletons.js';
+import { LADDER_LESSONS, getLadderAudio } from '../data/ladder/index.js';
+import { alignRuby } from './furigana.js';
 
 // 所有棋盘的骨架句（日语 s1…、英语 en1…、西语 es1…、葡语 pt1…）
 export const SKELETONS = { ...JA_SKELETONS, ...EN_SKELETONS, ...ES_SKELETONS, ...PT_SKELETONS, ...DE_SKELETONS };
@@ -435,6 +437,7 @@ const tenseQs = (sq, native, obj, n, rng, lang = 'en') => {
 // ---------- 一般课（第 1 格、寒暄、单词、代词、自我介绍）：按目标出题 ----------
 const lessonObjQs = (board, index, obj, n, native, rng) => {
   const sq = board.squares[index];
+  if (sq.type === 'sentences' && (sq.ladder || []).includes(obj)) return ladderObjQs(board, index, obj, n, native, rng);
   const group = lessonWords(board, index, native).filter((w) => w.obj === obj);
   if (group.length) return shuffle(group, rng).slice(0, n).map((w, i) => vocabQ(w, group, rng, i));
   return shuffle((sq.quiz || []).filter((q) => q.obj === obj), rng)
@@ -442,6 +445,36 @@ const lessonObjQs = (board, index, obj, n, native, rng) => {
     .map((q) => conceptQ(q, native, rng, board.lang));
 };
 const isLesson = (sq) => !!sq.objectives && sq.type !== 'skeleton';
+
+// ---------- 常用句子格：用句子阶梯（400 句）里的几课出题 ----------
+// 题目文字：日语加整句的假名读音（〔漢字|かな〕），母语意思从阶梯数据里取
+const ladderRuby = (s) => alignRuby(s.ja, s.kana);
+export const ladderItems = (sq, native, lang = 'ja') =>
+  (sq.ladder || []).flatMap((id) => {
+    const lesson = LADDER_LESSONS.find((l) => l.id === id);
+    return (lesson?.sentences || []).map((s) => ({
+      key: s.key,
+      obj: id,
+      text: lang === 'ja' ? ladderRuby(s) : s[lang],
+      plain: s[lang],
+      mean: s[native] || s.zh,
+      audio: getLadderAudio(s.key, lang)?.url || null
+    }));
+  });
+const ladderQ = (x, pool, rng, i) => {
+  const means = pool.map((y) => y.mean);
+  const kind = ['sentenceMeaning', 'listenSentence', 'pickSentence'][i % 3];
+  if (kind === 'sentenceMeaning') return { kind, obj: x.obj, show: x.text, showAudio: x.audio, ...pickOptions(x.mean, means, 4, rng) };
+  if (kind === 'listenSentence') return { kind, obj: x.obj, audio: x.audio, speak: x.plain, ...pickOptions(x.mean, means, 4, rng) };
+  return { kind, obj: x.obj, show: x.mean, answerAudio: x.audio, ...pickOptions(x.text, pool.map((y) => y.text), 4, rng) };
+};
+const ladderObjQs = (board, index, obj, n, native, rng) => {
+  const all = ladderItems(board.squares[index], native, board.lang);
+  const mine = all.filter((x) => x.obj === obj);
+  return shuffle(mine, rng)
+    .slice(0, n)
+    .map((x, i) => ladderQ(x, all, rng, i + Math.floor(rng() * 3)));
+};
 
 /** 讲完一张卡后的当场小练（2 题，只练这张卡讲的内容） */
 export const cardCheckQuestions = (board, index, cardIdx, native, rng) => {
@@ -571,6 +604,7 @@ export const qKey = (q) => `${q.kind}|${q.show || q.speak || q.prompt || ''}|${q
 const showKey = (q) => String(q.show || q.speak || q.audio || '');
 // 题型难度：认 → 选意思 → 选句子 / 换人称 → 回答 / 说出形式 → 扩句
 const KIND_RANK = {
+  listenSentence: 2,
   listenKana: 1, kanaRomaji: 1, pairToKata: 1, pairToHira: 1, listenSound: 1, listenWord: 1, wordMeaning: 1, pickReading: 1, concept: 1,
   whichRole: 2, sentenceMeaning: 2, whichTense: 2,
   pickSentence: 3, pronSwap: 3,
@@ -699,6 +733,31 @@ export const passMark = (total, rate = 0.8) => Math.ceil(total * rate - 1e-9);
 
 // ---------- 进度 ----------
 // study.boards[boardId] = { pos: 当前格（0 开始）, passed: {格: 最好成绩}, review: 当前格是否为复习版, history: [...] }
+/**
+ * 棋盘改版后搬进度：board.migrate 是「旧第几格 → 新第几格」（从 1 数）。
+ * 过关记录、错题、已掌握、最近出过的题都搬到新位置；中途进度清掉；当前位置放到第一个还没过关的格子。
+ */
+export const migrateBoard = (b, board) => {
+  const map = board.migrate || {};
+  const to = (i) => (map[Number(i) + 1] ? map[Number(i) + 1] - 1 : null);
+  const hasProgress = Object.keys(b.passed || {}).length > 0 || (b.pos || 0) > 0 || (b.wrong || []).length > 0;
+  if (!hasProgress) return { ...b, v: board.version };
+  const passed = {};
+  Object.entries(b.passed || {}).forEach(([i, score]) => {
+    const n = to(i);
+    if (n !== null) passed[n] = score;
+  });
+  const moveSq = (list) => (list || []).map((w) => ({ ...w, sq: to(w.sq) })).filter((w) => w.sq !== null);
+  const seen = {};
+  Object.entries(b.seen || {}).forEach(([i, keys]) => {
+    const n = to(i);
+    if (n !== null) seen[n] = keys;
+  });
+  let pos = 0;
+  while (pos < board.squares.length && passed[pos]) pos += 1;
+  return { ...b, v: board.version, pos, review: false, passed, wrong: moveSq(b.wrong), mastered: moveSq(b.mastered), seen, resume: null };
+};
+
 export const boardState = (study, boardId) => study.boards?.[boardId] || { pos: 0, passed: {}, review: false, history: [] };
 
 // ---------- 五十音页：自选范围的练习 ----------

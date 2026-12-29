@@ -562,6 +562,7 @@ export default {
   "board.q.listenKana": "Escucha. ¿Qué kana es?",
   "board.q.kanaRomaji": "¿Cómo se lee este kana?",
   "board.q.listenWord": "Escucha. ¿Qué palabra es?",
+  "board.q.listenSentence": "Escucha: ¿qué significa esta frase?",
   "board.q.wordMeaning": "¿Qué significa esta palabra?",
   "board.answerWas": "Respuesta: {a}",
   "board.examIntro": "El examen tiene {n} preguntas. Acierta {pass} para aprobar.",
