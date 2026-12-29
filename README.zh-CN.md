@@ -58,7 +58,7 @@
 | Azure AI Speech 神经网络语音 | 单词发音（`public/audio/words/`）和 45 个音标单音（`public/audio/ipa/*_isolation.mp3`） | 在免费层 F0 预先生成的合成语音：英语单词和所有英语合成句子 en-US-AvaMultilingualNeural，日语单词 ja-JP-NanamiNeural（其中带汉字的 2330 个词按假名读音用同一个声音经 edge-tts 重新生成，因为只给汉字时常常读错），西语单词和 `rr` 为 es-ES-ElviraNeural，44 个英语音标为 en-GB-SoniaNeural。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
 | 微软神经网络语音（经 edge-tts） | 巴西葡语的全部录音：单词、单音、12 金句、变时态 / 扩句、语言地图、常用句子、小人图和飞行棋骨架句（`public/audio/` 下各个 `pt/` 文件夹） | 合成语音，声音为 pt-BR-FranciscaNeural，用 `scripts/pt-audio.py` 生成。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
 | 微软神经网络语音（经 edge-tts） | 单词卡拼读用的分音节录音（`public/audio/spell/`） | 合成语音，和各语言单词录音是同一个声音，用 `scripts/spell-audio.py` 生成，详见 `LICENSE-CONTENT.md` |
-| 微软神经网络语音（经 edge-tts） | 德语的全部录音（`public/audio/` 下各个 `de/` 文件夹） | 合成语音，声音为 de-DE-SeraphinaMultilingualNeural，用 `scripts/de-audio.py` 生成。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
+| 微软神经网络语音（经 edge-tts） | 德语的全部录音（`public/audio/` 下各个 `de/` 文件夹）和日语棋盘骨架句（`public/audio/skeletons/ja/`） | 合成语音：德语单词用 de-DE-KatjaNeural、句子用 de-DE-SeraphinaMultilingualNeural（`scripts/de-audio.py`）；日语用 ja-JP-NanamiNeural（`scripts/ja-skeleton-audio.py`）。本仓库不对这些文件授权，详见 `LICENSE-CONTENT.md` |
 | [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS) 1.7B，用 [mlx-audio](https://github.com/Blaizzy/mlx-audio) 在本机运行 | 西语棋盘的骨架句（`public/audio/skeletons/`） | 合成语音，由 `scripts/skeleton-audio.py` 生成；模型为 Apache-2.0，见 `LICENSE-CONTENT.md` |
 | 微软神经网络语音（通过 edge-tts 生成） | 没有真人录音的句子 | 不属于开源内容，本仓库不对这些音频授权，计划改用 Azure 语音服务正式生成 |
 

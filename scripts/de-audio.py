@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """德语录音：单词（词表 + 发音页用到的词）、发音页单音、最小对立句，以及已经写好的句子内容
 （12 金句、变时态 / 扩句、语言地图、常用句子、小人图、骨架句：对应数据存在才生成）。
-用 edge-tts 的 de-DE-SeraphinaMultilingualNeural 生成，再裁掉首尾静音。
+句子用 edge-tts 的 de-DE-SeraphinaMultilingualNeural，单词和单音用 de-DE-KatjaNeural，再裁掉首尾静音。
 
     python3 scripts/de-audio.py     生成缺的文件，并更新 src/data/wordAudioIndex.json 的 de 部分和句子清单
 
@@ -10,7 +10,9 @@
 import asyncio, hashlib, json, os, re, ssl, subprocess
 
 LANG = 'de'
-VOICE = 'de-DE-SeraphinaMultilingualNeural'
+VOICE = 'de-DE-SeraphinaMultilingualNeural'  # 句子
+# 单词和发音表的单音用只说德语的 Katja：多语言声音读单独一个词时，偶尔判断不准是哪种语言
+WORD_VOICE = 'de-DE-KatjaNeural'
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 CA = os.environ.get('SSL_CERT_FILE') or ('/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
 if CA:
@@ -37,7 +39,7 @@ def file_name(key):
     return re.sub(r'[^\w]+', '_', key).strip('_') + '__' + hashlib.sha1(key.encode()).hexdigest()[:10] + '.mp3'
 
 
-async def tts(text, out):
+async def tts(text, out, voice=VOICE):
     if os.path.exists(out) and os.path.getsize(out) > 500:
         return
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -45,7 +47,7 @@ async def tts(text, out):
     for attempt in range(6):
         async with sem:
             try:
-                await edge_tts.Communicate(text, VOICE, proxy=PROXY).save(tmp)
+                await edge_tts.Communicate(text, voice, proxy=PROXY).save(tmp)
                 if os.path.getsize(tmp) > 500:
                     break
             except Exception:
@@ -107,9 +109,9 @@ async def main():
         if not key or key in index:
             continue
         index[key] = file_name(key)
-        jobs.append(tts(key.replace('/', ', '), f'public/audio/words/{LANG}/{index[key]}'))
+        jobs.append(tts(key.replace('/', ', '), f'public/audio/words/{LANG}/{index[key]}', WORD_VOICE))
     for p in d['phon']:
-        jobs.append(tts(p['sound'], f"public/audio/phonemes/{LANG}/{p['id']}_{p['i']}.mp3"))
+        jobs.append(tts(p['sound'], f"public/audio/phonemes/{LANG}/{p['id']}_{p['i']}.mp3", WORD_VOICE))
     for i, s in enumerate(d['pairs']):
         jobs.append(tts(s, f'public/audio/zerotoone/{LANG}/pair_{i}.mp3'))
     for x in d['sents']:

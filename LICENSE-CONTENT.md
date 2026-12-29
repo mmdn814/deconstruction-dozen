@@ -33,11 +33,11 @@ The remaining `.mp3` files under `public/audio/` (`core/`, `map/`, `phonemes/`, 
 巴西葡语的单词录音（`public/audio/words/pt/`）也属于这一组：和其他语言的单词不同，它们不是 Azure 生成的，而是用 edge-tts 的 `pt-BR-FranciscaNeural` 生成，脚本是 `scripts/pt-audio.py`。葡语的其他录音也一样，包括 `ladder/pt/` 和飞行棋骨架句 `skeletons/pt/`。
 The Brazilian Portuguese word recordings (`public/audio/words/pt/`) also belong to this group: unlike the other languages' words, they were not made with Azure but with the `pt-BR-FranciscaNeural` voice via edge-tts, using `scripts/pt-audio.py`. The same goes for every other Portuguese recording, including `ladder/pt/` and the skeleton sentences in `skeletons/pt/`.
 
-德语的全部录音（`public/audio/` 下各个 `de/` 文件夹）同样不是 Azure 生成的：它们用 edge-tts 的 `de-DE-SeraphinaMultilingualNeural` 生成，脚本是 `scripts/de-audio.py`。
-All German recordings (the `de/` folders under `public/audio/`) were likewise not made with Azure: they use the `de-DE-SeraphinaMultilingualNeural` voice via edge-tts, generated with `scripts/de-audio.py`.
+德语的全部录音（`public/audio/` 下各个 `de/` 文件夹）同样不是 Azure 生成的：用 edge-tts 生成，脚本是 `scripts/de-audio.py`；单词、单音和拼读用 `de-DE-KatjaNeural`，句子用 `de-DE-SeraphinaMultilingualNeural`。日语棋盘骨架句（`public/audio/skeletons/ja/`）用 edge-tts 的 `ja-JP-NanamiNeural` 生成，脚本是 `scripts/ja-skeleton-audio.py`。
+All German recordings (the `de/` folders under `public/audio/`) were likewise not made with Azure: they are generated with edge-tts by `scripts/de-audio.py`, using `de-DE-KatjaNeural` for words, single sounds and spelling and `de-DE-SeraphinaMultilingualNeural` for sentences. The Japanese board skeleton sentences (`public/audio/skeletons/ja/`) use `ja-JP-NanamiNeural` via edge-tts, generated with `scripts/ja-skeleton-audio.py`.
 
-单词卡拼读用的分音节录音（`public/audio/spell/`）也用 edge-tts 生成，脚本是 `scripts/spell-audio.py`：英语 `en-US-AvaMultilingualNeural`、西语 `es-ES-ElviraNeural`、葡语 `pt-BR-FranciscaNeural`、德语 `de-DE-SeraphinaMultilingualNeural`。
-The syllable-by-syllable recordings used for spelling on word cards (`public/audio/spell/`) are also generated with edge-tts, using `scripts/spell-audio.py`: English `en-US-AvaMultilingualNeural`, Spanish `es-ES-ElviraNeural`, Portuguese `pt-BR-FranciscaNeural`, German `de-DE-SeraphinaMultilingualNeural`.
+单词卡拼读用的分音节录音（`public/audio/spell/`）也用 edge-tts 生成，脚本是 `scripts/spell-audio.py`：英语 `en-US-AvaMultilingualNeural`、西语 `es-ES-ElviraNeural`、葡语 `pt-BR-FranciscaNeural`、德语 `de-DE-KatjaNeural`。
+The syllable-by-syllable recordings used for spelling on word cards (`public/audio/spell/`) are also generated with edge-tts, using `scripts/spell-audio.py`: English `en-US-AvaMultilingualNeural`, Spanish `es-ES-ElviraNeural`, Portuguese `pt-BR-FranciscaNeural`, German `de-DE-KatjaNeural`.
 
 短文页示例短文的录音（`public/audio/reading/`）同样用 edge-tts 生成，脚本是 `scripts/reading-audio.py`，声音和各语言其他录音一致。
 The recordings of the sample short texts (`public/audio/reading/`) are likewise generated with edge-tts using `scripts/reading-audio.py`, in the same voice as each language's other recordings.

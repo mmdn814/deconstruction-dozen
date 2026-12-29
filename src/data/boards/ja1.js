@@ -19,6 +19,8 @@ export const SKELETON_RULES = { minSubstitutions: 5 };
 export const JA_BOARD_1 = {
   id: 'ja-1',
   lang: 'ja',
+  // v2：一格之内题目不重复、由易到难（见 board.js 的 freshQuestions）
+  v2: true,
   title: L('棋盘①：30 天读懂日语', 'Board 1: Read Japanese in 30 days', 'Tablero 1: Lee japonés en 30 días'),
   passRate: 0.8,
   zones: [
@@ -462,7 +464,12 @@ export const JA_BOARD_1 = {
         { obj: 'rules', q: L('片假名的长音用什么符号？', 'Which mark shows a long vowel in katakana?', '¿Qué signo marca la vocal larga en katakana?'), options: ['ー', 'っ', '゛'], answer: 'ー' },
         { obj: 'rules', q: L('「みかん」有几拍？', 'How many beats does みかん have?', '¿Cuántos tiempos tiene みかん?'), options: ['2', '3', '4'], answer: '3' },
         { obj: 'rules', q: L('ん 打字时一般输入什么？', 'How do you usually type ん?', '¿Cómo se teclea normalmente ん?'), options: ['nn', 'm', 'nu'], answer: 'nn' },
-        { obj: 'rules', q: L('「がっこう」有几拍？', 'How many beats does がっこう have?', '¿Cuántos tiempos tiene がっこう?'), options: ['3', '4', '5'], answer: '4' }
+        { obj: 'rules', q: L('「がっこう」有几拍？', 'How many beats does がっこう have?', '¿Cuántos tiempos tiene がっこう?'), options: ['3', '4', '5'], answer: '4' },
+        { obj: 'rules', q: L('「ちょっと」有几拍？', 'How many beats does ちょっと have?', '¿Cuántos tiempos tiene ちょっと?'), options: ['2', '3', '4'], answer: '3' },
+        { obj: 'rules', q: L('「コーヒー」有几拍？', 'How many beats does コーヒー have?', '¿Cuántos tiempos tiene コーヒー?'), options: ['2', '3', '4'], answer: '4' },
+        { obj: 'rules', q: L('「きって」和「きて」意思一样吗？', 'Do きって and きて mean the same?', '¿きって y きて significan lo mismo?'), options: [L('不一样，多一拍意思就变', 'no, one extra beat changes the word', 'no, un tiempo más cambia la palabra'), L('一样', 'yes', 'sí')], answer: 0 },
+        { obj: 'rules', q: L('「スーパー」里的「ー」表示什么？', 'What does ー in スーパー mean?', '¿Qué indica ー en スーパー?'), options: [L('前一个音拉长一拍', 'the sound before lasts one more beat', 'el sonido anterior dura un tiempo más'), L('停顿一下', 'a short pause', 'una pausa'), L('鼻音', 'a nasal sound', 'un sonido nasal')], answer: 0 },
+        { obj: 'rules', q: L('「ん」会出现在词的开头吗？', 'Can ん start a word?', '¿Puede ん empezar una palabra?'), options: [L('几乎不会', 'almost never', 'casi nunca'), L('经常', 'often', 'a menudo')], answer: 0 }
       ],
       perObjective: 3
     },
@@ -527,7 +534,12 @@ export const JA_BOARD_1 = {
           { w: '日本人', kana: 'にほんじん', gloss: L('日本人', 'Japanese person', 'japonés') },
           { w: '中国人', kana: 'ちゅうごくじん', gloss: L('中国人', 'Chinese person', 'chino') },
           { w: '友達', kana: 'ともだち', gloss: L('朋友', 'friend', 'amigo') },
-          { w: '人', kana: 'ひと', gloss: L('人', 'person', 'persona') }
+          { w: '人', kana: 'ひと', gloss: L('人', 'person', 'persona') },
+          { w: '留学生', kana: 'りゅうがくせい', gloss: L('留学生', 'international student', 'estudiante extranjero') },
+          { w: '店員', kana: 'てんいん', gloss: L('店员', 'shop clerk', 'dependiente') },
+          { w: '看護師', kana: 'かんごし', gloss: L('护士', 'nurse', 'enfermero') },
+          { w: '母', kana: 'はは', gloss: L('（我的）妈妈', '(my) mother', '(mi) madre') },
+          { w: '父', kana: 'ちち', gloss: L('（我的）爸爸', '(my) father', '(mi) padre') }
         ],
         things: [
           { w: '本', kana: 'ほん', gloss: L('书', 'book', 'libro') },
@@ -535,7 +547,12 @@ export const JA_BOARD_1 = {
           { w: 'ペン', gloss: L('笔', 'pen', 'bolígrafo') },
           { w: '傘', kana: 'かさ', gloss: L('伞', 'umbrella', 'paraguas') },
           { w: '車', kana: 'くるま', gloss: L('车', 'car', 'coche') },
-          { w: '時計', kana: 'とけい', gloss: L('表', 'watch', 'reloj') }
+          { w: '時計', kana: 'とけい', gloss: L('表', 'watch', 'reloj') },
+          { w: 'スマホ', gloss: L('智能手机', 'smartphone', 'móvil') },
+          { w: '財布', kana: 'さいふ', gloss: L('钱包', 'wallet', 'cartera') },
+          { w: '鍵', kana: 'かぎ', gloss: L('钥匙', 'key', 'llave') },
+          { w: '切符', kana: 'きっぷ', gloss: L('车票', 'ticket', 'billete') },
+          { w: 'パソコン', gloss: L('电脑', 'computer', 'ordenador') }
         ],
         kosoa: [
           { w: 'これ', gloss: L('这个（离我近）', 'this (near me)', 'esto (cerca de mí)') },
@@ -601,7 +618,12 @@ export const JA_BOARD_1 = {
         { obj: 'use', q: L('日语代词用在不同位置时会变形吗？', 'Does a Japanese pronoun change form in different positions?', '¿Cambia de forma un pronombre japonés según su posición?'), options: [L('不变，靠助词', 'no, particles show the role', 'no, lo indican las partículas'), L('会变，像 he / him', 'yes, like he / him', 'sí, como él / lo')], answer: 0 },
         { obj: 'use', q: L('知道对方名字时，一般怎么称呼？', 'How do you usually address someone whose name you know?', '¿Cómo te diriges normalmente a alguien cuyo nombre sabes?'), options: [L('名字 + さん', 'name + さん', 'nombre + さん'), L('あなた', 'あなた', 'あなた'), L('彼', '彼', '彼')], answer: 0 },
         { obj: 'plural', q: L('「我们」怎么说？', 'How do you say "we"?', '¿Cómo se dice «nosotros»?'), options: ['私たち', '私ら', 'あなたたち'], answer: '私たち' },
-        { obj: 'plural', q: L('「学生」可以指几个人？', 'How many people can 学生 mean?', '¿A cuántas personas puede referirse 学生?'), options: [L('一个或几个都行', 'one or several', 'uno o varios'), L('只能一个', 'only one', 'solo uno')], answer: 0 }
+        { obj: 'plural', q: L('「学生」可以指几个人？', 'How many people can 学生 mean?', '¿A cuántas personas puede referirse 学生?'), options: [L('一个或几个都行', 'one or several', 'uno o varios'), L('只能一个', 'only one', 'solo uno')], answer: 0 },
+        { obj: 'plural', q: L('「他们」怎么说？', 'How do you say "they"?', '¿Cómo se dice «ellos»?'), options: ['〔彼|かれ〕ら', '〔彼|かれ〕たち', '〔彼女|かのじょ〕'], answer: '〔彼|かれ〕ら' },
+        { obj: 'plural', q: L('「学生たち」是什么意思？', 'What does 学生たち mean?', '¿Qué significa 学生たち?'), options: [L('学生们', 'students', 'estudiantes'), L('一个学生', 'one student', 'un estudiante'), L('学生的', "a student's", 'del estudiante')], answer: 0 },
+        { obj: 'use', q: L('「〔彼女|かのじょ〕のかばん」是什么意思？', 'What does 彼女のかばん mean?', '¿Qué significa 彼女のかばん?'), options: [L('她的包', 'her bag', 'su bolso (de ella)'), L('给她包', 'give her a bag', 'darle un bolso'), L('她是包', 'she is a bag', 'ella es un bolso')], answer: 0 },
+        { obj: 'use', q: L('「〔私|わたし〕に」是什么意思？', 'What does 私に mean?', '¿Qué significa 私に?'), options: [L('给我', 'to me', 'a mí'), L('我的', 'my', 'mi'), L('我（主题）', 'I (topic)', 'yo (tema)')], answer: 0 },
+        { obj: 'use', q: L('跟老师说话时，一般用「あなた」叫老师吗？', 'When talking to a teacher, do you call them あなた?', 'Al hablar con un profesor, ¿le llamas あなた?'), options: [L('不用，叫「先生」或「名字 + さん」', 'no, use 先生 or name + さん', 'no, usa 先生 o nombre + さん'), L('用', 'yes', 'sí')], answer: 0 }
       ],
       perObjective: 3
     },
@@ -927,7 +949,15 @@ export const JA_BOARD_1 = {
         { obj: 'ne', q: L('「リーさんは中国人ですね」的 ね 表示什么？', 'What does ね add in リーさんは中国人ですね?', '¿Qué añade ね en リーさんは中国人ですね?'), options: [L('希望对方认同（……吧）', 'asks for agreement (…, right?)', 'busca acuerdo (¿verdad?)'), L('否定', 'negative', 'negación'), L('过去', 'past', 'pasado')], answer: 0 },
         { obj: 'ne', q: L('ね 放在句子的哪里？', 'Where does ね go?', '¿Dónde va ね?'), options: [L('句尾', 'at the end', 'al final'), L('句首', 'at the start', 'al principio'), L('主题后面', 'after the topic', 'después del tema')], answer: 0 },
         { obj: 'de', q: L('「我是学生，是中国人」怎么说？', 'How do you say "I am a student and I am Chinese"?', '¿Cómo se dice «soy estudiante y soy chino»?'), options: ['〔私|わたし〕は〔学生|がくせい〕で、〔中国人|ちゅうごくじん〕です。', '〔私|わたし〕は〔学生|がくせい〕です、〔中国人|ちゅうごくじん〕で。', '〔私|わたし〕は〔学生|がくせい〕と〔中国人|ちゅうごくじん〕です。'], answer: 0 },
-        { obj: 'de', q: L('用 で 连接时，前一句的哪个词变成 で？', 'When joining with で, which word in the first sentence becomes で?', 'Al unir con で, ¿qué palabra de la primera frase se convierte en で?'), options: ['です', 'は', 'か'], answer: 'です' }
+        { obj: 'de', q: L('用 で 连接时，前一句的哪个词变成 で？', 'When joining with で, which word in the first sentence becomes で?', 'Al unir con で, ¿qué palabra de la primera frase se convierte en で?'), options: ['です', 'は', 'か'], answer: 'です' },
+        { obj: 'de', q: L('「我是公司职员，是日本人」怎么说？', 'How do you say "I am an office worker and Japanese"?', '¿Cómo se dice «soy empleado y japonés»?'), options: ['〔会社員|かいしゃいん〕で、〔日本人|にほんじん〕です。', '〔会社員|かいしゃいん〕です、〔日本人|にほんじん〕で。', '〔会社員|かいしゃいん〕と〔日本人|にほんじん〕です。'], answer: 0 },
+        { obj: 'de', q: L('这里的 で 是什么作用？', 'What does で do here?', '¿Qué hace で aquí?'), options: [L('连接两句：是……，也是……', 'joins two sentences: …, and …', 'une dos frases: …, y …'), L('表示地点「在」', 'marks a place ("at")', 'indica lugar («en»)'), L('表示否定', 'makes it negative', 'niega')], answer: 0 },
+        { obj: 'greet', q: L('「どうぞよろしくおねがいします」是什么意思？', 'What does どうぞよろしくおねがいします mean?', '¿Qué significa どうぞよろしくおねがいします?'), options: [L('请多关照', 'nice to meet you / please treat me well', 'encantado / cuento contigo'), L('没关系', "it's fine", 'no pasa nada'), L('我吃好了', "I've finished eating", 'ya he comido')], answer: 0 },
+        { obj: 'greet', q: L('说自己的名字，哪一句对？', 'Which is right when saying your own name?', '¿Cuál es correcta al decir tu nombre?'), options: ['〔私|わたし〕はリーです。', '〔私|わたし〕はリーさんです。', 'リーは〔私|わたし〕です。'], answer: 0 },
+        { obj: 'san', q: L('「〔田中|たなか〕さん」可以指谁？', 'Who can 田中さん refer to?', '¿A quién puede referirse 田中さん?'), options: [L('田中先生或田中女士', 'Mr. or Ms. Tanaka', 'el señor o la señora Tanaka'), L('只能是男的', 'only a man', 'solo un hombre'), L('田中自己说自己', 'Tanaka talking about himself', 'Tanaka hablando de sí mismo')], answer: 0 },
+        { obj: 'san', q: L('叫别人的名字时，日语通常加什么？', 'What do you usually add to other people\'s names?', '¿Qué se suele añadir al nombre de otra persona?'), options: ['さん', 'ね', 'で'], answer: 'さん' },
+        { obj: 'ne', q: L('「いい〔天気|てんき〕ですね」是什么意思？', 'What does いい天気ですね mean?', '¿Qué significa いい天気ですね?'), options: [L('天气真好啊', 'nice weather, isn\'t it', 'qué buen tiempo, ¿verdad?'), L('天气好吗？', 'is the weather good?', '¿hace buen tiempo?'), L('天气不好', 'the weather is bad', 'hace mal tiempo')], answer: 0 },
+        { obj: 'ne', q: L('想确认「你是学生吧？」，句尾加什么？', 'To check "you are a student, right?", what goes at the end?', 'Para confirmar «eres estudiante, ¿verdad?», ¿qué va al final?'), options: ['ね', 'か', 'で'], answer: 'ね' }
       ],
       perObjective: 2
     },
@@ -938,6 +968,20 @@ export const JA_BOARD_1 = {
       title: L('骨架 8：形容词过去（拆解 · 替换 · 代词）', 'Skeleton 8: adjectives in the past', 'Esqueleto 8: adjetivos en pasado'),
       words: [
         { w: '天気', kana: 'てんき', gloss: L('天气', 'weather', 'tiempo, clima') },
+        { w: '部屋', kana: 'へや', gloss: L('房间', 'room', 'habitación') },
+        { w: '駅', kana: 'えき', gloss: L('车站', 'station', 'estación') },
+        { w: '仕事', kana: 'しごと', gloss: L('工作', 'work', 'trabajo') },
+        { w: 'ホテル', gloss: L('酒店', 'hotel', 'hotel') },
+        { w: '旅行', kana: 'りょこう', gloss: L('旅行', 'trip', 'viaje') },
+        { w: 'コーヒー', gloss: L('咖啡', 'coffee', 'café') },
+        { w: '店', kana: 'みせ', gloss: L('店', 'shop', 'tienda') },
+        { w: '忙しい', kana: 'いそがしい', gloss: L('忙的', 'busy', 'ocupado') },
+        { w: '新しい', kana: 'あたらしい', gloss: L('新的', 'new', 'nuevo') },
+        { w: '古い', kana: 'ふるい', gloss: L('旧的', 'old', 'viejo') },
+        { w: '近い', kana: 'ちかい', gloss: L('近的', 'near', 'cercano') },
+        { w: '遠い', kana: 'とおい', gloss: L('远的', 'far', 'lejano') },
+        { w: '広い', kana: 'ひろい', gloss: L('宽敞的', 'spacious', 'amplio') },
+        { w: '狭い', kana: 'せまい', gloss: L('狭小的', 'cramped', 'estrecho') },
         { w: '映画', kana: 'えいが', gloss: L('电影', 'movie', 'película') },
         { w: 'テスト', gloss: L('考试', 'test', 'examen') },
         { w: 'ラーメン', gloss: L('拉面', 'ramen', 'ramen') },

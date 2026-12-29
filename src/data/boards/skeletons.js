@@ -38,7 +38,10 @@ export const ROLES = [
   { id: 'kaishain', t: '会社員', k: 'かいしゃいん', rd: 'kaishain', zh: '公司职员', en: ['an office worker', 'office workers'], es: ['empleado', 'empleada', 'empleados'] },
   { id: 'isha', t: '医者', k: 'いしゃ', rd: 'isha', zh: '医生', en: ['a doctor', 'doctors'], es: ['médico', 'médica', 'médicos'] },
   { id: 'nihonjin', t: '日本人', k: 'にほんじん', rd: 'nihonjin', zh: '日本人', en: ['Japanese', 'Japanese'], es: ['japonés', 'japonesa', 'japoneses'] },
-  { id: 'chuugokujin', t: '中国人', k: 'ちゅうごくじん', rd: 'chuugokujin', zh: '中国人', en: ['Chinese', 'Chinese'], es: ['chino', 'china', 'chinos'] }
+  { id: 'chuugokujin', t: '中国人', k: 'ちゅうごくじん', rd: 'chuugokujin', zh: '中国人', en: ['Chinese', 'Chinese'], es: ['chino', 'china', 'chinos'] },
+  { id: 'ryuugakusei', t: '留学生', k: 'りゅうがくせい', rd: 'ryuugakusei', zh: '留学生', en: ['an international student', 'international students'], es: ['estudiante extranjero', 'estudiante extranjera', 'estudiantes extranjeros'] },
+  { id: 'tenin', t: '店員', k: 'てんいん', rd: 'ten-in', zh: '店员', en: ['a shop clerk', 'shop clerks'], es: ['dependiente', 'dependienta', 'dependientes'] },
+  { id: 'kangoshi', t: '看護師', k: 'かんごし', rd: 'kangoshi', zh: '护士', en: ['a nurse', 'nurses'], es: ['enfermero', 'enfermera', 'enfermeros'] }
 ];
 const roleFor = (role, p, lang) => (lang === 'en' ? role.en[p.pl ? 1 : 0] : role.es[p.pl ? 2 : p.es.f ? 1 : 0]);
 
@@ -131,6 +134,34 @@ const S1 = {
       good: `${R('彼', 'かれ')}は${R('今', 'いま')}、${R('会社員', 'かいしゃいん')}です。`,
       bad: [`${R('彼', 'かれ')}は${R('会社員', 'かいしゃいん')}${R('今', 'いま')}です。`, `${R('今', 'いま')}は${R('彼', 'かれ')}${R('会社員', 'かいしゃいん')}です。`],
       meaning: { zh: '他现在是公司职员。', en: 'He is an office worker now.', es: 'Ahora él es empleado.' }
+    },
+    {
+      add: { zh: '加上「医院的」：病院の 放在 看護師 前面', en: 'Add "at the hospital": 病院の goes before 看護師', es: 'Añade «del hospital»: 病院の va antes de 看護師' },
+      base: `${R('彼女', 'かのじょ')}は${R('看護師', 'かんごし')}です。`,
+      good: `${R('彼女', 'かのじょ')}は${R('病院', 'びょういん')}の${R('看護師', 'かんごし')}です。`,
+      bad: [`${R('彼女', 'かのじょ')}は${R('看護師', 'かんごし')}の${R('病院', 'びょういん')}です。`, `${R('病院', 'びょういん')}は${R('彼女', 'かのじょ')}の${R('看護師', 'かんごし')}です。`],
+      meaning: { zh: '她是医院的护士。', en: 'She is a nurse at a hospital.', es: 'Ella es enfermera de un hospital.' }
+    },
+    {
+      add: { zh: '加上「这家店的」：この店の 放在 店員 前面', en: 'Add "at this shop": この店の goes before 店員', es: 'Añade «de esta tienda»: この店の va antes de 店員' },
+      base: `${R('彼', 'かれ')}は${R('店員', 'てんいん')}です。`,
+      good: `${R('彼', 'かれ')}はこの${R('店', 'みせ')}の${R('店員', 'てんいん')}です。`,
+      bad: [`${R('彼', 'かれ')}は${R('店員', 'てんいん')}のこの${R('店', 'みせ')}です。`, `この${R('店', 'みせ')}は${R('彼', 'かれ')}の${R('店員', 'てんいん')}です。`],
+      meaning: { zh: '他是这家店的店员。', en: 'He is a clerk at this shop.', es: 'Él es dependiente de esta tienda.' }
+    },
+    {
+      add: { zh: '换主题「我的朋友」：私の友達は', en: 'Change the topic to "my friend": 私の友達は', es: 'Cambia el tema a «mi amigo»: 私の友達は' },
+      base: `${R('彼', 'かれ')}は${R('医者', 'いしゃ')}です。`,
+      good: `${R('私', 'わたし')}の${R('友達', 'ともだち')}は${R('医者', 'いしゃ')}です。`,
+      bad: [`${R('私', 'わたし')}は${R('友達', 'ともだち')}の${R('医者', 'いしゃ')}です。`, `${R('友達', 'ともだち')}の${R('私', 'わたし')}は${R('医者', 'いしゃ')}です。`],
+      meaning: { zh: '我的朋友是医生。', en: 'My friend is a doctor.', es: 'Mi amigo es médico.' }
+    },
+    {
+      add: { zh: '加上「去年」：去年 + でした', en: 'Add "last year": 去年 + でした', es: 'Añade «el año pasado»: 去年 + でした' },
+      base: `${R('私', 'わたし')}は${R('留学生', 'りゅうがくせい')}です。`,
+      good: `${R('私', 'わたし')}は${R('去年', 'きょねん')}、${R('留学生', 'りゅうがくせい')}でした。`,
+      bad: [`${R('私', 'わたし')}は${R('去年', 'きょねん')}、${R('留学生', 'りゅうがくせい')}です。`, `${R('去年', 'きょねん')}は${R('私', 'わたし')}の${R('留学生', 'りゅうがくせい')}でした。`],
+      meaning: { zh: '我去年是留学生。', en: 'I was an international student last year.', es: 'El año pasado era estudiante extranjero.' }
     }
   ]
 };
@@ -193,6 +224,34 @@ const S7 = {
       good: `あの${R('人', 'ひと')}は${R('先生', 'せんせい')}ですか？`,
       bad: [`${R('人', 'ひと')}はあの${R('先生', 'せんせい')}ですか？`, `あの${R('先生', 'せんせい')}は${R('人', 'ひと')}ですか？`],
       meaning: { zh: '那个人是老师吗？', en: 'Is that person a teacher?', es: '¿Esa persona es profesora?' }
+    },
+    {
+      add: { zh: '问「哪国人？」：何人 ですか', en: 'Ask "what nationality?": 何人ですか', es: 'Pregunta «¿de qué país?»: 何人ですか' },
+      base: `あなたは${R('中国人', 'ちゅうごくじん')}ですか？`,
+      good: `あなたは${R('何人', 'なにじん')}ですか？`,
+      bad: [`${R('何人', 'なにじん')}はあなたですか？`, `あなたは${R('何', 'なに')}ですか${R('人', 'じん')}？`],
+      meaning: { zh: '你是哪国人？', en: 'What nationality are you?', es: '¿De qué país eres?' }
+    },
+    {
+      add: { zh: '问「谁？」：だれですか', en: 'Ask "who?": だれですか', es: 'Pregunta «¿quién?»: だれですか' },
+      base: `あの${R('人', 'ひと')}は${R('先生', 'せんせい')}ですか？`,
+      good: `あの${R('人', 'ひと')}はだれですか？`,
+      bad: [`だれはあの${R('人', 'ひと')}ですか？`, `あの${R('人', 'ひと')}はですかだれ？`],
+      meaning: { zh: '那个人是谁？', en: 'Who is that person?', es: '¿Quién es esa persona?' }
+    },
+    {
+      add: { zh: '用名字问：田中さんは', en: 'Ask by name: 田中さんは', es: 'Pregunta con el nombre: 田中さんは' },
+      base: `${R('彼', 'かれ')}は${R('会社員', 'かいしゃいん')}ですか？`,
+      good: `${R('田中', 'たなか')}さんは${R('会社員', 'かいしゃいん')}ですか？`,
+      bad: [`${R('田中', 'たなか')}は${R('会社員', 'かいしゃいん')}さんですか？`, `さん${R('田中', 'たなか')}は${R('会社員', 'かいしゃいん')}ですか？`],
+      meaning: { zh: '田中先生是公司职员吗？', en: 'Is Mr. Tanaka an office worker?', es: '¿El señor Tanaka es empleado?' }
+    },
+    {
+      add: { zh: '加上「现在」：今 放在主题后面', en: 'Add "now": 今 goes after the topic', es: 'Añade «ahora»: 今 va después del tema' },
+      base: `${R('彼', 'かれ')}は${R('学生', 'がくせい')}ですか？`,
+      good: `${R('彼', 'かれ')}は${R('今', 'いま')}、${R('学生', 'がくせい')}ですか？`,
+      bad: [`${R('彼', 'かれ')}は${R('学生', 'がくせい')}${R('今', 'いま')}ですか？`, `${R('今', 'いま')}は${R('彼', 'かれ')}${R('学生', 'がくせい')}ですか？`],
+      meaning: { zh: '他现在是学生吗？', en: 'Is he a student now?', es: '¿Ahora él es estudiante?' }
     }
   ]
 };
@@ -209,7 +268,9 @@ const OWNERS = [
   { id: 'kare', t: '彼', k: 'かれ', rd: 'kare', zh: '他', en: 'his', es: ['su', ' (de él)'], esG: 'de él' },
   { id: 'kanojo', t: '彼女', k: 'かのじょ', rd: 'kanojo', zh: '她', en: 'her', es: ['su', ' (de ella)'], esG: 'de ella' },
   { id: 'sensei', t: '先生', k: 'せんせい', rd: 'sensei', zh: '老师', en: "the teacher's", es: ['el', ' del profesor'], esG: 'del profesor' },
-  { id: 'tomodachi', t: '友達', k: 'ともだち', rd: 'tomodachi', zh: '朋友', en: "my friend's", es: ['el', ' de mi amigo'], esG: 'de mi amigo' }
+  { id: 'tomodachi', t: '友達', k: 'ともだち', rd: 'tomodachi', zh: '朋友', en: "my friend's", es: ['el', ' de mi amigo'], esG: 'de mi amigo' },
+  { id: 'haha', t: '母', k: 'はは', rd: 'haha', zh: '我妈妈', en: "my mother's", es: ['el', ' de mi madre'], esG: 'de mi madre' },
+  { id: 'chichi', t: '父', k: 'ちち', rd: 'chichi', zh: '我爸爸', en: "my father's", es: ['el', ' de mi padre'], esG: 'de mi padre' }
 ];
 const THINGS = [
   { id: 'hon', t: '本', k: 'ほん', rd: 'hon', zh: '书', en: 'book', es: 'libro' },
@@ -217,7 +278,12 @@ const THINGS = [
   { id: 'pen', t: 'ペン', rd: 'pen', zh: '笔', en: 'pen', es: 'bolígrafo' },
   { id: 'kasa', t: '傘', k: 'かさ', rd: 'kasa', zh: '伞', en: 'umbrella', es: 'paraguas' },
   { id: 'kuruma', t: '車', k: 'くるま', rd: 'kuruma', zh: '车', en: 'car', es: 'coche' },
-  { id: 'tokei', t: '時計', k: 'とけい', rd: 'tokei', zh: '表', en: 'watch', es: 'reloj' }
+  { id: 'tokei', t: '時計', k: 'とけい', rd: 'tokei', zh: '表', en: 'watch', es: 'reloj' },
+  { id: 'sumaho', t: 'スマホ', rd: 'sumaho', zh: '手机', en: 'phone', es: 'móvil' },
+  { id: 'saifu', t: '財布', k: 'さいふ', rd: 'saifu', zh: '钱包', en: 'wallet', es: 'cartera', esF: true },
+  { id: 'kagi', t: '鍵', k: 'かぎ', rd: 'kagi', zh: '钥匙', en: 'key', es: 'llave', esF: true },
+  { id: 'kippu', t: '切符', k: 'きっぷ', rd: 'kippu', zh: '车票', en: 'ticket', es: 'billete' },
+  { id: 'pasokon', t: 'パソコン', rd: 'pasokon', zh: '电脑', en: 'computer', es: 'ordenador' }
 ];
 const S2_END = { pos: S1_END.pos, neg: S1_END.neg, q: S1_END.q };
 const possSentence = (c, form) => {
@@ -232,7 +298,7 @@ const possSentence = (c, form) => {
   const { ja, blocks } = assemble(parts, '');
   blocks.push({ r: 'be', m: q ? 'です[か？]' : `${e.ja}。`, rd: e.rd, g: e.g });
   const enNP = `${B.en} ${C.en}`;
-  const esNP = B.es[0] === 'el' ? `el ${C.es}${B.es[1]}` : `${B.es[0]} ${C.es}${B.es[1]}`;
+  const esNP = B.es[0] === 'el' ? `${C.esF ? 'la' : 'el'} ${C.es}${B.es[1]}` : `${B.es[0]} ${C.es}${B.es[1]}`;
   const meaning = {
     pos: { zh: `${A.zh}是${B.zh}的${C.zh}。`, en: `${cap(A.en)} is ${enNP}.`, es: `${cap(A.es)} es ${esNP}.` },
     neg: { zh: `${A.zh}不是${B.zh}的${C.zh}。`, en: `${cap(A.en)} is not ${enNP}.`, es: `${cap(A.es)} no es ${esNP}.` },
@@ -279,6 +345,34 @@ const S2 = {
       good: `これはだれの${R('本', 'ほん')}ですか？`,
       bad: [`これはだれ${R('本', 'ほん')}のですか？`, `だれはこれの${R('本', 'ほん')}ですか？`],
       meaning: { zh: '这是谁的书？', en: 'Whose book is this?', es: '¿De quién es este libro?' }
+    },
+    {
+      add: { zh: '问「哪个是你的？」：どれですか', en: 'Ask "which one is yours?": どれですか', es: 'Pregunta «¿cuál es el tuyo?»: どれですか' },
+      base: `これはあなたの${R('傘', 'かさ')}です。`,
+      good: `あなたの${R('傘', 'かさ')}はどれですか？`,
+      bad: [`どれはあなたの${R('傘', 'かさ')}ですか？`, `あなたのどれは${R('傘', 'かさ')}ですか？`],
+      meaning: { zh: '你的伞是哪一把？', en: 'Which one is your umbrella?', es: '¿Cuál es tu paraguas?' }
+    },
+    {
+      add: { zh: '加上「新的」：新しい 放在名词前面', en: 'Add "new": 新しい goes before the noun', es: 'Añade «nuevo»: 新しい va antes del sustantivo' },
+      base: `これは${R('私', 'わたし')}のスマホです。`,
+      good: `これは${R('私', 'わたし')}の${R('新しい', 'あたらしい')}スマホです。`,
+      bad: [`これは${R('新しい', 'あたらしい')}の${R('私', 'わたし')}のスマホです。`, `これは${R('私', 'わたし')}のスマホ${R('新しい', 'あたらしい')}です。`],
+      meaning: { zh: '这是我的新手机。', en: 'This is my new phone.', es: 'Este es mi móvil nuevo.' }
+    },
+    {
+      add: { zh: '说「不是我的，是他的」：〜じゃありません。彼のです', en: 'Say "not mine, his": …じゃありません。彼のです', es: 'Di «no es mío, es suyo»: …じゃありません。彼のです' },
+      base: `それは${R('私', 'わたし')}の${R('財布', 'さいふ')}です。`,
+      good: `それは${R('私', 'わたし')}の${R('財布', 'さいふ')}じゃありません。${R('彼', 'かれ')}のです。`,
+      bad: [`それは${R('私', 'わたし')}の${R('財布', 'さいふ')}じゃありません。${R('彼', 'かれ')}です。`, `それは${R('私', 'わたし')}じゃありませんの${R('財布', 'さいふ')}です。`],
+      meaning: { zh: '那不是我的钱包，是他的。', en: 'That isn\'t my wallet. It\'s his.', es: 'Esa no es mi cartera. Es suya.' }
+    },
+    {
+      add: { zh: '说「我的是这个」：私のはこれです', en: 'Say "mine is this one": 私のはこれです', es: 'Di «el mío es este»: 私のはこれです' },
+      base: `これは${R('私', 'わたし')}の${R('切符', 'きっぷ')}です。`,
+      good: `${R('私', 'わたし')}のはこれです。`,
+      bad: [`${R('私', 'わたし')}はのこれです。`, `これの${R('私', 'わたし')}はです。`],
+      meaning: { zh: '我的是这个。', en: 'Mine is this one.', es: 'El mío es este.' }
     }
   ]
 };
@@ -293,7 +387,14 @@ const ADJ = [
   { id: 'samui', t: '寒い', k: 'さむい', rd: 'samui', zh: '冷', en: 'cold', es: ['frío', 'fría'] },
   { id: 'atsui', t: '暑い', k: 'あつい', rd: 'atsui', zh: '热', en: 'hot', es: ['caluroso', 'calurosa'] },
   { id: 'tanoshii', t: '楽しい', k: 'たのしい', rd: 'tanoshii', zh: '开心、有意思', en: 'fun', es: ['divertido', 'divertida'] },
-  { id: 'muzukashii', t: '難しい', k: 'むずかしい', rd: 'muzukashii', zh: '难', en: 'difficult', es: ['difícil', 'difícil'] }
+  { id: 'muzukashii', t: '難しい', k: 'むずかしい', rd: 'muzukashii', zh: '难', en: 'difficult', es: ['difícil', 'difícil'] },
+  { id: 'isogashii', t: '忙しい', k: 'いそがしい', rd: 'isogashii', zh: '忙', en: 'busy', es: ['pesado', 'pesada'] },
+  { id: 'atarashii', t: '新しい', k: 'あたらしい', rd: 'atarashii', zh: '新', en: 'new', es: ['nuevo', 'nueva'] },
+  { id: 'furui', t: '古い', k: 'ふるい', rd: 'furui', zh: '旧', en: 'old', es: ['viejo', 'vieja'] },
+  { id: 'chikai', t: '近い', k: 'ちかい', rd: 'chikai', zh: '近', en: 'close', es: ['cercano', 'cercana'] },
+  { id: 'tooi', t: '遠い', k: 'とおい', rd: 'tooi', zh: '远', en: 'far', es: ['lejano', 'lejana'] },
+  { id: 'hiroi', t: '広い', k: 'ひろい', rd: 'hiroi', zh: '宽敞', en: 'spacious', es: ['amplio', 'amplia'] },
+  { id: 'semai', t: '狭い', k: 'せまい', rd: 'semai', zh: '小（窄）', en: 'cramped', es: ['estrecho', 'estrecha'] }
 ];
 // 主题和能搭配的形容词（不让「天气很红」这种句子出现）
 const SUBJECTS = [
@@ -303,7 +404,14 @@ const SUBJECTS = [
   { id: 'tesuto', t: 'テスト', rd: 'tesuto', zh: '考试', en: 'the test', es: 'el examen', adj: ['muzukashii'] },
   { id: 'raamen', t: 'ラーメン', rd: 'raamen', zh: '拉面', en: 'the ramen', es: 'el ramen', adj: ['oishii', 'yasui', 'takai'] },
   { id: 'kore', t: 'これ', rd: 'kore', zh: '这个', en: 'this', es: 'esto', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai'] },
-  { id: 'sore', t: 'それ', rd: 'sore', zh: '那个', en: 'that', es: 'eso', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai'] }
+  { id: 'sore', t: 'それ', rd: 'sore', zh: '那个', en: 'that', es: 'eso', adj: ['ookii', 'yasui', 'takai', 'oishii', 'akai'] },
+  { id: 'heya', t: '部屋', k: 'へや', rd: 'heya', zh: '房间', en: 'the room', es: 'la habitación', f: true, adj: ['hiroi', 'semai', 'atarashii', 'furui', 'samui', 'atsui'] },
+  { id: 'eki', t: '駅', k: 'えき', rd: 'eki', zh: '车站', en: 'the station', es: 'la estación', f: true, adj: ['chikai', 'tooi', 'ookii', 'atarashii', 'furui'] },
+  { id: 'shigoto', t: '仕事', k: 'しごと', rd: 'shigoto', zh: '工作', en: 'work', es: 'el trabajo', adj: ['isogashii', 'tanoshii', 'muzukashii'] },
+  { id: 'hoteru', t: 'ホテル', rd: 'hoteru', zh: '酒店', en: 'the hotel', es: 'el hotel', adj: ['takai', 'yasui', 'atarashii', 'furui', 'chikai', 'tooi', 'hiroi', 'semai'] },
+  { id: 'ryokou', t: '旅行', k: 'りょこう', rd: 'ryokou', zh: '旅行', en: 'the trip', es: 'el viaje', adj: ['tanoshii'] },
+  { id: 'koohii', t: 'コーヒー', rd: 'koohii', zh: '咖啡', en: 'the coffee', es: 'el café', adj: ['oishii', 'takai', 'yasui'] },
+  { id: 'mise', t: '店', k: 'みせ', rd: 'mise', zh: '店', en: 'the shop', es: 'la tienda', f: true, adj: ['ookii', 'yasui', 'takai', 'chikai', 'tooi', 'atarashii', 'furui'] }
 ];
 const adjForm = (B, form) => {
   const stemT = B.t.slice(0, -1);
@@ -386,6 +494,34 @@ const S8 = {
       good: `リンゴは${R('大きくて', 'おおきくて')}${R('赤かった', 'あかかった')}です。`,
       bad: [`リンゴは${R('大きいくて', 'おおきいくて')}${R('赤かった', 'あかかった')}です。`, `リンゴは${R('大きかったくて', 'おおきかったくて')}${R('赤い', 'あかい')}です。`],
       meaning: { zh: '苹果又大又红。', en: 'The apple was big and red.', es: 'La manzana era grande y roja.' }
+    },
+    {
+      add: { zh: '加上「这家」：この店', en: 'Add "this": この店', es: 'Añade «esta»: この店' },
+      base: `${R('店', 'みせ')}は${R('安かった', 'やすかった')}です。`,
+      good: `この${R('店', 'みせ')}は${R('安かった', 'やすかった')}です。`,
+      bad: [`${R('店', 'みせ')}このは${R('安かった', 'やすかった')}です。`, `この${R('店', 'みせ')}は${R('安いかった', 'やすいかった')}です。`],
+      meaning: { zh: '这家店当时很便宜。', en: 'This shop was cheap.', es: 'Esta tienda era barata.' }
+    },
+    {
+      add: { zh: '加上「有点」：ちょっと 放在形容词前面', en: 'Add "a bit": ちょっと goes before the adjective', es: 'Añade «un poco»: ちょっと va antes del adjetivo' },
+      base: `${R('部屋', 'へや')}は${R('狭かった', 'せまかった')}です。`,
+      good: `${R('部屋', 'へや')}はちょっと${R('狭かった', 'せまかった')}です。`,
+      bad: [`${R('部屋', 'へや')}は${R('狭かった', 'せまかった')}ちょっとです。`, `ちょっと${R('部屋', 'へや')}は${R('狭いかった', 'せまいかった')}です。`],
+      meaning: { zh: '房间有点小。', en: 'The room was a bit cramped.', es: 'La habitación era un poco estrecha.' }
+    },
+    {
+      add: { zh: '说「不太……」：あまり + 否定', en: 'Say "not very…": あまり + negative', es: 'Di «no muy…»: あまり + negativo' },
+      base: `${R('仕事', 'しごと')}は${R('忙しかった', 'いそがしかった')}です。`,
+      good: `${R('仕事', 'しごと')}はあまり${R('忙しくなかった', 'いそがしくなかった')}です。`,
+      bad: [`${R('仕事', 'しごと')}はあまり${R('忙しかった', 'いそがしかった')}です。`, `${R('仕事', 'しごと')}はあまり${R('忙しいくなかった', 'いそがしいくなかった')}です。`],
+      meaning: { zh: '工作不太忙。', en: 'Work wasn\'t very busy.', es: 'El trabajo no fue muy pesado.' }
+    },
+    {
+      add: { zh: '加上「上周的」：先週の 放在 旅行 前面', en: 'Add "last week\'s": 先週の goes before 旅行', es: 'Añade «de la semana pasada»: 先週の va antes de 旅行' },
+      base: `${R('旅行', 'りょこう')}は${R('楽しかった', 'たのしかった')}です。`,
+      good: `${R('先週', 'せんしゅう')}の${R('旅行', 'りょこう')}は${R('楽しかった', 'たのしかった')}です。`,
+      bad: [`${R('旅行', 'りょこう')}の${R('先週', 'せんしゅう')}は${R('楽しかった', 'たのしかった')}です。`, `${R('先週', 'せんしゅう')}${R('旅行', 'りょこう')}は${R('楽しいかった', 'たのしいかった')}です。`],
+      meaning: { zh: '上周的旅行很开心。', en: 'Last week\'s trip was fun.', es: 'El viaje de la semana pasada fue divertido.' }
     }
   ]
 };

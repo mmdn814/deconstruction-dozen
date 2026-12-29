@@ -28,7 +28,9 @@ import {
   recordAnswer,
   mistakeQuestions,
   qKey,
-  MASTER_STREAK
+  MASTER_STREAK,
+  newSession,
+  freshQuestions
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
 import { KANA_STROKES } from '../data/kanaStrokes.js';
@@ -466,12 +468,15 @@ const Workshop = ({ sq, native, rng, onDone, lang = 'ja' }) => {
 };
 
 // ---------- 一格的完整流程：讲（一张卡 + 当场 2 题）→ 本课单词 → 练 → 复习 → 考 ----------
-const SquareLesson = ({ board, index, review, revisit = false, native, cards, onGrade, onFinish, onExit, onAnswer }) => {
+const SquareLesson = ({ board, index, review, revisit = false, native, cards, seen = [], onGrade, onFinish, onExit, onAnswer }) => {
   const { t } = useI18n();
   const sq = board.squares[index];
   const { all: learned, fresh } = useMemo(() => learnedKana(board, index), [board, index]);
   const [writing, setWriting] = useState(null);
   const rng = useMemo(() => seededRng(`${board.id}|${index}|${Date.now()}`), [board.id, index]);
+  // v2 棋盘：这一次学习里出过的题不再出，上次学这一格出过的也尽量避开，题目由易到难
+  const [session] = useState(() => newSession(seen));
+  const fresh2 = (make, stage) => (board.v2 ? freshQuestions(session, make, { stage }) : make());
   const objectives = useMemo(() => objectivesFor(board, index, native, t), [board, index, native, t]);
   const words = useMemo(() => lessonWords(board, index, native), [board, index, native]);
   const reviewIds = useMemo(() => dueIds(cards).slice(0, 15), [cards]);
@@ -492,7 +497,8 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
   const lessonCards = sq.cards || [];
   const [ci, setCi] = useState(0);
   const [checking, setChecking] = useState(false);
-  const checkQs = useMemo(() => cardCheckQuestions(board, index, ci, native, rng), [board, index, ci, native, rng]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  const checkQs = useMemo(() => fresh2(() => cardCheckQuestions(board, index, ci, native, rng), new Set()), [board, index, ci, native, rng]);
   // 讲完卡片后的额外页面：本课单词、换词造句
   const pages = [...(words.length > 0 && !sq.groups ? ['words'] : []), ...(sq.type === 'skeleton' ? ['workshop'] : [])];
   const page = ci >= lessonCards.length ? pages[ci - lessonCards.length] : null;
@@ -506,7 +512,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
   const card = lessonCards[ci];
   const cardWords = sq.groups && card ? words.filter((w) => w.obj === card.obj) : [];
 
-  const [practiceQs] = useState(() => practiceQuestions(board, index, native, rng));
+  const [practiceQs] = useState(() => fresh2(() => practiceQuestions(board, index, native, rng), new Set()));
   const [practiceDone, setPracticeDone] = useState(false);
   const [examQs, setExamQs] = useState(null);
   const examPreview = useMemo(() => examQuestions(board, index, native, rng), [board, index, native, rng]);
@@ -635,7 +641,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
               </ul>
               <p className="text-sm font-bold text-slate-800">{t('board.examIntro', { n: examPreview.length, pass: passMark(examPreview.length, board.passRate) })}</p>
               {revisit && <p className="text-xs text-sky-700 mt-1">{t('board.revisitExam')}</p>}
-              <button type="button" onClick={() => setExamQs(examPreview)} className={`${btn} bg-indigo-600 text-white mt-3`}>
+              <button type="button" onClick={() => setExamQs(board.v2 ? fresh2(() => examQuestions(board, index, native, rng), new Set()) : examPreview)} className={`${btn} bg-indigo-600 text-white mt-3`}>
                 {t('board.examStart')}
               </button>
             </div>
@@ -878,7 +884,13 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
   };
   // 答题时记错题：答错就记下（连选了什么一起记），之后连续答对 2 次才移到「已掌握」
   const onAnswer = useCallback(
-    (sqIdx, q, ok, idx = null, key = null) => saveBoard((b) => ({ ...b, ...recordAnswer(b, sqIdx, q, ok, idx, key) })),
+    (sqIdx, q, ok, idx = null, key = null) =>
+      saveBoard((b) => {
+        // 记下每格最近出过的题（v2 棋盘重做时避开）
+        const seen = { ...(b.seen || {}) };
+        if (sqIdx !== undefined && sqIdx !== null) seen[sqIdx] = [qKey(q), ...(seen[sqIdx] || []).filter((k) => k !== qKey(q))].slice(0, 60);
+        return { ...b, ...recordAnswer(b, sqIdx, q, ok, idx, key), seen };
+      }),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     []
   );
@@ -1039,6 +1051,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
         revisit
         native={native}
         cards={cards}
+        seen={bs.seen?.[viewIdx] || []}
         onGrade={grade}
         onFinish={finishRevisit}
         onAnswer={onAnswer}
@@ -1058,6 +1071,7 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
         review={bs.review}
         native={native}
         cards={cards}
+        seen={bs.seen?.[bs.pos] || []}
         onGrade={grade}
         onFinish={finish}
         onAnswer={onAnswer}

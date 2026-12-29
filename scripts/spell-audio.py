@@ -14,7 +14,7 @@ import argparse, asyncio, json, os, ssl, subprocess, sys
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VOICES = {'en': 'en-US-AvaMultilingualNeural', 'es': 'es-ES-ElviraNeural', 'pt': 'pt-BR-FranciscaNeural', 'de': 'de-DE-SeraphinaMultilingualNeural'}
+VOICES = {'en': 'en-US-AvaMultilingualNeural', 'es': 'es-ES-ElviraNeural', 'pt': 'pt-BR-FranciscaNeural', 'de': 'de-DE-KatjaNeural'}
 RATE = '-15%'
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 CA = os.environ.get('SSL_CERT_FILE') or ('/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)

@@ -373,7 +373,8 @@ const skelObjQ = (sq, obj, native, rng, i = 0) => {
   // 「造句」目标一半是看意思选句子，一半是看句子选意思
   const q = obj === 'build' ? (i % 2 === 0 ? skelGen.build : skelGen.meaning)(def, sq.part, native, rng) : skelGen[obj](def, sq.part, native, rng);
   // 录音：题目是目标语句子的可以听题目；选项是句子的，答完听正确答案
-  const lang = def.id.slice(0, 2);
+  // 日语骨架的 id 是 s1、s7…，其他语言是 en1、de3…
+  const lang = /^s\d/.test(def.id) ? 'ja' : def.id.slice(0, 2);
   const right = q.options[q.answer];
   if (q.kind !== 'pickSentence') q.showAudio = skeletonAudio(q.show, lang);
   if (['pickSentence', 'pronSwap', 'answerYes', 'answerNo', 'expand'].includes(q.kind)) q.answerAudio = skeletonAudio(right, lang);
@@ -564,6 +565,59 @@ export const chapterQuestions = (board, zone, native, rng, wrongList = [], n = 2
 };
 /** 记一道错题（同一道题只记一次，最多留 80 道） */
 export const qKey = (q) => `${q.kind}|${q.show || q.speak || q.prompt || ''}|${q.options[q.answer]}`;
+// ---------- 一格之内不重复、由易到难（board.v2 的棋盘） ----------
+// 一次学习（讲解小测 → 练习 → 考试）共用一个 session：已经出过的题不再出，同一个句子 / 单词尽量不再出现；
+// 上一次学这一格时出过的题（seen）也尽量避开，重做、回看时换一批。题池实在不够时才允许重复。
+const showKey = (q) => String(q.show || q.speak || q.audio || '');
+// 题型难度：认 → 选意思 → 选句子 / 换人称 → 回答 / 说出形式 → 扩句
+const KIND_RANK = {
+  listenKana: 1, kanaRomaji: 1, pairToKata: 1, pairToHira: 1, listenSound: 1, listenWord: 1, wordMeaning: 1, pickReading: 1, concept: 1,
+  whichRole: 2, sentenceMeaning: 2, whichTense: 2,
+  pickSentence: 3, pronSwap: 3,
+  answerYes: 4, answerNo: 4, whichForm: 4,
+  expand: 5
+};
+export const kindRank = (q) => KIND_RANK[q.kind] || 3;
+export const newSession = (seen = []) => ({ keys: new Set(), shows: new Set(), seen: new Set(seen) });
+/**
+ * 从 make() 生成的题里挑出不重复的：保持原来每个目标的题数，重复的题换成同目标的新题。
+ * make：每次调用生成一组题（会多调几次来凑备选）。easyFirst：按难度从易到难排。
+ */
+export const freshQuestions = (session, make, { easyFirst = true, stage = new Set() } = {}) => {
+  const target = make();
+  const pool = [...target];
+  for (let k = 0; k < 6; k++) pool.push(...make());
+  const cost = (q) =>
+    (session.keys.has(qKey(q)) ? 1000 : 0) +
+    (stage.has(qKey(q)) ? 1000 : 0) +
+    (showKey(q) && stage.has(`s:${showKey(q)}`) ? 300 : 0) +
+    (showKey(q) && session.shows.has(showKey(q)) ? 40 : 0) +
+    (session.seen.has(qKey(q)) ? 120 : 0);
+  const used = new Set();
+  const out = target.map((t) => {
+    let best = null;
+    let bestCost = Infinity;
+    pool.forEach((q, i) => {
+      if (used.has(i) || q.obj !== t.obj) return;
+      const c = cost(q) + (q.kind === t.kind ? 0 : 5);
+      if (c < bestCost) {
+        best = i;
+        bestCost = c;
+      }
+    });
+    const q = best === null ? t : pool[best];
+    if (best !== null) used.add(best);
+    session.keys.add(qKey(q));
+    stage.add(qKey(q));
+    if (showKey(q)) {
+      session.shows.add(showKey(q));
+      stage.add(`s:${showKey(q)}`);
+    }
+    return q;
+  });
+  return easyFirst ? out.map((q, i) => [q, i]).sort((a, b) => kindRank(a[0]) - kindRank(b[0]) || a[1] - b[1]).map((x) => x[0]) : out;
+};
+
 // ---------- 错题本 ----------
 // 每道错题：{ sq: 格子, q: 题目, picked: 当时选的选项文字, n: 错了几次, last: 最近答错的日期, streak: 之后连续答对几次 }
 // 连续答对 MASTER_STREAK 次就移到「已掌握」：{ sq, q, date }。错题最多存 WRONG_MAX 道，已掌握最多 MASTERED_MAX 道。
