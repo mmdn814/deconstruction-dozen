@@ -25,8 +25,10 @@ import {
   SKELETONS,
   chapterQuestions,
   zoneSquares,
-  addWrong,
-  removeWrong
+  recordAnswer,
+  mistakeQuestions,
+  qKey,
+  MASTER_STREAK
 } from '../lib/board.js';
 import { KANA_ORIGINS } from '../data/boards/kanaOrigins.js';
 import { KANA_STROKES } from '../data/kanaStrokes.js';
@@ -208,7 +210,7 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer }) => {
   const pick = (idx) => {
     if (done) return;
     setPicked(idx);
-    onAnswer?.(q, idx === q.answer);
+    onAnswer?.(q, idx === q.answer, idx);
     if (idx === q.answer) setCorrect((c) => c + 1);
     else if (q.audio) setTimeout(() => playJa(q.speak, q.audio), 250);
   };
@@ -500,7 +502,7 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, on
       setChecking(false);
     } else next();
   };
-  const answerHook = (q, ok) => onAnswer?.(index, q, ok);
+  const answerHook = (q, ok, idx) => onAnswer?.(index, q, ok, idx);
   const card = lessonCards[ci];
   const cardWords = sq.groups && card ? words.filter((w) => w.obj === card.obj) : [];
 
@@ -663,7 +665,7 @@ const ChapterReview = ({ board, zone, native, wrong, onAnswer, onDone, onExit })
             <QuizRunner
               questions={qs}
               scored={false}
-              onAnswer={(q, ok) => onAnswer(q.sq, q, ok)}
+              onAnswer={(q, ok, idx) => onAnswer(q.sq, q, ok, idx)}
               onDone={(n) => {
                 setScore(n);
                 onDone?.();
@@ -683,6 +685,174 @@ const ChapterReview = ({ board, zone, native, wrong, onAnswer, onDone, onExit })
   );
 };
 
+// ---------- 错题本：复习文档 + 只练错题 ----------
+// 题目文字和答题时一样：以 @ 开头的变量是另一个界面文字的 key
+const usePrompt = () => {
+  const { t } = useI18n();
+  return (q) => {
+    const vars = Object.fromEntries(Object.entries(q.vars || {}).map(([k, v]) => [k, String(v).startsWith('@') ? t(String(v).slice(1)) : v]));
+    return q.prompt || t(q.look ? 'kana.q.look' : `board.q.${q.kind}`, vars);
+  };
+};
+const MistakeItem = ({ w, mastered = false }) => {
+  const { t } = useI18n();
+  const promptOf = usePrompt();
+  const q = w.q;
+  const right = q.options[q.answer];
+  const hasAudio = q.audio && /^listen/.test(q.kind);
+  return (
+    <div className="rounded-xl border border-slate-200 bg-white p-2.5" data-mistake>
+      <p className="text-[12px] font-bold text-slate-600">{promptOf(q)}</p>
+      <div className="flex items-center gap-2 mt-1">
+        {q.show && (
+          <span className={`${stripRuby(q.show).length > 6 ? 'text-base' : 'text-2xl'} font-black text-slate-900`}>
+            <RubyText text={q.show} />
+          </span>
+        )}
+        {hasAudio && (
+          <button type="button" onClick={() => playJa(q.speak, q.audio)} className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-indigo-50 text-indigo-700 text-xs font-bold">
+            <Volume2 className="w-3.5 h-3.5" /> {t('game.replay')}
+          </button>
+        )}
+        {q.show && <PlaySentence text={q.show} url={q.showAudio} />}
+      </div>
+      <div className="mt-1.5 space-y-0.5 text-sm">
+        <p className="text-emerald-700 font-bold">
+          ✅ {t('mistakes.right')}：<RubyText text={right} />
+        </p>
+        {!mastered && w.picked && w.picked !== right && (
+          <p className="text-rose-600 font-bold">
+            ❌ {t('mistakes.picked')}：<RubyText text={w.picked} />
+          </p>
+        )}
+      </div>
+      <p className="text-[10.5px] text-slate-400 mt-1">
+        {mastered
+          ? t('mistakes.masteredOn', { date: w.date })
+          : `${t('mistakes.times', { n: w.n || 1 })}${w.last ? ` · ${t('mistakes.last', { date: w.last })}` : ''}${(w.streak || 0) > 0 ? ` · ${t('mistakes.streak', { n: MASTER_STREAK - w.streak })}` : ''}`}
+      </p>
+    </div>
+  );
+};
+
+const MistakeBook = ({ board, bs, native, zone, onZone, onPractice, onOpenSquare, onExit }) => {
+  const { t } = useI18n();
+  const [showMastered, setShowMastered] = useState(false);
+  const inZone = (w) => !zone || (w.sq + 1 >= zone.from && w.sq + 1 <= zone.to);
+  const wrong = (bs.wrong || []).filter(inZone);
+  const mastered = (bs.mastered || []).filter(inZone);
+  const bySq = {};
+  wrong.forEach((w) => (bySq[w.sq] = bySq[w.sq] || []).push(w));
+  const squares = Object.keys(bySq).map(Number).sort((a, b) => a - b);
+  const canOpen = (i) => Boolean(bs.passed?.[i]) || i === bs.pos;
+  const countIn = (z) => (bs.wrong || []).filter((w) => w.sq + 1 >= z.from && w.sq + 1 <= z.to).length;
+  return (
+    <div className="max-w-2xl mx-auto space-y-3" data-mistake-book>
+      <div className="flex items-center justify-between">
+        <p className="text-base font-black text-slate-900">📕 {t('mistakes.title')} · {localized(board.title, native)}</p>
+        <button type="button" onClick={onExit} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
+          <X className="w-4 h-4" />
+        </button>
+      </div>
+      <p className="text-[11.5px] text-slate-600">{t('mistakes.intro', { n: MASTER_STREAK })}</p>
+      <div className="flex flex-wrap gap-1.5">
+        <button type="button" onClick={() => onZone(null)} className={`px-2.5 py-1 rounded-lg text-xs font-bold border ${!zone ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200'}`}>
+          {t('mistakes.all')} · {(bs.wrong || []).length}
+        </button>
+        {board.zones.map((z) => (
+          <button
+            type="button"
+            key={z.from}
+            onClick={() => onZone(z)}
+            className={`px-2.5 py-1 rounded-lg text-xs font-bold border ${zone?.from === z.from ? 'bg-slate-900 text-white border-slate-900' : 'bg-white text-slate-600 border-slate-200'}`}
+          >
+            {localized(z.name, native)} · {countIn(z)}
+          </button>
+        ))}
+      </div>
+      {wrong.length > 0 ? (
+        <button type="button" onClick={() => onPractice(wrong)} className="w-full px-4 py-2.5 rounded-xl bg-rose-600 text-white text-sm font-black" data-mistake-practice>
+          ✏️ {t('mistakes.practice', { n: wrong.length })}
+        </button>
+      ) : (
+        <p className="rounded-xl border border-emerald-200 bg-emerald-50 p-3 text-sm font-bold text-emerald-700">{t('mistakes.empty')}</p>
+      )}
+      {squares.map((i) => (
+        <div key={i} className="rounded-2xl border border-slate-200 bg-slate-50/60 p-2.5 space-y-2">
+          <div className="flex items-center justify-between gap-2">
+            <p className="text-sm font-black text-slate-800">
+              {t('board.square', { n: i + 1 })} · {localized(board.squares[i]?.title, native)} <span className="text-rose-600">· {bySq[i].length}</span>
+            </p>
+            <button
+              type="button"
+              disabled={!canOpen(i)}
+              onClick={() => onOpenSquare(i)}
+              className="shrink-0 px-2 py-1 rounded-lg text-[11px] font-bold bg-white border border-indigo-200 text-indigo-700 disabled:opacity-40"
+            >
+              {t('mistakes.openSquare', { n: i + 1 })}
+            </button>
+          </div>
+          {bySq[i].map((w) => (
+            <MistakeItem key={qKey(w.q)} w={w} />
+          ))}
+        </div>
+      ))}
+      {mastered.length > 0 && (
+        <div className="rounded-2xl border border-emerald-200 p-2.5">
+          <button type="button" onClick={() => setShowMastered((v) => !v)} className="text-sm font-black text-emerald-700">
+            {showMastered ? '▾' : '▸'} {t('mistakes.mastered', { n: mastered.length })}
+          </button>
+          {showMastered && (
+            <div className="mt-2 space-y-2">
+              {mastered.map((w) => (
+                <MistakeItem key={qKey(w.q)} w={w} mastered />
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+};
+
+const MistakePractice = ({ questions, onAnswer, onDone, onExit }) => {
+  const { t } = useI18n();
+  const [score, setScore] = useState(null);
+  return (
+    <div className="max-w-xl mx-auto" data-mistake-run>
+      <div className="flex items-center justify-between mb-3">
+        <p className="text-sm font-black text-slate-800">✏️ {t('mistakes.runTitle')}</p>
+        <button type="button" onClick={onExit} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
+          <X className="w-4 h-4" />
+        </button>
+      </div>
+      <div className="rounded-2xl border border-slate-200 p-3 md:p-4 bg-white">
+        {score === null ? (
+          <>
+            <p className="text-[11.5px] text-slate-600 mb-3">{t('mistakes.runIntro', { n: MASTER_STREAK })}</p>
+            <QuizRunner
+              questions={questions}
+              scored={false}
+              onAnswer={onAnswer}
+              onDone={(n) => {
+                setScore(n);
+                onDone?.();
+              }}
+            />
+          </>
+        ) : (
+          <div className="text-center py-3">
+            <p className="text-base font-black text-emerald-700">{t('mistakes.runDone', { n: score, total: questions.length })}</p>
+            <button type="button" onClick={onExit} className={`${btn} bg-slate-900 text-white mt-3`}>
+              {t('mistakes.back')}
+            </button>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
 // ---------- 棋盘主页 ----------
 export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcard, onRunningChange }) => {
   const { t } = useI18n();
@@ -694,6 +864,9 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
   };
   const [result, setResult] = useState(null);
   const [chapter, setChapter] = useState(null);
+  // 错题本：{ zone: 只看某一章（null 是全部） }；练错题：{ questions, daily }
+  const [book, setBook] = useState(null);
+  const [practice, setPractice] = useState(null);
   // 回看：正在看的已过关格子（null 表示在学当前格）
   const [viewIdx, setViewIdx] = useState(null);
   const sq = board.squares[bs.pos];
@@ -703,9 +876,9 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     const idx = zoneSquares(board, z).map(({ i }) => i);
     return (bs.wrong || []).filter((w) => idx.includes(w.sq)).length;
   };
-  // 答题时记错题：答错就记下，复习时答对就划掉
+  // 答题时记错题：答错就记下（连选了什么一起记），之后连续答对 2 次才移到「已掌握」
   const onAnswer = useCallback(
-    (sqIdx, q, ok) => saveBoard((b) => ({ ...b, wrong: ok ? removeWrong(b.wrong, q) : addWrong(b.wrong, sqIdx, q) })),
+    (sqIdx, q, ok, idx = null, key = null) => saveBoard((b) => ({ ...b, ...recordAnswer(b, sqIdx, q, ok, idx, key) })),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     []
   );
@@ -774,6 +947,66 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     }
   };
 
+  const openSquare = (i) => {
+    setResult(null);
+    if (i === bs.pos) {
+      setRunning(true);
+      return;
+    }
+    setViewIdx(i);
+    setRunning(true);
+  };
+  const wrongList = bs.wrong || [];
+  const openBook = (zoneFilter = null) => {
+    setResult(null);
+    setBook({ zone: zoneFilter });
+  };
+  const startPractice = (list, daily = false) => {
+    const rng = seededRng(`${board.id}|mistakes|${Date.now()}`);
+    setPractice({ questions: mistakeQuestions(board, list, native, rng), daily, back: book });
+    setBook(null);
+    setRunning(true);
+  };
+  // 今天的错题：每天固定 3 道（最久没练的先出）
+  const dailyList = [...wrongList].sort((a, b) => String(a.last || '').localeCompare(String(b.last || ''))).slice(0, 3);
+  const dailyDone = bs.mistakeDay === dateKey();
+
+  if (running && practice) {
+    return (
+      <MistakePractice
+        questions={practice.questions}
+        onAnswer={(q, ok, idx) => onAnswer(q.sq, q, ok, idx, q.ref)}
+        onDone={() => {
+          onCheckin?.();
+          if (practice.daily) saveBoard((b) => ({ ...b, mistakeDay: dateKey() }));
+        }}
+        onExit={() => {
+          const back = practice.back;
+          setPractice(null);
+          setRunning(false);
+          if (back) setBook(back);
+        }}
+      />
+    );
+  }
+  if (book) {
+    return (
+      <MistakeBook
+        board={board}
+        bs={bs}
+        native={native}
+        zone={book.zone}
+        onZone={(z) => setBook({ zone: z })}
+        onPractice={(list) => startPractice(list)}
+        onOpenSquare={(i) => {
+          setBook(null);
+          openSquare(i);
+        }}
+        onExit={() => setBook(null)}
+      />
+    );
+  }
+
   if (running && chapter) {
     return (
       <ChapterReview
@@ -816,15 +1049,6 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
       />
     );
   }
-  const openSquare = (i) => {
-    setResult(null);
-    if (i === bs.pos) {
-      setRunning(true);
-      return;
-    }
-    setViewIdx(i);
-    setRunning(true);
-  };
 
   if (running && sq) {
     return (
@@ -845,7 +1069,24 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
   return (
     <div className="space-y-3">
       <div className="rounded-2xl border border-slate-200 p-3 md:p-4">
-        <p className="text-[11px] font-bold text-slate-500">{localized(board.title, native)}</p>
+        <div className="flex items-center justify-between gap-2">
+          <p className="text-[11px] font-bold text-slate-500">{localized(board.title, native)}</p>
+          {(wrongList.length > 0 || (bs.mastered || []).length > 0) && (
+            <button type="button" onClick={() => openBook()} className="shrink-0 px-2.5 py-1 rounded-lg bg-rose-50 border border-rose-200 text-rose-700 text-xs font-black" data-open-mistakes>
+              📕 {t('mistakes.button', { n: wrongList.length })}
+            </button>
+          )}
+        </div>
+        {wrongList.length > 0 && !result && (
+          <div className="mt-2 rounded-xl border border-rose-100 bg-rose-50/60 px-3 py-2 flex items-center justify-between gap-2" data-daily-mistakes>
+            <p className="text-xs font-bold text-rose-700">{dailyDone ? t('mistakes.dailyDone') : t('mistakes.daily', { n: dailyList.length })}</p>
+            {!dailyDone && (
+              <button type="button" onClick={() => startPractice(dailyList, true)} className="shrink-0 px-2.5 py-1 rounded-lg bg-rose-600 text-white text-xs font-black">
+                {t('mistakes.dailyGo')}
+              </button>
+            )}
+          </div>
+        )}
         {result?.revisit && (
           <div className="mt-2 mb-3 rounded-xl p-3 border bg-sky-50 border-sky-200" data-revisit-result>
             <p className="text-base font-black text-sky-700">{t('board.revisitDone', { n: result.from + 1 })}</p>
@@ -913,7 +1154,11 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
               {zoneDone(z) && (
                 <button type="button" onClick={() => openChapter(z)} className="ml-0.5 px-1.5 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-700" data-chapter={z.from}>
                   📚 {t('board.chapter.short')}
-                  {wrongIn(z) > 0 ? ` · ${t('board.chapter.wrong', { n: wrongIn(z) })}` : ''}
+                </button>
+              )}
+              {wrongIn(z) > 0 && (
+                <button type="button" onClick={() => openBook(z)} className="ml-0.5 px-1.5 py-0.5 rounded-md bg-rose-50 border border-rose-200 text-rose-700" data-zone-mistakes={z.from}>
+                  📕 {t('board.chapter.wrong', { n: wrongIn(z) })}
                 </button>
               )}
             </span>

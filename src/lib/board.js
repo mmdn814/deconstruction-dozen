@@ -564,8 +564,67 @@ export const chapterQuestions = (board, zone, native, rng, wrongList = [], n = 2
 };
 /** 记一道错题（同一道题只记一次，最多留 80 道） */
 export const qKey = (q) => `${q.kind}|${q.show || q.speak || q.prompt || ''}|${q.options[q.answer]}`;
-export const addWrong = (list = [], sq, q) => [{ sq, q }, ...list.filter((w) => qKey(w.q) !== qKey(q))].slice(0, 80);
+// ---------- 错题本 ----------
+// 每道错题：{ sq: 格子, q: 题目, picked: 当时选的选项文字, n: 错了几次, last: 最近答错的日期, streak: 之后连续答对几次 }
+// 连续答对 MASTER_STREAK 次就移到「已掌握」：{ sq, q, date }。错题最多存 WRONG_MAX 道，已掌握最多 MASTERED_MAX 道。
+export const MASTER_STREAK = 2;
+const WRONG_MAX = 200;
+const MASTERED_MAX = 100;
+const today = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
+export const addWrong = (list = [], sq, q, pickedIdx = null) => {
+  const old = list.find((w) => qKey(w.q) === qKey(q));
+  const picked = pickedIdx !== null && pickedIdx !== undefined ? q.options[pickedIdx] : old?.picked;
+  const entry = { sq, q, picked, n: (old?.n || 1) + (old ? 1 : 0), last: today(), streak: 0 };
+  return [entry, ...list.filter((w) => qKey(w.q) !== qKey(q))].slice(0, WRONG_MAX);
+};
 export const removeWrong = (list = [], q) => list.filter((w) => qKey(w.q) !== qKey(q));
+/**
+ * 答题结果记进错题本，返回新的 { wrong, mastered }。
+ * key：错题本里那道题的 qKey（练「同类新题」时，答的是新题，算在原来那道错题上）。
+ */
+export const recordAnswer = (bs, sq, q, ok, pickedIdx = null, key = null) => {
+  const wrong = bs.wrong || [];
+  const mastered = bs.mastered || [];
+  const k = key || qKey(q);
+  const hit = wrong.find((w) => qKey(w.q) === k);
+  if (!ok) {
+    const list = addWrong(wrong, hit ? hit.sq : sq, hit ? hit.q : q);
+    // 记下选了什么（选项文字）；答错的是「同类新题」时不改原题的记录
+    if (!q.variant && pickedIdx !== null && pickedIdx !== undefined) list[0] = { ...list[0], picked: q.options[pickedIdx] };
+    return { wrong: list, mastered: mastered.filter((m) => qKey(m.q) !== k) };
+  }
+  if (!hit) return { wrong, mastered };
+  const streak = (hit.streak || 0) + 1;
+  if (streak >= MASTER_STREAK) {
+    return { wrong: wrong.filter((w) => w !== hit), mastered: [{ sq: hit.sq, q: hit.q, date: today() }, ...mastered.filter((m) => qKey(m.q) !== k)].slice(0, MASTERED_MAX) };
+  }
+  return { wrong: wrong.map((w) => (w === hit ? { ...w, streak } : w)), mastered };
+};
+
+// 骨架课的「同类新题」：同一格、同一种题型、换了词的另一道题（找不到就返回 null）
+export const variantQuestion = (board, w, native, rng) => {
+  const sq = board.squares[w.sq];
+  if (!sq || !['skeleton', 'checkpoint', 'tense', 'final'].includes(sq.type)) return null;
+  const k = qKey(w.q);
+  for (let tries = 0; tries < 6; tries++) {
+    const pool = [...examQuestions(board, w.sq, native, rng), ...practiceQuestions(board, w.sq, native, rng)];
+    const same = pool.filter((x) => x.kind === w.q.kind && x.obj === w.q.obj && qKey(x) !== k);
+    if (same.length) return same[Math.floor(rng() * same.length)];
+  }
+  return null;
+};
+
+// 只练错题：每道错题出一次，选项重新打乱；已经答对过一次的骨架题换成同类新题
+export const mistakeQuestions = (board, list, native, rng) =>
+  shuffle(list, rng).map((w) => {
+    const v = (w.streak || 0) >= 1 ? variantQuestion(board, w, native, rng) : null;
+    const base = v || w.q;
+    const order = shuffle(base.options.map((_, i) => i), rng);
+    return { ...base, options: order.map((i) => base.options[i]), answer: order.indexOf(base.answer), sq: w.sq, ref: qKey(w.q), variant: Boolean(v) };
+  });
 
 export const passMark = (total, rate = 0.8) => Math.ceil(total * rate - 1e-9);
 
