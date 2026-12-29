@@ -2,12 +2,13 @@
 // 答对 80% 过关、前进一格；考不过退回上一格（复习版：只有练习和考试）。学过的内容和复习卡都保留。
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Volume2, X } from 'lucide-react';
-import { speakText, getWordAudioUrl } from '../lib/core.js';
+import { speakText, getWordAudioUrl, resolveAudioUrl, callAI, loadFromStorage, STORAGE_KEYS } from '../lib/core.js';
+import { hiddenAudio } from '../data/boards/jaHidden.js';
 import { ReadingText } from './ReadingText.jsx';
 import { CardDeck } from './StudyCards.jsx';
 import { sentencesByLang } from '../data/sentences.js';
 import { coreText } from './TabDeconstruction.jsx';
-import { useI18n, localized } from '../i18n/index.js';
+import { useI18n, localized, getNative } from '../i18n/index.js';
 import { TRAVEL, travelStop } from '../data/travel.js';
 import { dueIds, gradeCard, GRADES, seededRng, dateKey, shuffle } from '../lib/study.js';
 import {
@@ -1003,6 +1004,300 @@ const MistakePractice = ({ questions, onAnswer, onDone, onExit }) => {
   );
 };
 
+// ---------- 隐藏题：一个大关全部过关后出现，选做 ----------
+// 依次播放几段录音（听整段对话）
+const useSequence = () => {
+  const ref = React.useRef(null);
+  const stop = () => {
+    if (ref.current) ref.current.pause();
+    ref.current = null;
+  };
+  useEffect(() => stop, []);
+  const play = (urls, onEach) => {
+    stop();
+    const go = (i) => {
+      if (i >= urls.length) return onEach?.(-1);
+      onEach?.(i);
+      const a = new Audio(resolveAudioUrl(urls[i]));
+      ref.current = a;
+      a.onended = () => ref.current === a && setTimeout(() => go(i + 1), 350);
+      a.play().catch(() => go(i + 1));
+    };
+    go(0);
+  };
+  return { play, stop };
+};
+
+const HiddenHeader = ({ ch, native, onExit }) => {
+  const { t } = useI18n();
+  return (
+    <div className="flex items-center justify-between mb-3">
+      <span className="text-sm font-black text-fuchsia-700">
+        {ch.emoji} {localized(ch.title, native)}
+      </span>
+      <button type="button" onClick={onExit} className="p-1.5 rounded-lg text-slate-500 hover:bg-slate-100" aria-label={t('today.exit')}>
+        <X className="w-4 h-4" />
+      </button>
+    </div>
+  );
+};
+
+const DialogLine = ({ line, native, url, showMean = true, active = false }) => (
+  <button
+    type="button"
+    onClick={() => playJa(stripRuby(line.ja), url)}
+    className={`w-full text-left rounded-xl px-3 py-2 border flex gap-2 items-start ${line.who === 'me' ? 'bg-emerald-50 border-emerald-200 ml-6' : 'bg-white border-slate-200 mr-6'} ${active ? 'ring-2 ring-fuchsia-400' : ''}`}
+    data-dialog-line={line.who}
+  >
+    <span className="text-lg shrink-0">{line.who === 'me' ? '🙂' : '🧑'}</span>
+    <span>
+      <span className="block text-base font-black text-slate-900 leading-loose">
+        <RubyText text={line.ja} />
+      </span>
+      {showMean && <span className="block text-xs text-slate-500">{localized(line.mean, native)}</span>}
+    </span>
+  </button>
+);
+
+const HiddenDialog = ({ ch, native, onDone, onExit }) => {
+  const { t } = useI18n();
+  const seq = useSequence();
+  const urls = ch.lines.map((_, i) => hiddenAudio(ch.id, i));
+  const mine = ch.lines.map((l, i) => (l.who === 'me' ? i : -1)).filter((i) => i >= 0);
+  const [phase, setPhase] = useState('listen'); // listen | quiz | done
+  const [playing, setPlaying] = useState(-1);
+  const [k, setK] = useState(0);
+  const [picked, setPicked] = useState(null);
+  const [score, setScore] = useState(0);
+  const li = mine[k];
+  const line = ch.lines[li];
+  const options = useMemo(() => (line ? shuffle([line.ja, ...line.wrong], Math.random) : []), [line]);
+  // 轮到「我」之前，先放对方刚说的那句
+  useEffect(() => {
+    if (phase === 'quiz' && li > 0 && ch.lines[li - 1].who === 'a') playJa(stripRuby(ch.lines[li - 1].ja), urls[li - 1]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [phase, k]);
+  const pick = (opt) => {
+    if (picked !== null) return;
+    setPicked(opt);
+    if (opt === line.ja) setScore((s) => s + 1);
+    playJa(stripRuby(line.ja), urls[li]);
+  };
+  const next = () => {
+    setPicked(null);
+    if (k + 1 >= mine.length) setPhase('done');
+    else setK(k + 1);
+  };
+  return (
+    <div className="max-w-xl mx-auto" data-hidden={ch.id}>
+      <HiddenHeader ch={ch} native={native} onExit={onExit} />
+      <div className="rounded-2xl border border-fuchsia-200 bg-fuchsia-50/30 p-3 md:p-4">
+        {phase === 'listen' && (
+          <div className="text-center">
+            <p className="text-sm text-slate-700 mb-3">{localized(ch.intro, native)}</p>
+            <div className="flex justify-center gap-2">
+              <button type="button" onClick={() => seq.play(urls, setPlaying)} className={`${btn} bg-fuchsia-600 text-white`} data-hidden-listen>
+                {playing >= 0 ? t('hidden.playing', { n: playing + 1, total: urls.length }) : t('hidden.listenAll')}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  seq.stop();
+                  setPlaying(-1);
+                  setPhase('quiz');
+                }}
+                className={`${btn} bg-slate-900 text-white`}
+                data-hidden-start
+              >
+                {t('hidden.startQuiz')}
+              </button>
+            </div>
+          </div>
+        )}
+        {phase === 'quiz' && line && (
+          <div>
+            <p className="text-[11px] font-bold text-slate-500 mb-2">{t('hidden.turn', { n: k + 1, total: mine.length })}</p>
+            <div className="space-y-1.5 mb-3">
+              {ch.lines.slice(0, li).map((l, i) => (
+                <DialogLine key={i} line={l} native={native} url={urls[i]} showMean={l.who === 'a'} active={i === li - 1} />
+              ))}
+            </div>
+            <p className="text-sm font-bold text-slate-800 mb-2">{t('hidden.whatSay')}</p>
+            <div className="grid gap-2">
+              {options.map((opt) => {
+                const style = picked === null ? 'bg-white border-slate-200 hover:border-fuchsia-400' : opt === line.ja ? 'bg-emerald-50 border-emerald-400' : opt === picked ? 'bg-rose-50 border-rose-300' : 'bg-white border-slate-200 opacity-60';
+                return (
+                  <button key={opt} type="button" onClick={() => pick(opt)} className={`rounded-xl border-2 px-3 py-2 text-left text-base font-black leading-loose ${style}`} data-answer={opt === line.ja ? '1' : undefined}>
+                    <RubyText text={opt} />
+                  </button>
+                );
+              })}
+            </div>
+            {picked !== null && (
+              <div className="mt-3 flex items-center justify-between gap-2">
+                <span className={`text-sm font-bold ${picked === line.ja ? 'text-emerald-700' : 'text-rose-600'}`}>
+                  {picked === line.ja ? t('game.correct') : t('board.answerWas', { a: stripRuby(line.ja) })} · {localized(line.mean, native)}
+                </span>
+                <button type="button" onClick={next} className={`${btn} bg-slate-900 text-white`}>
+                  {k + 1 >= mine.length ? t('game.finish') : t('game.next')}
+                </button>
+              </div>
+            )}
+          </div>
+        )}
+        {phase === 'done' && (
+          <div>
+            <p className="text-base font-black text-slate-900 text-center mb-1">{t('hidden.score', { n: score, total: mine.length })}</p>
+            <p className="text-xs text-slate-500 text-center mb-3">{t('hidden.transcript')}</p>
+            <div className="space-y-1.5 mb-3">
+              {ch.lines.map((l, i) => (
+                <DialogLine key={i} line={l} native={native} url={urls[i]} />
+              ))}
+            </div>
+            <div className="flex justify-center gap-2">
+              <button type="button" onClick={() => seq.play(urls, setPlaying)} className={`${btn} bg-fuchsia-50 text-fuchsia-700 border border-fuchsia-200`}>
+                {t('hidden.listenAll')}
+              </button>
+              <button type="button" onClick={() => onDone(score, mine.length)} className={`${btn} bg-slate-900 text-white`} data-hidden-finish>
+                {t('hidden.finish')}
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
+// 写作题：看意思拼句子；设置了 API Key 还可以自己写，AI 批改
+const TileSentence = ({ item, native, onDone }) => {
+  const { t } = useI18n();
+  const pool = useMemo(() => shuffle([...item.tiles, ...item.extra].map((text, id) => ({ text, id })), Math.random), [item]);
+  const [picked, setPicked] = useState([]);
+  const [state, setState] = useState('build'); // build | right | wrong
+  const tileOf = (id) => pool.find((x) => x.id === id);
+  const text = picked.map((id) => tileOf(id).text).join('');
+  const check = () => setState(text === item.tiles.join('') ? 'right' : 'wrong');
+  return (
+    <div data-hidden-tiles>
+      <p className="text-sm font-bold text-slate-800 mb-2">{t('hidden.build', { m: localized(item.mean, native) })}</p>
+      <div className="min-h-12 rounded-xl border-2 border-dashed border-fuchsia-300 bg-white p-2 flex flex-wrap gap-1.5 mb-2">
+        {picked.map((id) => (
+          <button key={id} type="button" disabled={state !== 'build'} onClick={() => setPicked((cur) => cur.filter((x) => x !== id))} className="px-2 py-1 rounded-lg bg-fuchsia-100 text-slate-900 font-black text-base leading-loose">
+            <RubyText text={tileOf(id).text} />
+          </button>
+        ))}
+      </div>
+      <div className="flex flex-wrap gap-1.5 mb-3">
+        {pool.map((p) =>
+          picked.includes(p.id) ? null : (
+            <button key={p.id} type="button" disabled={state !== 'build'} onClick={() => setPicked((cur) => [...cur, p.id])} className="px-2 py-1 rounded-lg border border-slate-300 bg-white font-black text-base leading-loose" data-tile={p.id} data-text={stripRuby(p.text)}>
+              <RubyText text={p.text} />
+            </button>
+          )
+        )}
+      </div>
+      {state === 'build' ? (
+        <button type="button" disabled={!picked.length} onClick={check} className={`${btn} bg-slate-900 text-white disabled:opacity-40`} data-tiles-check>
+          {t('board.workshop.check')}
+        </button>
+      ) : (
+        <div className="flex items-center justify-between gap-2">
+          <span className={`text-sm font-bold ${state === 'right' ? 'text-emerald-700' : 'text-rose-600'}`}>
+            {state === 'right' ? t('game.correct') : t('board.answerWas', { a: stripRuby(item.tiles.join('')) })}
+          </span>
+          <button type="button" onClick={() => onDone(state === 'right')} className={`${btn} bg-slate-900 text-white`} data-tiles-next>
+            {t('game.next')}
+          </button>
+        </div>
+      )}
+    </div>
+  );
+};
+
+const parseAiJson = (raw) => {
+  try {
+    return JSON.parse(String(raw || '').replace(/^```(json)?|```$/g, '').trim());
+  } catch {
+    return null;
+  }
+};
+
+const HiddenWrite = ({ ch, native, onDone, onExit }) => {
+  const { t } = useI18n();
+  const [k, setK] = useState(0);
+  const [score, setScore] = useState(0);
+  const [draft, setDraft] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [review, setReview] = useState(null);
+  const hasKey = !!String(loadFromStorage(STORAGE_KEYS.API_KEY, '') || '').trim();
+  const done = k >= ch.items.length;
+  const ask = async () => {
+    setBusy(true);
+    const nativeName = getNative(native)?.aiName || 'Chinese';
+    const raw = await callAI(
+      `Task for the learner: ${localized(ch.task, 'en')}\nThe learner is a beginner who has learned only simple polite Japanese (です / ます forms).\nLearner's Japanese text:\n${draft}\n\nCheck it. Point out grammar, particle and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`,
+      `You are a kind Japanese teacher. Reply in JSON only.`,
+      { type: 'OBJECT', properties: { feedback: { type: 'STRING' }, better: { type: 'STRING' } } }
+    );
+    setReview(parseAiJson(raw) || { feedback: t('hidden.aiError') });
+    setBusy(false);
+  };
+  return (
+    <div className="max-w-xl mx-auto" data-hidden={ch.id}>
+      <HiddenHeader ch={ch} native={native} onExit={onExit} />
+      <div className="rounded-2xl border border-fuchsia-200 bg-fuchsia-50/30 p-3 md:p-4">
+        {k === 0 && score === 0 && <p className="text-sm text-slate-700 mb-3">{localized(ch.intro, native)}</p>}
+        {!done ? (
+          <div>
+            <p className="text-[11px] font-bold text-slate-500 mb-2">{t('hidden.turn', { n: k + 1, total: ch.items.length })}</p>
+            <TileSentence
+              key={k}
+              item={ch.items[k]}
+              native={native}
+              onDone={(ok) => {
+                if (ok) setScore((s) => s + 1);
+                setK(k + 1);
+              }}
+            />
+          </div>
+        ) : (
+          <div>
+            <p className="text-base font-black text-slate-900 text-center mb-3">{t('hidden.score', { n: score, total: ch.items.length })}</p>
+            <div className="rounded-xl border border-slate-200 bg-white p-3 mb-3">
+              <p className="text-sm font-black text-slate-800 mb-1">✍️ {t('hidden.ownTitle')}</p>
+              <p className="text-xs text-slate-600 mb-2">{localized(ch.task, native)}</p>
+              {hasKey ? (
+                <>
+                  <textarea value={draft} onChange={(e) => setDraft(e.target.value)} rows={4} className="w-full border border-slate-300 rounded-lg px-2.5 py-1.5 text-sm" placeholder={t('hidden.ownPh')} data-hidden-draft />
+                  <button type="button" disabled={!draft.trim() || busy} onClick={ask} className={`${btn} bg-fuchsia-600 text-white mt-2 disabled:opacity-40`}>
+                    {busy ? t('hidden.aiBusy') : t('hidden.aiCheck')}
+                  </button>
+                  {review && (
+                    <div className="mt-2 rounded-lg bg-fuchsia-50 border border-fuchsia-100 p-2 text-sm">
+                      <p className="text-slate-700">{review.feedback}</p>
+                      {review.better && <p className="mt-1 font-black text-slate-900">→ {review.better}</p>}
+                    </div>
+                  )}
+                </>
+              ) : (
+                <p className="text-xs text-slate-500" data-hidden-nokey>{t('hidden.noKey')}</p>
+              )}
+            </div>
+            <div className="flex justify-center">
+              <button type="button" onClick={() => onDone(score, ch.items.length)} className={`${btn} bg-slate-900 text-white`} data-hidden-finish>
+                {t('hidden.finish')}
+              </button>
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  );
+};
+
+const HiddenChallenge = (props) => (props.ch.type === 'dialog' ? <HiddenDialog {...props} /> : <HiddenWrite {...props} />);
+
 // ---------- 棋盘主页 ----------
 export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcard, onRunningChange }) => {
   const { t } = useI18n();
@@ -1020,6 +1315,8 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
   // 回看：正在看的已过关格子（null 表示在学当前格）
   const [viewIdx, setViewIdx] = useState(null);
   const [know, setKnow] = useState(false);
+  // 隐藏题：正在做的是哪一关的（zone.from）
+  const [hiddenRun, setHiddenRun] = useState(null);
   const sq = board.squares[bs.pos];
   // 一章学完：这一区里所有（不是「制作中」的）格子都过关了
   const zoneDone = (z) => zoneSquares(board, z).every(({ i }) => bs.passed?.[i]);
@@ -1116,7 +1413,10 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     onCheckin?.();
     // 这一格是一章的最后一格：提示做章节复习
     const z = zoneOf(board, from + 1);
-    setResult({ passed, score, total, need, from, to, chapterEnd: passed && z.to === from + 1 ? z : null });
+    // 这一格过关后，这一关的格子全部过了：提示隐藏题
+    const zoneNow = zoneOf(board, from + 1);
+    const hiddenZone = passed && board.hidden?.[zoneNow.from] && !bs.hidden?.[zoneNow.from] && zoneSquares(board, zoneNow).every(({ i }) => i === from || bs.passed?.[i]) ? zoneNow : null;
+    setResult({ passed, score, total, need, from, to, chapterEnd: passed && z.to === from + 1 ? z : null, hiddenZone });
     if (passed && !bs.passed?.[from]) {
       const stop = travelStop(board.lang, from);
       setTimeout(() => onPostcard?.({ ...stop, day: from + 1, date: dateKey(), fresh: true }), 300);
@@ -1188,6 +1488,36 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
           openSquare(i);
         }}
         onExit={() => setBook(null)}
+      />
+    );
+  }
+
+  const openHidden = (z) => {
+    setResult(null);
+    setHiddenRun(z.from);
+    setRunning(true);
+  };
+  const finishHidden = (score, total) => {
+    const from = hiddenRun;
+    const ch = board.hidden[from];
+    const first = !bs.hidden?.[from];
+    saveBoard((b) => ({ ...b, hidden: { ...(b.hidden || {}), [from]: { best: Math.max(score, b.hidden?.[from]?.best || 0), total, date: dateKey() } } }));
+    setHiddenRun(null);
+    setRunning(false);
+    onCheckin?.();
+    // 第一次做完：一张特别的明信片
+    if (first) setTimeout(() => onPostcard?.({ emoji: ch.emoji, name: localized(ch.title, native), day: zoneOf(board, from).to, date: dateKey(), fresh: true }), 300);
+  };
+  if (running && hiddenRun && board.hidden?.[hiddenRun]) {
+    return (
+      <HiddenChallenge
+        ch={board.hidden[hiddenRun]}
+        native={native}
+        onDone={finishHidden}
+        onExit={() => {
+          setHiddenRun(null);
+          setRunning(false);
+        }}
       />
     );
   }
@@ -1300,6 +1630,14 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
                   : t('board.failBody', { score: result.score, total: result.total, pass: result.need, n: result.to + 1 })}
             </p>
             {!result.passed && result.from > 0 && <p className="text-xs font-bold text-amber-700 mt-1 animate-pulse">{t('board.retreatAnim')}</p>}
+            {result.hiddenZone && (
+              <div className="mt-2">
+                <p className="text-sm font-bold text-fuchsia-700">{t('hidden.unlocked')}</p>
+                <button type="button" onClick={() => openHidden(result.hiddenZone)} className={`${btn} bg-fuchsia-600 text-white mt-2`} data-open-hidden={result.hiddenZone.from}>
+                  {board.hidden[result.hiddenZone.from].emoji} {localized(board.hidden[result.hiddenZone.from].title, native)}
+                </button>
+              </div>
+            )}
             {result.chapterEnd && (
               <div className="mt-2">
                 <p className="text-sm text-slate-700">{t('board.chapter.suggest')}</p>
@@ -1355,6 +1693,11 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
               {zoneDone(z) && (
                 <button type="button" onClick={() => openChapter(z)} className="ml-0.5 px-1.5 py-0.5 rounded-md bg-indigo-50 border border-indigo-200 text-indigo-700" data-chapter={z.from}>
                   📚 {t('board.chapter.short')}
+                </button>
+              )}
+              {zoneDone(z) && board.hidden?.[z.from] && (
+                <button type="button" onClick={() => openHidden(z)} className="ml-0.5 px-1.5 py-0.5 rounded-md bg-fuchsia-50 border border-fuchsia-200 text-fuchsia-700" data-hidden-zone={z.from}>
+                  🎁 {bs.hidden?.[z.from] ? `${t('hidden.button')} ✅` : t('hidden.button')}
                 </button>
               )}
               {wrongIn(z) > 0 && (

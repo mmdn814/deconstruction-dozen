@@ -17,6 +17,7 @@ const L = (zh, en, es) => ({ zh, en, es });
 export const SKELETON_RULES = { minSubstitutions: 5 };
 
 import { buildPart1, PART1_ZONES, OLD_TO_NEW } from './ja1Part1.js';
+import { JA_HIDDEN } from './jaHidden.js';
 
 export const JA_BOARD_1 = {
   id: 'ja-1',
@@ -1090,3 +1091,5 @@ JA_BOARD_1.squares = buildPart1(JA_BOARD_1.squares);
 JA_BOARD_1.zones = PART1_ZONES;
 JA_BOARD_1.version = 2;
 JA_BOARD_1.migrate = OLD_TO_NEW;
+// 每个大关的隐藏题（键是大关的第一格）
+JA_BOARD_1.hidden = JA_HIDDEN;

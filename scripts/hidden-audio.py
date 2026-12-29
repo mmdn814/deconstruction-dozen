@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""隐藏题对话的录音：对方用 ja-JP-KeitaNeural（男声），「我」用 ja-JP-NanamiNeural，按假名读音合成。
+
+    node scripts/hidden-lines.mjs > /tmp/hidden.json
+    python3 scripts/hidden-audio.py /tmp/hidden.json
+
+放在 public/audio/hidden/ja/。代理从环境变量 HTTPS_PROXY 读取。需要 ffmpeg。
+"""
+import asyncio, json, os, ssl, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+VOICES = {'a': 'ja-JP-KeitaNeural', 'me': 'ja-JP-NanamiNeural'}
+PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
+CA = os.environ.get('SSL_CERT_FILE') or ('/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
+if CA:
+    _orig = ssl.create_default_context
+    def _ctx(*a, **k):
+        c = _orig(*a, **k)
+        c.load_verify_locations(CA)
+        return c
+    ssl.create_default_context = _ctx
+import edge_tts  # noqa: E402
+
+FLT = 'silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.1,areverse'
+
+
+async def main():
+    rows = json.load(open(sys.argv[1], encoding='utf-8'))
+    out_dir = os.path.join(ROOT, 'public/audio/hidden/ja')
+    os.makedirs(out_dir, exist_ok=True)
+    fails = []
+    for r in rows:
+        out = os.path.join(out_dir, r['file'])
+        tmp = out + '.raw.mp3'
+        for attempt in range(5):
+            try:
+                await edge_tts.Communicate(r['say'], VOICES[r['who']], proxy=PROXY).save(tmp)
+                if os.path.getsize(tmp) > 500:
+                    break
+            except Exception:
+                await asyncio.sleep(2 + attempt * 3)
+        else:
+            fails.append(r['file'])
+            continue
+        subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', tmp, '-af', FLT, '-ac', '1', '-b:a', '48k', out], check=True)
+        os.remove(tmp)
+    print(len(rows), '条，失败', fails)
+
+
+asyncio.run(main())

@@ -1,0 +1,102 @@
+// 日语飞行棋第一部分的隐藏题：一个大关的格子全部过关后出现，选做，做完得一张特别明信片。
+// 对话题：先听整段，再一句一句选出「我」该说的话（不需要 API Key）。录音：scripts/hidden-audio.py。
+// 写作题：看意思拼句子（不需要 API Key）；设置了 API Key 还可以自己写，AI 批改。
+// 振假名标记：〔漢字|かな〕。键是大关的第一格（zone.from）。
+
+const L = (zh, en, es) => ({ zh, en, es });
+const R = (t, k) => `〔${t}|${k}〕`;
+// 对话里的一句：who 是 'a'（对方）或 'me'（我）；me 的句子带两个错误选项
+const A = (ja, mean) => ({ who: 'a', ja, mean });
+const ME = (ja, mean, wrong) => ({ who: 'me', ja, mean, wrong });
+
+export const JA_HIDDEN = {
+  1: {
+    id: 'ja-h1',
+    type: 'dialog',
+    emoji: '👋',
+    title: L('隐藏题 ①：初次见面', 'Hidden challenge ①: Nice to meet you', 'Reto oculto ①: Encantado'),
+    intro: L('你第一次见到田中先生。先听一遍整段对话，再一句一句选出你该说的话。', 'You meet Mr. Tanaka for the first time. Listen to the whole conversation, then choose what you should say, line by line.', 'Conoces al señor Tanaka. Escucha toda la conversación y luego elige qué decir, frase por frase.'),
+    lines: [
+      A('こんにちは。', L('你好。', 'Hello.', 'Hola.')),
+      ME('こんにちは。', L('你好。', 'Hello.', 'Hola.'), ['おやすみなさい。', 'いただきます。']),
+      A('はじめまして。たなかです。', L('初次见面，我是田中。', "Nice to meet you. I'm Tanaka.", 'Encantado. Soy Tanaka.')),
+      ME('はじめまして。リーです。', L('初次见面，我是李。', "Nice to meet you. I'm Li.", 'Encantado. Soy Li.'), ['さようなら。リーです。', 'ありがとう。たなかです。']),
+      A('よろしくおねがいします。', L('请多关照。', 'Pleased to meet you.', 'Mucho gusto.')),
+      ME('よろしくおねがいします。', L('请多关照。', 'Pleased to meet you.', 'Mucho gusto.'), ['ごちそうさまでした。', 'いいえ、ちがいます。'])
+    ]
+  },
+  13: {
+    id: 'ja-h2',
+    type: 'dialog',
+    emoji: '🏪',
+    title: L('隐藏题 ②：在便利店', 'Hidden challenge ②: At the convenience store', 'Reto oculto ②: En la tienda'),
+    intro: L('你在便利店看到一个不认识的东西。先听一遍，再选出你该说的话。', "You see something you don't know at a convenience store. Listen first, then choose what to say.", 'Ves algo que no conoces en una tienda. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A('いらっしゃいませ。', L('欢迎光临。', 'Welcome!', '¡Bienvenido!')),
+      ME('すみません、これはなんですか？', L('不好意思，这是什么？', 'Excuse me, what is this?', 'Perdone, ¿qué es esto?'), ['すみません、これはわたしです。', 'すみません、なんはこれですか？']),
+      A('それはコーヒーです。', L('那是咖啡。', "That's coffee.", 'Eso es café.')),
+      ME('じゃあ、コーヒーとパン、おねがいします。', L('那就要咖啡和面包。', "Then coffee and bread, please.", 'Entonces, café y pan, por favor.'), ['じゃあ、コーヒーはパンです。', 'じゃあ、はじめまして、コーヒーです。']),
+      A('ありがとうございます。', L('谢谢惠顾。', 'Thank you.', 'Gracias.')),
+      ME('どうも。', L('谢谢。', 'Thanks.', 'Gracias.'), ['いただきます。', 'おはようございます。'])
+    ]
+  },
+  23: {
+    id: 'ja-h3',
+    type: 'write',
+    emoji: '✍️',
+    title: L('隐藏题 ③：写自我介绍', 'Hidden challenge ③: Introduce yourself', 'Reto oculto ③: Preséntate'),
+    intro: L('用学过的名词句介绍自己。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的介绍，让 AI 批改。', 'Introduce yourself with the noun sentences you learned. First build 3 sentences from their meaning; with an API key you can also write your own and get AI feedback.', 'Preséntate con las frases nominales que aprendiste. Primero forma 3 frases a partir del significado; con una clave de API también puedes escribir la tuya y recibir correcciones de la IA.'),
+    task: L('写 3 句话介绍自己：你是谁（名字）、你是哪国人或做什么工作、一样你的东西。', 'Write 3 sentences about yourself: your name, your nationality or job, and something of yours.', 'Escribe 3 frases sobre ti: tu nombre, tu nacionalidad o trabajo y algo tuyo.'),
+    items: [
+      { mean: L('我是学生。', 'I am a student.', 'Soy estudiante.'), tiles: [R('私', 'わたし'), 'は', R('学生', 'がくせい'), 'です。'], extra: ['を', R('先生', 'せんせい'), 'ですか？'] },
+      { mean: L('我不是日本人。', 'I am not Japanese.', 'No soy japonés.'), tiles: [R('私', 'わたし'), 'は', R('日本人', 'にほんじん'), 'じゃありません。'], extra: ['が', R('中国人', 'ちゅうごくじん'), 'です。'] },
+      { mean: L('这是我的书。', 'This is my book.', 'Este es mi libro.'), tiles: ['これ', 'は', R('私', 'わたし'), 'の', R('本', 'ほん'), 'です。'], extra: ['を', 'あなた', R('傘', 'かさ')] }
+    ]
+  },
+  34: {
+    id: 'ja-h4',
+    type: 'dialog',
+    emoji: '🎂',
+    title: L('隐藏题 ④：生日聚会', 'Hidden challenge ④: The birthday party', 'Reto oculto ④: La fiesta de cumpleaños'),
+    intro: L('同事问你昨天的生日聚会怎么样。先听一遍，再选出你该说的话。', "A colleague asks about yesterday's birthday party. Listen first, then choose what to say.", 'Un compañero te pregunta por la fiesta de ayer. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`${R('昨日', 'きのう')}の${R('誕生日', 'たんじょうび')}パーティーは${R('楽', 'たの')}しかったですか？`, L('昨天的生日聚会开心吗？', "Was yesterday's birthday party fun?", '¿Fue divertida la fiesta de ayer?')),
+      ME(`はい、とても${R('楽', 'たの')}しかったです。`, L('嗯，非常开心。', 'Yes, it was a lot of fun.', 'Sí, fue muy divertida.'), [`はい、とても${R('楽', 'たの')}しいでした。`, `はい、とても${R('楽', 'たの')}しいかったです。`]),
+      A(`${R('何', 'なに')}をあげましたか？`, L('你送了什么？', 'What did you give?', '¿Qué regalaste?')),
+      ME(`${R('友達', 'ともだち')}に${R('花', 'はな')}をあげました。`, L('我送了朋友花。', 'I gave my friend flowers.', 'Le regalé flores a mi amigo.'), [`${R('友達', 'ともだち')}を${R('花', 'はな')}にあげました。`, `${R('友達', 'ともだち')}に${R('花', 'はな')}をあげます。`]),
+      A(`いいですね。${R('私', 'わたし')}は${R('本', 'ほん')}をあげました。`, L('真好。我送了书。', 'Nice. I gave a book.', 'Qué bien. Yo regalé un libro.')),
+      ME(`その${R('本', 'ほん')}は${R('高', 'たか')}かったですか？`, L('那本书贵吗？', 'Was the book expensive?', '¿El libro fue caro?'), [`その${R('本', 'ほん')}は${R('高', 'たか')}いかったですか？`, `その${R('本', 'ほん')}を${R('高', 'たか')}かったですか？`])
+    ]
+  },
+  44: {
+    id: 'ja-h5',
+    type: 'dialog',
+    emoji: '🖊️',
+    title: L('隐藏题 ⑤：借东西', 'Hidden challenge ⑤: Lending things', 'Reto oculto ⑤: Prestar cosas'),
+    intro: L('朋友想借你的笔，还问起一本书。先听一遍，再选出你该说的话。', 'A friend wants to borrow your pen and asks about a book. Listen first, then choose what to say.', 'Un amigo quiere tu bolígrafo y pregunta por un libro. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`そのペン、${R('私', 'わたし')}に${R('貸', 'か')}してくれますか？`, L('那支笔能借给我吗？', 'Could you lend me that pen?', '¿Me prestas ese bolígrafo?')),
+      ME('はい、どうぞ。', L('好，给你。', 'Sure, here you go.', 'Sí, toma.'), [`はい、${R('貸', 'か')}しません。`, 'いいえ、どうぞ。']),
+      A(`ありがとう。あ、この${R('本', 'ほん')}は${R('田中', 'たなか')}さんのですか？`, L('谢谢。啊，这本书是田中的吗？', "Thanks. Oh, is this book Mr. Tanaka's?", 'Gracias. Ah, ¿este libro es del señor Tanaka?')),
+      ME(`はい。それを${R('田中', 'たなか')}さんに${R('渡', 'わた')}してください。`, L('对。请把它交给田中。', 'Yes. Please give it to Mr. Tanaka.', 'Sí. Por favor, dáselo al señor Tanaka.'), [`はい。それを${R('田中', 'たなか')}さんを${R('渡', 'わた')}してください。`, `はい。${R('田中', 'たなか')}さんはそれに${R('渡', 'わた')}してください。`]),
+      A(`わかりました。${R('明日', 'あした')}${R('渡', 'わた')}します。`, L('好的，我明天交给他。', "OK, I'll give it to him tomorrow.", 'Vale, se lo doy mañana.')),
+      ME('よろしくおねがいします。', L('拜托了。', 'Thanks, I appreciate it.', 'Te lo agradezco.'), ['いただきます。', 'はじめまして。'])
+    ]
+  },
+  52: {
+    id: 'ja-h6',
+    type: 'write',
+    emoji: '🗓️',
+    title: L('隐藏题 ⑥：我的计划', 'Hidden challenge ⑥: My plans', 'Reto oculto ⑥: Mis planes'),
+    intro: L('用「想要、打算、必须」说说你的计划。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的计划，让 AI 批改。', 'Talk about your plans with want to, going to and must. First build 3 sentences; with an API key you can also write your own and get AI feedback.', 'Habla de tus planes con querer, ir a y tener que. Primero forma 3 frases; con una clave de API también puedes escribir los tuyos y recibir correcciones de la IA.'),
+    task: L('写 3–4 句话：你想做什么、打算什么时候做、必须先做什么。', 'Write 3–4 sentences: what you want to do, when you are going to do it, and what you must do first.', 'Escribe 3–4 frases: qué quieres hacer, cuándo lo vas a hacer y qué tienes que hacer antes.'),
+    items: [
+      { mean: L('我想在日本吃寿司。', 'I want to eat sushi in Japan.', 'Quiero comer sushi en Japón.'), tiles: [R('私', 'わたし'), 'は', R('日本', 'にほん'), 'で', 'すし', 'を', `${R('食', 'た')}べたいです。`], extra: ['に', `${R('食', 'た')}べるたいです。`] },
+      { mean: L('我打算明天学日语。', "I'm going to study Japanese tomorrow.", 'Mañana voy a estudiar japonés.'), tiles: [R('私', 'わたし'), 'は', R('明日', 'あした'), R('日本語', 'にほんご'), 'を', `${R('勉強', 'べんきょう')}するつもりです。`], extra: ['に', `${R('勉強', 'べんきょう')}しつもりです。`] },
+      { mean: L('我必须写信。', 'I have to write a letter.', 'Tengo que escribir una carta.'), tiles: [R('私', 'わたし'), 'は', R('手紙', 'てがみ'), 'を', `${R('書', 'か')}かなければなりません。`], extra: ['が', `${R('書', 'か')}きなければなりません。`] }
+    ]
+  }
+};
+
+/** 对话句的录音地址 */
+export const hiddenAudio = (id, i) => `/audio/hidden/ja/${id}_${i}.mp3`;
