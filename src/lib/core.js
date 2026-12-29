@@ -547,6 +547,14 @@ export const getBestVoiceForLang = (langCode) => {
   });
   if (!matches.length) return null;
 
+  // 新一代神经网络声音听起来最自然，有就优先用：Edge 的「… Online (Natural)」、苹果的「高级 / 增强」声音、Chrome 的 Google 声音
+  // 先在完全对应的地区里找（pt-BR 不选葡萄牙的声音），再放宽到同一种语言
+  const exact = matches.filter((v) => (v.lang || '').toLowerCase().replace('_', '-') === target);
+  const findNeural = (list) =>
+    list.find((v) => /natural|online/i.test(v.name)) || list.find((v) => /premium|enhanced|siri/i.test(v.name)) || list.find((v) => /google/i.test(v.name));
+  const neural = findNeural(exact) || findNeural(matches);
+  if (neural) return neural;
+
   // 西班牙语：优先选择发音清晰纯正、通用/美洲标准发音（无含糊或强烈 Ceceo 咬舌），支持 Paulina / Google / Mónica / Helena / Jorge
   if (short === 'es') {
     const preferred =

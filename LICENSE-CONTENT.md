@@ -39,6 +39,9 @@ All German recordings (the `de/` folders under `public/audio/`) were likewise no
 单词卡拼读用的分音节录音（`public/audio/spell/`）也用 edge-tts 生成，脚本是 `scripts/spell-audio.py`：英语 `en-US-AvaMultilingualNeural`、西语 `es-ES-ElviraNeural`、葡语 `pt-BR-FranciscaNeural`、德语 `de-DE-SeraphinaMultilingualNeural`。
 The syllable-by-syllable recordings used for spelling on word cards (`public/audio/spell/`) are also generated with edge-tts, using `scripts/spell-audio.py`: English `en-US-AvaMultilingualNeural`, Spanish `es-ES-ElviraNeural`, Portuguese `pt-BR-FranciscaNeural`, German `de-DE-SeraphinaMultilingualNeural`.
 
+短文页示例短文的录音（`public/audio/reading/`）同样用 edge-tts 生成，脚本是 `scripts/reading-audio.py`，声音和各语言其他录音一致。
+The recordings of the sample short texts (`public/audio/reading/`) are likewise generated with edge-tts using `scripts/reading-audio.py`, in the same voice as each language's other recordings.
+
 单词发音（`public/audio/words/`）和音标单音（`public/audio/ipa/*_isolation.mp3`）不在本组，见第 4 节。
 Word files in `public/audio/words/` and the isolations in `public/audio/ipa/*_isolation.mp3` are not part of this group; see section 4.
 

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { Volume2, Mic, Headphones, Upload, Trash2, Loader2, Sparkles, Plus } from 'lucide-react';
 import { LANGUAGE_CONFIG, speakText, callAI, loadFromStorage, saveToStorage, scrollIntoViewComfortably } from '../lib/core.js';
+import READING_AUDIO from '../data/readingAudio.json';
 import { ReadingText } from './ReadingText.jsx';
 import { PronunciationEvaluator } from './PronunciationEvaluator.jsx';
 import { useContinuousPlayer } from '../hooks/useContinuousPlayer.js';
@@ -50,6 +51,9 @@ export const splitSentences = (body, lang) => {
   }
   return text.split(/(?<=[.!?。！？])\s*/).map((s) => s.trim()).filter(Boolean);
 };
+
+// 示例短文每句有预先录好的音频（scripts/reading-audio.py）；用户自己的短文没有，用浏览器朗读
+const readingAudio = (s, lang) => (READING_AUDIO[lang]?.[s] ? `/audio/reading/${lang}/${READING_AUDIO[lang][s]}` : null);
 
 const parseJson = (raw) => {
   if (!raw) return null;
@@ -280,7 +284,8 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
     id: `reading-${i}`,
     type: 'sentence',
     text: s,
-    speechLang: langConfig.speechLang
+    speechLang: langConfig.speechLang,
+    audioUrl: readingAudio(s, targetLang)
   }));
 
   useEffect(() => {
@@ -430,16 +435,16 @@ export const TabReading = ({ targetLang, getReadCount, onIncrementReadCount }) =
                   >
                     <div className="flex items-start gap-2">
                       <span className="text-[10.5px] font-bold text-slate-400 mt-1.5">{i + 1}.</span>
-                      <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang)} className="text-left flex-1 min-w-0">
+                      <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang, readingAudio(s, targetLang))} className="text-left flex-1 min-w-0">
                         <ReadingText text={s} lang={targetLang} kana={kanaFor(i)} size="md" />
                       </button>
                       <div className="flex items-center gap-1 shrink-0">
-                        <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang)} className="p-1.5 rounded-lg bg-blue-50 text-blue-600">
+                        <button type="button" onClick={() => speakText(s, 0.95, 1.0, null, langConfig.speechLang, readingAudio(s, targetLang))} className="p-1.5 rounded-lg bg-blue-50 text-blue-600">
                           <Volume2 className="w-3.5 h-3.5" />
                         </button>
                         <button
                           type="button"
-                          onClick={() => speakText(s, 0.6, 1.0, null, langConfig.speechLang)}
+                          onClick={() => speakText(s, 0.6, 1.0, null, langConfig.speechLang, readingAudio(s, targetLang))}
                           className="px-1.5 py-1 rounded-lg bg-amber-50 text-amber-700 border border-amber-200 text-[10.5px] font-bold"
                         >
                           🐢
