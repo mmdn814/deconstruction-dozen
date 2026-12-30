@@ -2817,5 +2817,1316 @@ export const PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "body",
+  "color": "rose",
+  "name": {
+   "zh": "⑪ 身体与健康",
+   "en": "⑪ Body and health",
+   "es": "⑪ Cuerpo y salud"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "身体部位",
+     "en": "Parts of the body",
+     "es": "Partes del cuerpo"
+    },
+    "ladder": [
+     "l11"
+    ],
+    "words": [
+     "体",
+     "頭",
+     "顔",
+     "耳",
+     "鼻",
+     "口",
+     "舌",
+     "唇",
+     "首",
+     "肩",
+     "胸",
+     "背中",
+     "腰",
+     "手",
+     "指",
+     "爪",
+     "膝",
+     "肌",
+     "骨"
+    ],
+    "lines": [
+     {
+      "ja": "頭が痛いです。",
+      "kana": "あたまがいたいです。",
+      "zh": "我头疼。",
+      "en": "I have a headache.",
+      "es": "Me duele la cabeza."
+     },
+     {
+      "ja": "昨日から肩と腰が痛いです。",
+      "kana": "きのうからかたとこしがいたいです。",
+      "zh": "从昨天开始肩膀和腰疼。",
+      "en": "My shoulders and lower back have hurt since yesterday.",
+      "es": "Me duelen los hombros y la espalda desde ayer."
+     },
+     {
+      "ja": "手を洗ってから食べましょう。",
+      "kana": "てをあらってからたべましょう。",
+      "zh": "洗了手再吃吧。",
+      "en": "Let's wash our hands before eating.",
+      "es": "Lavémonos las manos antes de comer."
+     },
+     {
+      "ja": "彼女は顔が小さいです。",
+      "kana": "かのじょはかおがちいさいです。",
+      "zh": "她脸很小。",
+      "en": "She has a small face.",
+      "es": "Ella tiene la cara pequeña."
+     },
+     {
+      "ja": "走ったので、膝が痛くなりました。",
+      "kana": "はしったので、ひざがいたくなりました。",
+      "zh": "因为跑步，膝盖疼了。",
+      "en": "My knee started hurting because I ran.",
+      "es": "Me empezó a doler la rodilla porque corrí."
+     },
+     {
+      "ja": "冬は肌が乾燥します。",
+      "kana": "ふゆははだがかんそうします。",
+      "zh": "冬天皮肤干燥。",
+      "en": "My skin gets dry in winter.",
+      "es": "En invierno se me seca la piel."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "身体感觉和健康",
+     "en": "How you feel and your health",
+     "es": "Cómo te sientes y la salud"
+    },
+    "ladder": [],
+    "words": [
+     "血",
+     "心臓",
+     "胃",
+     "声",
+     "涙",
+     "力",
+     "身長",
+     "体重",
+     "心",
+     "気持ち",
+     "気分",
+     "気",
+     "感じ",
+     "元気",
+     "健康",
+     "疲れる",
+     "眠い",
+     "痛い",
+     "かゆい"
+    ],
+    "lines": [
+     {
+      "ja": "今日は気分がいいです。",
+      "kana": "きょうはきぶんがいいです。",
+      "zh": "今天心情很好。",
+      "en": "I feel good today.",
+      "es": "Hoy me siento bien."
+     },
+     {
+      "ja": "毎日とても疲れます。",
+      "kana": "まいにちとてもつかれます。",
+      "zh": "每天都很累。",
+      "en": "I get very tired every day.",
+      "es": "Todos los días me canso mucho."
+     },
+     {
+      "ja": "昨日あまり寝なかったので、眠いです。",
+      "kana": "きのうあまりねなかったので、ねむいです。",
+      "zh": "昨天没怎么睡，所以很困。",
+      "en": "I didn't sleep much last night, so I'm sleepy.",
+      "es": "Anoche dormí poco, así que tengo sueño."
+     },
+     {
+      "ja": "蚊に刺されて、かゆいです。",
+      "kana": "かにさされて、かゆいです。",
+      "zh": "被蚊子咬了，好痒。",
+      "en": "I got bitten by a mosquito and it itches.",
+      "es": "Me ha picado un mosquito y me pica."
+     },
+     {
+      "ja": "健康のために、毎朝歩いています。",
+      "kana": "けんこうのために、まいあさあるいています。",
+      "zh": "为了健康，每天早上走路。",
+      "en": "I walk every morning for my health.",
+      "es": "Camino todas las mañanas por salud."
+     },
+     {
+      "ja": "身長は百七十センチです。",
+      "kana": "しんちょうはひゃくななじゅっセンチです。",
+      "zh": "身高一百七十厘米。",
+      "en": "I'm 170 centimetres tall.",
+      "es": "Mido 170 centímetros."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "心情",
+     "en": "Feelings",
+     "es": "Sentimientos"
+    },
+    "ladder": [],
+    "words": [
+     "苦しい",
+     "嬉しい",
+     "寂しい",
+     "恥ずかしい",
+     "面白い",
+     "つまらない",
+     "幸せ",
+     "安心",
+     "不安",
+     "緊張",
+     "びっくり",
+     "驚く",
+     "怒る",
+     "笑う",
+     "泣く",
+     "喜ぶ",
+     "困る",
+     "悩む",
+     "感じる"
+    ],
+    "lines": [
+     {
+      "ja": "合格して、とても嬉しいです。",
+      "kana": "ごうかくして、とてもうれしいです。",
+      "zh": "考上了，非常高兴。",
+      "en": "I passed, and I'm very happy.",
+      "es": "He aprobado y estoy muy contento."
+     },
+     {
+      "ja": "家族に会えなくて、寂しいです。",
+      "kana": "かぞくにあえなくて、さびしいです。",
+      "zh": "见不到家人，很寂寞。",
+      "en": "I miss my family.",
+      "es": "Echo de menos a mi familia."
+     },
+     {
+      "ja": "この映画は面白かったです。",
+      "kana": "このえいがはおもしろかったです。",
+      "zh": "这部电影很有意思。",
+      "en": "This movie was interesting.",
+      "es": "Esta película fue interesante."
+     },
+     {
+      "ja": "面接の前はいつも緊張します。",
+      "kana": "めんせつのまえはいつもきんちょうします。",
+      "zh": "面试前总是很紧张。",
+      "en": "I always get nervous before interviews.",
+      "es": "Siempre me pongo nervioso antes de una entrevista."
+     },
+     {
+      "ja": "道がわからなくて、困りました。",
+      "kana": "みちがわからなくて、こまりました。",
+      "zh": "不认识路，很为难。",
+      "en": "I didn't know the way and didn't know what to do.",
+      "es": "No sabía el camino y no sabía qué hacer."
+     },
+     {
+      "ja": "赤ちゃんが笑っています。",
+      "kana": "あかちゃんがわらっています。",
+      "zh": "宝宝在笑。",
+      "en": "The baby is smiling.",
+      "es": "El bebé está sonriendo."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "习惯、兴趣和性格",
+     "en": "Getting used to things, interests and personality",
+     "es": "Costumbres, intereses y carácter"
+    },
+    "ladder": [],
+    "words": [
+     "慣れる",
+     "我慢",
+     "興味",
+     "夢",
+     "希望",
+     "恋",
+     "気になる",
+     "気に入る",
+     "お腹が空く",
+     "喉が渇く",
+     "太る",
+     "痩せる",
+     "強い",
+     "弱い",
+     "背が低い",
+     "姿",
+     "様子",
+     "性格",
+     "笑顔"
+    ],
+    "lines": [
+     {
+      "ja": "日本の生活に慣れました。",
+      "kana": "にほんのせいかつになれました。",
+      "zh": "习惯了日本的生活。",
+      "en": "I've got used to life in Japan.",
+      "es": "Ya me he acostumbrado a la vida en Japón."
+     },
+     {
+      "ja": "日本の文化に興味があります。",
+      "kana": "にほんのぶんかにきょうみがあります。",
+      "zh": "我对日本文化感兴趣。",
+      "en": "I'm interested in Japanese culture.",
+      "es": "Me interesa la cultura japonesa."
+     },
+     {
+      "ja": "私の夢は日本で働くことです。",
+      "kana": "わたしのゆめはにほんではたらくことです。",
+      "zh": "我的梦想是在日本工作。",
+      "en": "My dream is to work in Japan.",
+      "es": "Mi sueño es trabajar en Japón."
+     },
+     {
+      "ja": "このかばん、とても気に入りました。",
+      "kana": "このかばん、とてもきにいりました。",
+      "zh": "这个包我很喜欢。",
+      "en": "I really like this bag.",
+      "es": "Este bolso me encanta."
+     },
+     {
+      "ja": "最近、少し太りました。",
+      "kana": "さいきん、すこしふとりました。",
+      "zh": "最近稍微胖了。",
+      "en": "I've put on a little weight recently.",
+      "es": "Últimamente he engordado un poco."
+     },
+     {
+      "ja": "彼は明るい性格です。",
+      "kana": "かれはあかるいせいかくです。",
+      "zh": "他性格开朗。",
+      "en": "He has a cheerful personality.",
+      "es": "Tiene un carácter alegre."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "生病：感冒、发烧和受伤",
+     "en": "Getting sick: colds, fever and injuries",
+     "es": "Enfermar: resfriados, fiebre y heridas"
+    },
+    "ladder": [],
+    "words": [
+     "ストレス",
+     "リラックス",
+     "ダイエット",
+     "病気",
+     "風邪",
+     "熱",
+     "咳",
+     "鼻水",
+     "くしゃみ",
+     "頭痛",
+     "腹痛",
+     "下痢",
+     "便秘",
+     "吐き気",
+     "めまい",
+     "寒気",
+     "痛み",
+     "怪我",
+     "傷"
+    ],
+    "lines": [
+     {
+      "ja": "仕事のストレスが多いです。",
+      "kana": "しごとのストレスがおおいです。",
+      "zh": "工作压力很大。",
+      "en": "I have a lot of stress at work.",
+      "es": "Tengo mucho estrés en el trabajo."
+     },
+     {
+      "ja": "風邪をひきました。",
+      "kana": "かぜをひきました。",
+      "zh": "我感冒了。",
+      "en": "I've caught a cold.",
+      "es": "Me he resfriado."
+     },
+     {
+      "ja": "熱が三十八度あります。",
+      "kana": "ねつがさんじゅうはちどあります。",
+      "zh": "发烧三十八度。",
+      "en": "I have a temperature of 38 degrees.",
+      "es": "Tengo 38 de fiebre."
+     },
+     {
+      "ja": "咳と鼻水が止まりません。",
+      "kana": "せきとはなみずがとまりません。",
+      "zh": "咳嗽和鼻涕止不住。",
+      "en": "My cough and runny nose won't stop.",
+      "es": "No se me quitan la tos ni los mocos."
+     },
+     {
+      "ja": "朝から頭痛とめまいがします。",
+      "kana": "あさからずつうとめまいがします。",
+      "zh": "从早上开始头疼头晕。",
+      "en": "I've had a headache and dizziness since morning.",
+      "es": "Desde esta mañana tengo dolor de cabeza y mareo."
+     },
+     {
+      "ja": "料理中に手に怪我をしました。",
+      "kana": "りょうりちゅうにてにけがをしました。",
+      "zh": "做饭时手受伤了。",
+      "en": "I hurt my hand while cooking.",
+      "es": "Me hice daño en la mano cocinando."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "过敏、身体状况和检查",
+     "en": "Allergies, how you feel and medical tests",
+     "es": "Alergias, cómo te encuentras y pruebas"
+    },
+    "ladder": [],
+    "words": [
+     "火傷",
+     "骨折",
+     "虫歯",
+     "アレルギー",
+     "花粉症",
+     "インフルエンザ",
+     "ウイルス",
+     "感染",
+     "症状",
+     "具合",
+     "体調",
+     "調子",
+     "体温",
+     "体温計",
+     "血圧",
+     "診察",
+     "検査",
+     "注射",
+     "手術"
+    ],
+    "lines": [
+     {
+      "ja": "虫歯が痛いです。",
+      "kana": "むしばがいたいです。",
+      "zh": "蛀牙疼。",
+      "en": "My cavity hurts.",
+      "es": "Me duele la caries."
+     },
+     {
+      "ja": "私は卵のアレルギーがあります。",
+      "kana": "わたしはたまごのアレルギーがあります。",
+      "zh": "我对鸡蛋过敏。",
+      "en": "I'm allergic to eggs.",
+      "es": "Tengo alergia al huevo."
+     },
+     {
+      "ja": "春は花粉症でつらいです。",
+      "kana": "はるはかふんしょうでつらいです。",
+      "zh": "春天花粉症很难受。",
+      "en": "Hay fever makes spring hard for me.",
+      "es": "En primavera lo paso mal por la alergia al polen."
+     },
+     {
+      "ja": "体調はどうですか？",
+      "kana": "たいちょうはどうですか？",
+      "zh": "身体状况怎么样？",
+      "en": "How are you feeling?",
+      "es": "¿Cómo te encuentras?"
+     },
+     {
+      "ja": "体温を測ってください。",
+      "kana": "たいおんをはかってください。",
+      "zh": "请量一下体温。",
+      "en": "Please take your temperature.",
+      "es": "Tómese la temperatura, por favor."
+     },
+     {
+      "ja": "来週、病院で検査があります。",
+      "kana": "らいしゅう、びょういんでけんさがあります。",
+      "zh": "下周在医院有检查。",
+      "en": "I have a test at the hospital next week.",
+      "es": "La semana que viene tengo una prueba en el hospital."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "住院和吃药",
+     "en": "Hospital stays and medicine",
+     "es": "Ingresos y medicamentos"
+    },
+    "ladder": [],
+    "words": [
+     "入院",
+     "退院",
+     "治療",
+     "予防",
+     "ワクチン",
+     "薬",
+     "風邪薬",
+     "痛み止め",
+     "胃薬",
+     "解熱剤",
+     "錠剤",
+     "粉薬",
+     "塗り薬",
+     "処方箋",
+     "副作用",
+     "食後",
+     "食前",
+     "一日三回",
+     "保険証"
+    ],
+    "lines": [
+     {
+      "ja": "父は先週から入院しています。",
+      "kana": "ちちはせんしゅうからにゅういんしています。",
+      "zh": "爸爸从上周开始住院。",
+      "en": "My father has been in hospital since last week.",
+      "es": "Mi padre está ingresado desde la semana pasada."
+     },
+     {
+      "ja": "この薬は一日三回、食後に飲んでください。",
+      "kana": "このくすりはいちにちさんかい、しょくごにのんでください。",
+      "zh": "这个药一天三次，饭后吃。",
+      "en": "Take this medicine three times a day after meals.",
+      "es": "Tome este medicamento tres veces al día después de comer."
+     },
+     {
+      "ja": "風邪薬はありますか？",
+      "kana": "かぜぐすりはありますか？",
+      "zh": "有感冒药吗？",
+      "en": "Do you have cold medicine?",
+      "es": "¿Tiene medicina para el resfriado?"
+     },
+     {
+      "ja": "痛み止めをください。",
+      "kana": "いたみどめをください。",
+      "zh": "请给我止痛药。",
+      "en": "Painkillers, please.",
+      "es": "Un analgésico, por favor."
+     },
+     {
+      "ja": "保険証を持ってきてください。",
+      "kana": "ほけんしょうをもってきてください。",
+      "zh": "请带上医保卡。",
+      "en": "Please bring your health insurance card.",
+      "es": "Traiga su tarjeta del seguro médico."
+     },
+     {
+      "ja": "処方箋を薬局に出します。",
+      "kana": "しょほうせんをやっきょくにだします。",
+      "zh": "把处方交给药店。",
+      "en": "I hand the prescription in at the pharmacy.",
+      "es": "Entrego la receta en la farmacia."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "在医院：科室和急救",
+     "en": "At the hospital: departments and emergencies",
+     "es": "En el hospital: especialidades y urgencias"
+    },
+    "ladder": [],
+    "words": [
+     "健康保険",
+     "診察券",
+     "問診票",
+     "待合室",
+     "内科",
+     "外科",
+     "歯科",
+     "歯医者",
+     "眼科",
+     "耳鼻科",
+     "皮膚科",
+     "小児科",
+     "産婦人科",
+     "整形外科",
+     "救急車",
+     "救急",
+     "患者",
+     "お見舞い",
+     "休養"
+    ],
+    "lines": [
+     {
+      "ja": "この問診票に書いてください。",
+      "kana": "このもんしんひょうにかいてください。",
+      "zh": "请填这张问诊表。",
+      "en": "Please fill in this medical questionnaire.",
+      "es": "Rellene este cuestionario, por favor."
+     },
+     {
+      "ja": "待合室で少しお待ちください。",
+      "kana": "まちあいしつですこしおまちください。",
+      "zh": "请在候诊室稍等。",
+      "en": "Please wait a moment in the waiting room.",
+      "es": "Espere un momento en la sala de espera."
+     },
+     {
+      "ja": "歯が痛いので、歯医者に行きます。",
+      "kana": "はがいたいので、はいしゃにいきます。",
+      "zh": "牙疼，所以去看牙医。",
+      "en": "My tooth hurts, so I'm going to the dentist.",
+      "es": "Me duele una muela, así que voy al dentista."
+     },
+     {
+      "ja": "目がかゆいので、眼科に行きました。",
+      "kana": "めがかゆいので、がんかにいきました。",
+      "zh": "眼睛痒，去了眼科。",
+      "en": "My eyes itched, so I went to an eye doctor.",
+      "es": "Me picaban los ojos y fui al oftalmólogo."
+     },
+     {
+      "ja": "救急車を呼んでください！",
+      "kana": "きゅうきゅうしゃをよんでください！",
+      "zh": "请叫救护车！",
+      "en": "Call an ambulance!",
+      "es": "¡Llamen a una ambulancia!"
+     },
+     {
+      "ja": "友達のお見舞いに行きました。",
+      "kana": "ともだちのおみまいにいきました。",
+      "zh": "去探望了朋友。",
+      "en": "I went to visit a friend in hospital.",
+      "es": "Fui a visitar a un amigo al hospital."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "睡眠、酸痛和体检",
+     "en": "Sleep, aches and health checks",
+     "es": "Sueño, dolores y chequeos"
+    },
+    "ladder": [],
+    "words": [
+     "睡眠",
+     "寝不足",
+     "疲れ",
+     "肩こり",
+     "腰痛",
+     "妊娠",
+     "障害",
+     "命",
+     "死",
+     "がん",
+     "糖尿病",
+     "うつ病",
+     "健康診断",
+     "吐く",
+     "腫れる",
+     "咳が出る",
+     "熱がある",
+     "気分が悪い"
+    ],
+    "lines": [
+     {
+      "ja": "最近、寝不足です。",
+      "kana": "さいきん、ねぶそくです。",
+      "zh": "最近睡眠不足。",
+      "en": "I haven't been getting enough sleep lately.",
+      "es": "Últimamente duermo poco."
+     },
+     {
+      "ja": "パソコンの仕事で肩こりがひどいです。",
+      "kana": "パソコンのしごとでかたこりがひどいです。",
+      "zh": "因为电脑工作，肩膀酸痛得厉害。",
+      "en": "My shoulders are very stiff from computer work.",
+      "es": "Tengo los hombros muy cargados de trabajar con el ordenador."
+     },
+     {
+      "ja": "会社で毎年健康診断があります。",
+      "kana": "かいしゃでまいとしけんこうしんだんがあります。",
+      "zh": "公司每年都有体检。",
+      "en": "My company has a health check every year.",
+      "es": "En la empresa hay un chequeo médico cada año."
+     },
+     {
+      "ja": "気分が悪いので、少し休みます。",
+      "kana": "きぶんがわるいので、すこしやすみます。",
+      "zh": "不舒服，休息一下。",
+      "en": "I feel unwell, so I'll rest a little.",
+      "es": "Me encuentro mal, así que voy a descansar un poco."
+     },
+     {
+      "ja": "足が腫れています。",
+      "kana": "あしがはれています。",
+      "zh": "脚肿了。",
+      "en": "My foot is swollen.",
+      "es": "Tengo el pie hinchado."
+     },
+     {
+      "ja": "睡眠は健康に大切です。",
+      "kana": "すいみんはけんこうにたいせつです。",
+      "zh": "睡眠对健康很重要。",
+      "en": "Sleep is important for your health.",
+      "es": "Dormir es importante para la salud."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "work",
+  "color": "emerald",
+  "name": {
+   "zh": "⑫ 工作",
+   "en": "⑫ Work",
+   "es": "⑫ Trabajo"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "公司和工作方式",
+     "en": "Companies and kinds of jobs",
+     "es": "Empresas y tipos de trabajo"
+    },
+    "ladder": [
+     "l29"
+    ],
+    "words": [
+     "職場",
+     "オフィス",
+     "企業",
+     "本社",
+     "支店",
+     "部署",
+     "営業",
+     "人事",
+     "経理",
+     "総務",
+     "社員",
+     "正社員",
+     "アルバイト",
+     "バイト",
+     "パート",
+     "派遣"
+    ],
+    "lines": [
+     {
+      "ja": "私は東京の本社で働いています。",
+      "kana": "わたしはとうきょうのほんしゃではたらいています。",
+      "zh": "我在东京总公司工作。",
+      "en": "I work at the head office in Tokyo.",
+      "es": "Trabajo en la sede central de Tokio."
+     },
+     {
+      "ja": "営業部の田中です。",
+      "kana": "えいぎょうぶのたなかです。",
+      "zh": "我是销售部的田中。",
+      "en": "I'm Tanaka from the sales department.",
+      "es": "Soy Tanaka, del departamento de ventas."
+     },
+     {
+      "ja": "学生のとき、コンビニでアルバイトをしました。",
+      "kana": "がくせいのとき、コンビニでアルバイトをしました。",
+      "zh": "学生时代在便利店打过工。",
+      "en": "As a student I worked part-time at a convenience store.",
+      "es": "De estudiante trabajé a media jornada en una tienda."
+     },
+     {
+      "ja": "来月から正社員になります。",
+      "kana": "らいげつからせいしゃいんになります。",
+      "zh": "下个月开始成为正式员工。",
+      "en": "I become a full-time employee next month.",
+      "es": "El mes que viene paso a ser empleado fijo."
+     },
+     {
+      "ja": "新しいオフィスはとても広いです。",
+      "kana": "あたらしいオフィスはとてもひろいです。",
+      "zh": "新办公室很宽敞。",
+      "en": "The new office is very spacious.",
+      "es": "La nueva oficina es muy amplia."
+     },
+     {
+      "ja": "人事の担当者に連絡します。",
+      "kana": "じんじのたんとうしゃにれんらくします。",
+      "zh": "我联系人事负责人。",
+      "en": "I'll contact the person in charge in HR.",
+      "es": "Me pondré en contacto con el responsable de personal."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "同事和会议",
+     "en": "Colleagues and meetings",
+     "es": "Compañeros y reuniones"
+    },
+    "ladder": [],
+    "words": [
+     "上司",
+     "部下",
+     "同僚",
+     "先輩",
+     "後輩",
+     "部長",
+     "課長",
+     "係長",
+     "担当",
+     "担当者",
+     "新人",
+     "取引先",
+     "お客様",
+     "会議",
+     "会議室",
+     "打ち合わせ"
+    ],
+    "lines": [
+     {
+      "ja": "上司に相談しました。",
+      "kana": "じょうしにそうだんしました。",
+      "zh": "和上司商量了。",
+      "en": "I talked it over with my boss.",
+      "es": "Lo consulté con mi jefe."
+     },
+     {
+      "ja": "同僚と昼ご飯を食べます。",
+      "kana": "どうりょうとひるごはんをたべます。",
+      "zh": "和同事吃午饭。",
+      "en": "I have lunch with my colleagues.",
+      "es": "Como con mis compañeros."
+     },
+     {
+      "ja": "部長は今、会議中です。",
+      "kana": "ぶちょうはいま、かいぎちゅうです。",
+      "zh": "部长现在在开会。",
+      "en": "The manager is in a meeting now.",
+      "es": "El director está en una reunión."
+     },
+     {
+      "ja": "会議は三時から会議室であります。",
+      "kana": "かいぎはさんじからかいぎしつであります。",
+      "zh": "会议三点开始，在会议室开。",
+      "en": "The meeting is at three in the meeting room.",
+      "es": "La reunión es a las tres en la sala de reuniones."
+     },
+     {
+      "ja": "明日、取引先と打ち合わせがあります。",
+      "kana": "あした、とりひきさきとうちあわせがあります。",
+      "zh": "明天和客户有碰头会。",
+      "en": "I have a meeting with a client tomorrow.",
+      "es": "Mañana tengo una reunión con un cliente."
+     },
+     {
+      "ja": "先輩にいろいろ教えてもらいました。",
+      "kana": "せんぱいにいろいろおしえてもらいました。",
+      "zh": "前辈教了我很多。",
+      "en": "A senior colleague taught me a lot.",
+      "es": "Un compañero veterano me enseñó muchas cosas."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "资料、汇报和联系",
+     "en": "Documents, reports and keeping in touch",
+     "es": "Documentos, informes y contacto"
+    },
+    "ladder": [],
+    "words": [
+     "ミーティング",
+     "プレゼン",
+     "資料",
+     "書類",
+     "報告書",
+     "企画",
+     "計画",
+     "提案",
+     "報告",
+     "連絡",
+     "相談",
+     "確認",
+     "指示",
+     "依頼",
+     "返事",
+     "返信"
+    ],
+    "lines": [
+     {
+      "ja": "明日のプレゼンの資料を作っています。",
+      "kana": "あしたのプレゼンのしりょうをつくっています。",
+      "zh": "我在做明天汇报的资料。",
+      "en": "I'm preparing the materials for tomorrow's presentation.",
+      "es": "Estoy preparando el material de la presentación de mañana."
+     },
+     {
+      "ja": "この書類を確認してください。",
+      "kana": "このしょるいをかくにんしてください。",
+      "zh": "请确认这份文件。",
+      "en": "Please check this document.",
+      "es": "Revise este documento, por favor."
+     },
+     {
+      "ja": "報告書は金曜日までに出します。",
+      "kana": "ほうこくしょはきんようびまでにだします。",
+      "zh": "报告书星期五前交。",
+      "en": "I'll hand in the report by Friday.",
+      "es": "Entregaré el informe antes del viernes."
+     },
+     {
+      "ja": "わかったら、すぐ連絡します。",
+      "kana": "わかったら、すぐれんらくします。",
+      "zh": "知道了马上联系你。",
+      "en": "I'll contact you as soon as I know.",
+      "es": "En cuanto lo sepa, te aviso."
+     },
+     {
+      "ja": "メールの返事がまだ来ません。",
+      "kana": "メールのへんじがまだきません。",
+      "zh": "邮件的回复还没来。",
+      "en": "The reply to my email hasn't come yet.",
+      "es": "Todavía no ha llegado la respuesta al correo."
+     },
+     {
+      "ja": "新しい企画を提案しました。",
+      "kana": "あたらしいきかくをていあんしました。",
+      "zh": "提出了新的企划。",
+      "en": "I proposed a new project plan.",
+      "es": "Propuse un nuevo proyecto."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "截止日期、预算和结果",
+     "en": "Deadlines, budgets and results",
+     "es": "Plazos, presupuestos y resultados"
+    },
+    "ladder": [],
+    "words": [
+     "締め切り",
+     "納期",
+     "予算",
+     "見積もり",
+     "請求書",
+     "売上",
+     "利益",
+     "目標",
+     "成果",
+     "結果",
+     "原因",
+     "課題",
+     "対応",
+     "対策",
+     "改善",
+     "進捗"
+    ],
+    "lines": [
+     {
+      "ja": "締め切りは来週の月曜日です。",
+      "kana": "しめきりはらいしゅうのげつようびです。",
+      "zh": "截止日期是下周一。",
+      "en": "The deadline is next Monday.",
+      "es": "La fecha límite es el lunes que viene."
+     },
+     {
+      "ja": "予算が足りません。",
+      "kana": "よさんがたりません。",
+      "zh": "预算不够。",
+      "en": "The budget isn't enough.",
+      "es": "No hay suficiente presupuesto."
+     },
+     {
+      "ja": "見積もりをお願いします。",
+      "kana": "みつもりをおねがいします。",
+      "zh": "请给我报价。",
+      "en": "Could you give me a quote?",
+      "es": "¿Me puede dar un presupuesto?"
+     },
+     {
+      "ja": "今月の売上は目標より多かったです。",
+      "kana": "こんげつのうりあげはもくひょうよりおおかったです。",
+      "zh": "这个月的销售额比目标多。",
+      "en": "This month's sales were above target.",
+      "es": "Las ventas de este mes superaron el objetivo."
+     },
+     {
+      "ja": "問題の原因を調べています。",
+      "kana": "もんだいのげんいんをしらべています。",
+      "zh": "正在调查问题的原因。",
+      "en": "I'm looking into the cause of the problem.",
+      "es": "Estoy investigando la causa del problema."
+     },
+     {
+      "ja": "結果はあとでお知らせします。",
+      "kana": "けっかはあとでおしらせします。",
+      "zh": "结果稍后通知您。",
+      "en": "I'll let you know the results later.",
+      "es": "Le comunicaré los resultados más tarde."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "上下班、加班和出差",
+     "en": "Commuting, overtime and business trips",
+     "es": "Ir al trabajo, horas extra y viajes de negocios"
+    },
+    "ladder": [],
+    "words": [
+     "状況",
+     "予定表",
+     "スケジュール",
+     "出勤",
+     "退勤",
+     "通勤",
+     "残業",
+     "出張",
+     "休暇",
+     "有給",
+     "早退",
+     "遅刻",
+     "欠勤",
+     "在宅勤務",
+     "テレワーク",
+     "就職"
+    ],
+    "lines": [
+     {
+      "ja": "毎日電車で通勤しています。",
+      "kana": "まいにちでんしゃでつうきんしています。",
+      "zh": "每天坐电车通勤。",
+      "en": "I commute by train every day.",
+      "es": "Voy al trabajo en tren todos los días."
+     },
+     {
+      "ja": "今日は残業があります。",
+      "kana": "きょうはざんぎょうがあります。",
+      "zh": "今天要加班。",
+      "en": "I have overtime today.",
+      "es": "Hoy tengo que hacer horas extra."
+     },
+     {
+      "ja": "来週、大阪に出張します。",
+      "kana": "らいしゅう、おおさかにしゅっちょうします。",
+      "zh": "下周去大阪出差。",
+      "en": "I'm going on a business trip to Osaka next week.",
+      "es": "La semana que viene voy de viaje de negocios a Osaka."
+     },
+     {
+      "ja": "電車が遅れて、遅刻しました。",
+      "kana": "でんしゃがおくれて、ちこくしました。",
+      "zh": "电车晚点，我迟到了。",
+      "en": "The train was late, so I was late.",
+      "es": "El tren se retrasó y llegué tarde."
+     },
+     {
+      "ja": "体調が悪いので、早退します。",
+      "kana": "たいちょうがわるいので、そうたいします。",
+      "zh": "身体不舒服，早退。",
+      "en": "I'm not feeling well, so I'm leaving early.",
+      "es": "No me encuentro bien, así que me voy antes."
+     },
+     {
+      "ja": "週に二日は在宅勤務です。",
+      "kana": "しゅうにふつかはざいたくきんむです。",
+      "zh": "每周两天居家办公。",
+      "en": "I work from home two days a week.",
+      "es": "Teletrabajo dos días a la semana."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "找工作和换工作",
+     "en": "Looking for and changing jobs",
+     "es": "Buscar y cambiar de trabajo"
+    },
+    "ladder": [],
+    "words": [
+     "転職",
+     "退職",
+     "面接",
+     "履歴書",
+     "採用",
+     "研修",
+     "経験",
+     "能力",
+     "責任",
+     "役割",
+     "立場",
+     "ボーナス",
+     "時給",
+     "月給",
+     "交通費",
+     "経費"
+    ],
+    "lines": [
+     {
+      "ja": "来月、転職します。",
+      "kana": "らいげつ、てんしょくします。",
+      "zh": "下个月跳槽。",
+      "en": "I'm changing jobs next month.",
+      "es": "El mes que viene cambio de trabajo."
+     },
+     {
+      "ja": "明日は面接があります。",
+      "kana": "あしたはめんせつがあります。",
+      "zh": "明天有面试。",
+      "en": "I have an interview tomorrow.",
+      "es": "Mañana tengo una entrevista."
+     },
+     {
+      "ja": "履歴書を送りました。",
+      "kana": "りれきしょをおくりました。",
+      "zh": "寄了简历。",
+      "en": "I sent my résumé.",
+      "es": "Envié mi currículum."
+     },
+     {
+      "ja": "新人は一か月研修があります。",
+      "kana": "しんじんはいっかげつけんしゅうがあります。",
+      "zh": "新人有一个月的培训。",
+      "en": "New staff have a month of training.",
+      "es": "Los nuevos tienen un mes de formación."
+     },
+     {
+      "ja": "この仕事の経験があります。",
+      "kana": "このしごとのけいけんがあります。",
+      "zh": "我有这份工作的经验。",
+      "en": "I have experience in this kind of work.",
+      "es": "Tengo experiencia en este trabajo."
+     },
+     {
+      "ja": "ボーナスで新しいパソコンを買いました。",
+      "kana": "ボーナスであたらしいパソコンをかいました。",
+      "zh": "用奖金买了新电脑。",
+      "en": "I bought a new computer with my bonus.",
+      "es": "Me compré un ordenador nuevo con la paga extra."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "办公室里的事和打电话",
+     "en": "Office tasks and phone calls",
+     "es": "Tareas de oficina y llamadas"
+    },
+    "ladder": [],
+    "words": [
+     "署名",
+     "印刷",
+     "コピー",
+     "ファイル",
+     "データ",
+     "添付",
+     "件名",
+     "宛先",
+     "内線",
+     "伝言",
+     "不在",
+     "外出中",
+     "会議中",
+     "至急",
+     "念のため",
+     "お世話になっております"
+    ],
+    "lines": [
+     {
+      "ja": "この資料を十部コピーしてください。",
+      "kana": "このしりょうをじゅうぶコピーしてください。",
+      "zh": "请把这份资料复印十份。",
+      "en": "Please make ten copies of this document.",
+      "es": "Haga diez copias de este documento, por favor."
+     },
+     {
+      "ja": "メールにファイルを添付しました。",
+      "kana": "メールにファイルをてんぷしました。",
+      "zh": "邮件里附上了文件。",
+      "en": "I attached the file to the email.",
+      "es": "Adjunté el archivo al correo."
+     },
+     {
+      "ja": "田中は今、外出中です。",
+      "kana": "たなかはいま、がいしゅつちゅうです。",
+      "zh": "田中现在外出了。",
+      "en": "Tanaka is out at the moment.",
+      "es": "Tanaka ha salido en este momento."
+     },
+     {
+      "ja": "伝言をお願いできますか？",
+      "kana": "でんごんをおねがいできますか？",
+      "zh": "可以帮我留个言吗？",
+      "en": "Could you take a message?",
+      "es": "¿Puede darle un recado?"
+     },
+     {
+      "ja": "至急、確認してください。",
+      "kana": "しきゅう、かくにんしてください。",
+      "zh": "请尽快确认。",
+      "en": "Please check this urgently.",
+      "es": "Compruébelo urgentemente, por favor."
+     },
+     {
+      "ja": "いつもお世話になっております。",
+      "kana": "いつもおせわになっております。",
+      "zh": "一直承蒙关照。",
+      "en": "Thank you for your continued support.",
+      "es": "Gracias por su apoyo constante."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "商务用语和团队",
+     "en": "Business phrases and teams",
+     "es": "Frases de negocios y equipos"
+    },
+    "ladder": [],
+    "words": [
+     "よろしくお願いいたします",
+     "申し訳ありません",
+     "かしこまりました",
+     "承知しました",
+     "お待たせしました",
+     "恐れ入ります",
+     "ご確認ください",
+     "ご連絡ください",
+     "お手数ですが",
+     "少々",
+     "弊社",
+     "御社",
+     "契約社員",
+     "プロジェクト",
+     "チーム",
+     "リーダー"
+    ],
+    "lines": [
+     {
+      "ja": "お待たせしました。",
+      "kana": "おまたせしました。",
+      "zh": "让您久等了。",
+      "en": "Sorry to keep you waiting.",
+      "es": "Disculpe la espera."
+     },
+     {
+      "ja": "申し訳ありません。明日までにお送りします。",
+      "kana": "もうしわけありません。あしたまでにおおくりします。",
+      "zh": "非常抱歉，明天之前给您发过去。",
+      "en": "I'm very sorry. I'll send it by tomorrow.",
+      "es": "Lo siento mucho. Se lo enviaré mañana."
+     },
+     {
+      "ja": "かしこまりました。少々お待ちください。",
+      "kana": "かしこまりました。しょうしょうおまちください。",
+      "zh": "明白了，请稍等。",
+      "en": "Certainly. One moment, please.",
+      "es": "Por supuesto. Un momento, por favor."
+     },
+     {
+      "ja": "お手数ですが、ご確認ください。",
+      "kana": "おてすうですが、ごかくにんください。",
+      "zh": "麻烦您，请确认一下。",
+      "en": "Sorry to trouble you, but please check.",
+      "es": "Disculpe la molestia; revíselo, por favor."
+     },
+     {
+      "ja": "新しいプロジェクトのリーダーになりました。",
+      "kana": "あたらしいプロジェクトのリーダーになりました。",
+      "zh": "成了新项目的负责人。",
+      "en": "I became the leader of a new project.",
+      "es": "Me han nombrado responsable de un nuevo proyecto."
+     },
+     {
+      "ja": "このチームはみんな仲がいいです。",
+      "kana": "このチームはみんななかがいいです。",
+      "zh": "这个团队大家关系都很好。",
+      "en": "Everyone in this team gets along well.",
+      "es": "En este equipo todos se llevan bien."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "商业和经济",
+     "en": "Business and the economy",
+     "es": "Negocios y economía"
+    },
+    "ladder": [],
+    "words": [
+     "マネージャー",
+     "ビジネス",
+     "産業",
+     "経済",
+     "貿易",
+     "輸出",
+     "輸入",
+     "生産",
+     "販売",
+     "開発",
+     "技術",
+     "品質",
+     "競争",
+     "成功",
+     "失敗"
+    ],
+    "lines": [
+     {
+      "ja": "この会社は車を輸出しています。",
+      "kana": "このかいしゃはくるまをゆしゅつしています。",
+      "zh": "这家公司出口汽车。",
+      "en": "This company exports cars.",
+      "es": "Esta empresa exporta coches."
+     },
+     {
+      "ja": "私は新しいアプリを開発しています。",
+      "kana": "わたしはあたらしいアプリをかいはつしています。",
+      "zh": "我在开发新的应用。",
+      "en": "I'm developing a new app.",
+      "es": "Estoy desarrollando una nueva aplicación."
+     },
+     {
+      "ja": "日本の技術はすごいです。",
+      "kana": "にほんのぎじゅつはすごいです。",
+      "zh": "日本的技术很厉害。",
+      "en": "Japanese technology is amazing.",
+      "es": "La tecnología japonesa es impresionante."
+     },
+     {
+      "ja": "品質がいちばん大切です。",
+      "kana": "ひんしつがいちばんたいせつです。",
+      "zh": "质量最重要。",
+      "en": "Quality is the most important thing.",
+      "es": "La calidad es lo más importante."
+     },
+     {
+      "ja": "失敗しても、またがんばりましょう。",
+      "kana": "しっぱいしても、またがんばりましょう。",
+      "zh": "就算失败了，也再加油吧。",
+      "en": "Even if we fail, let's try again.",
+      "es": "Aunque fallemos, volvamos a intentarlo."
+     },
+     {
+      "ja": "プロジェクトは成功しました。",
+      "kana": "プロジェクトはせいこうしました。",
+      "zh": "项目成功了。",
+      "en": "The project was a success.",
+      "es": "El proyecto fue un éxito."
+     }
+    ]
+   }
+  ]
  }
 ];

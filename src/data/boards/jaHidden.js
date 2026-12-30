@@ -159,6 +159,40 @@ export const JA_HIDDEN = {
       { mean: L('房间里有床和书桌。', 'There is a bed and a desk in the room.', 'En la habitación hay una cama y un escritorio.'), tiles: [R('部屋', 'へや'), 'に', 'ベッド', 'と', R('机', 'つくえ'), 'が', 'あります。'], extra: ['を', 'います。'] },
       { mean: L('附近有车站和便利店。', 'There is a station and a convenience store nearby.', 'Cerca hay una estación y una tienda.'), tiles: [`${R('近', 'ちか')}く`, 'に', R('駅', 'えき'), 'と', 'コンビニ', 'が', 'あります。'], extra: ['で', 'います。'] }
     ]
+  },
+  103: {
+    id: 'ja-h11',
+    type: 'dialog',
+    emoji: '🏥',
+    title: L('隐藏题 ⑪：看病', 'Hidden challenge ⑪: Seeing a doctor', 'Reto oculto ⑪: Ir al médico'),
+    intro: L('你感冒了，去医院看医生。先听一遍，再选出你该说的话。', 'You have a cold and see a doctor. Listen first, then choose what to say.', 'Estás resfriado y vas al médico. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A('どうしましたか？', L('怎么了？', "What's the matter?", '¿Qué le pasa?')),
+      ME(`${R('昨日', 'きのう')}から${R('熱', 'ねつ')}があって、${R('頭', 'あたま')}が${R('痛', 'いた')}いです。`, L('从昨天开始发烧，头疼。', "I've had a fever since yesterday and my head hurts.", 'Tengo fiebre desde ayer y me duele la cabeza.'), [`${R('昨日', 'きのう')}から${R('熱', 'ねつ')}がいて、${R('頭', 'あたま')}が${R('痛', 'いた')}いです。`, `${R('昨日', 'きのう')}から${R('熱', 'ねつ')}があって、${R('頭', 'あたま')}が${R('痛', 'いた')}いでした。`]),
+      A(`${R('咳', 'せき')}は${R('出', 'で')}ますか？`, L('咳嗽吗？', 'Do you have a cough?', '¿Tiene tos?')),
+      ME(`はい、${R('少', 'すこ')}し${R('出', 'で')}ます。`, L('有，咳一点。', 'Yes, a little.', 'Sí, un poco.'), [`いいえ、${R('少', 'すこ')}し${R('出', 'で')}ます。`, `はい、${R('少', 'すこ')}しです${R('出', 'で')}ます。`]),
+      A(`${R('薬', 'くすり')}を${R('出', 'だ')}しますね。${R('一日三回', 'いちにちさんかい')}、${R('食後', 'しょくご')}に${R('飲', 'の')}んでください。`, L('给你开药。一天三次，饭后吃。', "I'll give you some medicine. Take it three times a day after meals.", 'Le doy un medicamento. Tómelo tres veces al día después de comer.')),
+      ME(`わかりました。お${R('風呂', 'ふろ')}に${R('入', 'はい')}ってもいいですか？`, L('知道了。可以洗澡吗？', 'I see. Can I take a bath?', 'Entendido. ¿Puedo bañarme?'), [`わかりました。お${R('風呂', 'ふろ')}を${R('入', 'はい')}ってもいいですか？`, `わかりました。お${R('風呂', 'ふろ')}に${R('入', 'はい')}ってもいいでしたか？`]),
+      A(`${R('今日', 'きょう')}はやめてください。ゆっくり${R('休', 'やす')}んでくださいね。`, L('今天先别洗。好好休息哦。', 'Not today, please. Get plenty of rest.', 'Hoy mejor no. Descanse bien.')),
+      ME('ありがとうございました。', L('谢谢医生。', 'Thank you very much.', 'Muchas gracias.'), ['いただきます。', `お${R('待', 'ま')}たせしました。`])
+    ]
+  },
+  113: {
+    id: 'ja-h12',
+    type: 'dialog',
+    emoji: '📞',
+    title: L('隐藏题 ⑫：打电话请病假', 'Hidden challenge ⑫: Calling in sick', 'Reto oculto ⑫: Llamar para avisar de que estás enfermo'),
+    intro: L('你发烧了，早上给公司打电话。先听一遍，再选出你该说的话。', 'You have a fever and call your company in the morning. Listen first, then choose what to say.', 'Tienes fiebre y llamas a la empresa por la mañana. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`はい、${R('田中商事', 'たなかしょうじ')}です。`, L('您好，这里是田中商事。', 'Hello, Tanaka Trading.', 'Tanaka Comercial, dígame.')),
+      ME(`おはようございます。${R('営業部', 'えいぎょうぶ')}のリーです。${R('部長', 'ぶちょう')}をお${R('願', 'ねが')}いします。`, L('早上好，我是销售部的李。请找一下部长。', "Good morning, this is Li from sales. May I speak to the manager?", 'Buenos días, soy Li, de ventas. ¿Puede pasarme con el director?'), [`おはようございます。${R('営業部', 'えいぎょうぶ')}のリーです。${R('部長', 'ぶちょう')}がお${R('願', 'ねが')}いします。`, `おはようございます。${R('営業部', 'えいぎょうぶ')}のリーでした。${R('部長', 'ぶちょう')}をお${R('願', 'ねが')}いします。`]),
+      A(`${R('部長', 'ぶちょう')}は${R('今', 'いま')}、${R('会議中', 'かいぎちゅう')}です。`, L('部长现在在开会。', 'The manager is in a meeting right now.', 'El director está en una reunión ahora.')),
+      ME(`では、${R('伝言', 'でんごん')}をお${R('願', 'ねが')}いできますか？`, L('那可以帮我留个言吗？', 'Then could you take a message?', 'Entonces, ¿puede darle un recado?'), [`では、${R('伝言', 'でんごん')}がお${R('願', 'ねが')}いできますか？`, `では、${R('伝言', 'でんごん')}をお${R('願', 'ねが')}いしましたか？`]),
+      A('はい、どうぞ。', L('好的，请说。', 'Of course, go ahead.', 'Claro, dígame.')),
+      ME(`${R('熱', 'ねつ')}があるので、${R('今日', 'きょう')}は${R('休', 'やす')}みます。`, L('我发烧了，今天请假。', "I have a fever, so I'll take today off.", 'Tengo fiebre, así que hoy no iré.'), [`${R('熱', 'ねつ')}がいるので、${R('今日', 'きょう')}は${R('休', 'やす')}みます。`, `${R('熱', 'ねつ')}があるので、${R('今日', 'きょう')}を${R('休', 'やす')}みました。`]),
+      A(`わかりました。お${R('大事', 'だいじ')}に。`, L('知道了，请保重。', 'Understood. Take care.', 'Entendido. Que se mejore.')),
+      ME(`よろしくお${R('願', 'ねが')}いいたします。`, L('拜托了。', 'Thank you, I appreciate it.', 'Se lo agradezco.'), ['いただきます。', 'おかえりなさい。'])
+    ]
   }
 };
 
