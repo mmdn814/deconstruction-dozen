@@ -129,6 +129,36 @@ export const JA_HIDDEN = {
       A(`ありがとうございます。お${R('支払', 'しはら')}いは？`, L('谢谢。怎么付款？', 'Thank you. How would you like to pay?', 'Gracias. ¿Cómo va a pagar?')),
       ME(`カードでお${R('願', 'ねが')}いします。`, L('刷卡。', 'By card, please.', 'Con tarjeta, por favor.'), [`カードにお${R('願', 'ねが')}いします。`, `カードをお${R('願', 'ねが')}いですか。`])
     ]
+  },
+  83: {
+    id: 'ja-h9',
+    type: 'dialog',
+    emoji: '🚉',
+    title: L('隐藏题 ⑨：问路坐电车', 'Hidden challenge ⑨: Asking the way to the train', 'Reto oculto ⑨: Preguntar cómo ir en tren'),
+    intro: L('你在车站不知道怎么去京都站，问了站务员。先听一遍，再选出你该说的话。', "At the station you don't know how to get to Kyoto Station, so you ask a member of staff. Listen first, then choose what to say.", 'En la estación no sabes cómo ir a la estación de Kioto y preguntas a un empleado. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A('どうしましたか？', L('怎么了？', 'Can I help you?', '¿Le puedo ayudar?')),
+      ME(`すみません、${R('京都駅', 'きょうとえき')}はどう${R('行', 'い')}きますか？`, L('不好意思，京都站怎么去？', 'Excuse me, how do I get to Kyoto Station?', 'Perdone, ¿cómo voy a la estación de Kioto?'), [`すみません、${R('京都駅', 'きょうとえき')}はどこ${R('行', 'い')}きましたか？`, `すみません、${R('京都駅', 'きょうとえき')}をどうですか？`]),
+      A(`${R('二番線', 'にばんせん')}の${R('電車', 'でんしゃ')}に${R('乗', 'の')}って、${R('次', 'つぎ')}の${R('駅', 'えき')}で${R('乗', 'の')}り${R('換', 'か')}えてください。`, L('坐二号站台的电车，在下一站换乘。', 'Take the train from platform 2 and change at the next station.', 'Coja el tren del andén 2 y cambie en la próxima estación.')),
+      ME(`${R('次', 'つぎ')}の${R('駅', 'えき')}ですね。${R('何分', 'なんぷん')}ぐらいかかりますか？`, L('下一站对吧。大概要几分钟？', 'The next station, right. About how many minutes does it take?', 'La próxima, ¿verdad? ¿Cuántos minutos se tarda más o menos?'), [`${R('次', 'つぎ')}の${R('駅', 'えき')}ですね。${R('何分', 'なんぷん')}ぐらいかかりましたか？`, `${R('次', 'つぎ')}の${R('駅', 'えき')}をですね。${R('何分', 'なんぷん')}にかかりますか？`]),
+      A(`${R('二十分', 'にじゅっぷん')}ぐらいです。`, L('大约二十分钟。', 'About twenty minutes.', 'Unos veinte minutos.')),
+      ME(`${R('切符', 'きっぷ')}はどこで${R('買', 'か')}えますか？`, L('票在哪里能买？', 'Where can I buy a ticket?', '¿Dónde puedo comprar el billete?'), [`${R('切符', 'きっぷ')}はどこが${R('買', 'か')}えますか？`, `${R('切符', 'きっぷ')}をどこで${R('買', 'か')}いましたか？`]),
+      A(`あちらの${R('券売機', 'けんばいき')}で${R('買', 'か')}えますよ。`, L('在那边的售票机就能买。', 'You can buy one at the ticket machine over there.', 'Puede comprarlo en la máquina de allí.')),
+      ME(`ありがとうございます。${R('助', 'たす')}かりました。`, L('谢谢，帮大忙了。', 'Thank you, that really helps.', 'Gracias, me ha ayudado mucho.'), [`いただきます。${R('助', 'たす')}かりました。`, `ありがとうございます。${R('迷', 'まよ')}いました。`])
+    ]
+  },
+  93: {
+    id: 'ja-h10',
+    type: 'write',
+    emoji: '🏠',
+    title: L('隐藏题 ⑩：介绍我的房间', 'Hidden challenge ⑩: My room', 'Reto oculto ⑩: Mi habitación'),
+    intro: L('用学过的词介绍你的房间。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的房间，让 AI 批改。', 'Describe your room with the words you learned. First build 3 sentences; with an API key you can also write about your own room and get AI feedback.', 'Describe tu habitación con las palabras aprendidas. Primero forma 3 frases; con una clave de API también puedes escribir sobre la tuya y recibir correcciones de la IA.'),
+    task: L('写 3 句话介绍你的房间或家：大小、里面有什么、附近有什么。', 'Write 3 sentences about your room or home: its size, what is in it, and what is nearby.', 'Escribe 3 frases sobre tu habitación o casa: el tamaño, qué hay dentro y qué hay cerca.'),
+    items: [
+      { mean: L('我的房间很小。', 'My room is small.', 'Mi habitación es pequeña.'), tiles: [R('私', 'わたし'), 'の', R('部屋', 'へや'), 'は', `${R('狭', 'せま')}いです。`], extra: ['が', `${R('狭', 'せま')}いでした。`] },
+      { mean: L('房间里有床和书桌。', 'There is a bed and a desk in the room.', 'En la habitación hay una cama y un escritorio.'), tiles: [R('部屋', 'へや'), 'に', 'ベッド', 'と', R('机', 'つくえ'), 'が', 'あります。'], extra: ['を', 'います。'] },
+      { mean: L('附近有车站和便利店。', 'There is a station and a convenience store nearby.', 'Cerca hay una estación y una tienda.'), tiles: [`${R('近', 'ちか')}く`, 'に', R('駅', 'えき'), 'と', 'コンビニ', 'が', 'あります。'], extra: ['で', 'います。'] }
+    ]
   }
 };
 

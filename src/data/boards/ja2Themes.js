@@ -1394,5 +1394,1428 @@ export const PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "go",
+  "color": "sky",
+  "name": {
+   "zh": "⑨ 出行",
+   "en": "⑨ Getting around",
+   "es": "⑨ Desplazarse"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "电车、新干线和车票",
+     "en": "Trains, the shinkansen and tickets",
+     "es": "Trenes, shinkansen y billetes"
+    },
+    "ladder": [
+     "l27"
+    ],
+    "words": [
+     "電車",
+     "地下鉄",
+     "新幹線",
+     "自動車",
+     "自転車",
+     "バイク",
+     "飛行機",
+     "船",
+     "港",
+     "バス停",
+     "乗り場",
+     "ホーム",
+     "番線",
+     "改札",
+     "乗車券",
+     "特急券",
+     "定期券",
+     "回数券",
+     "券売機",
+     "窓口",
+     "みどりの窓口",
+     "ICカード",
+     "チャージ",
+     "運賃",
+     "片道"
+    ],
+    "lines": [
+     {
+      "ja": "新幹線で京都に行きます。",
+      "kana": "しんかんせんできょうとにいきます。",
+      "zh": "坐新干线去京都。",
+      "en": "I'm going to Kyoto by shinkansen.",
+      "es": "Voy a Kioto en shinkansen."
+     },
+     {
+      "ja": "地下鉄の乗り場はどこですか？",
+      "kana": "ちかてつののりばはどこですか？",
+      "zh": "地铁乘车处在哪里？",
+      "en": "Where do I catch the subway?",
+      "es": "¿Dónde se coge el metro?"
+     },
+     {
+      "ja": "毎朝、自転車で駅まで行きます。",
+      "kana": "まいあさ、じてんしゃでえきまでいきます。",
+      "zh": "每天早上骑自行车去车站。",
+      "en": "Every morning I cycle to the station.",
+      "es": "Todas las mañanas voy en bici a la estación."
+     },
+     {
+      "ja": "京都まで片道いくらですか？",
+      "kana": "きょうとまでかたみちいくらですか？",
+      "zh": "到京都单程多少钱？",
+      "en": "How much is a one-way ticket to Kyoto?",
+      "es": "¿Cuánto cuesta un billete de ida a Kioto?"
+     },
+     {
+      "ja": "ICカードにチャージしたいです。",
+      "kana": "アイシーカードにチャージしたいです。",
+      "zh": "我想给交通卡充值。",
+      "en": "I'd like to top up my IC card.",
+      "es": "Quiero recargar mi tarjeta IC."
+     },
+     {
+      "ja": "二番線のホームはどこですか？",
+      "kana": "にばんせんのホームはどこですか？",
+      "zh": "二号站台在哪里？",
+      "en": "Where is platform 2?",
+      "es": "¿Dónde está el andén 2?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "座位、车次和时刻",
+     "en": "Seats, train types and times",
+     "es": "Asientos, tipos de tren y horarios"
+    },
+    "ladder": [
+     "l17"
+    ],
+    "words": [
+     "往復",
+     "指定席",
+     "自由席",
+     "グリーン車",
+     "各駅停車",
+     "快速",
+     "急行",
+     "特急",
+     "始発",
+     "終電",
+     "終点",
+     "次の駅",
+     "乗り換え",
+     "方面",
+     "行き",
+     "上り",
+     "下り",
+     "路線",
+     "路線図",
+     "時刻表",
+     "出発",
+     "到着",
+     "発車",
+     "停車",
+     "通過"
+    ],
+    "lines": [
+     {
+      "ja": "指定席を一枚お願いします。",
+      "kana": "していせきをいちまいおねがいします。",
+      "zh": "请给我一张指定座位票。",
+      "en": "One reserved seat, please.",
+      "es": "Un asiento reservado, por favor."
+     },
+     {
+      "ja": "この電車は各駅停車ですか？",
+      "kana": "このでんしゃはかくえきていしゃですか？",
+      "zh": "这趟电车每站都停吗？",
+      "en": "Does this train stop at every station?",
+      "es": "¿Este tren para en todas las estaciones?"
+     },
+     {
+      "ja": "次の駅で乗り換えます。",
+      "kana": "つぎのえきでのりかえます。",
+      "zh": "在下一站换乘。",
+      "en": "I change trains at the next station.",
+      "es": "Cambio de tren en la próxima estación."
+     },
+     {
+      "ja": "終電は何時ですか？",
+      "kana": "しゅうでんはなんじですか？",
+      "zh": "末班电车是几点？",
+      "en": "What time is the last train?",
+      "es": "¿A qué hora sale el último tren?"
+     },
+     {
+      "ja": "時刻表を見てください。",
+      "kana": "じこくひょうをみてください。",
+      "zh": "请看时刻表。",
+      "en": "Please look at the timetable.",
+      "es": "Mire el horario, por favor."
+     },
+     {
+      "ja": "飛行機は十時に到着します。",
+      "kana": "ひこうきはじゅうじにとうちゃくします。",
+      "zh": "飞机十点到达。",
+      "en": "The plane arrives at ten.",
+      "es": "El avión llega a las diez."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "晚点、道路和路口",
+     "en": "Delays, roads and crossings",
+     "es": "Retrasos, calles y cruces"
+    },
+    "ladder": [],
+    "words": [
+     "遅延",
+     "運休",
+     "事故",
+     "満員",
+     "混雑",
+     "優先席",
+     "女性専用車",
+     "車内",
+     "忘れ物",
+     "道",
+     "道路",
+     "通り",
+     "交差点",
+     "信号",
+     "横断歩道",
+     "角",
+     "橋",
+     "坂",
+     "トンネル",
+     "高速道路",
+     "駐車場",
+     "ガソリンスタンド",
+     "地図",
+     "方向",
+     "東"
+    ],
+    "lines": [
+     {
+      "ja": "電車が遅延しています。",
+      "kana": "でんしゃがちえんしています。",
+      "zh": "电车晚点了。",
+      "en": "The train is delayed.",
+      "es": "El tren va con retraso."
+     },
+     {
+      "ja": "朝の電車はいつも満員です。",
+      "kana": "あさのでんしゃはいつもまんいんです。",
+      "zh": "早上的电车总是满员。",
+      "en": "Morning trains are always packed.",
+      "es": "Los trenes de la mañana siempre van llenos."
+     },
+     {
+      "ja": "電車に忘れ物をしました。",
+      "kana": "でんしゃにわすれものをしました。",
+      "zh": "我把东西忘在电车上了。",
+      "en": "I left something on the train.",
+      "es": "Me dejé algo en el tren."
+     },
+     {
+      "ja": "次の交差点を右に曲がってください。",
+      "kana": "つぎのこうさてんをみぎにまがってください。",
+      "zh": "请在下一个十字路口右转。",
+      "en": "Please turn right at the next intersection.",
+      "es": "Gire a la derecha en el próximo cruce."
+     },
+     {
+      "ja": "信号の前で待っています。",
+      "kana": "しんごうのまえでまっています。",
+      "zh": "我在红绿灯前面等着。",
+      "en": "I'm waiting in front of the traffic light.",
+      "es": "Estoy esperando delante del semáforo."
+     },
+     {
+      "ja": "駐車場はありますか？",
+      "kana": "ちゅうしゃじょうはありますか？",
+      "zh": "有停车场吗？",
+      "en": "Is there a parking lot?",
+      "es": "¿Hay aparcamiento?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "问路：方向和怎么走",
+     "en": "Asking the way: directions",
+     "es": "Preguntar el camino: direcciones"
+    },
+    "ladder": [
+     "l28"
+    ],
+    "words": [
+     "西",
+     "南",
+     "北",
+     "東口",
+     "西口",
+     "南口",
+     "北口",
+     "中央口",
+     "まっすぐ行く",
+     "右に曲がる",
+     "左に曲がる",
+     "突き当たり",
+     "手前",
+     "先",
+     "向かい",
+     "途中",
+     "近道",
+     "遠回り",
+     "歩いて",
+     "距離",
+     "目的地",
+     "行き方",
+     "道に迷う",
+     "案内",
+     "案内所"
+    ],
+    "lines": [
+     {
+      "ja": "東口を出て、まっすぐ行ってください。",
+      "kana": "ひがしぐちをでて、まっすぐいってください。",
+      "zh": "从东口出去，一直走。",
+      "en": "Leave by the east exit and go straight.",
+      "es": "Sal por la salida este y sigue recto."
+     },
+     {
+      "ja": "突き当たりを左に曲がります。",
+      "kana": "つきあたりをひだりにまがります。",
+      "zh": "走到尽头左转。",
+      "en": "At the end of the road, turn left.",
+      "es": "Al final, gire a la izquierda."
+     },
+     {
+      "ja": "郵便局は銀行の向かいです。",
+      "kana": "ゆうびんきょくはぎんこうのむかいです。",
+      "zh": "邮局在银行对面。",
+      "en": "The post office is opposite the bank.",
+      "es": "Correos está enfrente del banco."
+     },
+     {
+      "ja": "駅まで歩いて十分です。",
+      "kana": "えきまであるいてじゅっぷんです。",
+      "zh": "走到车站十分钟。",
+      "en": "It's a ten-minute walk to the station.",
+      "es": "A la estación son diez minutos a pie."
+     },
+     {
+      "ja": "すみません、道に迷いました。",
+      "kana": "すみません、みちにまよいました。",
+      "zh": "不好意思，我迷路了。",
+      "en": "Excuse me, I'm lost.",
+      "es": "Perdone, me he perdido."
+     },
+     {
+      "ja": "案内所はどこですか？",
+      "kana": "あんないじょはどこですか？",
+      "zh": "问询处在哪里？",
+      "en": "Where is the information desk?",
+      "es": "¿Dónde está la oficina de información?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "开车、机场和行李",
+     "en": "Driving, the airport and luggage",
+     "es": "Conducir, el aeropuerto y el equipaje"
+    },
+    "ladder": [],
+    "words": [
+     "交通",
+     "渋滞",
+     "免許",
+     "運転",
+     "シートベルト",
+     "レンタカー",
+     "乗客",
+     "車掌",
+     "搭乗",
+     "搭乗口",
+     "便",
+     "国際線",
+     "国内線",
+     "ビザ",
+     "入国",
+     "出国",
+     "税関",
+     "手荷物",
+     "スーツケース",
+     "ロッカー",
+     "コインロッカー",
+     "場所",
+     "町",
+     "街",
+     "都市"
+    ],
+    "lines": [
+     {
+      "ja": "道路が渋滞しています。",
+      "kana": "どうろがじゅうたいしています。",
+      "zh": "路上堵车了。",
+      "en": "The road is jammed.",
+      "es": "Hay atasco en la carretera."
+     },
+     {
+      "ja": "シートベルトをしてください。",
+      "kana": "シートベルトをしてください。",
+      "zh": "请系好安全带。",
+      "en": "Please fasten your seatbelt.",
+      "es": "Abróchese el cinturón, por favor."
+     },
+     {
+      "ja": "沖縄でレンタカーを借りたいです。",
+      "kana": "おきなわでレンタカーをかりたいです。",
+      "zh": "我想在冲绳租车。",
+      "en": "I want to rent a car in Okinawa.",
+      "es": "Quiero alquilar un coche en Okinawa."
+     },
+     {
+      "ja": "搭乗口は何番ですか？",
+      "kana": "とうじょうぐちはなんばんですか？",
+      "zh": "登机口是几号？",
+      "en": "What number is the boarding gate?",
+      "es": "¿Qué número es la puerta de embarque?"
+     },
+     {
+      "ja": "スーツケースをコインロッカーに入れます。",
+      "kana": "スーツケースをコインロッカーにいれます。",
+      "zh": "把行李箱放进投币储物柜。",
+      "en": "I'll put my suitcase in a coin locker.",
+      "es": "Meto la maleta en una taquilla."
+     },
+     {
+      "ja": "この町は静かでいいです。",
+      "kana": "このまちはしずかでいいです。",
+      "zh": "这个城镇很安静，很好。",
+      "en": "This town is quiet and nice.",
+      "es": "Este pueblo es tranquilo y agradable."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "城市、乡下和地区",
+     "en": "City, countryside and regions",
+     "es": "Ciudad, campo y regiones"
+    },
+    "ladder": [
+     "l02"
+    ],
+    "words": [
+     "都会",
+     "田舎",
+     "村",
+     "市",
+     "県",
+     "都",
+     "区",
+     "国内",
+     "海外",
+     "外国",
+     "京都",
+     "北海道",
+     "沖縄",
+     "アメリカ",
+     "韓国",
+     "ヨーロッパ",
+     "アジア",
+     "世界",
+     "中心",
+     "郊外",
+     "地方",
+     "地域",
+     "周り",
+     "辺",
+     "建物"
+    ],
+    "lines": [
+     {
+      "ja": "私は田舎より都会が好きです。",
+      "kana": "わたしはいなかよりとかいがすきです。",
+      "zh": "比起乡下我更喜欢大城市。",
+      "en": "I prefer the city to the countryside.",
+      "es": "Prefiero la ciudad al campo."
+     },
+     {
+      "ja": "夏休みに北海道へ行きました。",
+      "kana": "なつやすみにほっかいどうへいきました。",
+      "zh": "暑假去了北海道。",
+      "en": "I went to Hokkaido in the summer holidays.",
+      "es": "En vacaciones de verano fui a Hokkaido."
+     },
+     {
+      "ja": "海外旅行は初めてです。",
+      "kana": "かいがいりょこうははじめてです。",
+      "zh": "这是我第一次出国旅行。",
+      "en": "It's my first trip abroad.",
+      "es": "Es mi primer viaje al extranjero."
+     },
+     {
+      "ja": "韓国とアメリカに友達がいます。",
+      "kana": "かんこくとアメリカにともだちがいます。",
+      "zh": "我在韩国和美国有朋友。",
+      "en": "I have friends in Korea and the US.",
+      "es": "Tengo amigos en Corea y en Estados Unidos."
+     },
+     {
+      "ja": "この辺にコンビニはありますか？",
+      "kana": "このへんにコンビニはありますか？",
+      "zh": "这附近有便利店吗？",
+      "en": "Is there a convenience store around here?",
+      "es": "¿Hay una tienda por aquí?"
+     },
+     {
+      "ja": "あの建物は何ですか？",
+      "kana": "あのたてものはなんですか？",
+      "zh": "那栋建筑是什么？",
+      "en": "What is that building?",
+      "es": "¿Qué es ese edificio?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "医院、派出所和公共场所",
+     "en": "Hospitals, police boxes and public places",
+     "es": "Hospitales, comisarías y lugares públicos"
+    },
+    "ladder": [],
+    "words": [
+     "マンション",
+     "病院",
+     "郵便局",
+     "交番",
+     "警察署",
+     "消防署",
+     "市役所",
+     "区役所",
+     "大使館",
+     "図書館",
+     "美術館",
+     "博物館",
+     "映画館",
+     "広場",
+     "動物園",
+     "水族館",
+     "遊園地",
+     "神社",
+     "お寺",
+     "教会",
+     "城",
+     "温泉",
+     "銭湯",
+     "旅館",
+     "ジム"
+    ],
+    "lines": [
+     {
+      "ja": "病院はどこですか？",
+      "kana": "びょういんはどこですか？",
+      "zh": "医院在哪里？",
+      "en": "Where is the hospital?",
+      "es": "¿Dónde está el hospital?"
+     },
+     {
+      "ja": "財布を落としました。交番はどこですか？",
+      "kana": "さいふをおとしました。こうばんはどこですか？",
+      "zh": "我丢了钱包。派出所在哪里？",
+      "en": "I've lost my wallet. Where is the police box?",
+      "es": "He perdido la cartera. ¿Dónde está la comisaría?"
+     },
+     {
+      "ja": "週末は図書館で勉強します。",
+      "kana": "しゅうまつはとしょかんでべんきょうします。",
+      "zh": "周末在图书馆学习。",
+      "en": "I study at the library on weekends.",
+      "es": "Los fines de semana estudio en la biblioteca."
+     },
+     {
+      "ja": "子どもと動物園に行きたいです。",
+      "kana": "こどもとどうぶつえんにいきたいです。",
+      "zh": "我想和孩子去动物园。",
+      "en": "I want to go to the zoo with my kids.",
+      "es": "Quiero ir al zoo con mis hijos."
+     },
+     {
+      "ja": "京都でお寺と神社を見ました。",
+      "kana": "きょうとでおてらとじんじゃをみました。",
+      "zh": "在京都看了寺庙和神社。",
+      "en": "I saw temples and shrines in Kyoto.",
+      "es": "En Kioto vi templos y santuarios."
+     },
+     {
+      "ja": "温泉のある旅館に泊まりたいです。",
+      "kana": "おんせんのあるりょかんにとまりたいです。",
+      "zh": "我想住有温泉的日式旅馆。",
+      "en": "I want to stay at a ryokan with a hot spring.",
+      "es": "Quiero alojarme en un ryokan con aguas termales."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "楼里的地方和景点",
+     "en": "Inside buildings and sights",
+     "es": "Dentro de los edificios y lugares turísticos"
+    },
+    "ladder": [],
+    "words": [
+     "プール",
+     "美容院",
+     "床屋",
+     "クリーニング屋",
+     "コインランドリー",
+     "工場",
+     "事務所",
+     "会場",
+     "受付",
+     "ロビー",
+     "階段",
+     "廊下",
+     "屋上",
+     "地下",
+     "一階建て",
+     "非常口",
+     "喫煙所",
+     "駐輪場",
+     "売店",
+     "観光地",
+     "名所",
+     "景色",
+     "眺め",
+     "山",
+     "湖"
+    ],
+    "lines": [
+     {
+      "ja": "美容院を予約しました。",
+      "kana": "びよういんをよやくしました。",
+      "zh": "我预约了美发店。",
+      "en": "I booked a hair salon.",
+      "es": "He reservado en la peluquería."
+     },
+     {
+      "ja": "受付は一階です。",
+      "kana": "うけつけはいっかいです。",
+      "zh": "前台在一楼。",
+      "en": "Reception is on the ground floor.",
+      "es": "La recepción está en la planta baja."
+     },
+     {
+      "ja": "エレベーターがないので、階段を使います。",
+      "kana": "エレベーターがないので、かいだんをつかいます。",
+      "zh": "没有电梯，所以走楼梯。",
+      "en": "There's no elevator, so I take the stairs.",
+      "es": "No hay ascensor, así que uso las escaleras."
+     },
+     {
+      "ja": "非常口はあちらです。",
+      "kana": "ひじょうぐちはあちらです。",
+      "zh": "紧急出口在那边。",
+      "en": "The emergency exit is over there.",
+      "es": "La salida de emergencia está por allí."
+     },
+     {
+      "ja": "ここから山の景色がきれいです。",
+      "kana": "ここからやまのけしきがきれいです。",
+      "zh": "从这里看，山景很美。",
+      "en": "The mountain view from here is beautiful.",
+      "es": "Desde aquí la vista de la montaña es preciosa."
+     },
+     {
+      "ja": "有名な観光地に行きました。",
+      "kana": "ゆうめいなかんこうちにいきました。",
+      "zh": "去了有名的旅游景点。",
+      "en": "I went to a famous tourist spot.",
+      "es": "Fui a un lugar turístico famoso."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "大自然和故乡",
+     "en": "Nature and hometown",
+     "es": "La naturaleza y el pueblo natal"
+    },
+    "ladder": [],
+    "words": [
+     "島",
+     "森",
+     "林",
+     "畑",
+     "田んぼ",
+     "庭",
+     "海岸",
+     "浜",
+     "谷",
+     "ここら辺",
+     "どこにも",
+     "あちこち",
+     "全国",
+     "国際",
+     "現地",
+     "地元",
+     "故郷"
+    ],
+    "lines": [
+     {
+      "ja": "島の海岸はとてもきれいでした。",
+      "kana": "しまのかいがんはとてもきれいでした。",
+      "zh": "岛上的海岸非常漂亮。",
+      "en": "The island's coast was very beautiful.",
+      "es": "La costa de la isla era preciosa."
+     },
+     {
+      "ja": "祖父は畑で野菜を作っています。",
+      "kana": "そふははたけでやさいをつくっています。",
+      "zh": "祖父在地里种菜。",
+      "en": "My grandfather grows vegetables in his field.",
+      "es": "Mi abuelo cultiva verduras en su huerto."
+     },
+     {
+      "ja": "家の庭に花があります。",
+      "kana": "いえのにわにはながあります。",
+      "zh": "家里的院子里有花。",
+      "en": "There are flowers in our garden.",
+      "es": "Hay flores en el jardín de casa."
+     },
+     {
+      "ja": "ここら辺は静かです。",
+      "kana": "ここらへんはしずかです。",
+      "zh": "这一带很安静。",
+      "en": "It's quiet around here.",
+      "es": "Por aquí es tranquilo."
+     },
+     {
+      "ja": "日曜日はどこにも行きませんでした。",
+      "kana": "にちようびはどこにもいきませんでした。",
+      "zh": "星期天哪里也没去。",
+      "en": "I didn't go anywhere on Sunday.",
+      "es": "El domingo no fui a ningún sitio."
+     },
+     {
+      "ja": "私の故郷は小さい町です。",
+      "kana": "わたしのふるさとはちいさいまちです。",
+      "zh": "我的故乡是个小镇。",
+      "en": "My hometown is a small town.",
+      "es": "Mi pueblo natal es una ciudad pequeña."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "home",
+  "color": "violet",
+  "name": {
+   "zh": "⑩ 住",
+   "en": "⑩ Home",
+   "es": "⑩ La casa"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "租房",
+     "en": "Renting a flat",
+     "es": "Alquilar un piso"
+    },
+    "ladder": [],
+    "words": [
+     "一戸建て",
+     "賃貸",
+     "不動産屋",
+     "物件",
+     "間取り",
+     "ワンルーム",
+     "家賃",
+     "敷金",
+     "礼金",
+     "管理費",
+     "共益費",
+     "更新",
+     "契約",
+     "契約書",
+     "保証人",
+     "入居",
+     "退去",
+     "引っ越し",
+     "内見",
+     "築年数",
+     "駅近",
+     "日当たり",
+     "南向き"
+    ],
+    "lines": [
+     {
+      "ja": "駅近のワンルームを探しています。",
+      "kana": "えきちかのワンルームをさがしています。",
+      "zh": "我在找离车站近的单间。",
+      "en": "I'm looking for a studio near the station.",
+      "es": "Busco un estudio cerca de la estación."
+     },
+     {
+      "ja": "家賃はいくらですか？",
+      "kana": "やちんはいくらですか？",
+      "zh": "房租多少钱？",
+      "en": "How much is the rent?",
+      "es": "¿Cuánto es el alquiler?"
+     },
+     {
+      "ja": "不動産屋で物件を見ました。",
+      "kana": "ふどうさんやでぶっけんをみました。",
+      "zh": "在房产中介看了房源。",
+      "en": "I looked at flats at the estate agent.",
+      "es": "Vi pisos en la inmobiliaria."
+     },
+     {
+      "ja": "敷金と礼金はいりますか？",
+      "kana": "しききんとれいきんはいりますか？",
+      "zh": "需要押金和礼金吗？",
+      "en": "Do I need to pay a deposit and key money?",
+      "es": "¿Hace falta fianza y dinero de llave?"
+     },
+     {
+      "ja": "来月、引っ越しをします。",
+      "kana": "らいげつ、ひっこしをします。",
+      "zh": "下个月搬家。",
+      "en": "I'm moving next month.",
+      "es": "El mes que viene me mudo."
+     },
+     {
+      "ja": "この部屋は南向きで、日当たりがいいです。",
+      "kana": "このへやはみなみむきで、ひあたりがいいです。",
+      "zh": "这个房间朝南，采光好。",
+      "en": "This room faces south and gets lots of sun.",
+      "es": "Esta habitación da al sur y tiene mucha luz."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "房间和家具",
+     "en": "Rooms and furniture",
+     "es": "Habitaciones y muebles"
+    },
+    "ladder": [
+     "l10"
+    ],
+    "words": [
+     "キッチン",
+     "お風呂",
+     "浴室",
+     "洗面所",
+     "ベランダ",
+     "押し入れ",
+     "クローゼット",
+     "畳",
+     "和室",
+     "洋室",
+     "床",
+     "天井",
+     "戸",
+     "カーテン",
+     "机",
+     "布団",
+     "毛布",
+     "枕",
+     "棚",
+     "本棚",
+     "引き出し",
+     "たんす",
+     "鏡"
+    ],
+    "lines": [
+     {
+      "ja": "キッチンとお風呂は別々ですか？",
+      "kana": "キッチンとおふろはべつべつですか？",
+      "zh": "厨房和浴室是分开的吗？",
+      "en": "Are the kitchen and bathroom separate?",
+      "es": "¿La cocina y el baño están separados?"
+     },
+     {
+      "ja": "ベランダで洗濯物を干します。",
+      "kana": "ベランダでせんたくものをほします。",
+      "zh": "在阳台晾衣服。",
+      "en": "I hang the laundry on the balcony.",
+      "es": "Tiendo la ropa en el balcón."
+     },
+     {
+      "ja": "和室に布団を敷いて寝ます。",
+      "kana": "わしつにふとんをしいてねます。",
+      "zh": "在日式房间铺被褥睡觉。",
+      "en": "I lay out a futon in the tatami room and sleep.",
+      "es": "Duermo en un futón en la habitación de tatami."
+     },
+     {
+      "ja": "本棚に本がたくさんあります。",
+      "kana": "ほんだなにほんがたくさんあります。",
+      "zh": "书架上有很多书。",
+      "en": "There are many books on the bookshelf.",
+      "es": "Hay muchos libros en la estantería."
+     },
+     {
+      "ja": "カーテンを閉めてください。",
+      "kana": "カーテンをしめてください。",
+      "zh": "请拉上窗帘。",
+      "en": "Please close the curtains.",
+      "es": "Cierra las cortinas, por favor."
+     },
+     {
+      "ja": "鍵は机の引き出しの中です。",
+      "kana": "かぎはつくえのひきだしのなかです。",
+      "zh": "钥匙在桌子的抽屉里。",
+      "en": "The key is in the desk drawer.",
+      "es": "La llave está en el cajón del escritorio."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "家电和水电费",
+     "en": "Appliances and bills",
+     "es": "Electrodomésticos y facturas"
+    },
+    "ladder": [],
+    "words": [
+     "電気",
+     "電灯",
+     "スイッチ",
+     "コンセント",
+     "電池",
+     "家電",
+     "冷蔵庫",
+     "電子レンジ",
+     "炊飯器",
+     "洗濯機",
+     "掃除機",
+     "エアコン",
+     "暖房",
+     "冷房",
+     "扇風機",
+     "ストーブ",
+     "ドライヤー",
+     "アイロン",
+     "水道",
+     "光熱費",
+     "電気代",
+     "水道代",
+     "ガス代"
+    ],
+    "lines": [
+     {
+      "ja": "電気をつけてください。",
+      "kana": "でんきをつけてください。",
+      "zh": "请开灯。",
+      "en": "Please turn on the light.",
+      "es": "Enciende la luz, por favor."
+     },
+     {
+      "ja": "冷蔵庫に牛乳があります。",
+      "kana": "れいぞうこにぎゅうにゅうがあります。",
+      "zh": "冰箱里有牛奶。",
+      "en": "There's milk in the fridge.",
+      "es": "Hay leche en la nevera."
+     },
+     {
+      "ja": "電子レンジで温めます。",
+      "kana": "でんしレンジであたためます。",
+      "zh": "用微波炉加热。",
+      "en": "I heat it up in the microwave.",
+      "es": "Lo caliento en el microondas."
+     },
+     {
+      "ja": "暑いので、エアコンをつけましょう。",
+      "kana": "あついので、エアコンをつけましょう。",
+      "zh": "好热，开空调吧。",
+      "en": "It's hot, so let's turn on the air conditioner.",
+      "es": "Hace calor: encendamos el aire acondicionado."
+     },
+     {
+      "ja": "洗濯機が壊れました。",
+      "kana": "せんたくきがこわれました。",
+      "zh": "洗衣机坏了。",
+      "en": "The washing machine broke.",
+      "es": "Se ha roto la lavadora."
+     },
+     {
+      "ja": "今月は電気代が高かったです。",
+      "kana": "こんげつはでんきだいがたかかったです。",
+      "zh": "这个月电费很贵。",
+      "en": "The electricity bill was high this month.",
+      "es": "Este mes la factura de la luz fue cara."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "倒垃圾和做家务",
+     "en": "Garbage and housework",
+     "es": "La basura y las tareas de casa"
+    },
+    "ladder": [
+     "l18",
+     "l38"
+    ],
+    "words": [
+     "ごみ",
+     "ごみ箱",
+     "ごみ袋",
+     "燃えるごみ",
+     "燃えないごみ",
+     "資源ごみ",
+     "粗大ごみ",
+     "分別",
+     "収集日",
+     "掃除",
+     "洗濯",
+     "洗濯物",
+     "干す",
+     "畳む",
+     "家事",
+     "留守",
+     "騒音",
+     "隣人",
+     "管理人",
+     "郵便受け",
+     "インターホン",
+     "オートロック",
+     "合鍵"
+    ],
+    "lines": [
+     {
+      "ja": "燃えるごみは月曜日と木曜日です。",
+      "kana": "もえるごみはげつようびともくようびです。",
+      "zh": "可燃垃圾在星期一和星期四扔。",
+      "en": "Burnable garbage goes out on Mondays and Thursdays.",
+      "es": "La basura combustible se saca los lunes y jueves."
+     },
+     {
+      "ja": "ごみはちゃんと分別してください。",
+      "kana": "ごみはちゃんとぶんべつしてください。",
+      "zh": "垃圾请好好分类。",
+      "en": "Please sort your garbage properly.",
+      "es": "Separe bien la basura, por favor."
+     },
+     {
+      "ja": "週末に掃除と洗濯をします。",
+      "kana": "しゅうまつにそうじとせんたくをします。",
+      "zh": "周末打扫和洗衣服。",
+      "en": "I clean and do laundry on weekends.",
+      "es": "Los fines de semana limpio y hago la colada."
+     },
+     {
+      "ja": "洗濯物を畳んでください。",
+      "kana": "せんたくものをたたんでください。",
+      "zh": "请把洗好的衣服叠起来。",
+      "en": "Please fold the laundry.",
+      "es": "Dobla la ropa, por favor."
+     },
+     {
+      "ja": "隣の部屋の騒音がうるさいです。",
+      "kana": "となりのへやのそうおんがうるさいです。",
+      "zh": "隔壁房间的噪音很吵。",
+      "en": "The noise from next door is loud.",
+      "es": "El ruido del piso de al lado molesta."
+     },
+     {
+      "ja": "合鍵を作りたいです。",
+      "kana": "あいかぎをつくりたいです。",
+      "zh": "我想配一把备用钥匙。",
+      "en": "I want to have a spare key made.",
+      "es": "Quiero hacer una copia de la llave."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "出问题了和洗漱用品",
+     "en": "Problems at home and toiletries",
+     "es": "Averías y artículos de aseo"
+    },
+    "ladder": [],
+    "words": [
+     "水漏れ",
+     "故障",
+     "修理",
+     "停電",
+     "火事",
+     "地震",
+     "避難",
+     "非常用",
+     "生活",
+     "暮らし",
+     "一人暮らし",
+     "実家",
+     "日用品",
+     "石鹸",
+     "ハンドソープ",
+     "ボディソープ",
+     "シャンプー",
+     "リンス",
+     "洗剤",
+     "柔軟剤",
+     "歯ブラシ",
+     "歯磨き粉",
+     "タオル"
+    ],
+    "lines": [
+     {
+      "ja": "トイレが故障しています。",
+      "kana": "トイレがこしょうしています。",
+      "zh": "厕所坏了。",
+      "en": "The toilet is broken.",
+      "es": "El baño está averiado."
+     },
+     {
+      "ja": "管理人さんに修理をお願いしました。",
+      "kana": "かんりにんさんにしゅうりをおねがいしました。",
+      "zh": "请管理员来修了。",
+      "en": "I asked the building manager to fix it.",
+      "es": "Le pedí al encargado que lo arreglara."
+     },
+     {
+      "ja": "昨日の夜、地震がありました。",
+      "kana": "きのうのよる、じしんがありました。",
+      "zh": "昨天晚上有地震。",
+      "en": "There was an earthquake last night.",
+      "es": "Anoche hubo un terremoto."
+     },
+     {
+      "ja": "東京で一人暮らしをしています。",
+      "kana": "とうきょうでひとりぐらしをしています。",
+      "zh": "我在东京一个人住。",
+      "en": "I live alone in Tokyo.",
+      "es": "Vivo solo en Tokio."
+     },
+     {
+      "ja": "シャンプーと石鹸を買わなければなりません。",
+      "kana": "シャンプーとせっけんをかわなければなりません。",
+      "zh": "必须买洗发水和肥皂。",
+      "en": "I have to buy shampoo and soap.",
+      "es": "Tengo que comprar champú y jabón."
+     },
+     {
+      "ja": "新しい歯ブラシとタオルをください。",
+      "kana": "あたらしいはブラシとタオルをください。",
+      "zh": "请给我新牙刷和毛巾。",
+      "en": "A new toothbrush and a towel, please.",
+      "es": "Un cepillo de dientes nuevo y una toalla, por favor."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "纸巾、口罩和化妆品",
+     "en": "Tissues, masks and cosmetics",
+     "es": "Pañuelos, mascarillas y cosméticos"
+    },
+    "ladder": [],
+    "words": [
+     "バスタオル",
+     "ティッシュ",
+     "トイレットペーパー",
+     "ウェットティッシュ",
+     "ハンカチ",
+     "マスク",
+     "綿棒",
+     "爪切り",
+     "かみそり",
+     "くし",
+     "ブラシ",
+     "化粧品",
+     "化粧水",
+     "乳液",
+     "クリーム",
+     "日焼け止め",
+     "洗顔料",
+     "クレンジング",
+     "パック",
+     "口紅",
+     "リップクリーム",
+     "ファンデーション",
+     "マスカラ"
+    ],
+    "lines": [
+     {
+      "ja": "ティッシュとトイレットペーパーがありません。",
+      "kana": "ティッシュとトイレットペーパーがありません。",
+      "zh": "没有纸巾和卫生纸了。",
+      "en": "We're out of tissues and toilet paper.",
+      "es": "No quedan pañuelos ni papel higiénico."
+     },
+     {
+      "ja": "風邪なので、マスクをしています。",
+      "kana": "かぜなので、マスクをしています。",
+      "zh": "感冒了，所以戴着口罩。",
+      "en": "I have a cold, so I'm wearing a mask.",
+      "es": "Estoy resfriado, así que llevo mascarilla."
+     },
+     {
+      "ja": "夏は日焼け止めが必要です。",
+      "kana": "なつはひやけどめがひつようです。",
+      "zh": "夏天需要防晒霜。",
+      "en": "You need sunscreen in summer.",
+      "es": "En verano hace falta protector solar."
+     },
+     {
+      "ja": "化粧品売り場は一階です。",
+      "kana": "けしょうひんうりばはいっかいです。",
+      "zh": "化妆品柜台在一楼。",
+      "en": "Cosmetics are on the ground floor.",
+      "es": "La perfumería está en la planta baja."
+     },
+     {
+      "ja": "爪切りを貸してください。",
+      "kana": "つめきりをかしてください。",
+      "zh": "请借我指甲刀。",
+      "en": "Could you lend me nail clippers?",
+      "es": "¿Me prestas el cortaúñas?"
+     },
+     {
+      "ja": "母に口紅をプレゼントしました。",
+      "kana": "ははにくちべにをプレゼントしました。",
+      "zh": "送了妈妈口红。",
+      "en": "I gave my mother a lipstick.",
+      "es": "Le regalé un pintalabios a mi madre."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "药妆店和厨房用品",
+     "en": "The drugstore and kitchen goods",
+     "es": "La droguería y la cocina"
+    },
+    "ladder": [],
+    "words": [
+     "香水",
+     "ハンドクリーム",
+     "目薬",
+     "湿布",
+     "絆創膏",
+     "サプリメント",
+     "ビタミン",
+     "コンタクトレンズ",
+     "眼鏡",
+     "生理用品",
+     "おむつ",
+     "虫よけ",
+     "リュック",
+     "水筒",
+     "弁当箱",
+     "ラップ",
+     "アルミホイル",
+     "スポンジ",
+     "ふきん",
+     "雑巾",
+     "ほうき",
+     "バケツ",
+     "ハンガー"
+    ],
+    "lines": [
+     {
+      "ja": "目薬はどこにありますか？",
+      "kana": "めぐすりはどこにありますか？",
+      "zh": "眼药水在哪里？",
+      "en": "Where are the eye drops?",
+      "es": "¿Dónde están las gotas para los ojos?"
+     },
+     {
+      "ja": "指を切ったので、絆創膏をください。",
+      "kana": "ゆびをきったので、ばんそうこうをください。",
+      "zh": "我切到手指了，请给我创可贴。",
+      "en": "I cut my finger; a plaster, please.",
+      "es": "Me he cortado el dedo; una tirita, por favor."
+     },
+     {
+      "ja": "私は眼鏡をかけています。",
+      "kana": "わたしはめがねをかけています。",
+      "zh": "我戴着眼镜。",
+      "en": "I wear glasses.",
+      "es": "Llevo gafas."
+     },
+     {
+      "ja": "リュックに水筒と弁当箱を入れます。",
+      "kana": "リュックにすいとうとべんとうばこをいれます。",
+      "zh": "把水壶和便当盒放进双肩包。",
+      "en": "I put a water bottle and a lunch box in my backpack.",
+      "es": "Meto la cantimplora y la fiambrera en la mochila."
+     },
+     {
+      "ja": "ラップをかけて、冷蔵庫に入れてください。",
+      "kana": "ラップをかけて、れいぞうこにいれてください。",
+      "zh": "盖上保鲜膜，放进冰箱。",
+      "en": "Cover it with cling film and put it in the fridge.",
+      "es": "Tápalo con film y mételo en la nevera."
+     },
+     {
+      "ja": "ハンガーが足りません。",
+      "kana": "ハンガーがたりません。",
+      "zh": "衣架不够。",
+      "en": "There aren't enough hangers.",
+      "es": "No hay suficientes perchas."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "厨具和文具",
+     "en": "Kitchen tools and stationery",
+     "es": "Utensilios de cocina y papelería"
+    },
+    "ladder": [],
+    "words": [
+     "洗濯ばさみ",
+     "包丁",
+     "まな板",
+     "フライパン",
+     "やかん",
+     "お椀",
+     "缶切り",
+     "栓抜き",
+     "ライター",
+     "ろうそく",
+     "電球",
+     "延長コード",
+     "充電器",
+     "はさみ",
+     "カッター",
+     "のり",
+     "テープ",
+     "ひも",
+     "輪ゴム",
+     "針",
+     "ボタン",
+     "鉛筆",
+     "ボールペン"
+    ],
+    "lines": [
+     {
+      "ja": "包丁とまな板を使います。",
+      "kana": "ほうちょうとまないたをつかいます。",
+      "zh": "用菜刀和砧板。",
+      "en": "I use a knife and a cutting board.",
+      "es": "Uso un cuchillo y una tabla de cortar."
+     },
+     {
+      "ja": "フライパンで卵を焼きます。",
+      "kana": "フライパンでたまごをやきます。",
+      "zh": "用平底锅煎鸡蛋。",
+      "en": "I fry an egg in a frying pan.",
+      "es": "Frío un huevo en la sartén."
+     },
+     {
+      "ja": "スマホの充電器を忘れました。",
+      "kana": "スマホのじゅうでんきをわすれました。",
+      "zh": "我忘带手机充电器了。",
+      "en": "I forgot my phone charger.",
+      "es": "Se me olvidó el cargador del móvil."
+     },
+     {
+      "ja": "はさみとテープはありますか？",
+      "kana": "はさみとテープはありますか？",
+      "zh": "有剪刀和胶带吗？",
+      "en": "Do you have scissors and tape?",
+      "es": "¿Tienes tijeras y celo?"
+     },
+     {
+      "ja": "ボールペンで名前を書いてください。",
+      "kana": "ボールペンでなまえをかいてください。",
+      "zh": "请用圆珠笔写名字。",
+      "en": "Please write your name in ballpoint pen.",
+      "es": "Escriba su nombre con bolígrafo, por favor."
+     },
+     {
+      "ja": "電球が切れました。",
+      "kana": "でんきゅうがきれました。",
+      "zh": "灯泡坏了。",
+      "en": "The light bulb has burned out.",
+      "es": "Se ha fundido la bombilla."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "文具和小东西",
+     "en": "Stationery and small things",
+     "es": "Papelería y cosas pequeñas"
+    },
+    "ladder": [],
+    "words": [
+     "消しゴム",
+     "ノート",
+     "手帳",
+     "紙",
+     "封筒",
+     "はがき",
+     "印鑑",
+     "はんこ",
+     "名刺",
+     "道具",
+     "おもちゃ",
+     "人形",
+     "花瓶",
+     "灰皿",
+     "うちわ"
+    ],
+    "lines": [
+     {
+      "ja": "ノートと消しゴムを買いました。",
+      "kana": "ノートとけしゴムをかいました。",
+      "zh": "买了笔记本和橡皮。",
+      "en": "I bought a notebook and an eraser.",
+      "es": "Compré un cuaderno y una goma."
+     },
+     {
+      "ja": "この封筒に切手を貼ってください。",
+      "kana": "このふうとうにきってをはってください。",
+      "zh": "请在这个信封上贴邮票。",
+      "en": "Please put a stamp on this envelope.",
+      "es": "Ponga un sello en este sobre, por favor."
+     },
+     {
+      "ja": "ここにはんこをお願いします。",
+      "kana": "ここにはんこをおねがいします。",
+      "zh": "请在这里盖章。",
+      "en": "Your seal here, please.",
+      "es": "Ponga su sello aquí, por favor."
+     },
+     {
+      "ja": "これは私の名刺です。",
+      "kana": "これはわたしのめいしです。",
+      "zh": "这是我的名片。",
+      "en": "This is my business card.",
+      "es": "Esta es mi tarjeta de visita."
+     },
+     {
+      "ja": "子どもにおもちゃを買いました。",
+      "kana": "こどもにおもちゃをかいました。",
+      "zh": "给孩子买了玩具。",
+      "en": "I bought a toy for my child.",
+      "es": "Le compré un juguete a mi hijo."
+     },
+     {
+      "ja": "旅行先から友達にはがきを送りました。",
+      "kana": "りょこうさきからともだちにはがきをおくりました。",
+      "zh": "从旅行地给朋友寄了明信片。",
+      "en": "I sent a postcard to a friend from my trip.",
+      "es": "Le envié una postal a un amigo desde el viaje."
+     }
+    ]
+   }
+  ]
  }
 ];
