@@ -4128,5 +4128,1357 @@ export const PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "study",
+  "color": "amber",
+  "name": {
+   "zh": "⑬ 学习与网络",
+   "en": "⑬ Study and the internet",
+   "es": "⑬ Estudios e internet"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "学校、上课和考试",
+     "en": "School, classes and exams",
+     "es": "La escuela, las clases y los exámenes"
+    },
+    "ladder": [
+     "l04"
+    ],
+    "words": [
+     "勉強",
+     "学習",
+     "教育",
+     "小学校",
+     "中学校",
+     "高校",
+     "大学院",
+     "専門学校",
+     "日本語学校",
+     "幼稚園",
+     "保育園",
+     "教室",
+     "授業",
+     "講義",
+     "クラス",
+     "宿題",
+     "試験",
+     "受験",
+     "合格",
+     "不合格"
+    ],
+    "lines": [
+     {
+      "ja": "弟は高校生で、妹は中学校に通っています。",
+      "kana": "おとうとはこうこうせいで、いもうとはちゅうがっこうにかよっています。",
+      "zh": "弟弟是高中生，妹妹在上初中。",
+      "en": "My younger brother is in high school and my sister goes to junior high.",
+      "es": "Mi hermano está en el instituto y mi hermana va a secundaria."
+     },
+     {
+      "ja": "日本語学校で日本語を勉強しています。",
+      "kana": "にほんごがっこうでにほんごをべんきょうしています。",
+      "zh": "我在日语学校学日语。",
+      "en": "I study Japanese at a Japanese language school.",
+      "es": "Estudio japonés en una escuela de japonés."
+     },
+     {
+      "ja": "授業は九時に始まります。",
+      "kana": "じゅぎょうはくじにはじまります。",
+      "zh": "课九点开始。",
+      "en": "Class starts at nine.",
+      "es": "La clase empieza a las nueve."
+     },
+     {
+      "ja": "今日は宿題がたくさんあります。",
+      "kana": "きょうはしゅくだいがたくさんあります。",
+      "zh": "今天作业很多。",
+      "en": "I have a lot of homework today.",
+      "es": "Hoy tengo muchos deberes."
+     },
+     {
+      "ja": "来月、日本語の試験を受けます。",
+      "kana": "らいげつ、にほんごのしけんをうけます。",
+      "zh": "下个月参加日语考试。",
+      "en": "I'm taking a Japanese exam next month.",
+      "es": "El mes que viene me presento a un examen de japonés."
+     },
+     {
+      "ja": "大学院に合格しました。",
+      "kana": "だいがくいんにごうかくしました。",
+      "zh": "考上了研究生院。",
+      "en": "I got into graduate school.",
+      "es": "Me han admitido en el posgrado."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "成绩、练习和留学",
+     "en": "Grades, practice and studying abroad",
+     "es": "Notas, práctica y estudiar en el extranjero"
+    },
+    "ladder": [],
+    "words": [
+     "成績",
+     "点",
+     "満点",
+     "質問",
+     "答え",
+     "問い",
+     "練習",
+     "復習",
+     "予習",
+     "暗記",
+     "研究",
+     "論文",
+     "レポート",
+     "発表",
+     "卒業",
+     "入学",
+     "留学",
+     "生徒",
+     "大学生",
+     "高校生"
+    ],
+    "lines": [
+     {
+      "ja": "今学期は成績がよかったです。",
+      "kana": "こんがっきはせいせきがよかったです。",
+      "zh": "这学期成绩很好。",
+      "en": "My grades were good this term.",
+      "es": "Este trimestre saqué buenas notas."
+     },
+     {
+      "ja": "テストで満点を取りました。",
+      "kana": "テストでまんてんをとりました。",
+      "zh": "考试得了满分。",
+      "en": "I got full marks on the test.",
+      "es": "Saqué la máxima nota en el examen."
+     },
+     {
+      "ja": "先生、質問があります。",
+      "kana": "せんせい、しつもんがあります。",
+      "zh": "老师，我有问题。",
+      "en": "Teacher, I have a question.",
+      "es": "Profesor, tengo una pregunta."
+     },
+     {
+      "ja": "毎日三十分、漢字を練習します。",
+      "kana": "まいにちさんじゅっぷん、かんじをれんしゅうします。",
+      "zh": "每天练习三十分钟汉字。",
+      "en": "I practise kanji for thirty minutes every day.",
+      "es": "Practico kanji treinta minutos al día."
+     },
+     {
+      "ja": "授業の前に予習して、後で復習します。",
+      "kana": "じゅぎょうのまえによしゅうして、あとでふくしゅうします。",
+      "zh": "上课前预习，课后复习。",
+      "en": "I prepare before class and review afterwards.",
+      "es": "Preparo antes de clase y repaso después."
+     },
+     {
+      "ja": "来年、日本に留学したいです。",
+      "kana": "らいねん、にほんにりゅうがくしたいです。",
+      "zh": "我明年想去日本留学。",
+      "en": "I want to study abroad in Japan next year.",
+      "es": "El año que viene quiero estudiar en Japón."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "老师、教材和语言",
+     "en": "Teachers, textbooks and language",
+     "es": "Profesores, libros de texto y lengua"
+    },
+    "ladder": [],
+    "words": [
+     "教師",
+     "教授",
+     "同級生",
+     "クラスメート",
+     "学年",
+     "学期",
+     "時間割",
+     "出席",
+     "欠席",
+     "教科書",
+     "参考書",
+     "辞書",
+     "小説",
+     "漫画",
+     "文",
+     "文章",
+     "文法",
+     "単語",
+     "言語",
+     "発音"
+    ],
+    "lines": [
+     {
+      "ja": "田中先生は大学の教授です。",
+      "kana": "たなかせんせいはだいがくのきょうじゅです。",
+      "zh": "田中老师是大学教授。",
+      "en": "Professor Tanaka teaches at a university.",
+      "es": "El profesor Tanaka es catedrático de universidad."
+     },
+     {
+      "ja": "今日は風邪で授業を欠席しました。",
+      "kana": "きょうはかぜでじゅぎょうをけっせきしました。",
+      "zh": "今天感冒了，没去上课。",
+      "en": "I missed class today because of a cold.",
+      "es": "Hoy falté a clase por un resfriado."
+     },
+     {
+      "ja": "わからない言葉は辞書で調べます。",
+      "kana": "わからないことばはじしょでしらべます。",
+      "zh": "不懂的词查词典。",
+      "en": "I look up words I don't know in the dictionary.",
+      "es": "Busco en el diccionario las palabras que no sé."
+     },
+     {
+      "ja": "日本の漫画が大好きです。",
+      "kana": "にほんのまんががだいすきです。",
+      "zh": "我非常喜欢日本漫画。",
+      "en": "I love Japanese manga.",
+      "es": "Me encanta el manga japonés."
+     },
+     {
+      "ja": "日本語の文法は難しいですが、面白いです。",
+      "kana": "にほんごのぶんぽうはむずかしいですが、おもしろいです。",
+      "zh": "日语语法很难，但很有意思。",
+      "en": "Japanese grammar is hard, but interesting.",
+      "es": "La gramática japonesa es difícil, pero interesante."
+     },
+     {
+      "ja": "毎日新しい単語を十個覚えます。",
+      "kana": "まいにちあたらしいたんごをじゅっこおぼえます。",
+      "zh": "每天记十个新单词。",
+      "en": "I learn ten new words every day.",
+      "es": "Aprendo diez palabras nuevas cada día."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "文字、会话和科目",
+     "en": "Writing, conversation and school subjects",
+     "es": "Escritura, conversación y asignaturas"
+    },
+    "ladder": [],
+    "words": [
+     "漢字",
+     "ひらがな",
+     "ローマ字",
+     "文字",
+     "字",
+     "読み方",
+     "書き方",
+     "使い方",
+     "会話",
+     "作文",
+     "翻訳",
+     "通訳",
+     "敬語",
+     "方言",
+     "中国語",
+     "外国語",
+     "母語",
+     "科目",
+     "数学",
+     "国語"
+    ],
+    "lines": [
+     {
+      "ja": "この漢字の読み方を教えてください。",
+      "kana": "このかんじのよみかたをおしえてください。",
+      "zh": "请告诉我这个汉字的读法。",
+      "en": "Please tell me how to read this kanji.",
+      "es": "Dime cómo se lee este kanji."
+     },
+     {
+      "ja": "名前をローマ字で書いてください。",
+      "kana": "なまえをローマじでかいてください。",
+      "zh": "请用罗马字写名字。",
+      "en": "Please write your name in roman letters.",
+      "es": "Escriba su nombre en letras latinas."
+     },
+     {
+      "ja": "このアプリの使い方がわかりません。",
+      "kana": "このアプリのつかいかたがわかりません。",
+      "zh": "我不知道这个应用怎么用。",
+      "en": "I don't know how to use this app.",
+      "es": "No sé cómo usar esta aplicación."
+     },
+     {
+      "ja": "日本語の会話の練習をしたいです。",
+      "kana": "にほんごのかいわのれんしゅうをしたいです。",
+      "zh": "我想练习日语会话。",
+      "en": "I want to practise Japanese conversation.",
+      "es": "Quiero practicar conversación en japonés."
+     },
+     {
+      "ja": "敬語はまだ難しいです。",
+      "kana": "けいごはまだむずかしいです。",
+      "zh": "敬语还是很难。",
+      "en": "Honorific language is still hard for me.",
+      "es": "El lenguaje honorífico todavía me cuesta."
+     },
+     {
+      "ja": "私は数学が苦手です。",
+      "kana": "わたしはすうがくがにがてです。",
+      "zh": "我不擅长数学。",
+      "en": "I'm bad at maths.",
+      "es": "Se me dan mal las matemáticas."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学科、知识和水平",
+     "en": "Subjects, knowledge and levels",
+     "es": "Materias, conocimientos y niveles"
+    },
+    "ladder": [],
+    "words": [
+     "理科",
+     "科学",
+     "歴史",
+     "地理",
+     "社会",
+     "美術",
+     "体育",
+     "文化",
+     "知識",
+     "常識",
+     "情報",
+     "説明",
+     "例",
+     "内容",
+     "方法",
+     "理由",
+     "目的",
+     "基本",
+     "初級",
+     "中級"
+    ],
+    "lines": [
+     {
+      "ja": "日本の歴史に興味があります。",
+      "kana": "にほんのれきしにきょうみがあります。",
+      "zh": "我对日本历史感兴趣。",
+      "en": "I'm interested in Japanese history.",
+      "es": "Me interesa la historia de Japón."
+     },
+     {
+      "ja": "体育の時間にサッカーをしました。",
+      "kana": "たいいくのじかんにサッカーをしました。",
+      "zh": "体育课踢了足球。",
+      "en": "We played football in PE.",
+      "es": "En educación física jugamos al fútbol."
+     },
+     {
+      "ja": "もう少しわかりやすく説明してください。",
+      "kana": "もうすこしわかりやすくせつめいしてください。",
+      "zh": "请解释得再简单易懂一点。",
+      "en": "Please explain it a little more simply.",
+      "es": "Explíquelo un poco más claro, por favor."
+     },
+     {
+      "ja": "例を一つ見せてください。",
+      "kana": "れいをひとつみせてください。",
+      "zh": "请给我看一个例子。",
+      "en": "Please show me an example.",
+      "es": "Enséñeme un ejemplo, por favor."
+     },
+     {
+      "ja": "日本に来た理由は何ですか？",
+      "kana": "にほんにきたりゆうはなんですか？",
+      "zh": "你来日本的理由是什么？",
+      "en": "Why did you come to Japan?",
+      "es": "¿Por qué viniste a Japón?"
+     },
+     {
+      "ja": "私は初級のクラスです。",
+      "kana": "わたしはしょきゅうのクラスです。",
+      "zh": "我在初级班。",
+      "en": "I'm in the beginner class.",
+      "es": "Estoy en la clase de nivel inicial."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学费、社团和手机电脑",
+     "en": "School fees, clubs and devices",
+     "es": "Matrícula, clubes y aparatos"
+    },
+    "ladder": [],
+    "words": [
+     "上級",
+     "レベル",
+     "黒板",
+     "学費",
+     "奨学金",
+     "部活",
+     "携帯電話",
+     "スマートフォン",
+     "ノートパソコン",
+     "タブレット",
+     "画面",
+     "キーボード",
+     "マウス",
+     "プリンター",
+     "カメラ",
+     "イヤホン",
+     "充電",
+     "バッテリー",
+     "電源",
+     "インターネット"
+    ],
+    "lines": [
+     {
+      "ja": "レベルに合ったクラスに入りたいです。",
+      "kana": "レベルにあったクラスにはいりたいです。",
+      "zh": "我想进适合自己水平的班。",
+      "en": "I want to join a class at my level.",
+      "es": "Quiero entrar en una clase de mi nivel."
+     },
+     {
+      "ja": "奨学金で大学に行っています。",
+      "kana": "しょうがくきんでだいがくにいっています。",
+      "zh": "我靠奖学金上大学。",
+      "en": "I'm going to university on a scholarship.",
+      "es": "Voy a la universidad con una beca."
+     },
+     {
+      "ja": "高校のときは部活でテニスをしていました。",
+      "kana": "こうこうのときはぶかつでテニスをしていました。",
+      "zh": "高中时在社团打网球。",
+      "en": "In high school I played tennis in a club.",
+      "es": "En el instituto jugaba al tenis en un club."
+     },
+     {
+      "ja": "スマホの画面が割れました。",
+      "kana": "スマホのがめんがわれました。",
+      "zh": "手机屏幕碎了。",
+      "en": "My phone screen cracked.",
+      "es": "Se me rompió la pantalla del móvil."
+     },
+     {
+      "ja": "イヤホンで音楽を聞きます。",
+      "kana": "イヤホンでおんがくをききます。",
+      "zh": "用耳机听音乐。",
+      "en": "I listen to music with earphones.",
+      "es": "Escucho música con auriculares."
+     },
+     {
+      "ja": "バッテリーがもうすぐなくなります。",
+      "kana": "バッテリーがもうすぐなくなります。",
+      "zh": "电池快没电了。",
+      "en": "My battery is about to run out.",
+      "es": "Me queda poca batería."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "上网、账号和密码",
+     "en": "Going online, accounts and passwords",
+     "es": "Internet, cuentas y contraseñas"
+    },
+    "ladder": [],
+    "words": [
+     "ネット",
+     "Wi-Fi",
+     "回線",
+     "通信",
+     "電波",
+     "圏外",
+     "ホームページ",
+     "アプリ",
+     "システム",
+     "アカウント",
+     "パスワード",
+     "暗証番号",
+     "ログイン",
+     "登録",
+     "設定",
+     "検索",
+     "入力",
+     "保存",
+     "削除",
+     "送信"
+    ],
+    "lines": [
+     {
+      "ja": "このホテルはWi-Fiが使えますか？",
+      "kana": "このホテルはWi-Fiがつかえますか？",
+      "zh": "这家酒店能用无线网吗？",
+      "en": "Can I use Wi-Fi at this hotel?",
+      "es": "¿En este hotel hay wifi?"
+     },
+     {
+      "ja": "ここは圏外です。",
+      "kana": "ここはけんがいです。",
+      "zh": "这里没有信号。",
+      "en": "There's no signal here.",
+      "es": "Aquí no hay cobertura."
+     },
+     {
+      "ja": "パスワードを忘れました。",
+      "kana": "パスワードをわすれました。",
+      "zh": "我忘了密码。",
+      "en": "I forgot my password.",
+      "es": "He olvidado la contraseña."
+     },
+     {
+      "ja": "アカウントを登録してください。",
+      "kana": "アカウントをとうろくしてください。",
+      "zh": "请注册账号。",
+      "en": "Please register an account.",
+      "es": "Regístrese con una cuenta, por favor."
+     },
+     {
+      "ja": "ネットで店を検索しました。",
+      "kana": "ネットでみせをけんさくしました。",
+      "zh": "在网上搜了店。",
+      "en": "I searched for the shop online.",
+      "es": "Busqué la tienda en internet."
+     },
+     {
+      "ja": "写真を保存しました。",
+      "kana": "しゃしんをほぞんしました。",
+      "zh": "保存了照片。",
+      "en": "I saved the photo.",
+      "es": "Guardé la foto."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "下载、消息和视频",
+     "en": "Downloads, messages and videos",
+     "es": "Descargas, mensajes y vídeos"
+    },
+    "ladder": [],
+    "words": [
+     "受信",
+     "ダウンロード",
+     "アップロード",
+     "インストール",
+     "アップデート",
+     "再起動",
+     "クリック",
+     "タップ",
+     "メッセージ",
+     "メールアドレス",
+     "通話",
+     "着信",
+     "留守番電話",
+     "通知",
+     "動画",
+     "画像",
+     "音声",
+     "ビデオ",
+     "SNS",
+     "ライン"
+    ],
+    "lines": [
+     {
+      "ja": "このアプリをダウンロードしてください。",
+      "kana": "このアプリをダウンロードしてください。",
+      "zh": "请下载这个应用。",
+      "en": "Please download this app.",
+      "es": "Descargue esta aplicación, por favor."
+     },
+     {
+      "ja": "パソコンを再起動しました。",
+      "kana": "パソコンをさいきどうしました。",
+      "zh": "重启了电脑。",
+      "en": "I restarted the computer.",
+      "es": "Reinicié el ordenador."
+     },
+     {
+      "ja": "ラインでメッセージを送ります。",
+      "kana": "ラインでメッセージをおくります。",
+      "zh": "用 LINE 发消息。",
+      "en": "I'll send a message on LINE.",
+      "es": "Te mando un mensaje por LINE."
+     },
+     {
+      "ja": "メールアドレスを教えてください。",
+      "kana": "メールアドレスをおしえてください。",
+      "zh": "请告诉我你的邮箱地址。",
+      "en": "Please tell me your email address.",
+      "es": "Dime tu correo electrónico."
+     },
+     {
+      "ja": "母から着信がありました。",
+      "kana": "ははからちゃくしんがありました。",
+      "zh": "妈妈打来了电话。",
+      "en": "I had a call from my mother.",
+      "es": "Tuve una llamada de mi madre."
+     },
+     {
+      "ja": "週末は動画を見て過ごしました。",
+      "kana": "しゅうまつはどうがをみてすごしました。",
+      "zh": "周末看视频度过了。",
+      "en": "I spent the weekend watching videos.",
+      "es": "Pasé el fin de semana viendo vídeos."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "社交网络、二维码和机器",
+     "en": "Social media, QR codes and machines",
+     "es": "Redes sociales, códigos QR y máquinas"
+    },
+    "ladder": [],
+    "words": [
+     "投稿",
+     "コメント",
+     "フォロー",
+     "ブログ",
+     "オンライン",
+     "リンク",
+     "QRコード",
+     "ウイルス対策",
+     "エラー",
+     "バグ",
+     "容量",
+     "機能",
+     "操作",
+     "機械",
+     "ロボット",
+     "AI",
+     "デジタル",
+     "料金プラン",
+     "SIMカード",
+     "最新型"
+    ],
+    "lines": [
+     {
+      "ja": "旅行の写真をSNSに投稿しました。",
+      "kana": "りょこうのしゃしんをSNSにとうこうしました。",
+      "zh": "把旅行照片发到了社交网络上。",
+      "en": "I posted my travel photos on social media.",
+      "es": "Publiqué las fotos del viaje en las redes."
+     },
+     {
+      "ja": "この店はQRコードで払えます。",
+      "kana": "このみせはQRコードではらえます。",
+      "zh": "这家店可以扫二维码付款。",
+      "en": "You can pay by QR code at this shop.",
+      "es": "En esta tienda se puede pagar con código QR."
+     },
+     {
+      "ja": "授業はオンラインです。",
+      "kana": "じゅぎょうはオンラインです。",
+      "zh": "课是线上的。",
+      "en": "Classes are online.",
+      "es": "Las clases son en línea."
+     },
+     {
+      "ja": "エラーが出て、アプリが使えません。",
+      "kana": "エラーがでて、アプリがつかえません。",
+      "zh": "出错了，应用用不了。",
+      "en": "There's an error and the app won't work.",
+      "es": "Sale un error y no puedo usar la aplicación."
+     },
+     {
+      "ja": "スマホの容量がいっぱいです。",
+      "kana": "スマホのようりょうがいっぱいです。",
+      "zh": "手机容量满了。",
+      "en": "My phone's storage is full.",
+      "es": "El móvil tiene la memoria llena."
+     },
+     {
+      "ja": "この機械の操作は簡単です。",
+      "kana": "このきかいのそうさはかんたんです。",
+      "zh": "这台机器操作很简单。",
+      "en": "This machine is easy to operate.",
+      "es": "Esta máquina es fácil de usar."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "fun",
+  "color": "sky",
+  "name": {
+   "zh": "⑭ 兴趣与旅行",
+   "en": "⑭ Hobbies and travel",
+   "es": "⑭ Aficiones y viajes"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "旅行和住酒店",
+     "en": "Travel and staying at hotels",
+     "es": "Viajar y alojarse en hoteles"
+    },
+    "ladder": [],
+    "words": [
+     "趣味",
+     "遊び",
+     "観光",
+     "旅",
+     "海外旅行",
+     "日帰り",
+     "一泊",
+     "宿泊",
+     "チェックイン",
+     "チェックアウト",
+     "フロント",
+     "シングル",
+     "ダブル",
+     "ツイン",
+     "朝食付き",
+     "空室",
+     "満室",
+     "キャンセル",
+     "ツアー",
+     "ガイド"
+    ],
+    "lines": [
+     {
+      "ja": "私の趣味は旅行です。",
+      "kana": "わたしのしゅみはりょこうです。",
+      "zh": "我的爱好是旅行。",
+      "en": "My hobby is travelling.",
+      "es": "Mi afición es viajar."
+     },
+     {
+      "ja": "京都へ日帰りで行きました。",
+      "kana": "きょうとへひがえりでいきました。",
+      "zh": "当天来回去了京都。",
+      "en": "I went to Kyoto on a day trip.",
+      "es": "Fui a Kioto en una excursión de un día."
+     },
+     {
+      "ja": "チェックインは何時からですか？",
+      "kana": "チェックインはなんじからですか？",
+      "zh": "几点可以入住？",
+      "en": "What time is check-in?",
+      "es": "¿A partir de qué hora es el check-in?"
+     },
+     {
+      "ja": "朝食付きのツインをお願いします。",
+      "kana": "ちょうしょくつきのツインをおねがいします。",
+      "zh": "请给我含早餐的双床房。",
+      "en": "A twin room with breakfast, please.",
+      "es": "Una habitación doble con desayuno, por favor."
+     },
+     {
+      "ja": "今日は満室です。",
+      "kana": "きょうはまんしつです。",
+      "zh": "今天满房了。",
+      "en": "We're fully booked today.",
+      "es": "Hoy está completo."
+     },
+     {
+      "ja": "予約をキャンセルしたいです。",
+      "kana": "よやくをキャンセルしたいです。",
+      "zh": "我想取消预约。",
+      "en": "I'd like to cancel my reservation.",
+      "es": "Quiero cancelar la reserva."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "门票、活动和节目",
+     "en": "Tickets, events and shows",
+     "es": "Entradas, eventos y programas"
+    },
+    "ladder": [],
+    "words": [
+     "ガイドブック",
+     "入場料",
+     "入場券",
+     "チケット",
+     "記念",
+     "記念写真",
+     "撮影",
+     "撮影禁止",
+     "露天風呂",
+     "祭り",
+     "花火",
+     "イベント",
+     "コンサート",
+     "ライブ",
+     "ドラマ",
+     "アニメ",
+     "番組",
+     "ニュース",
+     "ゲーム",
+     "曲"
+    ],
+    "lines": [
+     {
+      "ja": "入場料はいくらですか？",
+      "kana": "にゅうじょうりょうはいくらですか？",
+      "zh": "门票多少钱？",
+      "en": "How much is admission?",
+      "es": "¿Cuánto cuesta la entrada?"
+     },
+     {
+      "ja": "ここは撮影禁止です。",
+      "kana": "ここはさつえいきんしです。",
+      "zh": "这里禁止拍照。",
+      "en": "Photography isn't allowed here.",
+      "es": "Aquí no se pueden hacer fotos."
+     },
+     {
+      "ja": "夏祭りで花火を見ました。",
+      "kana": "なつまつりではなびをみました。",
+      "zh": "在夏日祭看了烟花。",
+      "en": "I watched fireworks at the summer festival.",
+      "es": "Vi fuegos artificiales en el festival de verano."
+     },
+     {
+      "ja": "来月、好きな歌手のコンサートに行きます。",
+      "kana": "らいげつ、すきなかしゅのコンサートにいきます。",
+      "zh": "下个月去喜欢的歌手的演唱会。",
+      "en": "Next month I'm going to my favourite singer's concert.",
+      "es": "El mes que viene voy al concierto de mi cantante favorito."
+     },
+     {
+      "ja": "日本のアニメで日本語を勉強しました。",
+      "kana": "にほんのアニメでにほんごをべんきょうしました。",
+      "zh": "我通过日本动画学了日语。",
+      "en": "I learned Japanese from anime.",
+      "es": "Aprendí japonés con el anime."
+     },
+     {
+      "ja": "毎晩ニュースを見ます。",
+      "kana": "まいばんニュースをみます。",
+      "zh": "我每天晚上看新闻。",
+      "en": "I watch the news every evening.",
+      "es": "Veo las noticias todas las noches."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "音乐、艺术和运动比赛",
+     "en": "Music, art and sports",
+     "es": "Música, arte y deportes"
+    },
+    "ladder": [],
+    "words": [
+     "カラオケ",
+     "ダンス",
+     "ピアノ",
+     "ギター",
+     "楽器",
+     "絵画",
+     "芸術",
+     "作品",
+     "展覧会",
+     "運動",
+     "試合",
+     "選手",
+     "野球",
+     "バスケットボール",
+     "バレーボール",
+     "卓球",
+     "水泳",
+     "柔道",
+     "相撲",
+     "マラソン"
+    ],
+    "lines": [
+     {
+      "ja": "友達とカラオケに行きましょう。",
+      "kana": "ともだちとカラオケにいきましょう。",
+      "zh": "和朋友去唱卡拉 OK 吧。",
+      "en": "Let's go to karaoke with our friends.",
+      "es": "Vamos al karaoke con los amigos."
+     },
+     {
+      "ja": "子どものとき、ピアノを習っていました。",
+      "kana": "こどものとき、ピアノをならっていました。",
+      "zh": "小时候学过钢琴。",
+      "en": "I took piano lessons as a child.",
+      "es": "De pequeño daba clases de piano."
+     },
+     {
+      "ja": "週末、美術館で展覧会を見ました。",
+      "kana": "しゅうまつ、びじゅつかんでてんらんかいをみました。",
+      "zh": "周末在美术馆看了展览。",
+      "en": "I saw an exhibition at the art museum at the weekend.",
+      "es": "El fin de semana vi una exposición en el museo de arte."
+     },
+     {
+      "ja": "毎日少し運動しています。",
+      "kana": "まいにちすこしうんどうしています。",
+      "zh": "我每天做一点运动。",
+      "en": "I exercise a little every day.",
+      "es": "Hago un poco de ejercicio cada día."
+     },
+     {
+      "ja": "野球の試合を見に行きました。",
+      "kana": "やきゅうのしあいをみにいきました。",
+      "zh": "去看了棒球比赛。",
+      "en": "I went to see a baseball game.",
+      "es": "Fui a ver un partido de béisbol."
+     },
+     {
+      "ja": "東京で相撲を見たいです。",
+      "kana": "とうきょうですもうをみたいです。",
+      "zh": "我想在东京看相扑。",
+      "en": "I want to see sumo in Tokyo.",
+      "es": "Quiero ver sumo en Tokio."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "户外活动和休闲",
+     "en": "Outdoor activities and free time",
+     "es": "Actividades al aire libre y tiempo libre"
+    },
+    "ladder": [],
+    "words": [
+     "ジョギング",
+     "ヨガ",
+     "スキー",
+     "登山",
+     "ハイキング",
+     "キャンプ",
+     "釣り",
+     "ドライブ",
+     "散歩",
+     "デート",
+     "休憩",
+     "昼寝",
+     "思い出",
+     "優勝",
+     "応援",
+     "ルール",
+     "ファン",
+     "人気者",
+     "俳優",
+     "作家"
+    ],
+    "lines": [
+     {
+      "ja": "毎朝、公園でジョギングをしています。",
+      "kana": "まいあさ、こうえんでジョギングをしています。",
+      "zh": "每天早上在公园慢跑。",
+      "en": "I jog in the park every morning.",
+      "es": "Hago footing en el parque todas las mañanas."
+     },
+     {
+      "ja": "冬は北海道でスキーをします。",
+      "kana": "ふゆはほっかいどうでスキーをします。",
+      "zh": "冬天在北海道滑雪。",
+      "en": "In winter I ski in Hokkaido.",
+      "es": "En invierno esquío en Hokkaido."
+     },
+     {
+      "ja": "夏休みに家族とキャンプに行きました。",
+      "kana": "なつやすみにかぞくとキャンプにいきました。",
+      "zh": "暑假和家人去露营了。",
+      "en": "I went camping with my family in the summer holidays.",
+      "es": "En vacaciones de verano fui de acampada con mi familia."
+     },
+     {
+      "ja": "少し休憩しましょう。",
+      "kana": "すこしきゅうけいしましょう。",
+      "zh": "休息一会儿吧。",
+      "en": "Let's take a short break.",
+      "es": "Hagamos un pequeño descanso."
+     },
+     {
+      "ja": "日本旅行はいい思い出になりました。",
+      "kana": "にほんりょこうはいいおもいでになりました。",
+      "zh": "日本旅行成了美好的回忆。",
+      "en": "The trip to Japan became a great memory.",
+      "es": "El viaje a Japón se convirtió en un buen recuerdo."
+     },
+     {
+      "ja": "好きなチームを応援しています。",
+      "kana": "すきなチームをおうえんしています。",
+      "zh": "我在给喜欢的队伍加油。",
+      "en": "I'm cheering for my favourite team.",
+      "es": "Animo a mi equipo favorito."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "传统文化和天气",
+     "en": "Traditional culture and the weather",
+     "es": "Cultura tradicional y el tiempo"
+    },
+    "ladder": [],
+    "words": [
+     "監督",
+     "主人公",
+     "物語",
+     "冗談",
+     "茶道",
+     "生け花",
+     "書道",
+     "折り紙",
+     "将棋",
+     "占い",
+     "宝くじ",
+     "天気予報",
+     "晴れ",
+     "曇り",
+     "雨",
+     "風",
+     "台風",
+     "雷",
+     "嵐",
+     "霧"
+    ],
+    "lines": [
+     {
+      "ja": "この映画の監督は有名です。",
+      "kana": "このえいがのかんとくはゆうめいです。",
+      "zh": "这部电影的导演很有名。",
+      "en": "The director of this film is famous.",
+      "es": "El director de esta película es famoso."
+     },
+     {
+      "ja": "冗談ですよ。",
+      "kana": "じょうだんですよ。",
+      "zh": "开玩笑的啦。",
+      "en": "I'm only joking.",
+      "es": "Es broma."
+     },
+     {
+      "ja": "京都で茶道を体験しました。",
+      "kana": "きょうとでさどうをたいけんしました。",
+      "zh": "在京都体验了茶道。",
+      "en": "I tried a tea ceremony in Kyoto.",
+      "es": "Probé la ceremonia del té en Kioto."
+     },
+     {
+      "ja": "天気予報によると、明日は雨です。",
+      "kana": "てんきよほうによると、あしたはあめです。",
+      "zh": "天气预报说明天下雨。",
+      "en": "According to the forecast, it will rain tomorrow.",
+      "es": "Según el pronóstico, mañana lloverá."
+     },
+     {
+      "ja": "今日は晴れのち曇りです。",
+      "kana": "きょうははれのちくもりです。",
+      "zh": "今天晴转阴。",
+      "en": "Today will be sunny, then cloudy.",
+      "es": "Hoy estará soleado y luego nublado."
+     },
+     {
+      "ja": "台風が来るので、気をつけてください。",
+      "kana": "たいふうがくるので、きをつけてください。",
+      "zh": "台风要来了，请注意安全。",
+      "en": "A typhoon is coming, so please be careful.",
+      "es": "Viene un tifón, así que tened cuidado."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "雨季、气温和天空",
+     "en": "The rainy season, temperature and the sky",
+     "es": "La temporada de lluvias, la temperatura y el cielo"
+    },
+    "ladder": [],
+    "words": [
+     "虹",
+     "大雨",
+     "梅雨",
+     "夕立",
+     "気温",
+     "温度",
+     "湿度",
+     "気候",
+     "蒸し暑い",
+     "雲",
+     "太陽",
+     "星",
+     "宇宙",
+     "地球",
+     "光",
+     "影",
+     "空気",
+     "火",
+     "煙",
+     "土"
+    ],
+    "lines": [
+     {
+      "ja": "雨の後に虹が出ました。",
+      "kana": "あめのあとににじがでました。",
+      "zh": "雨后出了彩虹。",
+      "en": "A rainbow came out after the rain.",
+      "es": "Salió un arcoíris después de la lluvia."
+     },
+     {
+      "ja": "六月は梅雨で、毎日雨です。",
+      "kana": "ろくがつはつゆで、まいにちあめです。",
+      "zh": "六月是梅雨季，天天下雨。",
+      "en": "June is the rainy season, so it rains every day.",
+      "es": "Junio es la temporada de lluvias y llueve todos los días."
+     },
+     {
+      "ja": "日本の夏は蒸し暑いです。",
+      "kana": "にほんのなつはむしあついです。",
+      "zh": "日本的夏天很闷热。",
+      "en": "Japanese summers are hot and humid.",
+      "es": "Los veranos en Japón son húmedos y calurosos."
+     },
+     {
+      "ja": "今日の気温は三十五度です。",
+      "kana": "きょうのきおんはさんじゅうごどです。",
+      "zh": "今天气温三十五度。",
+      "en": "Today's temperature is 35 degrees.",
+      "es": "Hoy estamos a 35 grados."
+     },
+     {
+      "ja": "夜、空に星がたくさん見えました。",
+      "kana": "よる、そらにほしがたくさんみえました。",
+      "zh": "晚上天空能看到很多星星。",
+      "en": "At night I could see lots of stars in the sky.",
+      "es": "Por la noche se veían muchas estrellas."
+     },
+     {
+      "ja": "山の空気はきれいです。",
+      "kana": "やまのくうきはきれいです。",
+      "zh": "山里的空气很清新。",
+      "en": "The mountain air is clean.",
+      "es": "El aire de la montaña es limpio."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "植物和赏花",
+     "en": "Plants and flower viewing",
+     "es": "Plantas y contemplar flores"
+    },
+    "ladder": [],
+    "words": [
+     "砂",
+     "波",
+     "自然",
+     "環境",
+     "植物",
+     "木",
+     "葉",
+     "根",
+     "種",
+     "実",
+     "桜",
+     "松",
+     "竹",
+     "紅葉",
+     "花見",
+     "豚",
+     "羊",
+     "鶏",
+     "猿",
+     "熊"
+    ],
+    "lines": [
+     {
+      "ja": "自然を大切にしましょう。",
+      "kana": "しぜんをたいせつにしましょう。",
+      "zh": "爱护大自然吧。",
+      "en": "Let's take care of nature.",
+      "es": "Cuidemos la naturaleza."
+     },
+     {
+      "ja": "春になると、桜が咲きます。",
+      "kana": "はるになると、さくらがさきます。",
+      "zh": "一到春天，樱花就开了。",
+      "en": "When spring comes, the cherry blossoms bloom.",
+      "es": "Cuando llega la primavera, florecen los cerezos."
+     },
+     {
+      "ja": "週末、友達と花見をしました。",
+      "kana": "しゅうまつ、ともだちとはなみをしました。",
+      "zh": "周末和朋友赏了樱花。",
+      "en": "I went cherry-blossom viewing with friends at the weekend.",
+      "es": "El fin de semana fui a ver los cerezos con amigos."
+     },
+     {
+      "ja": "秋の紅葉はとてもきれいです。",
+      "kana": "あきのこうようはとてもきれいです。",
+      "zh": "秋天的红叶很美。",
+      "en": "The autumn leaves are very beautiful.",
+      "es": "Las hojas de otoño son preciosas."
+     },
+     {
+      "ja": "庭に木を植えました。",
+      "kana": "にわにきをうえました。",
+      "zh": "在院子里种了树。",
+      "en": "I planted a tree in the garden.",
+      "es": "Planté un árbol en el jardín."
+     },
+     {
+      "ja": "奈良には鹿がたくさんいます。",
+      "kana": "ならにはしかがたくさんいます。",
+      "zh": "奈良有很多鹿。",
+      "en": "There are lots of deer in Nara.",
+      "es": "En Nara hay muchos ciervos."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "动物和宠物",
+     "en": "Animals and pets",
+     "es": "Animales y mascotas"
+    },
+    "ladder": [],
+    "words": [
+     "鹿",
+     "狐",
+     "うさぎ",
+     "ねずみ",
+     "象",
+     "ライオン",
+     "虎",
+     "パンダ",
+     "蛇",
+     "かえる",
+     "亀",
+     "虫",
+     "蚊",
+     "蜂",
+     "蝶",
+     "ゴキブリ",
+     "くも",
+     "ペット",
+     "鳴く",
+     "咲く"
+    ],
+    "lines": [
+     {
+      "ja": "動物園でパンダを見ました。",
+      "kana": "どうぶつえんでパンダをみました。",
+      "zh": "在动物园看了熊猫。",
+      "en": "I saw pandas at the zoo.",
+      "es": "Vi pandas en el zoo."
+     },
+     {
+      "ja": "子どものころ、うさぎを飼っていました。",
+      "kana": "こどものころ、うさぎをかっていました。",
+      "zh": "小时候养过兔子。",
+      "en": "I had a rabbit when I was a child.",
+      "es": "De pequeño tenía un conejo."
+     },
+     {
+      "ja": "夏は虫が多いです。",
+      "kana": "なつはむしがおおいです。",
+      "zh": "夏天虫子很多。",
+      "en": "There are lots of insects in summer.",
+      "es": "En verano hay muchos insectos."
+     },
+     {
+      "ja": "部屋にゴキブリがいます！",
+      "kana": "へやにゴキブリがいます！",
+      "zh": "房间里有蟑螂！",
+      "en": "There's a cockroach in the room!",
+      "es": "¡Hay una cucaracha en la habitación!"
+     },
+     {
+      "ja": "ペットを飼っていますか？",
+      "kana": "ペットをかっていますか？",
+      "zh": "你养宠物吗？",
+      "en": "Do you have a pet?",
+      "es": "¿Tienes mascota?"
+     },
+     {
+      "ja": "庭で鳥が鳴いています。",
+      "kana": "にわでとりがないています。",
+      "zh": "院子里鸟在叫。",
+      "en": "Birds are singing in the garden.",
+      "es": "Los pájaros cantan en el jardín."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "季节变化、灾害和材料",
+     "en": "Seasons, disasters and materials",
+     "es": "Estaciones, desastres y materiales"
+    },
+    "ladder": [],
+    "words": [
+     "枯れる",
+     "散る",
+     "暑さ",
+     "寒さ",
+     "災害",
+     "津波",
+     "洪水",
+     "警報",
+     "注意報",
+     "エネルギー",
+     "資源",
+     "ガラス",
+     "金属",
+     "鉄",
+     "銀",
+     "プラスチック"
+    ],
+    "lines": [
+     {
+      "ja": "花が枯れてしまいました。",
+      "kana": "はながかれてしまいました。",
+      "zh": "花枯了。",
+      "en": "The flowers have withered.",
+      "es": "Las flores se han marchitado."
+     },
+     {
+      "ja": "今年の夏の暑さは大変です。",
+      "kana": "ことしのなつのあつさはたいへんです。",
+      "zh": "今年夏天热得厉害。",
+      "en": "The heat this summer is terrible.",
+      "es": "El calor de este verano es terrible."
+     },
+     {
+      "ja": "地震のあとは津波に注意してください。",
+      "kana": "じしんのあとはつなみにちゅういしてください。",
+      "zh": "地震后请注意海啸。",
+      "en": "After an earthquake, watch out for tsunamis.",
+      "es": "Después de un terremoto, cuidado con los tsunamis."
+     },
+     {
+      "ja": "大雨の警報が出ています。",
+      "kana": "おおあめのけいほうがでています。",
+      "zh": "发布了大雨警报。",
+      "en": "There's a heavy rain warning.",
+      "es": "Hay una alerta por lluvias fuertes."
+     },
+     {
+      "ja": "エネルギーを節約しましょう。",
+      "kana": "エネルギーをせつやくしましょう。",
+      "zh": "节约能源吧。",
+      "en": "Let's save energy.",
+      "es": "Ahorremos energía."
+     },
+     {
+      "ja": "このコップはガラスです。",
+      "kana": "このコップはガラスです。",
+      "zh": "这个杯子是玻璃的。",
+      "en": "This cup is made of glass.",
+      "es": "Este vaso es de cristal."
+     }
+    ]
+   }
+  ]
  }
 ];

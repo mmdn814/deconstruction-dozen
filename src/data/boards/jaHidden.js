@@ -193,6 +193,36 @@ export const JA_HIDDEN = {
       A(`わかりました。お${R('大事', 'だいじ')}に。`, L('知道了，请保重。', 'Understood. Take care.', 'Entendido. Que se mejore.')),
       ME(`よろしくお${R('願', 'ねが')}いいたします。`, L('拜托了。', 'Thank you, I appreciate it.', 'Se lo agradezco.'), ['いただきます。', 'おかえりなさい。'])
     ]
+  },
+  123: {
+    id: 'ja-h13',
+    type: 'write',
+    emoji: '📚',
+    title: L('隐藏题 ⑬：我为什么学日语', 'Hidden challenge ⑬: Why I learn Japanese', 'Reto oculto ⑬: Por qué aprendo japonés'),
+    intro: L('说说你学日语的原因和方法。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的理由，让 AI 批改。', 'Say why and how you learn Japanese. First build 3 sentences; with an API key you can also write your own reasons and get AI feedback.', 'Explica por qué y cómo aprendes japonés. Primero forma 3 frases; con una clave de API también puedes escribir tus motivos y recibir correcciones de la IA.'),
+    task: L('写 3–4 句话：你为什么学日语、怎么学、以后想做什么。', 'Write 3–4 sentences: why you learn Japanese, how you study, and what you want to do later.', 'Escribe 3–4 frases: por qué aprendes japonés, cómo estudias y qué quieres hacer después.'),
+    items: [
+      { mean: L('我喜欢日本的动画。', 'I like Japanese anime.', 'Me gusta el anime japonés.'), tiles: [R('私', 'わたし'), 'は', R('日本', 'にほん'), 'の', 'アニメ', 'が', `${R('好', 'す')}きです。`], extra: ['を', 'に'] },
+      { mean: L('我每天学习三十分钟日语。', 'I study Japanese for thirty minutes every day.', 'Estudio japonés treinta minutos al día.'), tiles: [R('私', 'わたし'), 'は', R('毎日', 'まいにち'), R('三十分', 'さんじゅっぷん'), R('日本語', 'にほんご'), 'を', `${R('勉強', 'べんきょう')}します。`], extra: ['に', `${R('勉強', 'べんきょう')}しますか？`] },
+      { mean: L('我明年想在日本工作。', 'I want to work in Japan next year.', 'El año que viene quiero trabajar en Japón.'), tiles: [R('私', 'わたし'), 'は', `${R('来年', 'らいねん')}、`, R('日本', 'にほん'), 'で', `${R('働', 'はたら')}きたいです。`], extra: ['に', `${R('働', 'はたら')}くたいです。`] }
+    ]
+  },
+  133: {
+    id: 'ja-h14',
+    type: 'dialog',
+    emoji: '🏨',
+    title: L('隐藏题 ⑭：酒店入住', 'Hidden challenge ⑭: Checking in at a hotel', 'Reto oculto ⑭: Registrarse en el hotel'),
+    intro: L('旅行时你到了酒店前台。先听一遍，再选出你该说的话。', 'On a trip, you arrive at the hotel front desk. Listen first, then choose what to say.', 'De viaje, llegas a la recepción del hotel. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A('いらっしゃいませ。', L('欢迎光临。', 'Welcome.', 'Bienvenido.')),
+      ME(`チェックインをお${R('願', 'ねが')}いします。${R('予約', 'よやく')}したリーです。`, L('我要办入住。我是预约了的李。', "I'd like to check in. I'm Li; I have a reservation.", 'Quiero registrarme. Soy Li, tengo una reserva.'), [`チェックインがお${R('願', 'ねが')}いします。${R('予約', 'よやく')}したリーです。`, `チェックアウトをお${R('願', 'ねが')}いします。${R('予約', 'よやく')}しますリーです。`]),
+      A(`リー${R('様', 'さま')}ですね。${R('二泊', 'にはく')}、ツインのお${R('部屋', 'へや')}ですね。`, L('李先生/女士对吧。两晚，双床房。', 'Mr or Ms Li, yes. Two nights in a twin room.', 'Sr. o Sra. Li, ¿verdad? Dos noches en habitación doble.')),
+      ME(`はい、そうです。${R('朝食', 'ちょうしょく')}は${R('何時', 'なんじ')}からですか？`, L('对。早餐几点开始？', "That's right. What time is breakfast from?", 'Sí. ¿A qué hora empieza el desayuno?'), [`はい、そうです。${R('朝食', 'ちょうしょく')}を${R('何時', 'なんじ')}からですか？`, `いいえ、そうです。${R('朝食', 'ちょうしょく')}は${R('何時', 'なんじ')}からですか？`]),
+      A(`${R('七時', 'しちじ')}から${R('十時', 'じゅうじ')}までです。`, L('七点到十点。', 'From seven to ten.', 'De siete a diez.')),
+      ME(`Wi-Fiのパスワードを${R('教', 'おし')}えてください。`, L('请告诉我无线网密码。', 'Could you tell me the Wi-Fi password?', '¿Me dice la contraseña del wifi?'), [`Wi-Fiのパスワードが${R('教', 'おし')}えてください。`, `Wi-Fiのパスワードを${R('教', 'おし')}えましたください。`]),
+      A('こちらです。ごゆっくりどうぞ。', L('在这里。请好好休息。', 'Here it is. Enjoy your stay.', 'Aquí tiene. Que disfrute de su estancia.')),
+      ME('ありがとうございます。', L('谢谢。', 'Thank you.', 'Gracias.'), ['いただきます。', `お${R('待', 'ま')}たせしました。`])
+    ]
   }
 };
 
