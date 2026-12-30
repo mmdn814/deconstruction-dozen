@@ -11,6 +11,8 @@ import asyncio, json, os, ssl, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICES = {'a': 'ja-JP-KeitaNeural', 'me': 'ja-JP-NanamiNeural'}
+# 英语：对方 Andrew（男声），我和主题格句子 Ava（和英语其他录音同一个声音）
+VOICES_EN = {'a': 'en-US-AndrewMultilingualNeural', 'me': 'en-US-AvaMultilingualNeural'}
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 CA = os.environ.get('SSL_CERT_FILE') or ('/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
 if CA:
@@ -36,7 +38,8 @@ async def main():
         tmp = out + '.raw.mp3'
         for attempt in range(5):
             try:
-                await edge_tts.Communicate(r['say'], VOICES[r['who']], proxy=PROXY).save(tmp)
+                voice = (VOICES_EN if r.get('lang') == 'en' else VOICES)[r['who']]
+                await edge_tts.Communicate(r['say'], voice, proxy=PROXY).save(tmp)
                 if os.path.getsize(tmp) > 500:
                     break
             except Exception:

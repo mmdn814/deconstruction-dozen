@@ -317,4 +317,4 @@ export const JA_HIDDEN = {
 };
 
 /** 对话句的录音地址 */
-export const hiddenAudio = (id, i) => `/audio/hidden/ja/${id}_${i}.mp3`;
+export const hiddenAudio = (id, i, lang = 'ja') => `/audio/hidden/${lang}/${id}_${i}.mp3`;

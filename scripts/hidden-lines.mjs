@@ -2,6 +2,8 @@
 import { JA_HIDDEN } from '../src/data/boards/jaHidden.js';
 import { rubyReading } from '../src/data/boards/skeletons.js';
 import { PART2_CHAPTERS } from '../src/data/boards/ja2Themes.js';
+import { EN_HIDDEN } from '../src/data/boards/enZhHidden.js';
+import { EN_PART2_CHAPTERS } from '../src/data/boards/enZhThemes.js';
 import { skeletonSlug } from '../src/lib/skeletonAudio.js';
 
 const rows = [];
@@ -10,4 +12,9 @@ Object.values(JA_HIDDEN)
   .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/ja/${c.id}_${i}.mp3`, who: l.who, say: rubyReading(l.ja) })));
 // 主题格的句子：用整句的假名读（汉字不会读错）
 PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/ja/${skeletonSlug(l.ja)}.mp3`, who: 'me', say: l.kana }))));
+// 英语（中文母语版）：隐藏题对话和主题格句子
+Object.values(EN_HIDDEN)
+  .filter((c) => c.type === 'dialog')
+  .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/en/${c.id}_${i}.mp3`, who: l.who, say: l.ja, lang: 'en' })));
+EN_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/en/${skeletonSlug(l.en)}.mp3`, who: 'me', say: l.en, lang: 'en' }))));
 console.log(JSON.stringify(rows, null, 1));

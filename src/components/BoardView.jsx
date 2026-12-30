@@ -1062,7 +1062,7 @@ const DialogLine = ({ line, native, url, showMean = true, active = false }) => (
 const HiddenDialog = ({ ch, native, onDone, onExit }) => {
   const { t } = useI18n();
   const seq = useSequence();
-  const urls = ch.lines.map((_, i) => hiddenAudio(ch.id, i));
+  const urls = ch.lines.map((_, i) => hiddenAudio(ch.id, i, ch.lang));
   const mine = ch.lines.map((l, i) => (l.who === 'me' ? i : -1)).filter((i) => i >= 0);
   const [phase, setPhase] = useState('listen'); // listen | quiz | done
   const [playing, setPlaying] = useState(-1);
@@ -1204,7 +1204,7 @@ const TileSentence = ({ item, native, onDone }) => {
       ) : (
         <div className="flex items-center justify-between gap-2">
           <span className={`text-sm font-bold ${state === 'right' ? 'text-emerald-700' : 'text-rose-600'}`}>
-            {state === 'right' ? t('game.correct') : t('board.answerWas', { a: stripRuby(item.tiles.join('')) })}
+            {state === 'right' ? t('game.correct') : t('board.answerWas', { a: stripRuby(item.tiles.join(item.spaced ? ' ' : '')) })}
           </span>
           <button type="button" onClick={() => onDone(state === 'right')} className={`${btn} bg-slate-900 text-white`} data-tiles-next>
             {t('game.next')}
@@ -1236,8 +1236,10 @@ const HiddenWrite = ({ ch, native, onDone, onExit }) => {
     setBusy(true);
     const nativeName = getNative(native)?.aiName || 'Chinese';
     const raw = await callAI(
-      `Task for the learner: ${localized(ch.task, 'en')}\nThe learner is a beginner who has learned only simple polite Japanese (です / ます forms).\nLearner's Japanese text:\n${draft}\n\nCheck it. Point out grammar, particle and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`,
-      `You are a kind Japanese teacher. Reply in JSON only.`,
+      ch.lang === 'en'
+        ? `Task for the learner: ${localized(ch.task, 'zh')}\nThe learner is a beginner learning English.\nLearner's English text:\n${draft}\n\nCheck it. Point out grammar and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`
+        : `Task for the learner: ${localized(ch.task, 'en')}\nThe learner is a beginner who has learned only simple polite Japanese (です / ます forms).\nLearner's Japanese text:\n${draft}\n\nCheck it. Point out grammar, particle and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`,
+      `You are a kind ${ch.lang === 'en' ? 'English' : 'Japanese'} teacher. Reply in JSON only.`,
       { type: 'OBJECT', properties: { feedback: { type: 'STRING' }, better: { type: 'STRING' } } }
     );
     setReview(parseAiJson(raw) || { feedback: t('hidden.aiError') });
@@ -1337,6 +1339,12 @@ export const BoardView = ({ board, study, setStudy, native, onCheckin, onPostcar
     []
   );
   // 棋盘改版（加了格子）：把旧进度搬到新位置，只做一次
+  // 新棋盘第一次打开：从旧棋盘（board.migrateFrom）搬进度
+  useEffect(() => {
+    const old = board.migrateFrom && !study.boards?.[board.id] && study.boards?.[board.migrateFrom];
+    if (old) setStudy((s) => ({ ...s, boards: { ...(s.boards || {}), [board.id]: migrateBoard(old, board) } }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [board.id]);
   useEffect(() => {
     if (!board.version || (bs.v || 1) >= board.version) return;
     saveBoard((b) => migrateBoard(b, board));

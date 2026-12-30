@@ -1,0 +1,65 @@
+// 英语飞行棋（中文母语版）的隐藏题：一个大关的格子全部过关后出现，选做，做完得一张特别明信片。
+// 对话题：先听整段，再一句一句选出「我」该说的话。录音：对方 en-US-AndrewMultilingualNeural，我 en-US-AvaMultilingualNeural（scripts/hidden-audio.py）。
+// 写作题：看意思拼句子；设置了 API Key 还可以自己写，AI 批改。键是大关的第一格（zone.from）。
+// 为了和日语共用同一套界面，句子放在 ja 字段（这里是英语），意思只写中文。
+const Z = (zh) => ({ zh });
+const A = (ja, zh) => ({ who: 'a', ja, mean: Z(zh) });
+const ME = (ja, zh, wrong) => ({ who: 'me', ja, mean: Z(zh), wrong });
+const W = (zh, tiles, extra) => ({ mean: Z(zh), tiles, extra, spaced: true });
+
+const dialog = (id, emoji, title, intro, lines) => ({ id, lang: 'en', type: 'dialog', emoji, title: Z(title), intro: Z(intro), lines });
+const write = (id, emoji, title, intro, task, items) => ({ id, lang: 'en', type: 'write', emoji, title: Z(title), intro: Z(intro), task: Z(task), items });
+
+export const EN_PART1_HIDDEN = {
+  1: dialog('en-h1', '👋', '隐藏题 ①：初次见面', '你第一次见到汤姆。先听一遍整段对话，再一句一句选出你该说的话。', [
+    A('Hi! I\'m Tom.', '你好！我是汤姆。'),
+    ME('Hi, I\'m Li. Nice to meet you.', '你好，我是李。很高兴认识你。', ['Hi, I Li. Nice to meet you.', 'Hi, I\'m Li. Nice meet you.']),
+    A('Nice to meet you too. Where are you from?', '我也很高兴认识你。你是哪里人？'),
+    ME('I\'m from China.', '我来自中国。', ['I from China.', 'I\'m come from China.']),
+    A('Welcome! How are you today?', '欢迎！你今天好吗？'),
+    ME('I\'m fine, thank you.', '我很好，谢谢。', ['I\'m fine, thanks you.', 'I fine, thank you.'])
+  ]),
+  12: write('en-h2', '✍️', '隐藏题 ②：写自我介绍', '用学过的 be 动词句介绍自己。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的介绍，让 AI 批改。', '用英语写 3 句话介绍自己：你是谁、做什么工作、一样你的东西。', [
+    W('我是学生。', ['I', 'am', 'a', 'student.'], ['is', 'an']),
+    W('我的老师很亲切。', ['My', 'teacher', 'is', 'kind.'], ['are', 'me']),
+    W('这是我的包。', ['This', 'is', 'my', 'bag.'], ['me', 'are'])
+  ]),
+  25: dialog('en-h3', '☕', '隐藏题 ③：在咖啡店', '你在咖啡店点咖啡。先听一遍，再选出你该说的话。', [
+    A('Hi, what can I get for you?', '你好，要点什么？'),
+    ME('Can I have a coffee, please?', '请给我一杯咖啡。', ['Can I has a coffee, please?', 'Can I have coffee a, please?']),
+    A('Sure. Do you want milk?', '好的。要加牛奶吗？'),
+    ME('Yes, please. Can I pay by card?', '要，谢谢。可以刷卡吗？', ['Yes, please. Can I pays by card?', 'Yes, please. I can pay by card?']),
+    A('Of course. That\'s three dollars.', '当然。一共三美元。'),
+    ME('Here you are. Thank you!', '给你。谢谢！', ['Here are you. Thank you!', 'Here you is. Thank you!'])
+  ]),
+  35: write('en-h4', '🗓️', '隐藏题 ④：昨天、今天、明天', '用学过的时态说说昨天、今天和明天。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的，让 AI 批改。', '用英语写 3 句话：昨天做了什么、现在在做什么、明天打算做什么。', [
+    W('我昨天去了公园。', ['I', 'went', 'to', 'the', 'park', 'yesterday.'], ['go', 'goed']),
+    W('我现在在学英语。', ['I', 'am', 'studying', 'English', 'now.'], ['study', 'is']),
+    W('我明天要去见朋友。', ['I\'m', 'going', 'to', 'meet', 'a', 'friend', 'tomorrow.'], ['meeting', 'will'])
+  ])
+};
+
+export const EN_PART2_HIDDEN = {
+  43: dialog('en-h5', '🍽️', '隐藏题 ⑤：在餐厅点菜', '你和朋友去餐厅吃晚饭。先听一遍，再选出你该说的话。', [
+    A('Good evening. Do you have a reservation?', '晚上好，您有预订吗？'),
+    ME('Yes, a table for two under Li.', '有，两个人，名字是李。', ['Yes, a table for two on Li.', 'Yes, two table for Li.']),
+    A('This way, please. Are you ready to order?', '这边请。可以点菜了吗？'),
+    ME("I'd like the steak, medium, please.", '我要牛排，五分熟。', ["I'd like steak the, medium, please.", "I'd liking the steak, medium, please."]),
+    A('Anything to drink?', '要喝点什么吗？'),
+    ME('A glass of red wine, please.', '请给我一杯红酒。', ['A glass red wine, please.', 'A glasses of red wine, please.']),
+    A("Here's your bill.", '这是您的账单。'),
+    ME('Thank you. Keep the change.', '谢谢，不用找零了。', ['Thank you. Keep the changes.', 'Thank you. Keeping the change.'])
+  ]),
+  53: dialog('en-h6', '👕', '隐藏题 ⑥：买衣服', '你在服装店看中一件夹克。先听一遍，再选出你该说的话。', [
+    A('Hi, can I help you?', '你好，需要帮忙吗？'),
+    ME('Yes, can I try this jacket on?', '要，我可以试穿这件夹克吗？', ['Yes, can I try on this jacket it?', 'Yes, can I trying this jacket on?']),
+    A("Sure, the fitting room is over there.", '当然，试衣间在那边。'),
+    ME("It's a bit big. Do you have a size S?", '有点大。有 S 码吗？', ["It's a bit big. Does you have a size S?", "It's a bit big. Do you have size a S?"]),
+    A('Here you are. How does it fit?', '给您。穿着合身吗？'),
+    ME("It fits well. I'll take it.", '很合身。我就要这件。', ["It fit well. I'll take it.", "It fits well. I'll taking it."]),
+    A("Great. That's forty dollars.", '好的，一共四十美元。'),
+    ME('Can I pay in cash?', '可以付现金吗？', ['Can I pay on cash?', 'Can I paying in cash?'])
+  ])
+};
+
+export const EN_HIDDEN = { ...EN_PART1_HIDDEN, ...EN_PART2_HIDDEN };

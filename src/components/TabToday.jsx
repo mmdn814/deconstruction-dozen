@@ -9,6 +9,7 @@ import { CardDeck } from './StudyCards.jsx';
 import { BoardView } from './BoardView.jsx';
 import { JA_BOARD_1 } from '../data/boards/ja1.js';
 import { EN_BOARD_1 } from '../data/boards/en1.js';
+import { EN_ZH_BOARD } from '../data/boards/enZhBoard.js';
 import { ES_BOARD_1 } from '../data/boards/es1.js';
 import { PT_BOARD_1 } from '../data/boards/pt1.js';
 import { DE_BOARD_1 } from '../data/boards/de1.js';
@@ -174,7 +175,8 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
   const nextStop = travelStop(lang, ls.day);
   const travel = TRAVEL[lang] || TRAVEL.en;
   const langName = t(`lang.${lang}`);
-  const board = BOARDS[lang];
+  // 英语：中文母语用扩充后的新棋盘，其他母语用原来的 30 格
+  const board = lang === 'en' && native === 'zh' ? EN_ZH_BOARD : BOARDS[lang];
 
   const showToast = (msg) => {
     setToast(msg);
