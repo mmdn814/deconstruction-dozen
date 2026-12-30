@@ -94,6 +94,41 @@ export const EN_PART2_HIDDEN = {
     ME("I have a fever, so I can't come to work today.", '我发烧了，所以今天不能来上班。', ["I have a fever, so I can't came to work today.", "I have a fever, so I don't can come to work today."]),
     A("I'm sorry to hear that. Get well soon.", '听到这个很难过，早日康复。'),
     ME('Thank you. Goodbye.', '谢谢，再见。', ['Thanks you. Goodbye.', 'Thank you. Good bye you.'])
+  ]),
+  103: write('en-h11', '📚', '隐藏题 ⑪：我为什么学英语', '说说你学英语的原因和方法。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的理由，让 AI 批改。', '用英语写 3–4 句话：你为什么学英语、怎么学、以后想做什么。', [
+    W('我喜欢英语电影。', ['I', 'like', 'English', 'movies.'], ['likes', 'movie']),
+    W('我每天学三十分钟英语。', ['I', 'study', 'English', 'for', 'thirty', 'minutes', 'every', 'day.'], ['studies', 'in']),
+    W('我明年想去英国。', ['I', 'want', 'to', 'go', 'to', 'England', 'next', 'year.'], ['going', 'wants'])
+  ]),
+  113: dialog('en-h12', '🏨', '隐藏题 ⑫：酒店入住', '旅行时你到了酒店前台。先听一遍，再选出你该说的话。', [
+    A('Good evening. How can I help you?', '晚上好，有什么可以帮您？'),
+    ME('I have a reservation under the name Li.', '我有预订，名字是李。', ['I have reservation a under the name Li.', 'I has a reservation under the name Li.']),
+    A('Yes, two nights in a double room.', '好的，大床房两晚。'),
+    ME('What time is breakfast?', '早餐几点？', ['What time breakfast is?', 'What time does breakfast?']),
+    A('From seven to ten.', '七点到十点。'),
+    ME("What's the wifi password?", '无线网密码是什么？', ['What the wifi password is?', "What's wifi the password?"]),
+    A("It's on your key card. Enjoy your stay.", '写在您的房卡上。祝您入住愉快。'),
+    ME('Thank you very much.', '非常感谢。', ['Thank you very many.', 'Thanks you very much.'])
+  ]),
+  123: dialog('en-h13', '👮', '隐藏题 ⑬：去警察局报案', '你的包被偷了，你去警察局报案。先听一遍，再选出你该说的话。', [
+    A('Good morning. How can I help you?', '早上好，有什么可以帮您？'),
+    ME('Someone stole my bag.', '有人偷了我的包。', ['Someone stealed my bag.', 'Someone stolen my bag.']),
+    A('Where did it happen?', '在哪里发生的？'),
+    ME('It happened at the station this morning.', '今天早上在车站。', ['It happen at the station this morning.', 'It happened at the station at this morning.']),
+    A('What was in the bag?', '包里有什么？'),
+    ME('My wallet and my passport.', '我的钱包和护照。', ['Mine wallet and my passport.', 'My wallet and me passport.']),
+    A('Please fill out this form.', '请填写这张表。'),
+    ME('OK. Do you have a pen?', '好的。您有笔吗？', ['OK. Do you has a pen?', 'OK. Have you pen?'])
+  ]),
+  133: dialog('en-h14', '🎬', '隐藏题 ⑭：约朋友看电影', '朋友约你周末去看电影。先听一遍，再选出你该说的话。', [
+    A('Are you free on Saturday?', '你星期六有空吗？'),
+    ME("Yes, I'm free in the afternoon.", '有，下午有空。', ['Yes, I free in the afternoon.', "Yes, I'm free on the afternoon."]),
+    A('Do you want to see a movie?', '想去看电影吗？'),
+    ME('Sounds great! What time?', '好啊！几点？', ['Sound great! What time?', 'Sounds great! What times?']),
+    A("How about two o'clock at the station?", '两点在车站怎么样？'),
+    ME('Perfect. See you on Saturday!', '好，星期六见！', ['Perfect. See you in Saturday!', 'Perfect. See you at Saturday!']),
+    A("Great, I'm looking forward to it.", '太好了，我很期待。'),
+    ME('Me too!', '我也是！', ['Me neither!', 'I too!'])
   ])
 };
 

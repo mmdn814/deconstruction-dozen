@@ -2992,5 +2992,2023 @@ export const EN_PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "study",
+  "color": "amber",
+  "name": {
+   "zh": "⑪ 学习与网络"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "学校、上课和考试"
+    },
+    "ladder": [],
+    "words": [
+     "study (n.)",
+     "education",
+     "kindergarten",
+     "primary school",
+     "secondary school",
+     "college",
+     "language school",
+     "classroom",
+     "class",
+     "lesson",
+     "course",
+     "homework",
+     "exam",
+     "quiz",
+     "grade",
+     "score",
+     "pass an exam",
+     "fail (exam)",
+     "question",
+     "answer (n.)",
+     "exercise (study)",
+     "review"
+    ],
+    "lines": [
+     {
+      "en": "My little brother is in primary school.",
+      "zh": "我弟弟在上小学。"
+     },
+     {
+      "en": "I'm taking an English course in the evening.",
+      "zh": "我晚上在上英语课程。"
+     },
+     {
+      "en": "I have a lot of homework today.",
+      "zh": "我今天作业很多。"
+     },
+     {
+      "en": "The exam is next Monday.",
+      "zh": "考试在下周一。"
+     },
+     {
+      "en": "I got a good score on the quiz.",
+      "zh": "我小测验得了高分。"
+     },
+     {
+      "en": "Can I ask a question?",
+      "zh": "我可以问个问题吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学位、学费和教材"
+    },
+    "ladder": [],
+    "words": [
+     "research (n.)",
+     "thesis",
+     "essay",
+     "graduation",
+     "degree (academic)",
+     "diploma",
+     "scholarship",
+     "tuition",
+     "exchange student",
+     "pupil",
+     "professor",
+     "principal",
+     "semester",
+     "school year",
+     "timetable (school)",
+     "attendance",
+     "absence",
+     "textbook",
+     "dictionary",
+     "novel",
+     "comic"
+    ],
+    "lines": [
+     {
+      "en": "She is writing her thesis.",
+      "zh": "她在写毕业论文。"
+     },
+     {
+      "en": "My graduation is in June.",
+      "zh": "我六月毕业。"
+     },
+     {
+      "en": "He got a scholarship to study abroad.",
+      "zh": "他获得了出国留学的奖学金。"
+     },
+     {
+      "en": "The professor speaks very fast.",
+      "zh": "教授说话很快。"
+     },
+     {
+      "en": "Look it up in the dictionary.",
+      "zh": "在词典里查一下。"
+     },
+     {
+      "en": "I'm reading an English novel.",
+      "zh": "我在读一本英语小说。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "语言和文字"
+    },
+    "ladder": [],
+    "words": [
+     "page",
+     "chapter",
+     "sentence",
+     "paragraph",
+     "text",
+     "grammar",
+     "vocabulary",
+     "alphabet",
+     "language",
+     "meaning",
+     "pronunciation",
+     "accent",
+     "spelling",
+     "conversation",
+     "composition",
+     "translation",
+     "interpreter",
+     "dialect",
+     "Spanish",
+     "foreign language",
+     "mother tongue",
+     "subject"
+    ],
+    "lines": [
+     {
+      "en": "Open your book to page twenty.",
+      "zh": "把书翻到第二十页。"
+     },
+     {
+      "en": "English grammar isn't that difficult.",
+      "zh": "英语语法没那么难。"
+     },
+     {
+      "en": "I learn ten new vocabulary words every day.",
+      "zh": "我每天学十个新词汇。"
+     },
+     {
+      "en": "What's the meaning of this word?",
+      "zh": "这个词是什么意思？"
+     },
+     {
+      "en": "Your pronunciation is very good.",
+      "zh": "你的发音很好。"
+     },
+     {
+      "en": "I'm learning Spanish as a second foreign language.",
+      "zh": "我在学西班牙语作为第二外语。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学科和知识"
+    },
+    "ladder": [],
+    "words": [
+     "mathematics",
+     "science",
+     "physics",
+     "chemistry",
+     "biology",
+     "history",
+     "geography",
+     "literature",
+     "art",
+     "physical education",
+     "culture",
+     "knowledge",
+     "information",
+     "explanation",
+     "example",
+     "content",
+     "method",
+     "reason",
+     "purpose",
+     "theory",
+     "level"
+    ],
+    "lines": [
+     {
+      "en": "Mathematics was my favorite subject at school.",
+      "zh": "数学是我上学时最喜欢的科目。"
+     },
+     {
+      "en": "I'm interested in history and geography.",
+      "zh": "我对历史和地理感兴趣。"
+     },
+     {
+      "en": "Can you give me an example?",
+      "zh": "你能给我举个例子吗？"
+     },
+     {
+      "en": "Thank you for the clear explanation.",
+      "zh": "谢谢你清楚的解释。"
+     },
+     {
+      "en": "Please tell me the reason.",
+      "zh": "请告诉我原因。"
+     },
+     {
+      "en": "What level are you?",
+      "zh": "你是什么水平？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学习方法和手机"
+    },
+    "ladder": [],
+    "words": [
+     "beginner",
+     "intermediate",
+     "advanced",
+     "blackboard",
+     "chalk",
+     "ruler",
+     "schoolbag",
+     "recess",
+     "club",
+     "take an exam",
+     "take notes",
+     "memorize",
+     "review (v.)",
+     "graduate",
+     "enroll",
+     "skip class",
+     "raise your hand",
+     "look up",
+     "underline",
+     "summarize",
+     "cell phone",
+     "smartphone"
+    ],
+    "lines": [
+     {
+      "en": "This book is for beginners.",
+      "zh": "这本书是给初学者的。"
+     },
+     {
+      "en": "I take notes in class.",
+      "zh": "我上课记笔记。"
+     },
+     {
+      "en": "I need to memorize these words.",
+      "zh": "我需要记住这些单词。"
+     },
+     {
+      "en": "Raise your hand if you have a question.",
+      "zh": "有问题请举手。"
+     },
+     {
+      "en": "Don't skip class.",
+      "zh": "别逃课。"
+     },
+     {
+      "en": "Can I borrow your smartphone for a minute?",
+      "zh": "我可以借用一下你的手机吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "电脑和网络"
+    },
+    "ladder": [],
+    "words": [
+     "computer",
+     "laptop",
+     "tablet",
+     "screen",
+     "keyboard",
+     "mouse",
+     "printer",
+     "camera",
+     "headphones",
+     "speaker",
+     "microphone",
+     "cable",
+     "power",
+     "internet",
+     "network",
+     "wifi",
+     "signal",
+     "website",
+     "web page",
+     "app",
+     "software"
+    ],
+    "lines": [
+     {
+      "en": "My laptop is very slow.",
+      "zh": "我的笔记本电脑很慢。"
+     },
+     {
+      "en": "The screen is too small.",
+      "zh": "屏幕太小了。"
+     },
+     {
+      "en": "The printer is out of paper.",
+      "zh": "打印机没纸了。"
+     },
+     {
+      "en": "Is there wifi here?",
+      "zh": "这里有无线网吗？"
+     },
+     {
+      "en": "The internet is down.",
+      "zh": "网断了。"
+     },
+     {
+      "en": "Download the app from the website.",
+      "zh": "从网站下载这个应用。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "账号、密码和消息"
+    },
+    "ladder": [],
+    "words": [
+     "program",
+     "system",
+     "account (online)",
+     "username",
+     "password",
+     "PIN",
+     "settings",
+     "search",
+     "link",
+     "download",
+     "update",
+     "backup",
+     "storage",
+     "memory",
+     "folder",
+     "text message",
+     "notification",
+     "phone number",
+     "email address",
+     "contact (n.)",
+     "video",
+     "image"
+    ],
+    "lines": [
+     {
+      "en": "I forgot my password.",
+      "zh": "我忘了密码。"
+     },
+     {
+      "en": "Change your settings here.",
+      "zh": "在这里更改设置。"
+     },
+     {
+      "en": "Send me the link.",
+      "zh": "把链接发给我。"
+     },
+     {
+      "en": "Make a backup of your files.",
+      "zh": "给你的文件做个备份。"
+     },
+     {
+      "en": "I got a text message from my mother.",
+      "zh": "我收到了妈妈的短信。"
+     },
+     {
+      "en": "Can I have your email address?",
+      "zh": "可以告诉我你的邮箱地址吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "社交媒体和机器"
+    },
+    "ladder": [],
+    "words": [
+     "audio",
+     "recording",
+     "social media",
+     "post",
+     "comment",
+     "follower",
+     "blog",
+     "online",
+     "offline",
+     "QR code",
+     "error",
+     "bug",
+     "function",
+     "machine",
+     "robot",
+     "artificial intelligence",
+     "digital",
+     "wireless",
+     "SIM card",
+     "data plan",
+     "hang up"
+    ],
+    "lines": [
+     {
+      "en": "I posted the photos on social media.",
+      "zh": "我把照片发到了社交媒体上。"
+     },
+     {
+      "en": "She has thousands of followers.",
+      "zh": "她有好几千个粉丝。"
+     },
+     {
+      "en": "The class is online this week.",
+      "zh": "这周的课是线上的。"
+     },
+     {
+      "en": "Scan the QR code to pay.",
+      "zh": "扫二维码付款。"
+     },
+     {
+      "en": "Artificial intelligence is changing our lives.",
+      "zh": "人工智能正在改变我们的生活。"
+     },
+     {
+      "en": "I need a SIM card with a data plan.",
+      "zh": "我需要一张带流量套餐的 SIM 卡。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "手机和电脑操作"
+    },
+    "ladder": [],
+    "words": [
+     "text (v.)",
+     "charge",
+     "restart",
+     "log in",
+     "log out",
+     "sign up",
+     "search (v.)",
+     "click",
+     "type",
+     "save (file)",
+     "delete",
+     "download (v.)",
+     "upload",
+     "install",
+     "update (v.)",
+     "connect",
+     "disconnect",
+     "scan",
+     "record",
+     "take a photo",
+     "share a link",
+     "it doesn't work"
+    ],
+    "lines": [
+     {
+      "en": "I'll text you later.",
+      "zh": "我待会儿给你发消息。"
+     },
+     {
+      "en": "My phone needs to charge.",
+      "zh": "我的手机需要充电。"
+     },
+     {
+      "en": "Restart the computer and try again.",
+      "zh": "重启电脑再试一次。"
+     },
+     {
+      "en": "Click here to sign up.",
+      "zh": "点这里注册。"
+     },
+     {
+      "en": "Don't forget to save the file.",
+      "zh": "别忘了保存文件。"
+     },
+     {
+      "en": "The printer won't connect to my laptop.",
+      "zh": "打印机连不上我的笔记本电脑。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "fun",
+  "color": "sky",
+  "name": {
+   "zh": "⑫ 兴趣与旅行"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "旅行、住宿和活动"
+    },
+    "ladder": [],
+    "words": [
+     "hobby",
+     "free time",
+     "trip",
+     "tourism",
+     "journey",
+     "tour",
+     "guide",
+     "guidebook",
+     "accommodation",
+     "check-in",
+     "check-out",
+     "single room",
+     "double room",
+     "breakfast included",
+     "vacancy",
+     "admission",
+     "souvenir shop",
+     "festival",
+     "fireworks",
+     "event",
+     "concert",
+     "show (n.)"
+    ],
+    "lines": [
+     {
+      "en": "What do you do in your free time?",
+      "zh": "你空闲时间做什么？"
+     },
+     {
+      "en": "We booked our accommodation online.",
+      "zh": "我们在网上订了住宿。"
+     },
+     {
+      "en": "What time is check-out?",
+      "zh": "几点退房？"
+     },
+     {
+      "en": "Is breakfast included?",
+      "zh": "含早餐吗？"
+     },
+     {
+      "en": "There's a music festival this weekend.",
+      "zh": "这个周末有音乐节。"
+     },
+     {
+      "en": "We watched the fireworks by the river.",
+      "zh": "我们在河边看了烟花。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "节目、音乐和运动"
+    },
+    "ladder": [],
+    "words": [
+     "series",
+     "cartoon",
+     "program (TV)",
+     "news",
+     "game",
+     "video game",
+     "song",
+     "karaoke",
+     "dance (n.)",
+     "piano",
+     "guitar",
+     "instrument",
+     "reading",
+     "painting",
+     "photography",
+     "exhibition",
+     "match",
+     "player",
+     "basketball",
+     "baseball",
+     "volleyball",
+     "swimming"
+    ],
+    "lines": [
+     {
+      "en": "I'm watching a new TV series.",
+      "zh": "我在看一部新电视剧。"
+     },
+     {
+      "en": "Let's go to karaoke tonight.",
+      "zh": "今晚去唱卡拉 OK 吧。"
+     },
+     {
+      "en": "She plays the piano and the guitar.",
+      "zh": "她弹钢琴和吉他。"
+     },
+     {
+      "en": "I went to a photography exhibition.",
+      "zh": "我去看了一个摄影展。"
+     },
+     {
+      "en": "Did you watch the match last night?",
+      "zh": "你昨晚看比赛了吗？"
+     },
+     {
+      "en": "He plays basketball every weekend.",
+      "zh": "他每个周末打篮球。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "户外活动和回忆"
+    },
+    "ladder": [],
+    "words": [
+     "running",
+     "cycling",
+     "yoga",
+     "skiing",
+     "hiking",
+     "camping",
+     "fishing",
+     "climbing",
+     "picnic",
+     "date (romantic)",
+     "break",
+     "nap",
+     "fun",
+     "memory (remembrance)",
+     "champion",
+     "fan (supporter)",
+     "rule",
+     "referee",
+     "coach (trainer)",
+     "musician",
+     "painter",
+     "character",
+     "story"
+    ],
+    "lines": [
+     {
+      "en": "I go running every morning.",
+      "zh": "我每天早上跑步。"
+     },
+     {
+      "en": "We went camping in the mountains.",
+      "zh": "我们去山里露营了。"
+     },
+     {
+      "en": "Let's have a picnic in the park.",
+      "zh": "我们去公园野餐吧。"
+     },
+     {
+      "en": "I took a short nap after lunch.",
+      "zh": "午饭后我小睡了一会儿。"
+     },
+     {
+      "en": "That trip is my best memory.",
+      "zh": "那次旅行是我最美好的回忆。"
+     },
+     {
+      "en": "Who is your favorite character in the story?",
+      "zh": "故事里你最喜欢哪个角色？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "休闲和天气"
+    },
+    "ladder": [
+     "l24"
+    ],
+    "words": [
+     "joke",
+     "chess",
+     "cards",
+     "lottery",
+     "go for a walk",
+     "go on a trip",
+     "take a vacation",
+     "book a room",
+     "sightsee",
+     "have fun",
+     "relax",
+     "play sports",
+     "play an instrument",
+     "go to the movies",
+     "hang out",
+     "collect (hobby)",
+     "weather forecast",
+     "sun",
+     "rain",
+     "wind",
+     "cloud",
+     "storm"
+    ],
+    "lines": [
+     {
+      "en": "He always tells funny jokes.",
+      "zh": "他总是讲好笑的笑话。"
+     },
+     {
+      "en": "Let's go for a walk.",
+      "zh": "我们去散散步吧。"
+     },
+     {
+      "en": "We're going to take a vacation in August.",
+      "zh": "我们八月要去度假。"
+     },
+     {
+      "en": "Have fun!",
+      "zh": "玩得开心！"
+     },
+     {
+      "en": "What does the weather forecast say?",
+      "zh": "天气预报怎么说？"
+     },
+     {
+      "en": "The wind is very strong today.",
+      "zh": "今天风很大。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "天气和天空"
+    },
+    "ladder": [],
+    "words": [
+     "thunder",
+     "lightning",
+     "fog",
+     "rainbow",
+     "hurricane",
+     "flood",
+     "drought",
+     "climate",
+     "humidity",
+     "sunny",
+     "cloudy",
+     "rainy",
+     "windy",
+     "humid",
+     "moon",
+     "star",
+     "planet",
+     "earth",
+     "universe",
+     "air",
+     "fire (n.)",
+     "smoke (n.)"
+    ],
+    "lines": [
+     {
+      "en": "There was thunder and lightning last night.",
+      "zh": "昨晚又打雷又闪电。"
+     },
+     {
+      "en": "Look, a rainbow!",
+      "zh": "看，彩虹！"
+     },
+     {
+      "en": "It's sunny but windy.",
+      "zh": "天晴但有风。"
+     },
+     {
+      "en": "Summer here is hot and humid.",
+      "zh": "这里的夏天又热又潮湿。"
+     },
+     {
+      "en": "The moon is beautiful tonight.",
+      "zh": "今晚月亮很美。"
+     },
+     {
+      "en": "We need clean air.",
+      "zh": "我们需要干净的空气。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "大自然和植物"
+    },
+    "ladder": [],
+    "words": [
+     "soil",
+     "stone",
+     "rock",
+     "sand",
+     "wave",
+     "nature",
+     "environment",
+     "pollution",
+     "plant",
+     "tree",
+     "leaf",
+     "branch (tree)",
+     "root",
+     "seed",
+     "rose",
+     "pine",
+     "bamboo",
+     "bird",
+     "horse",
+     "cow",
+     "goat",
+     "chicken (animal)"
+    ],
+    "lines": [
+     {
+      "en": "The waves are big today.",
+      "zh": "今天浪很大。"
+     },
+     {
+      "en": "Air pollution is a big problem.",
+      "zh": "空气污染是个大问题。"
+     },
+     {
+      "en": "I water my plants every day.",
+      "zh": "我每天给植物浇水。"
+     },
+     {
+      "en": "The leaves turn red in autumn.",
+      "zh": "秋天叶子变红。"
+     },
+     {
+      "en": "A bird is singing in the tree.",
+      "zh": "一只鸟在树上唱歌。"
+     },
+     {
+      "en": "Have you ever ridden a horse?",
+      "zh": "你骑过马吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "动物"
+    },
+    "ladder": [],
+    "words": [
+     "duck",
+     "rabbit",
+     "mouse (animal)",
+     "monkey",
+     "bear",
+     "wolf",
+     "fox",
+     "deer",
+     "elephant",
+     "lion",
+     "tiger",
+     "panda",
+     "snake",
+     "frog",
+     "turtle",
+     "whale",
+     "dolphin",
+     "shark",
+     "insect",
+     "mosquito",
+     "fly (insect)",
+     "bee",
+     "butterfly"
+    ],
+    "lines": [
+     {
+      "en": "My son wants a rabbit.",
+      "zh": "我儿子想要一只兔子。"
+     },
+     {
+      "en": "Pandas live in China.",
+      "zh": "熊猫生活在中国。"
+     },
+     {
+      "en": "Be careful. There's a snake!",
+      "zh": "小心，有蛇！"
+     },
+     {
+      "en": "We saw dolphins from the boat.",
+      "zh": "我们在船上看到了海豚。"
+     },
+     {
+      "en": "I got a mosquito bite.",
+      "zh": "我被蚊子咬了。"
+     },
+     {
+      "en": "Look at that beautiful butterfly!",
+      "zh": "看那只漂亮的蝴蝶！"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "宠物、自然现象和材料"
+    },
+    "ladder": [],
+    "words": [
+     "ant",
+     "spider",
+     "cockroach",
+     "pet",
+     "wing",
+     "tail",
+     "bloom",
+     "wither",
+     "bark",
+     "disaster",
+     "energy (resource)",
+     "metal",
+     "iron (metal)",
+     "gold (metal)",
+     "silver (metal)",
+     "glass (material)",
+     "plastic",
+     "wood",
+     "sunrise",
+     "sunset",
+     "shadow",
+     "heat"
+    ],
+    "lines": [
+     {
+      "en": "There's a spider in the bathroom!",
+      "zh": "浴室里有只蜘蛛！"
+     },
+     {
+      "en": "Do you have any pets?",
+      "zh": "你养宠物吗？"
+     },
+     {
+      "en": "The flowers bloom in spring.",
+      "zh": "花在春天开放。"
+     },
+     {
+      "en": "This table is made of wood.",
+      "zh": "这张桌子是木头做的。"
+     },
+     {
+      "en": "We watched the sunset on the beach.",
+      "zh": "我们在海滩上看了日落。"
+     },
+     {
+      "en": "I can't stand the heat.",
+      "zh": "我受不了这么热。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "更多大自然"
+    },
+    "ladder": [],
+    "words": [
+     "ice (nature)",
+     "frost",
+     "hail",
+     "breeze",
+     "tide",
+     "volcano",
+     "jungle",
+     "swamp",
+     "stream",
+     "pond",
+     "cliff",
+     "peak",
+     "mud",
+     "feather",
+     "fur",
+     "horn",
+     "nest",
+     "cage",
+     "fruit tree",
+     "bush",
+     "thorn",
+     "harvest"
+    ],
+    "lines": [
+     {
+      "en": "There was frost on the car this morning.",
+      "zh": "今天早上车上结了霜。"
+     },
+     {
+      "en": "We climbed to the top of the volcano.",
+      "zh": "我们爬到了火山顶上。"
+     },
+     {
+      "en": "There are fish in the pond.",
+      "zh": "池塘里有鱼。"
+     },
+     {
+      "en": "Your shoes are covered in mud.",
+      "zh": "你的鞋上全是泥。"
+     },
+     {
+      "en": "The birds built a nest on the roof.",
+      "zh": "鸟在屋顶上筑了巢。"
+     },
+     {
+      "en": "Autumn is harvest time.",
+      "zh": "秋天是收获的季节。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "society",
+  "color": "rose",
+  "name": {
+   "zh": "⑬ 社会与手续"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "政治和人口"
+    },
+    "ladder": [],
+    "words": [
+     "politics",
+     "government",
+     "law",
+     "rule (regulation)",
+     "duty",
+     "election",
+     "president",
+     "prime minister",
+     "mayor",
+     "king",
+     "queen",
+     "population",
+     "peace"
+    ],
+    "lines": [
+     {
+      "en": "There's an election next month.",
+      "zh": "下个月有选举。"
+     },
+     {
+      "en": "The government will raise taxes.",
+      "zh": "政府要加税了。"
+     },
+     {
+      "en": "Everyone must follow the law.",
+      "zh": "每个人都必须遵守法律。"
+     },
+     {
+      "en": "Who is the president of your country?",
+      "zh": "你们国家的总统是谁？"
+     },
+     {
+      "en": "The city's population is growing.",
+      "zh": "这座城市的人口在增长。"
+     },
+     {
+      "en": "We all want peace.",
+      "zh": "我们都想要和平。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "犯罪和新闻"
+    },
+    "ladder": [],
+    "words": [
+     "war",
+     "army",
+     "crime",
+     "thief",
+     "robbery",
+     "fraud",
+     "police",
+     "court",
+     "judge (n.)",
+     "prison",
+     "victim",
+     "witness",
+     "news article"
+    ],
+    "lines": [
+     {
+      "en": "My grandfather fought in the war.",
+      "zh": "我祖父打过仗。"
+     },
+     {
+      "en": "A thief stole my bike.",
+      "zh": "小偷偷了我的自行车。"
+     },
+     {
+      "en": "Call the police!",
+      "zh": "报警！"
+     },
+     {
+      "en": "He was a witness to the accident.",
+      "zh": "他是这起事故的目击者。"
+     },
+     {
+      "en": "Did you read the news today?",
+      "zh": "你今天看新闻了吗？"
+     },
+     {
+      "en": "I read an interesting article about health.",
+      "zh": "我读了一篇关于健康的有趣文章。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "媒体、真假和经济"
+    },
+    "ladder": [],
+    "words": [
+     "media",
+     "broadcast",
+     "topic",
+     "rumor",
+     "fact",
+     "truth",
+     "lie (n.)",
+     "secret",
+     "influence",
+     "change (n.)",
+     "crisis",
+     "price level",
+     "inflation"
+    ],
+    "lines": [
+     {
+      "en": "Don't believe every rumor.",
+      "zh": "别什么谣言都信。"
+     },
+     {
+      "en": "Is that a fact?",
+      "zh": "那是事实吗？"
+     },
+     {
+      "en": "Never tell a lie.",
+      "zh": "永远不要说谎。"
+     },
+     {
+      "en": "Can you keep a secret?",
+      "zh": "你能保守秘密吗？"
+     },
+     {
+      "en": "Social media has a big influence on young people.",
+      "zh": "社交媒体对年轻人影响很大。"
+     },
+     {
+      "en": "Prices keep going up because of inflation.",
+      "zh": "因为通货膨胀，物价一直在涨。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "投资、保险和证件"
+    },
+    "ladder": [],
+    "words": [
+     "stock (shares)",
+     "investment",
+     "pension",
+     "insurance",
+     "welfare",
+     "poverty",
+     "wealth",
+     "procedure",
+     "form",
+     "application form",
+     "certificate",
+     "ID card",
+     "residence permit"
+    ],
+    "lines": [
+     {
+      "en": "Is this a good investment?",
+      "zh": "这是一笔好的投资吗？"
+     },
+     {
+      "en": "Do you have travel insurance?",
+      "zh": "你有旅行保险吗？"
+     },
+     {
+      "en": "Please complete this application form.",
+      "zh": "请填写这张申请表。"
+     },
+     {
+      "en": "I need a birth certificate.",
+      "zh": "我需要出生证明。"
+     },
+     {
+      "en": "Please show your ID card.",
+      "zh": "请出示身份证。"
+     },
+     {
+      "en": "My residence permit expires next month.",
+      "zh": "我的居留许可下个月到期。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "手续和邮政"
+    },
+    "ladder": [],
+    "words": [
+     "work permit",
+     "registration",
+     "expiration date",
+     "valid",
+     "expired",
+     "personal data",
+     "date of birth",
+     "full name",
+     "zip code",
+     "mail",
+     "registered mail",
+     "bank transfer"
+    ],
+    "lines": [
+     {
+      "en": "When is the expiration date?",
+      "zh": "有效期到什么时候？"
+     },
+     {
+      "en": "This ticket is no longer valid.",
+      "zh": "这张票已经失效了。"
+     },
+     {
+      "en": "Write your full name and date of birth.",
+      "zh": "写上你的全名和出生日期。"
+     },
+     {
+      "en": "What's your zip code?",
+      "zh": "你的邮编是多少？"
+     },
+     {
+      "en": "I sent the documents by registered mail.",
+      "zh": "我用挂号信寄了文件。"
+     },
+     {
+      "en": "I paid by bank transfer.",
+      "zh": "我用银行转账付的。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "规定、礼仪和习俗"
+    },
+    "ladder": [],
+    "words": [
+     "commission",
+     "balance",
+     "tax return",
+     "violation",
+     "prohibition",
+     "permission",
+     "warning",
+     "no entry",
+     "no smoking",
+     "manners",
+     "custom",
+     "habit",
+     "tradition"
+    ],
+    "lines": [
+     {
+      "en": "Check your balance before you pay.",
+      "zh": "付款前查一下余额。"
+     },
+     {
+      "en": "I need to file my tax return.",
+      "zh": "我需要申报个人所得税。"
+     },
+     {
+      "en": "You need permission to take photos here.",
+      "zh": "在这里拍照需要许可。"
+     },
+     {
+      "en": "No smoking in the building.",
+      "zh": "楼内禁止吸烟。"
+     },
+     {
+      "en": "Every country has different customs.",
+      "zh": "每个国家都有不同的习俗。"
+     },
+     {
+      "en": "Getting up early is a good habit.",
+      "zh": "早起是个好习惯。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "组织、自由和安全"
+    },
+    "ladder": [],
+    "words": [
+     "religion",
+     "god",
+     "volunteer",
+     "organization",
+     "association",
+     "representative",
+     "majority",
+     "minority",
+     "freedom",
+     "equality",
+     "justice",
+     "safety",
+     "violence"
+    ],
+    "lines": [
+     {
+      "en": "I volunteer at an animal shelter.",
+      "zh": "我在动物收容所做志愿者。"
+     },
+     {
+      "en": "He works for an international organization.",
+      "zh": "他在一个国际组织工作。"
+     },
+     {
+      "en": "The majority voted for the plan.",
+      "zh": "大多数人投票支持这个计划。"
+     },
+     {
+      "en": "Freedom of speech is important.",
+      "zh": "言论自由很重要。"
+     },
+     {
+      "en": "We want equality for everyone.",
+      "zh": "我们希望人人平等。"
+     },
+     {
+      "en": "Safety comes first.",
+      "zh": "安全第一。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "抗议、移民和投票"
+    },
+    "ladder": [],
+    "words": [
+     "protest",
+     "demonstration",
+     "immigrant",
+     "refugee",
+     "era",
+     "fill out",
+     "submit",
+     "renew",
+     "register",
+     "report a theft",
+     "pay taxes",
+     "vote (n.)",
+     "democracy"
+    ],
+    "lines": [
+     {
+      "en": "There was a protest in front of city hall.",
+      "zh": "市政厅前有一场抗议。"
+     },
+     {
+      "en": "Many immigrants live in this city.",
+      "zh": "这座城市住着很多移民。"
+     },
+     {
+      "en": "Please fill out this form.",
+      "zh": "请填写这张表。"
+     },
+     {
+      "en": "I need to renew my passport.",
+      "zh": "我需要更新护照。"
+     },
+     {
+      "en": "I went to the police station to report a theft.",
+      "zh": "我去警察局报了盗窃案。"
+     },
+     {
+      "en": "Every citizen has the right to vote.",
+      "zh": "每个公民都有投票权。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "国家、紧急情况和慈善"
+    },
+    "ladder": [],
+    "words": [
+     "parliament",
+     "minister",
+     "ambassador",
+     "nation",
+     "flag",
+     "anthem",
+     "border control",
+     "emergency number",
+     "lost property",
+     "charity",
+     "donation",
+     "homeless person",
+     "strike (n.)"
+    ],
+    "lines": [
+     {
+      "en": "The minister gave a speech today.",
+      "zh": "部长今天发表了讲话。"
+     },
+     {
+      "en": "Every nation has its own flag.",
+      "zh": "每个国家都有自己的国旗。"
+     },
+     {
+      "en": "What's the emergency number here?",
+      "zh": "这里的紧急电话是多少？"
+     },
+     {
+      "en": "I gave a donation to a charity.",
+      "zh": "我给慈善机构捐了款。"
+     },
+     {
+      "en": "We help homeless people in winter.",
+      "zh": "冬天我们帮助无家可归的人。"
+     },
+     {
+      "en": "The workers are on strike.",
+      "zh": "工人们在罢工。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "people",
+  "color": "amber",
+  "name": {
+   "zh": "⑭ 人物和时间"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "家人"
+    },
+    "ladder": [],
+    "words": [
+     "dad",
+     "mom",
+     "children",
+     "younger sister",
+     "grandparents",
+     "grandson",
+     "granddaughter",
+     "uncle",
+     "aunt",
+     "cousin",
+     "nephew",
+     "niece",
+     "husband",
+     "wife",
+     "couple",
+     "boyfriend",
+     "girlfriend",
+     "fiancé",
+     "relative",
+     "father-in-law",
+     "mother-in-law",
+     "twin",
+     "child",
+     "teenager",
+     "young person",
+     "adult",
+     "old person"
+    ],
+    "lines": [
+     {
+      "en": "My mom is a nurse.",
+      "zh": "我妈妈是护士。"
+     },
+     {
+      "en": "I visit my grandparents every Sunday.",
+      "zh": "我每个星期天去看祖父母。"
+     },
+     {
+      "en": "My aunt and uncle live in Canada.",
+      "zh": "我姑姑和姑父住在加拿大。"
+     },
+     {
+      "en": "My cousin is getting married.",
+      "zh": "我表姐要结婚了。"
+     },
+     {
+      "en": "They have two children, a boy and a girl.",
+      "zh": "他们有两个孩子，一男一女。"
+     },
+     {
+      "en": "She has a twin sister.",
+      "zh": "她有一个双胞胎姐妹。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "各种人和职业"
+    },
+    "ladder": [],
+    "words": [
+     "gentleman",
+     "lady",
+     "miss",
+     "person",
+     "human",
+     "best friend",
+     "neighbor",
+     "classmate",
+     "roommate",
+     "partner",
+     "stranger",
+     "guest",
+     "host",
+     "customer",
+     "foreigner",
+     "tourist",
+     "citizen",
+     "police officer",
+     "firefighter",
+     "driver",
+     "waiter",
+     "cook",
+     "shop assistant",
+     "farmer",
+     "engineer",
+     "lawyer",
+     "artist",
+     "singer"
+    ],
+    "lines": [
+     {
+      "en": "She's my best friend.",
+      "zh": "她是我最好的朋友。"
+     },
+     {
+      "en": "My roommate is from Korea.",
+      "zh": "我的室友是韩国人。"
+     },
+     {
+      "en": "Don't talk to strangers.",
+      "zh": "别和陌生人说话。"
+     },
+     {
+      "en": "We have guests tonight.",
+      "zh": "今晚我们家有客人。"
+     },
+     {
+      "en": "My brother is an engineer.",
+      "zh": "我哥哥是工程师。"
+     },
+     {
+      "en": "The waiter brought the wrong dish.",
+      "zh": "服务员上错菜了。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "个人信息和关系"
+    },
+    "ladder": [],
+    "words": [
+     "actor",
+     "writer",
+     "journalist",
+     "scientist",
+     "soldier",
+     "worker",
+     "boss",
+     "owner",
+     "landlord",
+     "surname",
+     "nickname",
+     "gender",
+     "nationality",
+     "address",
+     "birthplace",
+     "single (unmarried)",
+     "married",
+     "divorced",
+     "wedding",
+     "marriage",
+     "relationship",
+     "friendship",
+     "generation",
+     "ancestor",
+     "orphan",
+     "widow",
+     "group"
+    ],
+    "lines": [
+     {
+      "en": "My dream is to become a writer.",
+      "zh": "我的梦想是成为作家。"
+     },
+     {
+      "en": "What's your surname?",
+      "zh": "你姓什么？"
+     },
+     {
+      "en": "Please write your address here.",
+      "zh": "请在这里写上你的地址。"
+     },
+     {
+      "en": "Are you single or married?",
+      "zh": "你是单身还是已婚？"
+     },
+     {
+      "en": "They invited us to their wedding.",
+      "zh": "他们邀请我们参加婚礼。"
+     },
+     {
+      "en": "Friendship is very important to me.",
+      "zh": "友谊对我来说非常重要。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "一天、一周、一年"
+    },
+    "ladder": [],
+    "words": [
+     "crowd",
+     "member",
+     "society",
+     "community",
+     "Mr.",
+     "alone",
+     "each other",
+     "day after tomorrow",
+     "day before yesterday",
+     "noon",
+     "afternoon",
+     "evening",
+     "midnight",
+     "dawn",
+     "week",
+     "month",
+     "weekend",
+     "weekday",
+     "this week",
+     "next week",
+     "last week",
+     "this month",
+     "next month",
+     "last month",
+     "this year",
+     "next year",
+     "last year"
+    ],
+    "lines": [
+     {
+      "en": "We are good friends and help each other.",
+      "zh": "我们是好朋友，互相帮助。"
+     },
+     {
+      "en": "I'll see you the day after tomorrow.",
+      "zh": "后天见。"
+     },
+     {
+      "en": "Let's meet at noon.",
+      "zh": "我们中午见吧。"
+     },
+     {
+      "en": "What are you doing this weekend?",
+      "zh": "你这个周末做什么？"
+     },
+     {
+      "en": "I'm busy next week.",
+      "zh": "我下周很忙。"
+     },
+     {
+      "en": "We moved here last year.",
+      "zh": "我们去年搬到这里的。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "星期、月份和季节"
+    },
+    "ladder": [],
+    "words": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday",
+     "Saturday",
+     "January",
+     "February",
+     "March",
+     "April",
+     "May",
+     "June",
+     "July",
+     "August",
+     "September",
+     "October",
+     "November",
+     "December",
+     "spring",
+     "summer",
+     "autumn",
+     "winter",
+     "season",
+     "hour",
+     "minute",
+     "second (time)",
+     "moment",
+     "o'clock"
+    ],
+    "lines": [
+     {
+      "en": "The shop is closed on Mondays.",
+      "zh": "那家店星期一不营业。"
+     },
+     {
+      "en": "My birthday is in December.",
+      "zh": "我的生日在十二月。"
+     },
+     {
+      "en": "Spring is my favorite season.",
+      "zh": "春天是我最喜欢的季节。"
+     },
+     {
+      "en": "It takes ten minutes.",
+      "zh": "要十分钟。"
+     },
+     {
+      "en": "Just a moment. I'm coming.",
+      "zh": "等一下，我马上来。"
+     },
+     {
+      "en": "The meeting is at three o'clock.",
+      "zh": "会议在三点钟。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "日期、假期和过去未来"
+    },
+    "ladder": [],
+    "words": [
+     "half past",
+     "quarter past",
+     "clock",
+     "calendar",
+     "date",
+     "holiday",
+     "vacation",
+     "anniversary",
+     "Christmas",
+     "New Year",
+     "schedule",
+     "appointment",
+     "deadline",
+     "past",
+     "present",
+     "future",
+     "century",
+     "age",
+     "period",
+     "beginning",
+     "end",
+     "late",
+     "soon",
+     "before (adv.)",
+     "after (adv.)",
+     "recently",
+     "long ago"
+    ],
+    "lines": [
+     {
+      "en": "It's half past seven.",
+      "zh": "现在七点半。"
+     },
+     {
+      "en": "What's the date today?",
+      "zh": "今天几号？"
+     },
+     {
+      "en": "We're going on vacation next month.",
+      "zh": "我们下个月去度假。"
+     },
+     {
+      "en": "I have an appointment at four.",
+      "zh": "我四点有个约。"
+     },
+     {
+      "en": "Nobody knows the future.",
+      "zh": "谁也不知道未来。"
+     },
+     {
+      "en": "I haven't seen him recently.",
+      "zh": "我最近没见过他。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "频率和时间副词"
+    },
+    "ladder": [],
+    "words": [
+     "just now",
+     "right now",
+     "always",
+     "usually",
+     "often",
+     "sometimes",
+     "rarely",
+     "daily",
+     "weekly",
+     "monthly",
+     "yearly",
+     "forever",
+     "ago",
+     "for a long time",
+     "all day",
+     "on time",
+     "in a hurry",
+     "at the same time",
+     "meanwhile",
+     "finally",
+     "suddenly",
+     "immediately",
+     "gradually",
+     "start",
+     "finish",
+     "last (v.)",
+     "wait"
+    ],
+    "lines": [
+     {
+      "en": "I always get up at seven.",
+      "zh": "我总是七点起床。"
+     },
+     {
+      "en": "I sometimes go to the gym after work.",
+      "zh": "我有时下班后去健身房。"
+     },
+     {
+      "en": "The train arrived on time.",
+      "zh": "火车准时到了。"
+     },
+     {
+      "en": "Finally, the rain stopped.",
+      "zh": "雨终于停了。"
+     },
+     {
+      "en": "Suddenly, the lights went out.",
+      "zh": "突然，灯灭了。"
+     },
+     {
+      "en": "Please wait here.",
+      "zh": "请在这里等。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "寒暄（一）"
+    },
+    "ladder": [],
+    "words": [
+     "be late",
+     "spend (time)",
+     "postpone",
+     "hi",
+     "good afternoon",
+     "good evening",
+     "bye",
+     "see you tomorrow",
+     "see you soon",
+     "thanks a lot",
+     "you're welcome",
+     "no problem",
+     "okay",
+     "of course",
+     "maybe",
+     "that's right",
+     "I see",
+     "really",
+     "I understand",
+     "I don't understand",
+     "I don't know",
+     "and you",
+     "welcome",
+     "congratulations",
+     "happy birthday",
+     "good luck",
+     "cheers",
+     "enjoy your meal"
+    ],
+    "lines": [
+     {
+      "en": "Sorry I'm late.",
+      "zh": "对不起，我来晚了。"
+     },
+     {
+      "en": "See you tomorrow!",
+      "zh": "明天见！"
+     },
+     {
+      "en": "Thanks a lot for your help.",
+      "zh": "非常感谢你的帮助。"
+     },
+     {
+      "en": "You're welcome.",
+      "zh": "不客气。"
+     },
+     {
+      "en": "Congratulations on your new job!",
+      "zh": "恭喜你找到新工作！"
+     },
+     {
+      "en": "Happy birthday!",
+      "zh": "生日快乐！"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "寒暄（二）"
+    },
+    "ladder": [],
+    "words": [
+     "take care",
+     "get well soon",
+     "help",
+     "wait a moment",
+     "one more time",
+     "slowly please",
+     "how much is it",
+     "where is it",
+     "what time is it",
+     "I would like",
+     "I like it",
+     "I don't like it",
+     "it's fine",
+     "it doesn't matter",
+     "come here",
+     "look",
+     "hey",
+     "well",
+     "wow",
+     "great",
+     "what a pity",
+     "long time no see",
+     "have a nice day",
+     "me too",
+     "me neither",
+     "do you speak English",
+     "I speak a little"
+    ],
+    "lines": [
+     {
+      "en": "Take care and get well soon.",
+      "zh": "保重，早日康复。"
+     },
+     {
+      "en": "Could you speak more slowly, please?",
+      "zh": "你能说慢一点吗？"
+     },
+     {
+      "en": "Excuse me, what time is it?",
+      "zh": "不好意思，现在几点？"
+     },
+     {
+      "en": "It doesn't matter.",
+      "zh": "没关系。"
+     },
+     {
+      "en": "Long time no see!",
+      "zh": "好久不见！"
+     },
+     {
+      "en": "Have a nice day!",
+      "zh": "祝你今天愉快！"
+     }
+    ]
+   }
+  ]
  }
 ];
