@@ -129,6 +129,31 @@ export const EN_PART2_HIDDEN = {
     ME('Perfect. See you on Saturday!', '好，星期六见！', ['Perfect. See you in Saturday!', 'Perfect. See you at Saturday!']),
     A("Great, I'm looking forward to it.", '太好了，我很期待。'),
     ME('Me too!', '我也是！', ['Me neither!', 'I too!'])
+  ]),
+  143: write('en-h15', '👨‍👩‍👧', '隐藏题 ⑮：介绍我的家人', '用数字和学过的词介绍你的家人。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的家人，让 AI 批改。', '用英语写 3–4 句话介绍你的家人：几口人、都有谁、多大了。', [
+    W('我家有四口人。', ['There', 'are', 'four', 'people', 'in', 'my', 'family.'], ['is', 'peoples']),
+    W('我有一个哥哥。', ['I', 'have', 'an', 'older', 'brother.'], ['has', 'a']),
+    W('他比我大三岁。', ['He', 'is', 'three', 'years', 'older', 'than', 'me.'], ['then', 'year'])
+  ]),
+  153: dialog('en-h16', '📖', '隐藏题 ⑯：在图书馆借书', '你第一次去图书馆借书。先听一遍，再选出你该说的话。', [
+    A('Hi, can I help you?', '你好，需要帮忙吗？'),
+    ME("I'm looking for books about English grammar.", '我在找关于英语语法的书。', ["I'm look for books about English grammar.", "I'm looking books for about English grammar."]),
+    A("They're on the second floor.", '在二楼。'),
+    ME('How many books can I borrow?', '我能借几本书？', ['How much books can I borrow?', 'How many books can I borrowing?']),
+    A('Five books for two weeks.', '五本，可以借两周。'),
+    ME("I'd like to get a library card.", '我想办一张借书卡。', ["I'd like get a library card.", "I like to getting a library card."]),
+    A('Sure. Please fill out this form.', '好的，请填写这张表。'),
+    ME('OK. Here you are.', '好的，给你。', ['OK. Here are you.', 'OK. Here you is.'])
+  ]),
+  163: write('en-h17', '🌤️', '隐藏题 ⑰：我的周末', '用动词的过去式说说你的周末。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的周末，让 AI 批改。', '用英语写 3–4 句话：周末做了什么、和谁一起、觉得怎么样。', [
+    W('周末我见了一个朋友。', ['I', 'met', 'a', 'friend', 'on', 'the', 'weekend.'], ['meet', 'in']),
+    W('我们一起吃了午饭。', ['We', 'had', 'lunch', 'together.'], ['have', 'ate']),
+    W('非常开心。', ['It', 'was', 'a', 'lot', 'of', 'fun.'], ['were', 'funny'])
+  ]),
+  173: write('en-h18', '⭐', '隐藏题 ⑱：推荐一家店', '最后一道隐藏题：用形容词和副词推荐一家你喜欢的店。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的推荐，让 AI 批改。', '用英语写 3–4 句话推荐一家店：在哪里、怎么样、为什么推荐。', [
+    W('这家餐厅又便宜又好吃。', ['This', 'restaurant', 'is', 'cheap', 'and', 'delicious.'], ['are', 'cheaply']),
+    W('店员非常友好。', ['The', 'staff', 'are', 'very', 'friendly.'], ['much', 'friend']),
+    W('你一定要去试试。', ['You', 'should', 'definitely', 'try', 'it.'], ['tries', 'definite'])
   ])
 };
 

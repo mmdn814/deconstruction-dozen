@@ -5010,5 +5010,2124 @@ export const EN_PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "basic",
+  "color": "violet",
+  "name": {
+   "zh": "⑮ 数字和常用小词"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "数字（一）"
+    },
+    "ladder": [],
+    "words": [
+     "zero",
+     "eleven",
+     "twelve",
+     "thirteen",
+     "fourteen",
+     "fifteen",
+     "sixteen",
+     "seventeen",
+     "eighteen",
+     "nineteen",
+     "twenty",
+     "twenty-one",
+     "thirty",
+     "forty",
+     "fifty",
+     "sixty",
+     "seventy",
+     "eighty",
+     "ninety",
+     "hundred",
+     "two hundred",
+     "five hundred",
+     "thousand",
+     "ten thousand"
+    ],
+    "lines": [
+     {
+      "en": "My grandmother is ninety years old.",
+      "zh": "我奶奶九十岁了。"
+     },
+     {
+      "en": "There are thirty students in my class.",
+      "zh": "我们班有三十个学生。"
+     },
+     {
+      "en": "It costs fifteen dollars.",
+      "zh": "这个十五美元。"
+     },
+     {
+      "en": "The bus number is twenty-one.",
+      "zh": "公交车是二十一路。"
+     },
+     {
+      "en": "About five hundred people came to the concert.",
+      "zh": "大约五百人来听了演唱会。"
+     },
+     {
+      "en": "Count from one to twenty.",
+      "zh": "从一数到二十。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "序数、数量和单位"
+    },
+    "ladder": [],
+    "words": [
+     "million",
+     "billion",
+     "first",
+     "second",
+     "third",
+     "fourth",
+     "fifth",
+     "sixth",
+     "seventh",
+     "eighth",
+     "ninth",
+     "tenth",
+     "last",
+     "next",
+     "number",
+     "amount",
+     "total",
+     "half",
+     "quarter",
+     "double",
+     "pair",
+     "dozen",
+     "percent"
+    ],
+    "lines": [
+     {
+      "en": "This is my first time in London.",
+      "zh": "这是我第一次来伦敦。"
+     },
+     {
+      "en": "The office is on the third floor.",
+      "zh": "办公室在三楼。"
+     },
+     {
+      "en": "Can I have a dozen eggs?",
+      "zh": "可以给我一打鸡蛋吗？"
+     },
+     {
+      "en": "I bought a new pair of shoes.",
+      "zh": "我买了一双新鞋。"
+     },
+     {
+      "en": "Prices went up by ten percent.",
+      "zh": "价格涨了百分之十。"
+     },
+     {
+      "en": "Half of the class was absent.",
+      "zh": "班里一半的人没来。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "量词和测量"
+    },
+    "ladder": [],
+    "words": [
+     "piece",
+     "slice",
+     "cup",
+     "glass",
+     "bottle",
+     "box",
+     "pack",
+     "kilo",
+     "gram",
+     "liter",
+     "meter",
+     "kilometer",
+     "centimeter",
+     "mile",
+     "size",
+     "weight",
+     "length",
+     "height",
+     "width",
+     "distance",
+     "speed",
+     "temperature",
+     "degree",
+     "many"
+    ],
+    "lines": [
+     {
+      "en": "Can I have a slice of cake?",
+      "zh": "可以给我一块蛋糕吗？"
+     },
+     {
+      "en": "I drink two bottles of water a day.",
+      "zh": "我一天喝两瓶水。"
+     },
+     {
+      "en": "I need a kilo of rice.",
+      "zh": "我需要一公斤大米。"
+     },
+     {
+      "en": "The station is two kilometers away.",
+      "zh": "车站在两公里外。"
+     },
+     {
+      "en": "What's the temperature today?",
+      "zh": "今天气温多少？"
+     },
+     {
+      "en": "How many people are coming?",
+      "zh": "有多少人要来？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "多少和计算"
+    },
+    "ladder": [],
+    "words": [
+     "much",
+     "few",
+     "little",
+     "a lot",
+     "more",
+     "less",
+     "most",
+     "least",
+     "enough",
+     "several",
+     "whole",
+     "both of them",
+     "none",
+     "single",
+     "plus",
+     "minus",
+     "times",
+     "divided by",
+     "equals",
+     "count",
+     "add",
+     "calculate",
+     "measure",
+     "weigh"
+    ],
+    "lines": [
+     {
+      "en": "How much money do you have?",
+      "zh": "你有多少钱？"
+     },
+     {
+      "en": "I have a few friends in Shanghai.",
+      "zh": "我在上海有几个朋友。"
+     },
+     {
+      "en": "There isn't enough time.",
+      "zh": "时间不够。"
+     },
+     {
+      "en": "I like both of them.",
+      "zh": "两个我都喜欢。"
+     },
+     {
+      "en": "Two plus three equals five.",
+      "zh": "二加三等于五。"
+     },
+     {
+      "en": "Can you measure the window?",
+      "zh": "你能量一下窗户吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "钱和人称代词"
+    },
+    "ladder": [],
+    "words": [
+     "once",
+     "twice",
+     "price",
+     "dollar",
+     "euro",
+     "cent",
+     "peso",
+     "coin",
+     "bill",
+     "change",
+     "you all",
+     "mine",
+     "yours",
+     "myself",
+     "everyone",
+     "someone",
+     "nobody",
+     "something",
+     "nothing",
+     "everything",
+     "anything",
+     "here",
+     "there"
+    ],
+    "lines": [
+     {
+      "en": "I go to the gym twice a week.",
+      "zh": "我每周去两次健身房。"
+     },
+     {
+      "en": "I don't have any coins.",
+      "zh": "我没有硬币。"
+     },
+     {
+      "en": "Is this bag yours or mine?",
+      "zh": "这个包是你的还是我的？"
+     },
+     {
+      "en": "I made this cake myself.",
+      "zh": "这个蛋糕是我自己做的。"
+     },
+     {
+      "en": "Nobody knows the answer.",
+      "zh": "没人知道答案。"
+     },
+     {
+      "en": "Is there anything I can do?",
+      "zh": "有什么我能做的吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "这里那里和疑问词"
+    },
+    "ladder": [],
+    "words": [
+     "over there",
+     "somewhere",
+     "everywhere",
+     "nowhere",
+     "what",
+     "who",
+     "where",
+     "when",
+     "why",
+     "how",
+     "which",
+     "how much",
+     "a",
+     "some",
+     "any",
+     "each",
+     "every",
+     "both",
+     "other",
+     "another",
+     "same",
+     "such",
+     "and",
+     "or"
+    ],
+    "lines": [
+     {
+      "en": "Put the box over there.",
+      "zh": "把箱子放在那边。"
+     },
+     {
+      "en": "I looked everywhere for my keys.",
+      "zh": "我到处找我的钥匙。"
+     },
+     {
+      "en": "Which bus goes to the airport?",
+      "zh": "哪路公交车去机场？"
+     },
+     {
+      "en": "Each student has a book.",
+      "zh": "每个学生都有一本书。"
+     },
+     {
+      "en": "Can I have another cup of tea?",
+      "zh": "可以再给我一杯茶吗？"
+     },
+     {
+      "en": "Tea or coffee?",
+      "zh": "茶还是咖啡？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "连接词和介词（一）"
+    },
+    "ladder": [],
+    "words": [
+     "but",
+     "so",
+     "if",
+     "when (conj.)",
+     "while",
+     "although",
+     "than",
+     "as",
+     "then",
+     "also",
+     "either",
+     "not",
+     "never",
+     "only",
+     "just",
+     "even",
+     "still",
+     "already",
+     "yet",
+     "again",
+     "in",
+     "on",
+     "at",
+     "to"
+    ],
+    "lines": [
+     {
+      "en": "I'm tired, but I'm happy.",
+      "zh": "我很累，但很开心。"
+     },
+     {
+      "en": "If it rains, we'll stay home.",
+      "zh": "如果下雨，我们就待在家里。"
+     },
+     {
+      "en": "Although it was cold, we went out.",
+      "zh": "虽然很冷，我们还是出去了。"
+     },
+     {
+      "en": "I've never been to Japan.",
+      "zh": "我从没去过日本。"
+     },
+     {
+      "en": "I haven't finished yet.",
+      "zh": "我还没做完。"
+     },
+     {
+      "en": "The meeting is on Monday at ten.",
+      "zh": "会议在星期一十点。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "介词（二）"
+    },
+    "ladder": [],
+    "words": [
+     "from",
+     "of",
+     "with",
+     "without",
+     "for",
+     "by",
+     "between",
+     "among",
+     "before",
+     "after",
+     "during",
+     "until",
+     "since",
+     "against",
+     "through",
+     "across",
+     "into",
+     "out of",
+     "up",
+     "down",
+     "over",
+     "under",
+     "far from"
+    ],
+    "lines": [
+     {
+      "en": "I'm from Beijing.",
+      "zh": "我来自北京。"
+     },
+     {
+      "en": "I drink coffee without sugar.",
+      "zh": "我喝咖啡不加糖。"
+     },
+     {
+      "en": "The shop is between the bank and the café.",
+      "zh": "那家店在银行和咖啡馆之间。"
+     },
+     {
+      "en": "Wash your hands before dinner.",
+      "zh": "晚饭前洗手。"
+     },
+     {
+      "en": "I waited until midnight.",
+      "zh": "我一直等到半夜。"
+     },
+     {
+      "en": "The cat is under the table.",
+      "zh": "猫在桌子下面。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "方位和常用小词"
+    },
+    "ladder": [],
+    "words": [
+     "behind",
+     "inside",
+     "outside",
+     "around",
+     "along",
+     "toward",
+     "according to",
+     "instead of",
+     "because of",
+     "be",
+     "be (state)",
+     "do",
+     "need",
+     "thing",
+     "way",
+     "place",
+     "part",
+     "side",
+     "top",
+     "bottom",
+     "middle",
+     "front",
+     "back",
+     "left"
+    ],
+    "lines": [
+     {
+      "en": "The garden is behind the house.",
+      "zh": "花园在房子后面。"
+     },
+     {
+      "en": "Let's eat inside. It's cold outside.",
+      "zh": "我们在里面吃吧，外面冷。"
+     },
+     {
+      "en": "We walked along the river.",
+      "zh": "我们沿着河边散步。"
+     },
+     {
+      "en": "The game was canceled because of the rain.",
+      "zh": "比赛因为下雨取消了。"
+     },
+     {
+      "en": "Write your name at the top of the page.",
+      "zh": "把你的名字写在这页的最上面。"
+     },
+     {
+      "en": "I sat in the middle.",
+      "zh": "我坐在中间。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "verbs1",
+  "color": "emerald",
+  "name": {
+   "zh": "⑯ 动词（一）"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "看、听、说和日常动作"
+    },
+    "ladder": [],
+    "words": [
+     "look at",
+     "watch",
+     "hear",
+     "listen",
+     "tell",
+     "ask",
+     "answer",
+     "sell",
+     "use",
+     "make",
+     "get up",
+     "stand",
+     "run",
+     "jump",
+     "study",
+     "wash",
+     "cook (v.)",
+     "wear",
+     "put on",
+     "take off",
+     "get dressed"
+    ],
+    "lines": [
+     {
+      "en": "Look at that tall building!",
+      "zh": "看那栋高楼！"
+     },
+     {
+      "en": "I'm listening to music.",
+      "zh": "我在听音乐。"
+     },
+     {
+      "en": "Can I ask you something?",
+      "zh": "我可以问你点事吗？"
+     },
+     {
+      "en": "They sell fresh bread every morning.",
+      "zh": "他们每天早上卖新鲜面包。"
+     },
+     {
+      "en": "I get up at six thirty.",
+      "zh": "我六点半起床。"
+     },
+     {
+      "en": "Take off your shoes, please.",
+      "zh": "请把鞋脱掉。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "拿、借还和开关"
+    },
+    "ladder": [],
+    "words": [
+     "comb",
+     "shave",
+     "hold",
+     "take",
+     "receive",
+     "get",
+     "bring",
+     "carry",
+     "send",
+     "lend",
+     "borrow",
+     "return (give back)",
+     "keep",
+     "open (v.)",
+     "push",
+     "pull",
+     "press",
+     "break (v.)",
+     "fix",
+     "build"
+    ],
+    "lines": [
+     {
+      "en": "Can you hold my bag for a minute?",
+      "zh": "你能帮我拿一下包吗？"
+     },
+     {
+      "en": "Bring your passport tomorrow.",
+      "zh": "明天带上你的护照。"
+     },
+     {
+      "en": "Can I borrow your pen?",
+      "zh": "我可以借你的笔吗？"
+     },
+     {
+      "en": "Please return the book next week.",
+      "zh": "请下周还书。"
+     },
+     {
+      "en": "Push the door, don't pull it.",
+      "zh": "推门，别拉。"
+     },
+     {
+      "en": "Can you fix my bike?",
+      "zh": "你能修我的自行车吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学、教、找和选"
+    },
+    "ladder": [],
+    "words": [
+     "draw",
+     "paint",
+     "sing",
+     "dance",
+     "wait for",
+     "invite",
+     "help (v.)",
+     "teach",
+     "learn",
+     "practice",
+     "remember",
+     "look for",
+     "find",
+     "show",
+     "choose",
+     "decide",
+     "begin",
+     "stop",
+     "continue",
+     "order",
+     "reserve"
+    ],
+    "lines": [
+     {
+      "en": "My daughter loves to draw.",
+      "zh": "我女儿很喜欢画画。"
+     },
+     {
+      "en": "I'm waiting for the bus.",
+      "zh": "我在等公交车。"
+     },
+     {
+      "en": "She teaches English at a high school.",
+      "zh": "她在一所中学教英语。"
+     },
+     {
+      "en": "I'm looking for my glasses.",
+      "zh": "我在找我的眼镜。"
+     },
+     {
+      "en": "I can't decide which one to buy.",
+      "zh": "我决定不了买哪个。"
+     },
+     {
+      "en": "Let's order some food.",
+      "zh": "我们点些吃的吧。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "准备、解释和打招呼"
+    },
+    "ladder": [],
+    "words": [
+     "prepare",
+     "check",
+     "explain",
+     "introduce",
+     "greet",
+     "thank",
+     "apologize",
+     "smoke",
+     "bite",
+     "touch",
+     "hug",
+     "kiss",
+     "throw",
+     "catch",
+     "pick up",
+     "wrap",
+     "tie",
+     "hang",
+     "fold",
+     "fill",
+     "empty (v.)"
+    ],
+    "lines": [
+     {
+      "en": "I'm preparing dinner.",
+      "zh": "我在准备晚饭。"
+     },
+     {
+      "en": "Can you explain this again?",
+      "zh": "你能再解释一遍吗？"
+     },
+     {
+      "en": "Let me introduce myself.",
+      "zh": "让我自我介绍一下。"
+     },
+     {
+      "en": "I want to apologize for being late.",
+      "zh": "我想为迟到道歉。"
+     },
+     {
+      "en": "Please pick up your toys.",
+      "zh": "请把你的玩具捡起来。"
+     },
+     {
+      "en": "Can you fold the towels?",
+      "zh": "你能把毛巾叠一下吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "做饭和照顾"
+    },
+    "ladder": [],
+    "words": [
+     "pour",
+     "mix",
+     "boil",
+     "fry",
+     "bake",
+     "heat (v.)",
+     "cool",
+     "taste",
+     "smell",
+     "feed",
+     "plant (v.)",
+     "grow (plants)",
+     "raise",
+     "take care of",
+     "tidy up",
+     "iron",
+     "sew",
+     "lock",
+     "knock",
+     "ring"
+    ],
+    "lines": [
+     {
+      "en": "Pour the milk into a bowl.",
+      "zh": "把牛奶倒进碗里。"
+     },
+     {
+      "en": "Boil the water first.",
+      "zh": "先把水烧开。"
+     },
+     {
+      "en": "Taste the soup. Is it salty?",
+      "zh": "尝尝汤，咸吗？"
+     },
+     {
+      "en": "Don't forget to feed the cat.",
+      "zh": "别忘了喂猫。"
+     },
+     {
+      "en": "Who will take care of your dog?",
+      "zh": "谁来照顾你的狗？"
+     },
+     {
+      "en": "Lock the door when you leave.",
+      "zh": "离开时把门锁上。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "身体动作和家务"
+    },
+    "ladder": [],
+    "words": [
+     "shout",
+     "whisper",
+     "lie down",
+     "stand up",
+     "have dinner",
+     "go shopping",
+     "brush your teeth",
+     "wash your hands",
+     "set the table",
+     "peel",
+     "chop",
+     "stir",
+     "serve",
+     "swallow",
+     "chew",
+     "lick",
+     "yawn",
+     "snore",
+     "dream of",
+     "stare",
+     "point"
+    ],
+    "lines": [
+     {
+      "en": "Don't shout. The baby is sleeping.",
+      "zh": "别喊，宝宝在睡觉。"
+     },
+     {
+      "en": "Lie down and rest.",
+      "zh": "躺下休息一下。"
+     },
+     {
+      "en": "Please set the table.",
+      "zh": "请摆好餐具。"
+     },
+     {
+      "en": "Peel the potatoes and chop the onions.",
+      "zh": "把土豆削皮，把洋葱切碎。"
+     },
+     {
+      "en": "Chew your food well.",
+      "zh": "好好嚼碎食物。"
+     },
+     {
+      "en": "It's rude to stare at people.",
+      "zh": "盯着别人看很不礼貌。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "手势和移动"
+    },
+    "ladder": [],
+    "words": [
+     "wave (v.)",
+     "nod",
+     "clap",
+     "kick",
+     "hit",
+     "squeeze",
+     "scratch",
+     "rub",
+     "return",
+     "go back",
+     "arrive",
+     "leave",
+     "go out",
+     "enter",
+     "go up",
+     "go down",
+     "pass (v.)",
+     "cross",
+     "turn",
+     "follow",
+     "move"
+    ],
+    "lines": [
+     {
+      "en": "She waved goodbye.",
+      "zh": "她挥手道别。"
+     },
+     {
+      "en": "Everyone clapped at the end.",
+      "zh": "最后大家都鼓掌了。"
+     },
+     {
+      "en": "What time does the train leave?",
+      "zh": "火车几点出发？"
+     },
+     {
+      "en": "Turn left at the second street.",
+      "zh": "在第二条街左转。"
+     },
+     {
+      "en": "Follow me, please.",
+      "zh": "请跟我来。"
+     },
+     {
+      "en": "Please move your car.",
+      "zh": "请挪一下你的车。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "出行和移动"
+    },
+    "ladder": [],
+    "words": [
+     "move (house)",
+     "stay",
+     "remain",
+     "travel",
+     "ride",
+     "fly",
+     "sail",
+     "get on",
+     "get off",
+     "transfer",
+     "climb",
+     "fall",
+     "drop",
+     "slip",
+     "escape",
+     "chase",
+     "hurry up",
+     "get lost",
+     "approach",
+     "go away"
+    ],
+    "lines": [
+     {
+      "en": "We're staying at a hotel near the beach.",
+      "zh": "我们住在海边附近的一家酒店。"
+     },
+     {
+      "en": "I ride my bike to school.",
+      "zh": "我骑自行车上学。"
+     },
+     {
+      "en": "Get off at the next stop.",
+      "zh": "在下一站下车。"
+     },
+     {
+      "en": "Be careful not to slip.",
+      "zh": "小心别滑倒。"
+     },
+     {
+      "en": "Hurry up! The movie is starting.",
+      "zh": "快点！电影要开始了。"
+     },
+     {
+      "en": "We got lost in the old town.",
+      "zh": "我们在老城区迷路了。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "变化和发生"
+    },
+    "ladder": [],
+    "words": [
+     "gather",
+     "separate",
+     "change (v.)",
+     "become",
+     "increase",
+     "decrease",
+     "grow",
+     "shrink",
+     "appear",
+     "disappear",
+     "be born",
+     "die",
+     "happen",
+     "exist",
+     "last (continue)",
+     "end (v.)",
+     "lose",
+     "win",
+     "miss (a train)",
+     "reach",
+     "lift"
+    ],
+    "lines": [
+     {
+      "en": "My plans have changed.",
+      "zh": "我的计划变了。"
+     },
+     {
+      "en": "She wants to become a doctor.",
+      "zh": "她想成为医生。"
+     },
+     {
+      "en": "Prices have increased this year.",
+      "zh": "今年价格上涨了。"
+     },
+     {
+      "en": "What happened?",
+      "zh": "发生了什么事？"
+     },
+     {
+      "en": "Our team won the game.",
+      "zh": "我们队赢了比赛。"
+     },
+     {
+      "en": "I missed the last train.",
+      "zh": "我错过了末班车。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "verbs2",
+  "color": "rose",
+  "name": {
+   "zh": "⑰ 动词（二）"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "东西的变化"
+    },
+    "ladder": [],
+    "words": [
+     "lower",
+     "raise (prices)",
+     "shake",
+     "spin",
+     "roll",
+     "flow",
+     "float",
+     "burn",
+     "melt",
+     "freeze",
+     "dry",
+     "get wet",
+     "get dirty",
+     "spill",
+     "tear (v.)",
+     "bend",
+     "stretch",
+     "spread",
+     "cover",
+     "hide",
+     "shine"
+    ],
+    "lines": [
+     {
+      "en": "Shake the bottle before you open it.",
+      "zh": "打开前摇一摇瓶子。"
+     },
+     {
+      "en": "The ice is melting.",
+      "zh": "冰在融化。"
+     },
+     {
+      "en": "The lake freezes in winter.",
+      "zh": "冬天湖会结冰。"
+     },
+     {
+      "en": "My clothes got wet in the rain.",
+      "zh": "我的衣服被雨淋湿了。"
+     },
+     {
+      "en": "I spilled coffee on my shirt.",
+      "zh": "我把咖啡洒在衬衫上了。"
+     },
+     {
+      "en": "Cover the pot with a lid.",
+      "zh": "用盖子盖住锅。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "天气、修理和属于"
+    },
+    "ladder": [],
+    "words": [
+     "rain (v.)",
+     "blow",
+     "improve",
+     "get worse",
+     "repair",
+     "destroy",
+     "damage",
+     "fail",
+     "succeed",
+     "fit",
+     "match (v.)",
+     "differ",
+     "resemble",
+     "belong",
+     "contain",
+     "include",
+     "lack",
+     "be enough",
+     "be left",
+     "cost"
+    ],
+    "lines": [
+     {
+      "en": "My English is improving slowly.",
+      "zh": "我的英语在慢慢进步。"
+     },
+     {
+      "en": "The weather is getting worse.",
+      "zh": "天气越来越糟了。"
+     },
+     {
+      "en": "These shoes fit perfectly.",
+      "zh": "这双鞋非常合脚。"
+     },
+     {
+      "en": "Who does this umbrella belong to?",
+      "zh": "这把伞是谁的？"
+     },
+     {
+      "en": "Does the price include breakfast?",
+      "zh": "价格包括早餐吗？"
+     },
+     {
+      "en": "How much does it cost to fix?",
+      "zh": "修一下要多少钱？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "花时间、取决于和分享"
+    },
+    "ladder": [],
+    "words": [
+     "take (time)",
+     "depend",
+     "seem",
+     "sound",
+     "turn into",
+     "develop",
+     "advance",
+     "go backward",
+     "stop (moving)",
+     "deliver",
+     "collect",
+     "load",
+     "unload",
+     "join",
+     "attach",
+     "remove",
+     "replace",
+     "exchange",
+     "share",
+     "divide",
+     "save"
+    ],
+    "lines": [
+     {
+      "en": "It takes an hour to get there.",
+      "zh": "去那里要一个小时。"
+     },
+     {
+      "en": "It depends on the weather.",
+      "zh": "这要看天气。"
+     },
+     {
+      "en": "You seem tired today.",
+      "zh": "你今天看起来很累。"
+     },
+     {
+      "en": "They deliver pizza until midnight.",
+      "zh": "他们送披萨到半夜。"
+     },
+     {
+      "en": "Would you like to join us?",
+      "zh": "你想加入我们吗？"
+     },
+     {
+      "en": "Let's share the cost.",
+      "zh": "我们分摊费用吧。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "花钱、相信和想象"
+    },
+    "ladder": [],
+    "words": [
+     "waste",
+     "spend",
+     "earn",
+     "owe",
+     "rent",
+     "own",
+     "believe",
+     "know",
+     "know (someone)",
+     "understand",
+     "realize",
+     "notice",
+     "imagine",
+     "guess",
+     "doubt",
+     "suppose",
+     "expect",
+     "hope (v.)",
+     "wish",
+     "dream (v.)",
+     "plan"
+    ],
+    "lines": [
+     {
+      "en": "Don't waste water.",
+      "zh": "别浪费水。"
+     },
+     {
+      "en": "I spend too much money on clothes.",
+      "zh": "我在衣服上花太多钱了。"
+     },
+     {
+      "en": "I believe you.",
+      "zh": "我相信你。"
+     },
+     {
+      "en": "I just realized I forgot my keys.",
+      "zh": "我刚意识到我忘带钥匙了。"
+     },
+     {
+      "en": "Guess what happened today!",
+      "zh": "猜猜今天发生了什么！"
+     },
+     {
+      "en": "I hope you'll come again.",
+      "zh": "希望你再来。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "喜欢、同意和信任"
+    },
+    "ladder": [],
+    "words": [
+     "intend",
+     "prefer",
+     "compare",
+     "judge",
+     "agree",
+     "disagree",
+     "accept",
+     "refuse",
+     "allow",
+     "forbid",
+     "promise",
+     "swear",
+     "lie",
+     "cheat",
+     "trust",
+     "respect",
+     "admire",
+     "forgive",
+     "blame",
+     "praise"
+    ],
+    "lines": [
+     {
+      "en": "I prefer tea to coffee.",
+      "zh": "比起咖啡我更喜欢茶。"
+     },
+     {
+      "en": "I agree with you.",
+      "zh": "我同意你的看法。"
+     },
+     {
+      "en": "He refused to help me.",
+      "zh": "他拒绝帮我。"
+     },
+     {
+      "en": "I promise I will call you.",
+      "zh": "我保证会给你打电话。"
+     },
+     {
+      "en": "I trust my friends.",
+      "zh": "我信任我的朋友。"
+     },
+     {
+      "en": "Please forgive me.",
+      "zh": "请原谅我。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "说话、讨论和建议"
+    },
+    "ladder": [],
+    "words": [
+     "scold",
+     "complain",
+     "argue",
+     "fight",
+     "talk",
+     "chat",
+     "discuss",
+     "suggest",
+     "recommend",
+     "advise",
+     "warn",
+     "remind",
+     "inform",
+     "announce",
+     "report",
+     "describe",
+     "mention",
+     "repeat",
+     "translate",
+     "pronounce",
+     "spell"
+    ],
+    "lines": [
+     {
+      "en": "He always complains about his job.",
+      "zh": "他总是抱怨他的工作。"
+     },
+     {
+      "en": "Let's discuss it tomorrow.",
+      "zh": "我们明天再讨论吧。"
+     },
+     {
+      "en": "I suggest we take a taxi.",
+      "zh": "我建议我们坐出租车。"
+     },
+     {
+      "en": "Remind me to buy milk.",
+      "zh": "提醒我买牛奶。"
+     },
+     {
+      "en": "Could you repeat that, please?",
+      "zh": "你能再说一遍吗？"
+     },
+     {
+      "en": "How do you spell your name?",
+      "zh": "你的名字怎么拼？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "沟通、支持和参加"
+    },
+    "ladder": [],
+    "words": [
+     "express",
+     "communicate",
+     "contact",
+     "reply",
+     "request",
+     "demand",
+     "offer",
+     "propose",
+     "persuade",
+     "encourage",
+     "support",
+     "cooperate",
+     "compete",
+     "attend",
+     "participate",
+     "organize",
+     "manage",
+     "lead",
+     "obey",
+     "solve",
+     "discover"
+    ],
+    "lines": [
+     {
+      "en": "We communicate by email.",
+      "zh": "我们通过邮件沟通。"
+     },
+     {
+      "en": "Please reply as soon as possible.",
+      "zh": "请尽快回复。"
+     },
+     {
+      "en": "My parents always support me.",
+      "zh": "我父母总是支持我。"
+     },
+     {
+      "en": "I will attend the meeting tomorrow.",
+      "zh": "我明天会参加会议。"
+     },
+     {
+      "en": "She organized a party for his birthday.",
+      "zh": "她为他的生日组织了一个聚会。"
+     },
+     {
+      "en": "We solved the problem together.",
+      "zh": "我们一起解决了这个问题。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "创造、努力和享受"
+    },
+    "ladder": [],
+    "words": [
+     "invent",
+     "create",
+     "design",
+     "research",
+     "analyze",
+     "test",
+     "prove",
+     "confirm",
+     "correct",
+     "make a mistake",
+     "succeed in",
+     "give up",
+     "try hard",
+     "challenge",
+     "achieve",
+     "experience",
+     "enjoy",
+     "suffer",
+     "bear (v.)",
+     "regret"
+    ],
+    "lines": [
+     {
+      "en": "Who invented the telephone?",
+      "zh": "电话是谁发明的？"
+     },
+     {
+      "en": "Don't worry about making mistakes.",
+      "zh": "别担心犯错。"
+     },
+     {
+      "en": "Don't give up!",
+      "zh": "别放弃！"
+     },
+     {
+      "en": "You'll succeed if you try hard.",
+      "zh": "只要努力你就会成功。"
+     },
+     {
+      "en": "Did you enjoy the party?",
+      "zh": "你在聚会上玩得开心吗？"
+     },
+     {
+      "en": "I regret not studying harder.",
+      "zh": "我后悔没更努力学习。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "想念、关心和庆祝"
+    },
+    "ladder": [],
+    "words": [
+     "miss (someone)",
+     "care",
+     "mind (v.)",
+     "bother",
+     "surprise",
+     "scare",
+     "amuse",
+     "get used to",
+     "pay attention",
+     "concentrate",
+     "ignore",
+     "pretend",
+     "behave",
+     "treat",
+     "protect",
+     "defend",
+     "attack",
+     "punish",
+     "vote",
+     "pray",
+     "celebrate"
+    ],
+    "lines": [
+     {
+      "en": "I miss my family.",
+      "zh": "我想念我的家人。"
+     },
+     {
+      "en": "Do you mind if I open the window?",
+      "zh": "你介意我开窗吗？"
+     },
+     {
+      "en": "I'm getting used to the food here.",
+      "zh": "我渐渐习惯了这里的饭菜。"
+     },
+     {
+      "en": "Please pay attention.",
+      "zh": "请注意听。"
+     },
+     {
+      "en": "Don't pretend you didn't see me.",
+      "zh": "别装作没看见我。"
+     },
+     {
+      "en": "Let's celebrate your birthday!",
+      "zh": "我们来庆祝你的生日吧！"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "adj",
+  "color": "amber",
+  "name": {
+   "zh": "⑱ 形容词和副词"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "高低、快慢和味道"
+    },
+    "ladder": [],
+    "words": [
+     "high",
+     "low",
+     "wide",
+     "narrow",
+     "thick",
+     "slim",
+     "used",
+     "fast",
+     "slow",
+     "warm",
+     "cool (adj.)",
+     "bright",
+     "dark",
+     "loud",
+     "quiet",
+     "dirty",
+     "pretty",
+     "cute",
+     "tasty",
+     "sweet",
+     "spicy",
+     "bitter",
+     "sour",
+     "salty",
+     "hard",
+     "soft",
+     "round",
+     "square",
+     "flat",
+     "deep"
+    ],
+    "lines": [
+     {
+      "en": "This chair is too low.",
+      "zh": "这把椅子太低了。"
+     },
+     {
+      "en": "You're walking too fast.",
+      "zh": "你走得太快了。"
+     },
+     {
+      "en": "It's too loud. Can you turn it down?",
+      "zh": "太吵了，你能调小一点吗？"
+     },
+     {
+      "en": "What a cute dog!",
+      "zh": "好可爱的狗！"
+     },
+     {
+      "en": "This lemon is very sour.",
+      "zh": "这个柠檬很酸。"
+     },
+     {
+      "en": "The river is very deep here.",
+      "zh": "这里的河很深。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "难易、重要和危险"
+    },
+    "ladder": [],
+    "words": [
+     "shallow",
+     "empty",
+     "dry (adj.)",
+     "wet",
+     "sharp",
+     "smooth",
+     "rough",
+     "difficult",
+     "easy",
+     "simple",
+     "complicated",
+     "convenient",
+     "free",
+     "important",
+     "necessary",
+     "possible",
+     "impossible",
+     "dangerous",
+     "safe",
+     "correct (adj.)",
+     "wrong",
+     "true",
+     "false",
+     "strange",
+     "normal",
+     "special",
+     "famous",
+     "popular",
+     "polite",
+     "rude",
+     "serious"
+    ],
+    "lines": [
+     {
+      "en": "The glass is empty.",
+      "zh": "杯子空了。"
+     },
+     {
+      "en": "This question is easy.",
+      "zh": "这道题很简单。"
+     },
+     {
+      "en": "It's important to sleep well.",
+      "zh": "睡好很重要。"
+     },
+     {
+      "en": "It's dangerous to swim here.",
+      "zh": "在这里游泳很危险。"
+     },
+     {
+      "en": "That's the wrong answer.",
+      "zh": "那是错误答案。"
+     },
+     {
+      "en": "Please be polite to customers.",
+      "zh": "请对顾客有礼貌。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "性格和评价"
+    },
+    "ladder": [],
+    "words": [
+     "honest",
+     "funny",
+     "interesting",
+     "boring",
+     "smart",
+     "stupid",
+     "lazy",
+     "hardworking",
+     "brave",
+     "shy",
+     "friendly",
+     "strict",
+     "gentle",
+     "patient",
+     "rich",
+     "poor",
+     "free (no cost)",
+     "wonderful",
+     "terrible",
+     "excellent",
+     "perfect",
+     "ordinary",
+     "modern",
+     "traditional",
+     "ancient",
+     "fresh",
+     "rotten",
+     "raw",
+     "ripe",
+     "alive"
+    ],
+    "lines": [
+     {
+      "en": "He is very honest.",
+      "zh": "他很诚实。"
+     },
+     {
+      "en": "This book is really interesting.",
+      "zh": "这本书真有意思。"
+     },
+     {
+      "en": "Don't be shy. Come in!",
+      "zh": "别害羞，进来吧！"
+     },
+     {
+      "en": "My teacher is strict but kind.",
+      "zh": "我的老师很严格，但很和善。"
+     },
+     {
+      "en": "The food was excellent.",
+      "zh": "饭菜非常棒。"
+     },
+     {
+      "en": "Are these vegetables fresh?",
+      "zh": "这些蔬菜新鲜吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "真假、相同不同和状态"
+    },
+    "ladder": [],
+    "words": [
+     "dead",
+     "real",
+     "fake",
+     "public",
+     "private",
+     "main",
+     "different",
+     "similar",
+     "equal",
+     "opposite",
+     "various",
+     "common",
+     "rare",
+     "general",
+     "specific",
+     "clear",
+     "obvious",
+     "certain",
+     "ready",
+     "available",
+     "useful",
+     "useless",
+     "lucky",
+     "fair",
+     "tight",
+     "loose",
+     "crowded",
+     "tidy",
+     "messy",
+     "fashionable",
+     "national"
+    ],
+    "lines": [
+     {
+      "en": "This is real leather, not fake.",
+      "zh": "这是真皮，不是假的。"
+     },
+     {
+      "en": "We have different opinions.",
+      "zh": "我们意见不同。"
+     },
+     {
+      "en": "Is this seat available?",
+      "zh": "这个座位有人吗？"
+     },
+     {
+      "en": "You're so lucky!",
+      "zh": "你真幸运！"
+     },
+     {
+      "en": "The train was very crowded.",
+      "zh": "火车非常挤。"
+     },
+     {
+      "en": "My room is always messy.",
+      "zh": "我的房间总是很乱。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "大小、好奇和性格"
+    },
+    "ladder": [],
+    "words": [
+     "international",
+     "local",
+     "foreign",
+     "huge",
+     "tiny",
+     "giant",
+     "medium-sized",
+     "double (adj.)",
+     "extra large",
+     "whole (adj.)",
+     "broken",
+     "open (adj.)",
+     "lost",
+     "missing",
+     "hidden",
+     "visible",
+     "silent",
+     "awake",
+     "asleep",
+     "pregnant",
+     "naked",
+     "blind",
+     "deaf",
+     "curious",
+     "generous",
+     "selfish",
+     "stubborn",
+     "cheerful",
+     "grumpy",
+     "sensitive"
+    ],
+    "lines": [
+     {
+      "en": "Try the local food.",
+      "zh": "尝尝当地的食物。"
+     },
+     {
+      "en": "They live in a huge house.",
+      "zh": "他们住在一栋很大的房子里。"
+     },
+     {
+      "en": "My phone screen is broken.",
+      "zh": "我的手机屏幕坏了。"
+     },
+     {
+      "en": "Are you still awake?",
+      "zh": "你还醒着吗？"
+     },
+     {
+      "en": "Children are naturally curious.",
+      "zh": "孩子天生好奇。"
+     },
+     {
+      "en": "She is always cheerful.",
+      "zh": "她总是很开朗。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "负责、紧急和程度"
+    },
+    "ladder": [],
+    "words": [
+     "responsible",
+     "independent",
+     "creative",
+     "talented",
+     "professional",
+     "official",
+     "legal",
+     "illegal",
+     "guilty",
+     "innocent",
+     "urgent (adj.)",
+     "temporary",
+     "permanent",
+     "recent",
+     "previous",
+     "following",
+     "final",
+     "quite",
+     "really (adv.)",
+     "so much",
+     "almost",
+     "nearly",
+     "exactly",
+     "at least",
+     "at most",
+     "especially",
+     "mainly",
+     "generally",
+     "probably",
+     "perhaps",
+     "certainly"
+    ],
+    "lines": [
+     {
+      "en": "He is responsible for the project.",
+      "zh": "他负责这个项目。"
+     },
+     {
+      "en": "This is only a temporary job.",
+      "zh": "这只是一份临时工作。"
+     },
+     {
+      "en": "Is this the final exam?",
+      "zh": "这是期末考试吗？"
+     },
+     {
+      "en": "I'm almost ready.",
+      "zh": "我快准备好了。"
+     },
+     {
+      "en": "I eat fruit every day, especially apples.",
+      "zh": "我每天吃水果，尤其是苹果。"
+     },
+     {
+      "en": "It will probably rain later.",
+      "zh": "待会儿大概会下雨。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "肯定、顺序和方式"
+    },
+    "ladder": [],
+    "words": [
+     "definitely",
+     "absolutely",
+     "actually",
+     "in fact",
+     "for example",
+     "first of all",
+     "secondly",
+     "at last",
+     "in the end",
+     "at first",
+     "afterwards",
+     "quickly",
+     "slowly",
+     "carefully",
+     "easily",
+     "well (adv.)",
+     "badly",
+     "better",
+     "worse",
+     "best",
+     "worst",
+     "separately",
+     "alone (adv.)",
+     "directly",
+     "straight",
+     "clearly",
+     "simply",
+     "naturally",
+     "freely",
+     "completely"
+    ],
+    "lines": [
+     {
+      "en": "I'll definitely come to your party.",
+      "zh": "我一定会来参加你的聚会。"
+     },
+     {
+      "en": "Actually, I live near here.",
+      "zh": "其实我就住在这附近。"
+     },
+     {
+      "en": "First of all, thank you for coming.",
+      "zh": "首先，谢谢你们的到来。"
+     },
+     {
+      "en": "In the end, we took a taxi.",
+      "zh": "最后，我们坐了出租车。"
+     },
+     {
+      "en": "Drive carefully.",
+      "zh": "开车小心。"
+     },
+     {
+      "en": "Please speak clearly.",
+      "zh": "请说清楚。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "否定、偶然和连接"
+    },
+    "ladder": [],
+    "words": [
+     "partly",
+     "hardly",
+     "not at all",
+     "not yet",
+     "no longer",
+     "anymore",
+     "as usual",
+     "on purpose",
+     "by chance",
+     "by the way",
+     "anyway",
+     "however",
+     "therefore",
+     "in addition",
+     "besides",
+     "otherwise",
+     "instead",
+     "on the other hand",
+     "in other words",
+     "in short",
+     "even if",
+     "as soon as",
+     "as long as",
+     "in case",
+     "so that",
+     "unless",
+     "whether",
+     "whenever",
+     "wherever",
+     "whatever",
+     "whoever"
+    ],
+    "lines": [
+     {
+      "en": "I can hardly hear you.",
+      "zh": "我几乎听不见你说话。"
+     },
+     {
+      "en": "He doesn't live here anymore.",
+      "zh": "他已经不住这里了。"
+     },
+     {
+      "en": "Sorry, I didn't do it on purpose.",
+      "zh": "对不起，我不是故意的。"
+     },
+     {
+      "en": "By the way, did you call your mom?",
+      "zh": "顺便问一下，你给你妈妈打电话了吗？"
+     },
+     {
+      "en": "However, it's still a good idea.",
+      "zh": "不过，这还是个好主意。"
+     },
+     {
+      "en": "Call me as soon as you arrive.",
+      "zh": "你一到就给我打电话。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "态度、幸运和地点"
+    },
+    "ladder": [],
+    "words": [
+     "somehow",
+     "sometime",
+     "once more",
+     "little by little",
+     "more or less",
+     "so-so",
+     "luckily",
+     "unfortunately",
+     "honestly",
+     "seriously",
+     "personally",
+     "normally",
+     "originally",
+     "basically",
+     "obviously",
+     "apparently",
+     "indeed",
+     "abroad",
+     "downstairs",
+     "ahead",
+     "backwards",
+     "forward",
+     "nearby",
+     "far away",
+     "aside",
+     "in the middle",
+     "on foot",
+     "by heart",
+     "out loud",
+     "in a low voice"
+    ],
+    "lines": [
+     {
+      "en": "Little by little, my English is getting better.",
+      "zh": "我的英语在一点一点进步。"
+     },
+     {
+      "en": "Luckily, nobody was hurt.",
+      "zh": "幸好没人受伤。"
+     },
+     {
+      "en": "Unfortunately, the shop was closed.",
+      "zh": "不巧，那家店关门了。"
+     },
+     {
+      "en": "Honestly, I didn't like the movie.",
+      "zh": "说实话，我不喜欢那部电影。"
+     },
+     {
+      "en": "I want to study abroad.",
+      "zh": "我想出国留学。"
+     },
+     {
+      "en": "I walk to work. I go on foot.",
+      "zh": "我走路上班，步行去。"
+     }
+    ]
+   }
+  ]
  }
 ];
