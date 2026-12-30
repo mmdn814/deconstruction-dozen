@@ -302,10 +302,14 @@ export const cleanWordAudioKey = (word) =>
 // - 日语若命中 KANA_AUDIO_MAP（发音表里已有的假名/助词录音，这些没有另行生成），用那条；
 // - en / ja / es 再查预生成索引 public/audio/words/<lang>/；
 // - 没有文件则返回 null。不请求有道，也不把浏览器语音合成当作默认来源。
-export const getWordAudioUrl = (word, langCode = 'en') => {
+// reading：日语同一个写法有几种读音时（開く あく / ひらく），按读音取各自的录音（索引里是「词|读音」）
+export const getWordAudioUrl = (word, langCode = 'en', reading = '') => {
   const clean = cleanWordAudioKey(word);
   if (!clean) return null;
   const shortLang = (langCode || 'en').split('-')[0].toLowerCase();
+  if (shortLang === 'ja' && reading && wordAudioIndex.ja?.[`${clean}|${reading}`]) {
+    return resolveAudioUrl(`audio/words/ja/${wordAudioIndex.ja[`${clean}|${reading}`]}`);
+  }
 
   if (shortLang === 'ja' && KANA_AUDIO_MAP[clean]) {
     return KANA_AUDIO_MAP[clean];

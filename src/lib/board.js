@@ -49,7 +49,7 @@ const vocabItem = (lang, x, native, obj) => {
     romaji: lang === 'ja' ? kanaToRomaji(kana) : x.ex || x.ipa || info?.r || '',
     gloss,
     // ex：辅音用例词的录音（单独合成的辅音读不准）
-    audioUrl: x.audio ? resolveAudioUrl(x.audio) : getWordAudioUrl(x.ex || x.w, lang),
+    audioUrl: x.audio ? resolveAudioUrl(x.audio) : getWordAudioUrl(x.ex || x.w, lang, x.ex ? '' : x.kana || info?.r),
     alts: x.alts || null,
     ...(x.ex ? { ex: x.ex, noListen: !!x.noListen } : {})
   };
@@ -125,7 +125,7 @@ export const readableWords = (learned, fresh, native, limit = 8, kataMax = 2) =>
       const g = wordGlossesFor(native, 'ja', x.theme);
       gloss = g ? g(x.w, x.idx) : '';
     }
-    return { id: `w:${x.theme}:${x.idx}`, word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja') };
+    return { id: `w:${x.theme}:${x.idx}`, word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja', x.kana) };
   });
 };
 
@@ -819,6 +819,6 @@ export const kanaExampleWords = (ch, native, n = 3) => {
         const g = wordGlossesFor(native, 'ja', x.theme);
         gloss = g ? g(x.w, x.idx) : '';
       }
-      return { word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja') };
+      return { word: x.w, kana: x.kana, gloss, audioUrl: getWordAudioUrl(x.w, 'ja', x.kana) };
     });
 };

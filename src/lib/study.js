@@ -101,7 +101,7 @@ export const resolveItem = (id, lang, native) => {
     }
     const w = cleanWord(x.w);
     const kana = lang === 'ja' ? x.r : '';
-    return { id, kind: 'word', text: w, kana, gloss, speak: lang === 'ja' && x.r ? x.r : w, audioUrl: getWordAudioUrl(w, lang) };
+    return { id, kind: 'word', text: w, kana, gloss, speak: lang === 'ja' && x.r ? x.r : w, audioUrl: getWordAudioUrl(w, lang, x.r) };
   }
   if (kind === 'k') {
     // 假名卡（飞行棋里学过的假名）

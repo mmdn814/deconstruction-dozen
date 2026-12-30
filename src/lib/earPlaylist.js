@@ -61,7 +61,7 @@ const wordItems = (lang, themeId, native) => {
           text: lang === 'ja' && reading ? reading : clean,
           displayText: word,
           cn: gloss ? gloss(word, i) : native === 'zh' ? zh || '' : '',
-          audioUrl: getWordAudioUrl(clean, lang),
+          audioUrl: getWordAudioUrl(clean, lang, lang === 'ja' ? reading : ''),
           speechLang
         };
       })

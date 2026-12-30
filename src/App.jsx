@@ -132,14 +132,14 @@ export default function App() {
         {/* Compact Header */}
         <header className="bg-white rounded-2xl shadow-2xs border border-slate-200/90 px-3.5 py-2.5 flex flex-col lg:flex-row lg:items-center justify-between gap-2.5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <div>
-              <div className="flex items-center gap-2">
+            <div className="min-w-0">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                 <h1 className="text-lg md:text-xl font-black tracking-tight text-slate-900">
                   Deconstruction Dozen{' '}
                   <span className="text-blue-600">{langConfig.title}</span>
                 </h1>
                 {/* Language Switcher */}
-                <div className="flex items-center gap-1 bg-slate-100 p-0.5 rounded-lg border border-slate-200">
+                <div className="flex flex-wrap items-center gap-1 bg-slate-100 p-0.5 rounded-lg border border-slate-200">
                   {targetLangs.map((l) => (
                     <button
                       key={l.code}
@@ -216,8 +216,8 @@ export default function App() {
           </div>
 
           {/* Navigation Tabs + Settings */}
-          <div className="flex items-center gap-1.5 w-full lg:w-auto overflow-hidden">
-            <nav className="flex items-center gap-1 bg-stone-100 p-1 rounded-xl border border-stone-200/80 overflow-x-auto max-w-full scrollbar-none">
+          <div className="flex items-center gap-1.5 w-full lg:w-auto min-w-0 overflow-hidden">
+            <nav className="flex items-center gap-1 bg-stone-100 p-1 rounded-xl border border-stone-200/80 overflow-x-auto min-w-0 max-w-full scrollbar-none">
               {tabs.map((tab) => {
                 const Icon = tab.icon;
                 const active = shownTab === tab.id;

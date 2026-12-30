@@ -135,7 +135,7 @@ export const TabWords = ({ targetLang }) => {
         displayText: w.w,
         subText: w.r,
         cn: w.cn,
-        audioUrl: getWordAudioUrl(clean, targetLang),
+        audioUrl: getWordAudioUrl(clean, targetLang, w.r),
         speechLang: langConfig.speechLang,
         rawItem: w
       });
@@ -158,7 +158,7 @@ export const TabWords = ({ targetLang }) => {
           displayText: w.w,
           subText: w.r,
           cn: w.cn,
-          audioUrl: getWordAudioUrl(clean, targetLang),
+          audioUrl: getWordAudioUrl(clean, targetLang, w.r),
           speechLang: langConfig.speechLang,
           rawItem: w
         });
@@ -233,7 +233,7 @@ export const TabWords = ({ targetLang }) => {
   const [spelling, setSpelling] = useState(null); // { id, idx }：拼读时正在读的音节，-1 是整词
   // 这个词的拼读录音：{ wordUrl, spellUrl, cuts }。单音节词没有分音节录音，只放整词
   const spellClipFor = (item, units) => {
-    const wordUrl = getWordAudioUrl(cleanWord(item.w), targetLang);
+    const wordUrl = getWordAudioUrl(cleanWord(item.w), targetLang, item.r);
     if (!wordUrl || !spellCuts) return null;
     const file = decodeURIComponent(wordUrl.split('/').pop());
     const cuts = spellCuts[targetLang]?.[file];
