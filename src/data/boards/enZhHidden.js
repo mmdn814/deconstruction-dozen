@@ -59,6 +59,41 @@ export const EN_PART2_HIDDEN = {
     ME("It fits well. I'll take it.", '很合身。我就要这件。', ["It fit well. I'll take it.", "It fits well. I'll taking it."]),
     A("Great. That's forty dollars.", '好的，一共四十美元。'),
     ME('Can I pay in cash?', '可以付现金吗？', ['Can I pay on cash?', 'Can I paying in cash?'])
+  ]),
+  63: dialog('en-h7', '🚉', '隐藏题 ⑦：问路', '你在车站想去博物馆，问了一个路人。先听一遍，再选出你该说的话。', [
+    A('Hi, are you lost?', '你好，你迷路了吗？'),
+    ME('Yes. How do I get to the museum?', '是的。去博物馆怎么走？', ['Yes. How I get to the museum?', 'Yes. How do I getting to the museum?']),
+    A('Go straight ahead and turn left at the traffic light.', '一直往前走，在红绿灯处左转。'),
+    ME('Is it far from here?', '离这里远吗？', ['Is it far of here?', 'Does it far from here?']),
+    A("No, it's about ten minutes on foot.", '不远，走路大约十分钟。'),
+    ME('Can I take a bus?', '可以坐公交车吗？', ['Can I takes a bus?', 'Can I take bus a?']),
+    A('Yes, the bus stop is over there.', '可以，公交站在那边。'),
+    ME('Thank you so much!', '太谢谢你了！', ['Thank you so many!', 'Thanks you so much!'])
+  ]),
+  73: write('en-h8', '🏠', '隐藏题 ⑧：介绍我的房间', '用学过的词介绍你的房间。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的房间，让 AI 批改。', '用英语写 3 句话介绍你的房间或家：大小、里面有什么、附近有什么。', [
+    W('我的房间很小，但很舒适。', ['My', 'room', 'is', 'small', 'but', 'cozy.'], ['are', 'and']),
+    W('房间里有一张床和一张书桌。', ['There', 'is', 'a', 'bed', 'and', 'a', 'desk.'], ['are', 'an']),
+    W('附近有一个公园。', ['There', 'is', 'a', 'park', 'nearby.'], ['have', 'are'])
+  ]),
+  83: dialog('en-h9', '🏥', '隐藏题 ⑨：看病', '你感冒了，去看医生。先听一遍，再选出你该说的话。', [
+    A("What's the matter?", '怎么了？'),
+    ME('I have a fever and a sore throat.', '我发烧，嗓子疼。', ['I have fever and sore a throat.', 'I has a fever and a sore throat.']),
+    A('When did it start?', '什么时候开始的？'),
+    ME('It started yesterday.', '昨天开始的。', ['It starts yesterday.', 'It start yesterday.']),
+    A("Take this medicine three times a day after meals.", '这个药一天三次，饭后吃。'),
+    ME('Can I go to work tomorrow?', '我明天可以去上班吗？', ['Can I going to work tomorrow?', 'Can I go to the work tomorrow?']),
+    A("It's better to rest for two days.", '最好休息两天。'),
+    ME('OK. Thank you, doctor.', '好的，谢谢医生。', ['OK. Thank you, doctors.', 'OK. Thanks you, doctor.'])
+  ]),
+  93: dialog('en-h10', '📞', '隐藏题 ⑩：打电话请病假', '你发烧了，早上给公司打电话。先听一遍，再选出你该说的话。', [
+    A('Good morning, ABC Company.', '早上好，这里是 ABC 公司。'),
+    ME('Hi, this is Li from sales. Can I speak to Mr. Brown?', '你好，我是销售部的李。可以请布朗先生接电话吗？', ['Hi, this is Li from sales. Can I speak Mr. Brown?', 'Hi, I am Li of sales. Can I speaking to Mr. Brown?']),
+    A("I'm sorry, he's in a meeting right now.", '抱歉，他现在在开会。'),
+    ME('Could you take a message?', '可以帮我留个言吗？', ['Could you take message a?', 'Could you takes a message?']),
+    A('Of course.', '当然。'),
+    ME("I have a fever, so I can't come to work today.", '我发烧了，所以今天不能来上班。', ["I have a fever, so I can't came to work today.", "I have a fever, so I don't can come to work today."]),
+    A("I'm sorry to hear that. Get well soon.", '听到这个很难过，早日康复。'),
+    ME('Thank you. Goodbye.', '谢谢，再见。', ['Thanks you. Goodbye.', 'Thank you. Good bye you.'])
   ])
 };
 
