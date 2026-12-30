@@ -237,6 +237,13 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer, start = null, 
       setPicked(null);
     }
   };
+  // 跳过：练习里跳过不计分；考试里跳过算这一题不会（记进错题本）
+  const skip = () => {
+    if (done) return;
+    if (scored) onAnswer?.(q, false, null);
+    onProgress?.({ i: i + 1, correct });
+    next();
+  };
   const bigOptions = q.kind === 'listenKana' || q.kind === 'pairToKata' || q.kind === 'pairToHira';
   return (
     <div>
@@ -287,6 +294,13 @@ export const QuizRunner = ({ questions, scored, onDone, onAnswer, start = null, 
           );
         })}
       </div>
+      {!done && (
+        <div className="mt-3 flex justify-end">
+          <button type="button" onClick={skip} data-skip className="px-3 py-1.5 rounded-lg text-xs font-bold text-slate-500 hover:bg-slate-100">
+            {scored ? t('board.skipExam') : t('board.skip')} ⏭
+          </button>
+        </div>
+      )}
       {done && (
         <div className="mt-3 flex items-center justify-between gap-2">
           <span className={`flex items-center gap-2 text-sm font-bold ${ok ? 'text-emerald-700' : 'text-rose-600'}`}>
@@ -570,6 +584,11 @@ const SquareLesson = ({ board, index, review, revisit = false, native, cards, se
           ))}
           {review && <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-amber-100 text-amber-700">{t('board.reviewTag')}</span>}
           {revisit && <span className="px-2 py-0.5 rounded-full text-[10.5px] font-bold bg-sky-100 text-sky-700">{t('board.revisitTag')}</span>}
+          {step !== 'exam' && (
+            <button type="button" onClick={() => setSi(steps.indexOf('exam'))} data-direct-exam title={t('board.directExamHint')} className="px-2 py-0.5 rounded-full text-[10.5px] font-black bg-indigo-50 border border-indigo-200 text-indigo-700 hover:bg-indigo-100">
+              ⏭ {t('board.directExam')}
+            </button>
+          )}
         </div>
         <button type="button" onClick={() => setKnow(true)} className="ml-auto mr-1 px-2 py-1 rounded-lg bg-amber-50 border border-amber-200 text-amber-800 text-xs font-black shrink-0" data-open-knowledge>
           📚 {t('knowledge.button')}
