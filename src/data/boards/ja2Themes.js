@@ -6161,5 +6161,1450 @@ export const PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "people",
+  "color": "amber",
+  "name": {
+   "zh": "⑯ 人物和时间",
+   "en": "⑯ People and time",
+   "es": "⑯ Personas y tiempo"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "家人",
+     "en": "Family",
+     "es": "La familia"
+    },
+    "ladder": [],
+    "words": [
+     "家族",
+     "親",
+     "お父さん",
+     "お母さん",
+     "弟",
+     "妹",
+     "お兄さん",
+     "姉妹",
+     "おじさん",
+     "夫",
+     "妻",
+     "主人",
+     "奥さん",
+     "夫婦",
+     "子供",
+     "息子",
+     "娘",
+     "赤ちゃん",
+     "孫",
+     "いとこ",
+     "親戚",
+     "男",
+     "女",
+     "女の人",
+     "男の子",
+     "女の子",
+     "男性"
+    ],
+    "lines": [
+     {
+      "ja": "私は四人家族です。",
+      "kana": "わたしはよにんかぞくです。",
+      "zh": "我家四口人。",
+      "en": "There are four people in my family.",
+      "es": "Somos cuatro en mi familia."
+     },
+     {
+      "ja": "弟と妹がいます。",
+      "kana": "おとうとといもうとがいます。",
+      "zh": "我有弟弟和妹妹。",
+      "en": "I have a younger brother and a younger sister.",
+      "es": "Tengo un hermano menor y una hermana menor."
+     },
+     {
+      "ja": "お父さんはお元気ですか？",
+      "kana": "おとうさんはおげんきですか？",
+      "zh": "你爸爸身体好吗？",
+      "en": "How is your father?",
+      "es": "¿Cómo está tu padre?"
+     },
+     {
+      "ja": "夫は会社員です。",
+      "kana": "おっとはかいしゃいんです。",
+      "zh": "我丈夫是公司职员。",
+      "en": "My husband is an office worker.",
+      "es": "Mi marido es oficinista."
+     },
+     {
+      "ja": "息子は五歳で、娘は三歳です。",
+      "kana": "むすこはごさいで、むすめはさんさいです。",
+      "zh": "儿子五岁，女儿三岁。",
+      "en": "My son is five and my daughter is three.",
+      "es": "Mi hijo tiene cinco años y mi hija tres."
+     },
+     {
+      "ja": "あの男の子は田中さんの子供です。",
+      "kana": "あのおとこのこはたなかさんのこどもです。",
+      "zh": "那个男孩是田中的孩子。",
+      "en": "That boy is Mr. Tanaka's child.",
+      "es": "Ese niño es hijo del señor Tanaka."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "各种人和个人信息",
+     "en": "People and personal details",
+     "es": "Personas y datos personales"
+    },
+    "ladder": [],
+    "words": [
+     "女性",
+     "大人",
+     "若者",
+     "お年寄り",
+     "友人",
+     "親友",
+     "恋人",
+     "彼氏",
+     "知り合い",
+     "仲間",
+     "相手",
+     "他人",
+     "外国人",
+     "お客さん",
+     "警察官",
+     "駅員",
+     "運転手",
+     "社長",
+     "店長",
+     "大家",
+     "隣の人",
+     "近所",
+     "苗字",
+     "年齢",
+     "性別",
+     "出身",
+     "国"
+    ],
+    "lines": [
+     {
+      "ja": "大人は千円、子供は五百円です。",
+      "kana": "おとなはせんえん、こどもはごひゃくえんです。",
+      "zh": "大人一千日元，孩子五百日元。",
+      "en": "Adults are 1,000 yen and children 500 yen.",
+      "es": "Los adultos pagan 1.000 yenes y los niños 500."
+     },
+     {
+      "ja": "彼氏とデートに行きます。",
+      "kana": "かれしとデートにいきます。",
+      "zh": "和男朋友去约会。",
+      "en": "I'm going on a date with my boyfriend.",
+      "es": "Voy a una cita con mi novio."
+     },
+     {
+      "ja": "駅員さんに道を聞きました。",
+      "kana": "えきいんさんにみちをききました。",
+      "zh": "向车站工作人员问了路。",
+      "en": "I asked a station employee for directions.",
+      "es": "Le pregunté el camino a un empleado de la estación."
+     },
+     {
+      "ja": "大家さんに家賃を払います。",
+      "kana": "おおやさんにやちんをはらいます。",
+      "zh": "把房租付给房东。",
+      "en": "I pay the rent to my landlord.",
+      "es": "Le pago el alquiler al casero."
+     },
+     {
+      "ja": "ご出身はどちらですか？",
+      "kana": "ごしゅっしんはどちらですか？",
+      "zh": "您是哪里人？",
+      "en": "Where are you from?",
+      "es": "¿De dónde es usted?"
+     },
+     {
+      "ja": "ここに名前と年齢を書いてください。",
+      "kana": "ここになまえとねんれいをかいてください。",
+      "zh": "请在这里写名字和年龄。",
+      "en": "Please write your name and age here.",
+      "es": "Escriba aquí su nombre y su edad."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "结婚、大家和一天的时段",
+     "en": "Marriage, everyone and times of day",
+     "es": "Matrimonio, todos y momentos del día"
+    },
+    "ladder": [],
+    "words": [
+     "国籍",
+     "独身",
+     "結婚",
+     "離婚",
+     "さん",
+     "ちゃん",
+     "君",
+     "様",
+     "氏",
+     "方",
+     "たち",
+     "皆",
+     "全員",
+     "人々",
+     "人間",
+     "本人",
+     "お互い",
+     "一人で",
+     "二人で",
+     "関係",
+     "明後日",
+     "一昨日",
+     "今晩",
+     "昼",
+     "夕方",
+     "晩",
+     "夜中"
+    ],
+    "lines": [
+     {
+      "ja": "姉は去年結婚しました。",
+      "kana": "あねはきょねんけっこんしました。",
+      "zh": "姐姐去年结婚了。",
+      "en": "My older sister got married last year.",
+      "es": "Mi hermana mayor se casó el año pasado."
+     },
+     {
+      "ja": "私はまだ独身です。",
+      "kana": "わたしはまだどくしんです。",
+      "zh": "我还是单身。",
+      "en": "I'm still single.",
+      "es": "Todavía estoy soltero."
+     },
+     {
+      "ja": "みんなで写真を撮りましょう。",
+      "kana": "みんなでしゃしんをとりましょう。",
+      "zh": "大家一起拍照吧。",
+      "en": "Let's all take a photo together.",
+      "es": "Hagámonos una foto todos juntos."
+     },
+     {
+      "ja": "全員そろいましたか？",
+      "kana": "ぜんいんそろいましたか？",
+      "zh": "人都到齐了吗？",
+      "en": "Is everyone here?",
+      "es": "¿Estamos todos?"
+     },
+     {
+      "ja": "明後日、友達と二人で旅行します。",
+      "kana": "あさって、ともだちとふたりでりょこうします。",
+      "zh": "后天和朋友两个人去旅行。",
+      "en": "The day after tomorrow, a friend and I are going on a trip.",
+      "es": "Pasado mañana me voy de viaje con un amigo."
+     },
+     {
+      "ja": "夕方から雨が降ります。",
+      "kana": "ゆうがたからあめがふります。",
+      "zh": "傍晚开始下雨。",
+      "en": "It will rain from the evening.",
+      "es": "Lloverá a partir de la tarde."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "星期、月份和年",
+     "en": "Days, months and years",
+     "es": "Días, meses y años"
+    },
+    "ladder": [],
+    "words": [
+     "午前",
+     "午後",
+     "毎晩",
+     "今週",
+     "先週",
+     "毎週",
+     "平日",
+     "今月",
+     "来月",
+     "先月",
+     "毎月",
+     "今年",
+     "来年",
+     "去年",
+     "毎年",
+     "何曜日",
+     "一月",
+     "二月",
+     "三月",
+     "四月",
+     "五月",
+     "六月",
+     "七月",
+     "八月",
+     "九月",
+     "十月",
+     "十一月"
+    ],
+    "lines": [
+     {
+      "ja": "今日は何曜日ですか？",
+      "kana": "きょうはなんようびですか？",
+      "zh": "今天星期几？",
+      "en": "What day is it today?",
+      "es": "¿Qué día es hoy?"
+     },
+     {
+      "ja": "午後三時に会いましょう。",
+      "kana": "ごごさんじにあいましょう。",
+      "zh": "下午三点见吧。",
+      "en": "Let's meet at 3 p.m.",
+      "es": "Quedemos a las tres de la tarde."
+     },
+     {
+      "ja": "先週、京都に行きました。",
+      "kana": "せんしゅう、きょうとにいきました。",
+      "zh": "上周去了京都。",
+      "en": "I went to Kyoto last week.",
+      "es": "La semana pasada fui a Kioto."
+     },
+     {
+      "ja": "平日は忙しいです。",
+      "kana": "へいじつはいそがしいです。",
+      "zh": "工作日很忙。",
+      "en": "I'm busy on weekdays.",
+      "es": "Entre semana estoy ocupado."
+     },
+     {
+      "ja": "私の誕生日は四月です。",
+      "kana": "わたしのたんじょうびはしがつです。",
+      "zh": "我的生日在四月。",
+      "en": "My birthday is in April.",
+      "es": "Mi cumpleaños es en abril."
+     },
+     {
+      "ja": "毎年、八月に国に帰ります。",
+      "kana": "まいとし、はちがつにくににかえります。",
+      "zh": "每年八月回国。",
+      "en": "Every year I go back to my country in August.",
+      "es": "Cada año vuelvo a mi país en agosto."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "日期和钟点",
+     "en": "Dates and clock times",
+     "es": "Fechas y horas"
+    },
+    "ladder": [],
+    "words": [
+     "十二月",
+     "何月",
+     "一日",
+     "二日",
+     "三日",
+     "四日",
+     "五日",
+     "六日",
+     "七日",
+     "八日",
+     "九日",
+     "十日",
+     "二十日",
+     "何日",
+     "一時",
+     "四時",
+     "九時",
+     "時",
+     "分",
+     "秒",
+     "一時間",
+     "何分",
+     "十分",
+     "日",
+     "週",
+     "月",
+     "年"
+    ],
+    "lines": [
+     {
+      "ja": "今日は何月何日ですか？",
+      "kana": "きょうはなんがつなんにちですか？",
+      "zh": "今天几月几号？",
+      "en": "What's the date today?",
+      "es": "¿A qué fecha estamos hoy?"
+     },
+     {
+      "ja": "三月三日はひな祭りです。",
+      "kana": "さんがつみっかはひなまつりです。",
+      "zh": "三月三日是女儿节。",
+      "en": "March 3rd is the Doll Festival.",
+      "es": "El 3 de marzo es el Festival de las Muñecas."
+     },
+     {
+      "ja": "二十日に給料が入ります。",
+      "kana": "はつかにきゅうりょうがはいります。",
+      "zh": "二十号发工资。",
+      "en": "I get paid on the 20th.",
+      "es": "Cobro el día 20."
+     },
+     {
+      "ja": "会議は九時からです。",
+      "kana": "かいぎはくじからです。",
+      "zh": "会议九点开始。",
+      "en": "The meeting starts at nine.",
+      "es": "La reunión empieza a las nueve."
+     },
+     {
+      "ja": "駅まで十分ぐらいかかります。",
+      "kana": "えきまでじゅっぷんぐらいかかります。",
+      "zh": "到车站大约十分钟。",
+      "en": "It takes about ten minutes to the station.",
+      "es": "A la estación se tarda unos diez minutos."
+     },
+     {
+      "ja": "一時間に一本バスがあります。",
+      "kana": "いちじかんにいっぽんバスがあります。",
+      "zh": "一小时有一班公交。",
+      "en": "There's one bus an hour.",
+      "es": "Hay un autobús cada hora."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "季节、假期和过去未来",
+     "en": "Seasons, holidays, past and future",
+     "es": "Estaciones, vacaciones, pasado y futuro"
+    },
+    "ladder": [],
+    "words": [
+     "週間",
+     "か月",
+     "年間",
+     "春",
+     "夏",
+     "冬",
+     "季節",
+     "休み",
+     "休日",
+     "祝日",
+     "夏休み",
+     "正月",
+     "カレンダー",
+     "予定",
+     "約束",
+     "時刻",
+     "日付",
+     "最近",
+     "昔",
+     "将来",
+     "未来",
+     "過去",
+     "現在",
+     "さっき",
+     "この前",
+     "この間",
+     "今から"
+    ],
+    "lines": [
+     {
+      "ja": "夏休みは何をしますか？",
+      "kana": "なつやすみはなにをしますか？",
+      "zh": "暑假做什么？",
+      "en": "What will you do in the summer holidays?",
+      "es": "¿Qué harás en las vacaciones de verano?"
+     },
+     {
+      "ja": "お正月は家族と過ごします。",
+      "kana": "おしょうがつはかぞくとすごします。",
+      "zh": "新年和家人一起过。",
+      "en": "I spend New Year with my family.",
+      "es": "El Año Nuevo lo paso con mi familia."
+     },
+     {
+      "ja": "明日の予定を教えてください。",
+      "kana": "あしたのよていをおしえてください。",
+      "zh": "请告诉我明天的安排。",
+      "en": "Please tell me your plans for tomorrow.",
+      "es": "Dime qué planes tienes para mañana."
+     },
+     {
+      "ja": "友達と約束があります。",
+      "kana": "ともだちとやくそくがあります。",
+      "zh": "我和朋友有约。",
+      "en": "I've made plans with a friend.",
+      "es": "He quedado con un amigo."
+     },
+     {
+      "ja": "最近、寒くなりました。",
+      "kana": "さいきん、さむくなりました。",
+      "zh": "最近变冷了。",
+      "en": "It's got cold recently.",
+      "es": "Últimamente hace más frío."
+     },
+     {
+      "ja": "さっき電話がありました。",
+      "kana": "さっきでんわがありました。",
+      "zh": "刚才有电话来。",
+      "en": "There was a phone call just now.",
+      "es": "Hace un momento hubo una llamada."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "时间副词和打招呼",
+     "en": "Time words and greetings",
+     "es": "Palabras de tiempo y saludos"
+    },
+    "ladder": [],
+    "words": [
+     "すぐ",
+     "もうすぐ",
+     "やっと",
+     "まだ",
+     "もう",
+     "ずっと",
+     "しばらく",
+     "たまに",
+     "時々",
+     "よく",
+     "いつでも",
+     "初めて",
+     "早い",
+     "遅い",
+     "間に合う",
+     "遅れる",
+     "おはよう",
+     "おやすみ",
+     "じゃあね",
+     "またね",
+     "また明日",
+     "どうも",
+     "どういたしまして",
+     "ごめん",
+     "ごめんなさい",
+     "失礼します",
+     "ううん"
+    ],
+    "lines": [
+     {
+      "ja": "すぐ行きます。",
+      "kana": "すぐいきます。",
+      "zh": "马上就去。",
+      "en": "I'll be right there.",
+      "es": "Voy enseguida."
+     },
+     {
+      "ja": "もうすぐ夏休みです。",
+      "kana": "もうすぐなつやすみです。",
+      "zh": "快放暑假了。",
+      "en": "The summer holidays are coming soon.",
+      "es": "Pronto llegan las vacaciones de verano."
+     },
+     {
+      "ja": "やっと宿題が終わりました。",
+      "kana": "やっとしゅくだいがおわりました。",
+      "zh": "作业终于做完了。",
+      "en": "I finally finished my homework.",
+      "es": "Por fin terminé los deberes."
+     },
+     {
+      "ja": "時々、日本の映画を見ます。",
+      "kana": "ときどき、にほんのえいがをみます。",
+      "zh": "有时看日本电影。",
+      "en": "I sometimes watch Japanese films.",
+      "es": "A veces veo películas japonesas."
+     },
+     {
+      "ja": "急いで！会議に間に合いません。",
+      "kana": "いそいで！かいぎにまにあいません。",
+      "zh": "快点！要赶不上会议了。",
+      "en": "Hurry! We won't make the meeting.",
+      "es": "¡Date prisa! No llegamos a la reunión."
+     },
+     {
+      "ja": "遅れて、ごめんなさい。",
+      "kana": "おくれて、ごめんなさい。",
+      "zh": "来晚了，对不起。",
+      "en": "Sorry I'm late.",
+      "es": "Perdón por llegar tarde."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "日常寒暄",
+     "en": "Everyday greetings",
+     "es": "Saludos cotidianos"
+    },
+    "ladder": [],
+    "words": [
+     "そうですか",
+     "そうですね",
+     "分かりました",
+     "分かりません",
+     "知りません",
+     "いいです",
+     "結構です",
+     "もちろん",
+     "なるほど",
+     "本当",
+     "初めまして",
+     "よろしく",
+     "よろしくお願いします",
+     "こちらこそ",
+     "久しぶり",
+     "お久しぶりです",
+     "いただきます",
+     "ごちそうさま",
+     "ごちそうさまでした",
+     "いってきます",
+     "いってらっしゃい",
+     "ただいま",
+     "おかえり",
+     "おかえりなさい",
+     "お邪魔します",
+     "いらっしゃいませ",
+     "いらっしゃい"
+    ],
+    "lines": [
+     {
+      "ja": "そうですか。知りませんでした。",
+      "kana": "そうですか。しりませんでした。",
+      "zh": "是吗，我不知道。",
+      "en": "Really? I didn't know.",
+      "es": "¿Ah, sí? No lo sabía."
+     },
+     {
+      "ja": "もちろん、いいですよ。",
+      "kana": "もちろん、いいですよ。",
+      "zh": "当然可以。",
+      "en": "Of course, that's fine.",
+      "es": "Claro, no hay problema."
+     },
+     {
+      "ja": "お久しぶりです。お元気でしたか？",
+      "kana": "おひさしぶりです。おげんきでしたか？",
+      "zh": "好久不见，你还好吗？",
+      "en": "Long time no see. How have you been?",
+      "es": "Cuánto tiempo. ¿Cómo has estado?"
+     },
+     {
+      "ja": "「いただきます」と言ってから食べます。",
+      "kana": "「いただきます」といってからたべます。",
+      "zh": "说完“我开动了”再吃。",
+      "en": "We say \"itadakimasu\" before eating.",
+      "es": "Decimos «itadakimasu» antes de comer."
+     },
+     {
+      "ja": "行ってきます！",
+      "kana": "いってきます！",
+      "zh": "我出门了！",
+      "en": "I'm off!",
+      "es": "¡Me voy!"
+     },
+     {
+      "ja": "ただいま。おかえりなさい。",
+      "kana": "ただいま。おかえりなさい。",
+      "zh": "我回来了。——欢迎回来。",
+      "en": "I'm home. — Welcome back.",
+      "es": "Ya estoy en casa. — Bienvenido."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "祝福和口头语",
+     "en": "Good wishes and everyday expressions",
+     "es": "Felicitaciones y expresiones"
+    },
+    "ladder": [],
+    "words": [
+     "お疲れ様",
+     "お疲れ様です",
+     "お先に",
+     "お大事に",
+     "おめでとう",
+     "おめでとうございます",
+     "乾杯",
+     "頑張って",
+     "頑張ります",
+     "どうぞよろしく",
+     "ちょっと待って",
+     "少々お待ちください",
+     "もう一度",
+     "お願い",
+     "助けて",
+     "もしもし",
+     "あのう",
+     "ええと",
+     "さあ",
+     "へえ",
+     "やった",
+     "残念"
+    ],
+    "lines": [
+     {
+      "ja": "今日もお疲れ様でした。",
+      "kana": "きょうもおつかれさまでした。",
+      "zh": "今天也辛苦了。",
+      "en": "Thanks for your hard work today.",
+      "es": "Buen trabajo hoy también."
+     },
+     {
+      "ja": "お先に失礼します。",
+      "kana": "おさきにしつれいします。",
+      "zh": "我先走了。",
+      "en": "I'll be leaving first.",
+      "es": "Me voy ya, con permiso."
+     },
+     {
+      "ja": "お誕生日おめでとうございます！",
+      "kana": "おたんじょうびおめでとうございます！",
+      "zh": "生日快乐！",
+      "en": "Happy birthday!",
+      "es": "¡Feliz cumpleaños!"
+     },
+     {
+      "ja": "みんなで乾杯しましょう！",
+      "kana": "みんなでかんぱいしましょう！",
+      "zh": "大家一起干杯吧！",
+      "en": "Let's all make a toast!",
+      "es": "¡Brindemos todos!"
+     },
+     {
+      "ja": "もしもし、田中です。",
+      "kana": "もしもし、たなかです。",
+      "zh": "喂，我是田中。",
+      "en": "Hello, this is Tanaka.",
+      "es": "¿Diga? Soy Tanaka."
+     },
+     {
+      "ja": "試合に負けて、残念でした。",
+      "kana": "しあいにまけて、ざんねんでした。",
+      "zh": "比赛输了，很遗憾。",
+      "en": "It's a shame we lost the match.",
+      "es": "Fue una pena perder el partido."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "basic",
+  "color": "violet",
+  "name": {
+   "zh": "⑰ 数字和常用小词",
+   "en": "⑰ Numbers and small words",
+   "es": "⑰ Números y palabras básicas"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "数字和个数",
+     "en": "Numbers and counting",
+     "es": "Números y contar"
+    },
+    "ladder": [],
+    "words": [
+     "零",
+     "ゼロ",
+     "十一",
+     "十二",
+     "二十",
+     "三十",
+     "四十",
+     "五十",
+     "百",
+     "三百",
+     "六百",
+     "八百",
+     "千",
+     "三千",
+     "八千",
+     "一万",
+     "十万",
+     "百万",
+     "億",
+     "一つ",
+     "三つ",
+     "四つ",
+     "五つ",
+     "六つ"
+    ],
+    "lines": [
+     {
+      "ja": "この時計は三万円でした。",
+      "kana": "このとけいはさんまんえんでした。",
+      "zh": "这块表三万日元。",
+      "en": "This watch cost 30,000 yen.",
+      "es": "Este reloj costó 30.000 yenes."
+     },
+     {
+      "ja": "東京の人口は千四百万人です。",
+      "kana": "とうきょうのじんこうはせんよんひゃくまんにんです。",
+      "zh": "东京人口一千四百万。",
+      "en": "Tokyo's population is 14 million.",
+      "es": "Tokio tiene 14 millones de habitantes."
+     },
+     {
+      "ja": "りんごを三つください。",
+      "kana": "りんごをみっつください。",
+      "zh": "请给我三个苹果。",
+      "en": "Three apples, please.",
+      "es": "Tres manzanas, por favor."
+     },
+     {
+      "ja": "部屋番号は八百五です。",
+      "kana": "へやばんごうははっぴゃくごです。",
+      "zh": "房间号是八零五。",
+      "en": "The room number is 805.",
+      "es": "El número de habitación es el 805."
+     },
+     {
+      "ja": "試験は百点でした。",
+      "kana": "しけんはひゃくてんでした。",
+      "zh": "考试考了一百分。",
+      "en": "I got 100 points on the exam.",
+      "es": "Saqué 100 puntos en el examen."
+     },
+     {
+      "ja": "ゼロから日本語を始めました。",
+      "kana": "ゼロからにほんごをはじめました。",
+      "zh": "我从零开始学日语。",
+      "en": "I started Japanese from zero.",
+      "es": "Empecé japonés desde cero."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "量词（一）",
+     "en": "Counters (1)",
+     "es": "Contadores (1)"
+    },
+    "ladder": [],
+    "words": [
+     "七つ",
+     "八つ",
+     "九つ",
+     "二人",
+     "三人",
+     "一個",
+     "一枚",
+     "一本",
+     "一杯",
+     "一冊",
+     "一台",
+     "一匹",
+     "一回",
+     "一度",
+     "一番",
+     "一円",
+     "百円",
+     "千円",
+     "一万円",
+     "ドル",
+     "元",
+     "番号",
+     "数",
+     "数字"
+    ],
+    "lines": [
+     {
+      "ja": "卵を六つ買いました。",
+      "kana": "たまごをむっつかいました。",
+      "zh": "买了六个鸡蛋。",
+      "en": "I bought six eggs.",
+      "es": "Compré seis huevos."
+     },
+     {
+      "ja": "三人で来ました。",
+      "kana": "さんにんできました。",
+      "zh": "三个人一起来的。",
+      "en": "Three of us came.",
+      "es": "Hemos venido tres."
+     },
+     {
+      "ja": "ビールを一杯飲みました。",
+      "kana": "ビールをいっぱいのみました。",
+      "zh": "喝了一杯啤酒。",
+      "en": "I had a glass of beer.",
+      "es": "Me tomé una cerveza."
+     },
+     {
+      "ja": "本を二冊借りました。",
+      "kana": "ほんをにさつかりました。",
+      "zh": "借了两本书。",
+      "en": "I borrowed two books.",
+      "es": "Tomé prestados dos libros."
+     },
+     {
+      "ja": "切手を三枚ください。",
+      "kana": "きってをさんまいください。",
+      "zh": "请给我三张邮票。",
+      "en": "Three stamps, please.",
+      "es": "Tres sellos, por favor."
+     },
+     {
+      "ja": "もう一度言ってください。",
+      "kana": "もういちどいってください。",
+      "zh": "请再说一遍。",
+      "en": "Please say that again.",
+      "es": "Repítalo, por favor."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "量词（二）和单位",
+     "en": "Counters (2) and units",
+     "es": "Contadores (2) y unidades"
+    },
+    "ladder": [],
+    "words": [
+     "番",
+     "号",
+     "個",
+     "枚",
+     "冊",
+     "台",
+     "匹",
+     "回",
+     "階",
+     "倍",
+     "半",
+     "パーセント",
+     "グラム",
+     "メートル",
+     "リットル",
+     "ページ",
+     "何個",
+     "何枚",
+     "何本",
+     "何回",
+     "何階",
+     "何番",
+     "何歳",
+     "多い"
+    ],
+    "lines": [
+     {
+      "ja": "事務所は三階です。",
+      "kana": "じむしょはさんがいです。",
+      "zh": "办公室在三楼。",
+      "en": "The office is on the third floor.",
+      "es": "La oficina está en la tercera planta."
+     },
+     {
+      "ja": "二時半に会いましょう。",
+      "kana": "にじはんにあいましょう。",
+      "zh": "两点半见吧。",
+      "en": "Let's meet at half past two.",
+      "es": "Quedemos a las dos y media."
+     },
+     {
+      "ja": "今日はセールで三十パーセント引きです。",
+      "kana": "きょうはセールでさんじゅっパーセントびきです。",
+      "zh": "今天促销打七折。",
+      "en": "There's a sale today: 30 percent off.",
+      "es": "Hoy hay rebajas: un 30 % de descuento."
+     },
+     {
+      "ja": "牛肉を三百グラムください。",
+      "kana": "ぎゅうにくをさんびゃくグラムください。",
+      "zh": "请给我三百克牛肉。",
+      "en": "300 grams of beef, please.",
+      "es": "300 gramos de ternera, por favor."
+     },
+     {
+      "ja": "教科書の二十ページを開いてください。",
+      "kana": "きょうかしょのにじゅっページをひらいてください。",
+      "zh": "请打开教科书第二十页。",
+      "en": "Please open your textbook to page 20.",
+      "es": "Abran el libro por la página 20."
+     },
+     {
+      "ja": "京都は人が多いです。",
+      "kana": "きょうとはひとがおおいです。",
+      "zh": "京都人很多。",
+      "en": "Kyoto is crowded.",
+      "es": "En Kioto hay mucha gente."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "顺序和人称",
+     "en": "Order and pronouns",
+     "es": "Orden y pronombres"
+    },
+    "ladder": [],
+    "words": [
+     "少ない",
+     "全部で",
+     "両方",
+     "最初",
+     "最後",
+     "次",
+     "一つ目",
+     "二番目",
+     "合計",
+     "計算",
+     "足す",
+     "引く",
+     "僕",
+     "俺",
+     "君",
+     "みんな",
+     "皆さん",
+     "自分",
+     "誰",
+     "誰か",
+     "誰も",
+     "この",
+     "その",
+     "どの"
+    ],
+    "lines": [
+     {
+      "ja": "この町は店が少ないです。",
+      "kana": "このまちはみせがすくないです。",
+      "zh": "这个镇上店很少。",
+      "en": "There aren't many shops in this town.",
+      "es": "En este pueblo hay pocas tiendas."
+     },
+     {
+      "ja": "全部でいくらですか？",
+      "kana": "ぜんぶでいくらですか？",
+      "zh": "一共多少钱？",
+      "en": "How much is it altogether?",
+      "es": "¿Cuánto es en total?"
+     },
+     {
+      "ja": "最初は難しかったですが、今は楽しいです。",
+      "kana": "さいしょはむずかしかったですが、いまはたのしいです。",
+      "zh": "一开始很难，现在很开心。",
+      "en": "It was hard at first, but now it's fun.",
+      "es": "Al principio fue difícil, pero ahora es divertido."
+     },
+     {
+      "ja": "次の信号を左です。",
+      "kana": "つぎのしんごうをひだりです。",
+      "zh": "下个红绿灯左转。",
+      "en": "Turn left at the next light.",
+      "es": "En el próximo semáforo, a la izquierda."
+     },
+     {
+      "ja": "僕は自分で料理を作ります。",
+      "kana": "ぼくはじぶんでりょうりをつくります。",
+      "zh": "我自己做饭。",
+      "en": "I cook for myself.",
+      "es": "Cocino yo mismo."
+     },
+     {
+      "ja": "誰か手伝ってください！",
+      "kana": "だれかてつだってください！",
+      "zh": "谁来帮帮我！",
+      "en": "Somebody help me, please!",
+      "es": "¡Que alguien me ayude!"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "这、那、哪和疑问词",
+     "en": "This, that, which and question words",
+     "es": "Este, ese, cuál e interrogativos"
+    },
+    "ladder": [],
+    "words": [
+     "ここ",
+     "そこ",
+     "あそこ",
+     "どこ",
+     "どこか",
+     "こちら",
+     "そちら",
+     "あちら",
+     "どちら",
+     "こっち",
+     "そっち",
+     "あっち",
+     "どっち",
+     "こんな",
+     "そんな",
+     "あんな",
+     "どんな",
+     "こう",
+     "そう",
+     "どう",
+     "何",
+     "何か",
+     "何も",
+     "何でも"
+    ],
+    "lines": [
+     {
+      "ja": "トイレはどこですか？",
+      "kana": "トイレはどこですか？",
+      "zh": "厕所在哪里？",
+      "en": "Where is the toilet?",
+      "es": "¿Dónde está el baño?"
+     },
+     {
+      "ja": "こちらへどうぞ。",
+      "kana": "こちらへどうぞ。",
+      "zh": "这边请。",
+      "en": "This way, please.",
+      "es": "Por aquí, por favor."
+     },
+     {
+      "ja": "どちらがいいですか？",
+      "kana": "どちらがいいですか？",
+      "zh": "哪个好？",
+      "en": "Which one is better?",
+      "es": "¿Cuál es mejor?"
+     },
+     {
+      "ja": "どんな音楽が好きですか？",
+      "kana": "どんなおんがくがすきですか？",
+      "zh": "你喜欢什么样的音乐？",
+      "en": "What kind of music do you like?",
+      "es": "¿Qué tipo de música te gusta?"
+     },
+     {
+      "ja": "そんなことはありません。",
+      "kana": "そんなことはありません。",
+      "zh": "没有那回事。",
+      "en": "That's not true at all.",
+      "es": "No es así en absoluto."
+     },
+     {
+      "ja": "何か飲みますか？",
+      "kana": "なにかのみますか？",
+      "zh": "要喝点什么吗？",
+      "en": "Would you like something to drink?",
+      "es": "¿Quieres beber algo?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "疑问词和助词",
+     "en": "Question words and particles",
+     "es": "Interrogativos y partículas"
+    },
+    "ladder": [],
+    "words": [
+     "いつも",
+     "いつか",
+     "いくつ",
+     "いくら",
+     "どうして",
+     "なぜ",
+     "なんで",
+     "どうやって",
+     "どのくらい",
+     "は",
+     "が",
+     "を",
+     "に",
+     "へ",
+     "で",
+     "と",
+     "も",
+     "の",
+     "か",
+     "ね",
+     "よ",
+     "や",
+     "から",
+     "まで"
+    ],
+    "lines": [
+     {
+      "ja": "どうして日本語を勉強していますか？",
+      "kana": "どうしてにほんごをべんきょうしていますか？",
+      "zh": "你为什么学日语？",
+      "en": "Why are you studying Japanese?",
+      "es": "¿Por qué estudias japonés?"
+     },
+     {
+      "ja": "駅までどうやって行きますか？",
+      "kana": "えきまでどうやっていきますか？",
+      "zh": "怎么去车站？",
+      "en": "How do I get to the station?",
+      "es": "¿Cómo se va a la estación?"
+     },
+     {
+      "ja": "どのくらいかかりますか？",
+      "kana": "どのくらいかかりますか？",
+      "zh": "要多长时间？",
+      "en": "How long does it take?",
+      "es": "¿Cuánto se tarda?"
+     },
+     {
+      "ja": "お子さんはおいくつですか？",
+      "kana": "おこさんはおいくつですか？",
+      "zh": "您的孩子几岁了？",
+      "en": "How old is your child?",
+      "es": "¿Cuántos años tiene su hijo?"
+     },
+     {
+      "ja": "家から会社まで一時間です。",
+      "kana": "いえからかいしゃまでいちじかんです。",
+      "zh": "从家到公司一个小时。",
+      "en": "It's an hour from home to the office.",
+      "es": "De casa a la oficina hay una hora."
+     },
+     {
+      "ja": "いつか日本に住みたいです。",
+      "kana": "いつかにほんにすみたいです。",
+      "zh": "我希望有一天能住在日本。",
+      "en": "I want to live in Japan someday.",
+      "es": "Algún día quiero vivir en Japón."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "比较和连接词",
+     "en": "Comparisons and linking words",
+     "es": "Comparaciones y conectores"
+    },
+    "ladder": [],
+    "words": [
+     "より",
+     "だけ",
+     "しか",
+     "など",
+     "くらい",
+     "ほど",
+     "ながら",
+     "ば",
+     "でも",
+     "けど",
+     "けれども",
+     "のに",
+     "ので",
+     "だから",
+     "それで",
+     "そして",
+     "それから",
+     "しかし",
+     "または",
+     "それとも",
+     "もし",
+     "たとえば",
+     "つまり",
+     "ところで"
+    ],
+    "lines": [
+     {
+      "ja": "東京は大阪より大きいです。",
+      "kana": "とうきょうはおおさかよりおおきいです。",
+      "zh": "东京比大阪大。",
+      "en": "Tokyo is bigger than Osaka.",
+      "es": "Tokio es más grande que Osaka."
+     },
+     {
+      "ja": "千円しかありません。",
+      "kana": "せんえんしかありません。",
+      "zh": "只有一千日元。",
+      "en": "I only have 1,000 yen.",
+      "es": "Solo tengo 1.000 yenes."
+     },
+     {
+      "ja": "音楽を聞きながら勉強します。",
+      "kana": "おんがくをききながらべんきょうします。",
+      "zh": "边听音乐边学习。",
+      "en": "I study while listening to music.",
+      "es": "Estudio escuchando música."
+     },
+     {
+      "ja": "雨なので、家にいます。",
+      "kana": "あめなので、いえにいます。",
+      "zh": "因为下雨，待在家里。",
+      "en": "It's raining, so I'm staying home.",
+      "es": "Como llueve, me quedo en casa."
+     },
+     {
+      "ja": "晩ご飯を食べて、それからお風呂に入ります。",
+      "kana": "ばんごはんをたべて、それからおふろにはいります。",
+      "zh": "吃完晚饭，然后洗澡。",
+      "en": "I have dinner, and then take a bath.",
+      "es": "Ceno y luego me baño."
+     },
+     {
+      "ja": "もし時間があったら、一緒に行きましょう。",
+      "kana": "もしじかんがあったら、いっしょにいきましょう。",
+      "zh": "如果有时间，一起去吧。",
+      "en": "If you have time, let's go together.",
+      "es": "Si tienes tiempo, vamos juntos."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "语法小词",
+     "en": "Small grammar words",
+     "es": "Palabras gramaticales"
+    },
+    "ladder": [],
+    "words": [
+     "では",
+     "じゃあ",
+     "です",
+     "だ",
+     "ます",
+     "ません",
+     "でした",
+     "ました",
+     "ない",
+     "する",
+     "なる",
+     "できる",
+     "こと",
+     "もの",
+     "ところ",
+     "時",
+     "ため",
+     "よう",
+     "はず",
+     "つもり",
+     "方",
+     "方",
+     "物",
+     "事"
+    ],
+    "lines": [
+     {
+      "ja": "では、始めましょう。",
+      "kana": "では、はじめましょう。",
+      "zh": "那么，开始吧。",
+      "en": "Well then, let's begin.",
+      "es": "Bueno, empecemos."
+     },
+     {
+      "ja": "日本語を話すことができます。",
+      "kana": "にほんごをはなすことができます。",
+      "zh": "我会说日语。",
+      "en": "I can speak Japanese.",
+      "es": "Sé hablar japonés."
+     },
+     {
+      "ja": "好きなものは何ですか？",
+      "kana": "すきなものはなんですか？",
+      "zh": "你喜欢什么？",
+      "en": "What things do you like?",
+      "es": "¿Qué cosas te gustan?"
+     },
+     {
+      "ja": "静かなところに住みたいです。",
+      "kana": "しずかなところにすみたいです。",
+      "zh": "我想住在安静的地方。",
+      "en": "I want to live somewhere quiet.",
+      "es": "Quiero vivir en un sitio tranquilo."
+     },
+     {
+      "ja": "彼はもう来るはずです。",
+      "kana": "かれはもうくるはずです。",
+      "zh": "他应该快来了。",
+      "en": "He should be here any minute.",
+      "es": "Ya debería estar al llegar."
+     },
+     {
+      "ja": "健康のために野菜を食べます。",
+      "kana": "けんこうのためにやさいをたべます。",
+      "zh": "为了健康吃蔬菜。",
+      "en": "I eat vegetables for my health.",
+      "es": "Como verdura por salud."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "方位和数量",
+     "en": "Positions and amounts",
+     "es": "Posiciones y cantidades"
+    },
+    "ladder": [],
+    "words": [
+     "所",
+     "中",
+     "外",
+     "下",
+     "前",
+     "後ろ",
+     "右",
+     "左",
+     "隣",
+     "近く",
+     "間",
+     "横",
+     "向こう",
+     "全部",
+     "全て",
+     "半分",
+     "他",
+     "同じ",
+     "別",
+     "以上",
+     "以外"
+    ],
+    "lines": [
+     {
+      "ja": "かばんの中に財布があります。",
+      "kana": "かばんのなかにさいふがあります。",
+      "zh": "包里有钱包。",
+      "en": "My wallet is in the bag.",
+      "es": "La cartera está en el bolso."
+     },
+     {
+      "ja": "銀行の隣にコンビニがあります。",
+      "kana": "ぎんこうのとなりにコンビニがあります。",
+      "zh": "银行旁边有便利店。",
+      "en": "There's a convenience store next to the bank.",
+      "es": "Al lado del banco hay una tienda."
+     },
+     {
+      "ja": "駅の前で待っています。",
+      "kana": "えきのまえでまっています。",
+      "zh": "在车站前面等着。",
+      "en": "I'm waiting in front of the station.",
+      "es": "Te espero delante de la estación."
+     },
+     {
+      "ja": "ケーキを半分食べました。",
+      "kana": "ケーキをはんぶんたべました。",
+      "zh": "吃了一半蛋糕。",
+      "en": "I ate half the cake.",
+      "es": "Me comí la mitad del pastel."
+     },
+     {
+      "ja": "私も同じものをください。",
+      "kana": "わたしもおなじものをください。",
+      "zh": "我也要一样的。",
+      "en": "I'll have the same, please.",
+      "es": "Para mí lo mismo, por favor."
+     },
+     {
+      "ja": "日曜日以外は営業しています。",
+      "kana": "にちようびいがいはえいぎょうしています。",
+      "zh": "除了星期天都营业。",
+      "en": "We're open every day except Sunday.",
+      "es": "Abrimos todos los días menos el domingo."
+     }
+    ]
+   }
+  ]
  }
 ];

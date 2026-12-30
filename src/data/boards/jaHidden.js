@@ -240,6 +240,36 @@ export const JA_HIDDEN = {
       A(`${R('新', 'あたら')}しい${R('住所', 'じゅうしょ')}と${R('電話番号', 'でんわばんごう')}を${R('書', 'か')}いてください。`, L('请写新住址和电话号码。', 'Please write your new address and phone number.', 'Escriba su nueva dirección y su número de teléfono.')),
       ME('わかりました。ありがとうございます。', L('明白了，谢谢。', 'I see. Thank you.', 'Entendido. Gracias.'), ['いただきます。', 'わかりました。ごちそうさまでした。'])
     ]
+  },
+  153: {
+    id: 'ja-h16',
+    type: 'dialog',
+    emoji: '🎬',
+    title: L('隐藏题 ⑯：约朋友看电影', 'Hidden challenge ⑯: Making plans with a friend', 'Reto oculto ⑯: Quedar con un amigo'),
+    intro: L('朋友约你周末去看电影。先听一遍，再选出你该说的话。', 'A friend invites you to a film at the weekend. Listen first, then choose what to say.', 'Un amigo te invita al cine el fin de semana. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`${R('今度', 'こんど')}の${R('土曜日', 'どようび')}は${R('暇', 'ひま')}ですか？`, L('这周六有空吗？', 'Are you free this Saturday?', '¿Estás libre este sábado?')),
+      ME(`はい、${R('午後', 'ごご')}なら${R('大丈夫', 'だいじょうぶ')}です。`, L('有，下午的话没问题。', 'Yes, the afternoon is fine.', 'Sí, por la tarde me va bien.'), [`いいえ、${R('午後', 'ごご')}なら${R('大丈夫', 'だいじょうぶ')}です。`, `はい、${R('午後', 'ごご')}なら${R('大丈夫', 'だいじょうぶ')}でした。`]),
+      A(`じゃあ、${R('一緒', 'いっしょ')}に${R('映画', 'えいが')}を${R('見', 'み')}ませんか？`, L('那一起去看电影吧？', 'Then shall we see a film together?', 'Entonces, ¿vemos una película juntos?')),
+      ME(`いいですね。${R('何時', 'なんじ')}に${R('会', 'あ')}いますか？`, L('好啊。几点见？', 'Sounds good. What time shall we meet?', 'Buena idea. ¿A qué hora quedamos?'), [`いいですね。${R('何時', 'なんじ')}を${R('会', 'あ')}いますか？`, `いいですね。${R('何時', 'なんじ')}に${R('会', 'あ')}いましたか？`]),
+      A(`${R('二時', 'にじ')}に${R('駅', 'えき')}の${R('前', 'まえ')}はどうですか？`, L('两点在车站前面怎么样？', 'How about two o\'clock in front of the station?', '¿Qué tal a las dos delante de la estación?')),
+      ME(`${R('大丈夫', 'だいじょうぶ')}です。じゃあ、${R('土曜日', 'どようび')}に。`, L('没问题。那周六见。', "That's fine. See you on Saturday, then.", 'Perfecto. Hasta el sábado, entonces.'), [`${R('大丈夫', 'だいじょうぶ')}でした。じゃあ、${R('土曜日', 'どようび')}を。`, `${R('大丈夫', 'だいじょうぶ')}です。じゃあ、${R('日曜日', 'にちようび')}でした。`]),
+      A(`${R('楽', 'たの')}しみにしています。`, L('我很期待。', "I'm looking forward to it.", 'Tengo muchas ganas.')),
+      ME(`${R('私', 'わたし')}もです。またね！`, L('我也是。回头见！', 'Me too. See you!', '¡Yo también! ¡Hasta luego!'), [`${R('私', 'わたし')}をです。またね！`, `${R('私', 'わたし')}もです。いただきます！`])
+    ]
+  },
+  163: {
+    id: 'ja-h17',
+    type: 'write',
+    emoji: '👨‍👩‍👧',
+    title: L('隐藏题 ⑰：介绍我的家人', 'Hidden challenge ⑰: My family', 'Reto oculto ⑰: Mi familia'),
+    intro: L('用数字和量词介绍你的家人。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的家人，让 AI 批改。', 'Describe your family with numbers and counters. First build 3 sentences; with an API key you can also write about your own family and get AI feedback.', 'Describe a tu familia con números y contadores. Primero forma 3 frases; con una clave de API también puedes escribir sobre la tuya y recibir correcciones de la IA.'),
+    task: L('写 3–4 句话介绍你的家人：几口人、都有谁、多大了。', 'Write 3–4 sentences about your family: how many people, who they are, and how old they are.', 'Escribe 3–4 frases sobre tu familia: cuántos sois, quiénes son y qué edad tienen.'),
+    items: [
+      { mean: L('我家有四口人。', 'There are four people in my family.', 'Somos cuatro en mi familia.'), tiles: [R('私', 'わたし'), 'の', R('家族', 'かぞく'), 'は', R('四人', 'よにん'), 'です。'], extra: ['を', `${R('四', 'よっ')}つ`] },
+      { mean: L('我有一个哥哥。', 'I have one older brother.', 'Tengo un hermano mayor.'), tiles: [R('兄', 'あに'), 'が', R('一人', 'ひとり'), 'います。'], extra: ['を', 'あります。'] },
+      { mean: L('哥哥比我大三岁。', 'My brother is three years older than me.', 'Mi hermano es tres años mayor que yo.'), tiles: [R('兄', 'あに'), 'は', R('私', 'わたし'), 'より', R('三歳', 'さんさい'), `${R('上', 'うえ')}です。`], extra: ['から', `${R('三', 'みっ')}つ`] }
+    ]
   }
 };
 
