@@ -7606,5 +7606,2126 @@ export const PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "verbs1",
+  "color": "emerald",
+  "name": {
+   "zh": "⑱ 动词（一）",
+   "en": "⑱ Verbs (1)",
+   "es": "⑱ Verbos (1)"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "日常动作：起床、穿脱、放进拿出",
+     "en": "Daily actions: getting up, dressing, putting in and out",
+     "es": "Acciones diarias: levantarse, vestirse, meter y sacar"
+    },
+    "ladder": [],
+    "words": [
+     "聞く",
+     "話す",
+     "使う",
+     "起きる",
+     "立つ",
+     "走る",
+     "泳ぐ",
+     "遊ぶ",
+     "休む",
+     "洗う",
+     "着る",
+     "脱ぐ",
+     "かぶる",
+     "かける",
+     "入れる",
+     "出す",
+     "つける",
+     "切る",
+     "貼る",
+     "塗る"
+    ],
+    "lines": [
+     {
+      "ja": "毎朝六時に起きます。",
+      "kana": "まいあさろくじにおきます。",
+      "zh": "每天早上六点起床。",
+      "en": "I get up at six every morning.",
+      "es": "Me levanto a las seis todas las mañanas."
+     },
+     {
+      "ja": "寒いので、コートを着ます。",
+      "kana": "さむいので、コートをきます。",
+      "zh": "冷，所以穿大衣。",
+      "en": "It's cold, so I'll put on a coat.",
+      "es": "Hace frío, así que me pongo el abrigo."
+     },
+     {
+      "ja": "家に入るときは靴を脱ぎます。",
+      "kana": "いえにはいるときはくつをぬぎます。",
+      "zh": "进家门时脱鞋。",
+      "en": "We take our shoes off when we go into a house.",
+      "es": "Al entrar en casa nos quitamos los zapatos."
+     },
+     {
+      "ja": "プールで泳ぎたいです。",
+      "kana": "プールでおよぎたいです。",
+      "zh": "想在游泳池游泳。",
+      "en": "I want to swim in the pool.",
+      "es": "Quiero nadar en la piscina."
+     },
+     {
+      "ja": "窓を開けてもいいですか？",
+      "kana": "まどをあけてもいいですか？",
+      "zh": "可以开窗吗？",
+      "en": "May I open the window?",
+      "es": "¿Puedo abrir la ventana?"
+     },
+     {
+      "ja": "疲れたので、少し休みます。",
+      "kana": "つかれたので、すこしやすみます。",
+      "zh": "累了，休息一下。",
+      "en": "I'm tired, so I'll rest a bit.",
+      "es": "Estoy cansado, así que descanso un poco."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "等、借还、开始和结束",
+     "en": "Waiting, borrowing, starting and finishing",
+     "es": "Esperar, pedir prestado, empezar y terminar"
+    },
+    "ladder": [],
+    "words": [
+     "拭く",
+     "出る",
+     "待つ",
+     "呼ぶ",
+     "もらう",
+     "くれる",
+     "借りる",
+     "返す",
+     "届ける",
+     "受け取る",
+     "選ぶ",
+     "決める",
+     "始める",
+     "終わる",
+     "続ける",
+     "やめる",
+     "止める",
+     "助ける",
+     "習う",
+     "覚える"
+    ],
+    "lines": [
+     {
+      "ja": "少し待ってください。",
+      "kana": "すこしまってください。",
+      "zh": "请稍等一下。",
+      "en": "Please wait a moment.",
+      "es": "Espera un momento, por favor."
+     },
+     {
+      "ja": "図書館で本を借りました。",
+      "kana": "としょかんでほんをかりました。",
+      "zh": "在图书馆借了书。",
+      "en": "I borrowed a book from the library.",
+      "es": "Saqué un libro de la biblioteca."
+     },
+     {
+      "ja": "明日までに本を返してください。",
+      "kana": "あしたまでにほんをかえしてください。",
+      "zh": "请明天之前把书还回来。",
+      "en": "Please return the book by tomorrow.",
+      "es": "Devuelve el libro antes de mañana, por favor."
+     },
+     {
+      "ja": "授業は四時に終わります。",
+      "kana": "じゅぎょうはよじにおわります。",
+      "zh": "课四点结束。",
+      "en": "Class ends at four.",
+      "es": "La clase termina a las cuatro."
+     },
+     {
+      "ja": "たばこをやめました。",
+      "kana": "たばこをやめました。",
+      "zh": "戒烟了。",
+      "en": "I quit smoking.",
+      "es": "Dejé de fumar."
+     },
+     {
+      "ja": "新しい単語をなかなか覚えられません。",
+      "kana": "あたらしいたんごをなかなかおぼえられません。",
+      "zh": "新单词怎么也记不住。",
+      "en": "I just can't remember new words.",
+      "es": "Me cuesta mucho memorizar palabras nuevas."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "找、查和准备",
+     "en": "Looking for, looking up and getting ready",
+     "es": "Buscar, consultar y preparar"
+    },
+    "ladder": [],
+    "words": [
+     "探す",
+     "見つける",
+     "調べる",
+     "試す",
+     "比べる",
+     "数える",
+     "並ぶ",
+     "並べる",
+     "片付ける",
+     "洗濯する",
+     "料理する",
+     "買い物する",
+     "散歩する",
+     "運動する",
+     "練習する",
+     "仕事する",
+     "連絡する",
+     "予約する",
+     "注文する",
+     "準備する"
+    ],
+    "lines": [
+     {
+      "ja": "鍵を探していますが、見つかりません。",
+      "kana": "かぎをさがしていますが、みつかりません。",
+      "zh": "在找钥匙，可是找不到。",
+      "en": "I'm looking for my key, but I can't find it.",
+      "es": "Estoy buscando la llave, pero no la encuentro."
+     },
+     {
+      "ja": "わからない言葉をネットで調べました。",
+      "kana": "わからないことばをネットでしらべました。",
+      "zh": "在网上查了不懂的词。",
+      "en": "I looked up the words I didn't know online.",
+      "es": "Busqué en internet las palabras que no sabía."
+     },
+     {
+      "ja": "人気の店なので、たくさんの人が並んでいます。",
+      "kana": "にんきのみせなので、たくさんのひとがならんでいます。",
+      "zh": "是热门店，很多人在排队。",
+      "en": "It's a popular shop, so lots of people are queuing.",
+      "es": "Es una tienda popular y hay mucha gente haciendo cola."
+     },
+     {
+      "ja": "部屋を片付けてください。",
+      "kana": "へやをかたづけてください。",
+      "zh": "请把房间收拾一下。",
+      "en": "Please tidy your room.",
+      "es": "Ordena tu habitación, por favor."
+     },
+     {
+      "ja": "毎日ピアノを練習しています。",
+      "kana": "まいにちピアノをれんしゅうしています。",
+      "zh": "每天练钢琴。",
+      "en": "I practise the piano every day.",
+      "es": "Practico el piano todos los días."
+     },
+     {
+      "ja": "旅行の準備はできましたか？",
+      "kana": "りょこうのじゅんびはできましたか？",
+      "zh": "旅行准备好了吗？",
+      "en": "Are you ready for the trip?",
+      "es": "¿Tienes listo el viaje?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "介绍、参加和出发",
+     "en": "Introducing, joining and setting off",
+     "es": "Presentar, participar y salir"
+    },
+    "ladder": [],
+    "words": [
+     "用意する",
+     "確認する",
+     "説明する",
+     "質問する",
+     "相談する",
+     "紹介する",
+     "案内する",
+     "招待する",
+     "利用する",
+     "参加する",
+     "出席する",
+     "出発する",
+     "到着する",
+     "結婚する",
+     "卒業する",
+     "入学する",
+     "旅行する",
+     "見物する",
+     "食事する",
+     "心配する",
+     "安心する"
+    ],
+    "lines": [
+     {
+      "ja": "友達を紹介します。",
+      "kana": "ともだちをしょうかいします。",
+      "zh": "我来介绍我的朋友。",
+      "en": "Let me introduce my friend.",
+      "es": "Te presento a mi amigo."
+     },
+     {
+      "ja": "町を案内しましょうか？",
+      "kana": "まちをあんないしましょうか？",
+      "zh": "我带你逛逛城里吧？",
+      "en": "Shall I show you around town?",
+      "es": "¿Te enseño la ciudad?"
+     },
+     {
+      "ja": "明日のパーティーに参加しますか？",
+      "kana": "あしたのパーティーにさんかしますか？",
+      "zh": "你参加明天的聚会吗？",
+      "en": "Are you coming to tomorrow's party?",
+      "es": "¿Vas a ir a la fiesta de mañana?"
+     },
+     {
+      "ja": "飛行機は八時に出発します。",
+      "kana": "ひこうきははちじにしゅっぱつします。",
+      "zh": "飞机八点出发。",
+      "en": "The plane leaves at eight.",
+      "es": "El avión sale a las ocho."
+     },
+     {
+      "ja": "来年の三月に大学を卒業します。",
+      "kana": "らいねんのさんがつにだいがくをそつぎょうします。",
+      "zh": "明年三月大学毕业。",
+      "en": "I graduate from university next March.",
+      "es": "Me gradúo en marzo del año que viene."
+     },
+     {
+      "ja": "心配しないでください。",
+      "kana": "しんぱいしないでください。",
+      "zh": "请别担心。",
+      "en": "Please don't worry.",
+      "es": "No te preocupes."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "打招呼、拍照和扔东西",
+     "en": "Greeting, taking photos and throwing away",
+     "es": "Saludar, hacer fotos y tirar cosas"
+    },
+    "ladder": [],
+    "words": [
+     "失礼する",
+     "挨拶する",
+     "返事する",
+     "注意する",
+     "世話する",
+     "修理する",
+     "用事",
+     "撮る",
+     "歌う",
+     "踊る",
+     "弾く",
+     "描く",
+     "噛む",
+     "触る",
+     "抱く",
+     "捨てる",
+     "拾う",
+     "包む",
+     "結ぶ",
+     "飾る"
+    ],
+    "lines": [
+     {
+      "ja": "毎朝、近所の人に挨拶します。",
+      "kana": "まいあさ、きんじょのひとにあいさつします。",
+      "zh": "每天早上和邻居打招呼。",
+      "en": "I greet my neighbours every morning.",
+      "es": "Todas las mañanas saludo a los vecinos."
+     },
+     {
+      "ja": "犬の世話をしています。",
+      "kana": "いぬのせわをしています。",
+      "zh": "我在照顾狗。",
+      "en": "I'm looking after the dog.",
+      "es": "Estoy cuidando al perro."
+     },
+     {
+      "ja": "写真を撮ってもいいですか？",
+      "kana": "しゃしんをとってもいいですか？",
+      "zh": "可以拍照吗？",
+      "en": "May I take a photo?",
+      "es": "¿Puedo hacer una foto?"
+     },
+     {
+      "ja": "カラオケで歌を歌いました。",
+      "kana": "カラオケでうたをうたいました。",
+      "zh": "在卡拉 OK 唱了歌。",
+      "en": "I sang songs at karaoke.",
+      "es": "Canté canciones en el karaoke."
+     },
+     {
+      "ja": "ごみはここに捨ててください。",
+      "kana": "ごみはここにすててください。",
+      "zh": "垃圾请扔在这里。",
+      "en": "Please throw your rubbish away here.",
+      "es": "Tire la basura aquí, por favor."
+     },
+     {
+      "ja": "プレゼントをきれいな紙で包みました。",
+      "kana": "プレゼントをきれいなかみでつつみました。",
+      "zh": "用漂亮的纸包了礼物。",
+      "en": "I wrapped the present in nice paper.",
+      "es": "Envolví el regalo con un papel bonito."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "做饭和出行动作",
+     "en": "Cooking and getting around",
+     "es": "Cocinar y desplazarse"
+    },
+    "ladder": [],
+    "words": [
+     "育てる",
+     "植える",
+     "焼く",
+     "煮る",
+     "沸かす",
+     "冷やす",
+     "温める",
+     "混ぜる",
+     "戻る",
+     "着く",
+     "通る",
+     "渡る",
+     "曲がる",
+     "進む",
+     "止まる",
+     "泊まる",
+     "乗る",
+     "降りる",
+     "乗り換える",
+     "登る"
+    ],
+    "lines": [
+     {
+      "ja": "母は庭で花を育てています。",
+      "kana": "はははにわではなをそだてています。",
+      "zh": "妈妈在院子里养花。",
+      "en": "My mother grows flowers in the garden.",
+      "es": "Mi madre cultiva flores en el jardín."
+     },
+     {
+      "ja": "魚を焼いて、野菜を煮ます。",
+      "kana": "さかなをやいて、やさいをにます。",
+      "zh": "烤鱼，炖蔬菜。",
+      "en": "I grill the fish and simmer the vegetables.",
+      "es": "Aso el pescado y cuezo la verdura."
+     },
+     {
+      "ja": "お湯を沸かしてください。",
+      "kana": "おゆをわかしてください。",
+      "zh": "请烧点开水。",
+      "en": "Please boil some water.",
+      "es": "Hierve agua, por favor."
+     },
+     {
+      "ja": "駅に着いたら、電話してください。",
+      "kana": "えきについたら、でんわしてください。",
+      "zh": "到车站了请给我打电话。",
+      "en": "Call me when you get to the station.",
+      "es": "Llámame cuando llegues a la estación."
+     },
+     {
+      "ja": "橋を渡って、右に曲がります。",
+      "kana": "はしをわたって、みぎにまがります。",
+      "zh": "过桥后右转。",
+      "en": "Cross the bridge and turn right.",
+      "es": "Cruza el puente y gira a la derecha."
+     },
+     {
+      "ja": "次の駅で降ります。",
+      "kana": "つぎのえきでおります。",
+      "zh": "在下一站下车。",
+      "en": "I get off at the next station.",
+      "es": "Me bajo en la próxima estación."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "上下、摔倒和接送",
+     "en": "Up and down, falling, meeting and seeing off",
+     "es": "Subir y bajar, caerse, recibir y despedir"
+    },
+    "ladder": [],
+    "words": [
+     "上がる",
+     "下がる",
+     "上げる",
+     "下げる",
+     "飛ぶ",
+     "落ちる",
+     "落とす",
+     "倒れる",
+     "転ぶ",
+     "滑る",
+     "逃げる",
+     "追う",
+     "迷う",
+     "寄る",
+     "通う",
+     "出かける",
+     "迎える",
+     "見送る",
+     "連れる",
+     "運ぶ"
+    ],
+    "lines": [
+     {
+      "ja": "階段を上がって、二階に行きます。",
+      "kana": "かいだんをあがって、にかいにいきます。",
+      "zh": "上楼梯去二楼。",
+      "en": "I go up the stairs to the next floor.",
+      "es": "Subo las escaleras al piso de arriba."
+     },
+     {
+      "ja": "熱が下がりました。",
+      "kana": "ねつがさがりました。",
+      "zh": "退烧了。",
+      "en": "My fever has gone down.",
+      "es": "Me ha bajado la fiebre."
+     },
+     {
+      "ja": "雪の道で転びました。",
+      "kana": "ゆきのみちでころびました。",
+      "zh": "在雪地上摔倒了。",
+      "en": "I fell over on the snowy road.",
+      "es": "Me caí en la calle nevada."
+     },
+     {
+      "ja": "帰りにスーパーに寄ります。",
+      "kana": "かえりにスーパーによります。",
+      "zh": "回家路上顺便去超市。",
+      "en": "I'll stop by the supermarket on the way home.",
+      "es": "A la vuelta paso por el súper."
+     },
+     {
+      "ja": "空港まで友達を迎えに行きます。",
+      "kana": "くうこうまでともだちをむかえにいきます。",
+      "zh": "去机场接朋友。",
+      "en": "I'm going to the airport to pick up a friend.",
+      "es": "Voy al aeropuerto a recoger a un amigo."
+     },
+     {
+      "ja": "この荷物を運んでください。",
+      "kana": "このにもつをはこんでください。",
+      "zh": "请把这个行李搬过去。",
+      "en": "Please carry this luggage.",
+      "es": "Lleve este equipaje, por favor."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "移动、变化和增减",
+     "en": "Moving, changing, increasing and decreasing",
+     "es": "Moverse, cambiar, aumentar y disminuir"
+    },
+    "ladder": [],
+    "words": [
+     "動く",
+     "動かす",
+     "回る",
+     "回す",
+     "移る",
+     "引っ越す",
+     "離れる",
+     "近づく",
+     "集まる",
+     "集める",
+     "別れる",
+     "変わる",
+     "変える",
+     "代わる",
+     "増える",
+     "増やす",
+     "減る",
+     "減らす",
+     "始まる",
+     "続く"
+    ],
+    "lines": [
+     {
+      "ja": "来月、大阪に引っ越します。",
+      "kana": "らいげつ、おおさかにひっこします。",
+      "zh": "下个月搬到大阪。",
+      "en": "I'm moving to Osaka next month.",
+      "es": "El mes que viene me mudo a Osaka."
+     },
+     {
+      "ja": "駅の前に人が集まっています。",
+      "kana": "えきのまえにひとがあつまっています。",
+      "zh": "车站前聚集了很多人。",
+      "en": "People are gathering in front of the station.",
+      "es": "Hay gente reunida delante de la estación."
+     },
+     {
+      "ja": "子どものとき、切手を集めていました。",
+      "kana": "こどものとき、きってをあつめていました。",
+      "zh": "小时候集过邮票。",
+      "en": "I collected stamps as a child.",
+      "es": "De pequeño coleccionaba sellos."
+     },
+     {
+      "ja": "町はずいぶん変わりました。",
+      "kana": "まちはずいぶんかわりました。",
+      "zh": "城里变化很大。",
+      "en": "The town has changed a lot.",
+      "es": "La ciudad ha cambiado mucho."
+     },
+     {
+      "ja": "外国人の観光客が増えています。",
+      "kana": "がいこくじんのかんこうきゃくがふえています。",
+      "zh": "外国游客在增加。",
+      "en": "The number of foreign tourists is increasing.",
+      "es": "Están aumentando los turistas extranjeros."
+     },
+     {
+      "ja": "夏休みが始まりました。",
+      "kana": "なつやすみがはじまりました。",
+      "zh": "暑假开始了。",
+      "en": "The summer holidays have begun.",
+      "es": "Han empezado las vacaciones de verano."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "剩下、出生、发生和弄坏",
+     "en": "Leftovers, being born, happening and breaking",
+     "es": "Sobrar, nacer, ocurrir y romper"
+    },
+    "ladder": [],
+    "words": [
+     "残る",
+     "残す",
+     "無くなる",
+     "無くす",
+     "消える",
+     "現れる",
+     "生まれる",
+     "死ぬ",
+     "亡くなる",
+     "生きる",
+     "育つ",
+     "起こる",
+     "起こす",
+     "閉じる",
+     "付く",
+     "壊れる",
+     "壊す",
+     "割れる",
+     "割る",
+     "折れる",
+     "折る"
+    ],
+    "lines": [
+     {
+      "ja": "ご飯が少し残りました。",
+      "kana": "ごはんがすこしのこりました。",
+      "zh": "饭剩了一点。",
+      "en": "There's a little rice left over.",
+      "es": "Ha sobrado un poco de arroz."
+     },
+     {
+      "ja": "パスポートを無くしてしまいました。",
+      "kana": "パスポートをなくしてしまいました。",
+      "zh": "我把护照弄丢了。",
+      "en": "I've lost my passport.",
+      "es": "He perdido el pasaporte."
+     },
+     {
+      "ja": "私は大阪で生まれました。",
+      "kana": "わたしはおおさかでうまれました。",
+      "zh": "我出生在大阪。",
+      "en": "I was born in Osaka.",
+      "es": "Nací en Osaka."
+     },
+     {
+      "ja": "昨日、駅で事故が起こりました。",
+      "kana": "きのう、えきでじこがおこりました。",
+      "zh": "昨天车站发生了事故。",
+      "en": "There was an accident at the station yesterday.",
+      "es": "Ayer hubo un accidente en la estación."
+     },
+     {
+      "ja": "明日は六時に起こしてください。",
+      "kana": "あしたはろくじにおこしてください。",
+      "zh": "明天请六点叫醒我。",
+      "en": "Please wake me at six tomorrow.",
+      "es": "Despiértame a las seis mañana, por favor."
+     },
+     {
+      "ja": "コップを落として、割ってしまいました。",
+      "kana": "コップをおとして、わってしまいました。",
+      "zh": "杯子掉了，摔碎了。",
+      "en": "I dropped a glass and it broke.",
+      "es": "Se me cayó un vaso y se rompió."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "verbs2",
+  "color": "rose",
+  "name": {
+   "zh": "⑲ 动词（二）",
+   "en": "⑲ Verbs (2)",
+   "es": "⑲ Verbos (2)"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "东西的变化和天气",
+     "en": "How things change and the weather",
+     "es": "Cambios en las cosas y el tiempo"
+    },
+    "ladder": [],
+    "words": [
+     "破れる",
+     "切れる",
+     "汚れる",
+     "濡れる",
+     "乾く",
+     "冷える",
+     "温まる",
+     "焼ける",
+     "沸く",
+     "溶ける",
+     "凍る",
+     "燃える",
+     "曇る",
+     "晴れる",
+     "降る",
+     "止む",
+     "吹く",
+     "光る",
+     "鳴る",
+     "揺れる"
+    ],
+    "lines": [
+     {
+      "ja": "シャツが汚れました。",
+      "kana": "シャツがよごれました。",
+      "zh": "衬衫脏了。",
+      "en": "My shirt got dirty.",
+      "es": "Se me ha manchado la camisa."
+     },
+     {
+      "ja": "雨で服が濡れました。",
+      "kana": "あめでふくがぬれました。",
+      "zh": "衣服被雨淋湿了。",
+      "en": "My clothes got wet in the rain.",
+      "es": "Se me mojó la ropa con la lluvia."
+     },
+     {
+      "ja": "洗濯物がもう乾きました。",
+      "kana": "せんたくものがもうかわきました。",
+      "zh": "洗的衣服已经干了。",
+      "en": "The laundry is already dry.",
+      "es": "La ropa ya está seca."
+     },
+     {
+      "ja": "氷が溶けました。",
+      "kana": "こおりがとけました。",
+      "zh": "冰化了。",
+      "en": "The ice has melted.",
+      "es": "Se ha derretido el hielo."
+     },
+     {
+      "ja": "雨が止みましたね。",
+      "kana": "あめがやみましたね。",
+      "zh": "雨停了呢。",
+      "en": "The rain has stopped.",
+      "es": "Ha parado de llover."
+     },
+     {
+      "ja": "地震で家が揺れました。",
+      "kana": "じしんでいえがゆれました。",
+      "zh": "地震时房子摇晃了。",
+      "en": "The house shook in the earthquake.",
+      "es": "La casa tembló con el terremoto."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "流动、够不够和弄错",
+     "en": "Flowing, having enough and getting it wrong",
+     "es": "Fluir, alcanzar y equivocarse"
+    },
+    "ladder": [],
+    "words": [
+     "流れる",
+     "流す",
+     "浮かぶ",
+     "沈む",
+     "伸びる",
+     "伸ばす",
+     "縮む",
+     "広がる",
+     "広げる",
+     "重なる",
+     "揃う",
+     "足りる",
+     "余る",
+     "過ぎる",
+     "経つ",
+     "間違える",
+     "間違う",
+     "合う",
+     "似る",
+     "違う"
+    ],
+    "lines": [
+     {
+      "ja": "この川はきれいな水が流れています。",
+      "kana": "このかわはきれいなみずがながれています。",
+      "zh": "这条河里流着清澈的水。",
+      "en": "Clear water flows in this river.",
+      "es": "Por este río corre agua limpia."
+     },
+     {
+      "ja": "いいアイデアが浮かびました。",
+      "kana": "いいアイデアがうかびました。",
+      "zh": "想到了一个好主意。",
+      "en": "A good idea came to me.",
+      "es": "Se me ocurrió una buena idea."
+     },
+     {
+      "ja": "髪が伸びました。",
+      "kana": "かみがのびました。",
+      "zh": "头发长长了。",
+      "en": "My hair has grown.",
+      "es": "Me ha crecido el pelo."
+     },
+     {
+      "ja": "お金が足りません。",
+      "kana": "おかねがたりません。",
+      "zh": "钱不够。",
+      "en": "I don't have enough money.",
+      "es": "No me alcanza el dinero."
+     },
+     {
+      "ja": "日本に来て、一年が経ちました。",
+      "kana": "にほんにきて、いちねんがたちました。",
+      "zh": "来日本已经一年了。",
+      "en": "It's been a year since I came to Japan.",
+      "es": "Ha pasado un año desde que vine a Japón."
+     },
+     {
+      "ja": "すみません、番号を間違えました。",
+      "kana": "すみません、ばんごうをまちがえました。",
+      "zh": "对不起，我弄错号码了。",
+      "en": "Sorry, I got the number wrong.",
+      "es": "Perdone, me he equivocado de número."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "定下来、找到和修好",
+     "en": "Being decided, found and fixed",
+     "es": "Decidirse, encontrarse y arreglarse"
+    },
+    "ladder": [],
+    "words": [
+     "決まる",
+     "見つかる",
+     "分かれる",
+     "込む",
+     "済む",
+     "片付く",
+     "直る",
+     "直す",
+     "治る",
+     "治す",
+     "出来上がる",
+     "届く",
+     "受ける",
+     "当たる",
+     "ぶつかる",
+     "触れる",
+     "要る",
+     "思う",
+     "考える",
+     "知る"
+    ],
+    "lines": [
+     {
+      "ja": "旅行の日にちが決まりました。",
+      "kana": "りょこうのひにちがきまりました。",
+      "zh": "旅行的日子定下来了。",
+      "en": "The date for the trip has been decided.",
+      "es": "Ya está decidida la fecha del viaje."
+     },
+     {
+      "ja": "なくした鍵が見つかりました。",
+      "kana": "なくしたかぎがみつかりました。",
+      "zh": "丢的钥匙找到了。",
+      "en": "I found the key I lost.",
+      "es": "Ha aparecido la llave que perdí."
+     },
+     {
+      "ja": "朝の電車はとても込んでいます。",
+      "kana": "あさのでんしゃはとてもこんでいます。",
+      "zh": "早上的电车很挤。",
+      "en": "Morning trains are very crowded.",
+      "es": "Los trenes de la mañana van muy llenos."
+     },
+     {
+      "ja": "自転車を直してもらいました。",
+      "kana": "じてんしゃをなおしてもらいました。",
+      "zh": "请人把自行车修好了。",
+      "en": "I had my bike fixed.",
+      "es": "Me arreglaron la bici."
+     },
+     {
+      "ja": "風邪が治りました。",
+      "kana": "かぜがなおりました。",
+      "zh": "感冒好了。",
+      "en": "My cold is better.",
+      "es": "Se me ha curado el resfriado."
+     },
+     {
+      "ja": "パスポートは要りますか？",
+      "kana": "パスポートはいりますか？",
+      "zh": "需要护照吗？",
+      "en": "Do I need my passport?",
+      "es": "¿Hace falta el pasaporte?"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "懂、想起、赞成和经历",
+     "en": "Understanding, remembering, agreeing and experiencing",
+     "es": "Entender, recordar, estar de acuerdo y vivir"
+    },
+    "ladder": [],
+    "words": [
+     "分かる",
+     "信じる",
+     "疑う",
+     "思い出す",
+     "気づく",
+     "気をつける",
+     "願う",
+     "望む",
+     "祈る",
+     "期待する",
+     "想像する",
+     "理解する",
+     "判断する",
+     "反対する",
+     "賛成する",
+     "比較する",
+     "経験する",
+     "成功する",
+     "失敗する",
+     "努力する"
+    ],
+    "lines": [
+     {
+      "ja": "日本語が少し分かります。",
+      "kana": "にほんごがすこしわかります。",
+      "zh": "我懂一点日语。",
+      "en": "I understand a little Japanese.",
+      "es": "Entiendo un poco de japonés."
+     },
+     {
+      "ja": "あの人の名前が思い出せません。",
+      "kana": "あのひとのなまえがおもいだせません。",
+      "zh": "想不起那个人的名字。",
+      "en": "I can't remember that person's name.",
+      "es": "No me acuerdo de cómo se llama esa persona."
+     },
+     {
+      "ja": "車に気をつけてください。",
+      "kana": "くるまにきをつけてください。",
+      "zh": "请小心车。",
+      "en": "Watch out for cars.",
+      "es": "Cuidado con los coches."
+     },
+     {
+      "ja": "私はその意見に賛成です。",
+      "kana": "わたしはそのいけんにさんせいです。",
+      "zh": "我赞成那个意见。",
+      "en": "I agree with that opinion.",
+      "es": "Estoy de acuerdo con esa opinión."
+     },
+     {
+      "ja": "日本でいろいろな経験をしました。",
+      "kana": "にほんでいろいろなけいけんをしました。",
+      "zh": "在日本有了各种经历。",
+      "en": "I've had many experiences in Japan.",
+      "es": "En Japón he vivido muchas experiencias."
+     },
+     {
+      "ja": "試験に失敗しましたが、また努力します。",
+      "kana": "しけんにしっぱいしましたが、またどりょくします。",
+      "zh": "考试没考好，但我会再努力。",
+      "en": "I failed the exam, but I'll keep trying.",
+      "es": "Suspendí el examen, pero seguiré esforzándome."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "加油、回答、拜托和约定",
+     "en": "Trying hard, answering, asking and promising",
+     "es": "Esforzarse, responder, pedir y prometer"
+    },
+    "ladder": [],
+    "words": [
+     "頑張る",
+     "挑戦する",
+     "諦める",
+     "伝える",
+     "答える",
+     "尋ねる",
+     "訪ねる",
+     "頼む",
+     "断る",
+     "謝る",
+     "許す",
+     "褒める",
+     "叱る",
+     "誘う",
+     "勧める",
+     "知らせる",
+     "約束する",
+     "守る",
+     "破る",
+     "騙す"
+    ],
+    "lines": [
+     {
+      "ja": "最後まで頑張ります。",
+      "kana": "さいごまでがんばります。",
+      "zh": "我会坚持到最后。",
+      "en": "I'll keep going to the end.",
+      "es": "Me esforzaré hasta el final."
+     },
+     {
+      "ja": "先生の質問に答えてください。",
+      "kana": "せんせいのしつもんにこたえてください。",
+      "zh": "请回答老师的问题。",
+      "en": "Please answer the teacher's question.",
+      "es": "Responde a la pregunta del profesor."
+     },
+     {
+      "ja": "友達に手伝いを頼みました。",
+      "kana": "ともだちにてつだいをたのみました。",
+      "zh": "请朋友帮忙了。",
+      "en": "I asked a friend to help.",
+      "es": "Le pedí ayuda a un amigo."
+     },
+     {
+      "ja": "彼に謝りたいです。",
+      "kana": "かれにあやまりたいです。",
+      "zh": "我想向他道歉。",
+      "en": "I want to apologise to him.",
+      "es": "Quiero pedirle perdón."
+     },
+     {
+      "ja": "友達を映画に誘いました。",
+      "kana": "ともだちをえいがにさそいました。",
+      "zh": "约了朋友去看电影。",
+      "en": "I invited a friend to a film.",
+      "es": "Invité a un amigo al cine."
+     },
+     {
+      "ja": "約束を守ってください。",
+      "kana": "やくそくをまもってください。",
+      "zh": "请遵守约定。",
+      "en": "Please keep your promise.",
+      "es": "Cumple tu promesa, por favor."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "商量、翻译和交往",
+     "en": "Discussing, translating and relationships",
+     "es": "Hablar, traducir y relacionarse"
+    },
+    "ladder": [],
+    "words": [
+     "話し合う",
+     "しゃべる",
+     "叫ぶ",
+     "黙る",
+     "通じる",
+     "訳す",
+     "翻訳する",
+     "通訳する",
+     "発音する",
+     "表す",
+     "示す",
+     "指す",
+     "呼びかける",
+     "付き合う",
+     "仲良くする",
+     "喧嘩する",
+     "いじめる",
+     "笑わせる",
+     "驚かす",
+     "感謝する"
+    ],
+    "lines": [
+     {
+      "ja": "みんなで話し合って決めましょう。",
+      "kana": "みんなではなしあってきめましょう。",
+      "zh": "大家商量着决定吧。",
+      "en": "Let's talk it over and decide together.",
+      "es": "Hablémoslo entre todos y decidamos."
+     },
+     {
+      "ja": "英語が通じなくて、困りました。",
+      "kana": "えいごがつうじなくて、こまりました。",
+      "zh": "英语不通，很为难。",
+      "en": "People didn't understand my English, so I was stuck.",
+      "es": "No me entendían en inglés y no sabía qué hacer."
+     },
+     {
+      "ja": "この文を日本語に訳してください。",
+      "kana": "このぶんをにほんごにやくしてください。",
+      "zh": "请把这句话翻译成日语。",
+      "en": "Please translate this sentence into Japanese.",
+      "es": "Traduce esta frase al japonés, por favor."
+     },
+     {
+      "ja": "地図で駅を指してください。",
+      "kana": "ちずでえきをさしてください。",
+      "zh": "请在地图上指出车站。",
+      "en": "Please point to the station on the map.",
+      "es": "Señala la estación en el mapa, por favor."
+     },
+     {
+      "ja": "二人は三年付き合っています。",
+      "kana": "ふたりはさんねんつきあっています。",
+      "zh": "两人交往三年了。",
+      "en": "The two of them have been going out for three years.",
+      "es": "Llevan tres años saliendo."
+     },
+     {
+      "ja": "手伝ってくれて、感謝しています。",
+      "kana": "てつだってくれて、かんしゃしています。",
+      "zh": "谢谢你帮忙。",
+      "en": "I'm grateful for your help.",
+      "es": "Te agradezco la ayuda."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "尊敬、输赢、计划和解决",
+     "en": "Respect, winning, plans and solutions",
+     "es": "Respeto, ganar, planes y soluciones"
+    },
+    "ladder": [],
+    "words": [
+     "尊敬する",
+     "遠慮する",
+     "応援する",
+     "協力する",
+     "競争する",
+     "勝つ",
+     "負ける",
+     "戦う",
+     "選択する",
+     "決定する",
+     "計画する",
+     "予想する",
+     "予定する",
+     "希望する",
+     "目指す",
+     "進める",
+     "中止する",
+     "変更する",
+     "完成する",
+     "実行する",
+     "解決する"
+    ],
+    "lines": [
+     {
+      "ja": "私は父を尊敬しています。",
+      "kana": "わたしはちちをそんけいしています。",
+      "zh": "我尊敬我爸爸。",
+      "en": "I respect my father.",
+      "es": "Admiro a mi padre."
+     },
+     {
+      "ja": "遠慮しないで、たくさん食べてください。",
+      "kana": "えんりょしないで、たくさんたべてください。",
+      "zh": "别客气，多吃点。",
+      "en": "Don't be shy — eat as much as you like.",
+      "es": "No te cortes, come mucho."
+     },
+     {
+      "ja": "昨日の試合はうちのチームが勝ちました。",
+      "kana": "きのうのしあいはうちのチームがかちました。",
+      "zh": "昨天的比赛我们队赢了。",
+      "en": "Our team won yesterday's match.",
+      "es": "Ayer ganó nuestro equipo."
+     },
+     {
+      "ja": "夏休みに旅行を計画しています。",
+      "kana": "なつやすみにりょこうをけいかくしています。",
+      "zh": "在计划暑假旅行。",
+      "en": "I'm planning a trip for the summer holidays.",
+      "es": "Estoy planeando un viaje para las vacaciones."
+     },
+     {
+      "ja": "雨で試合が中止になりました。",
+      "kana": "あめでしあいがちゅうしになりました。",
+      "zh": "因为下雨，比赛取消了。",
+      "en": "The match was cancelled because of rain.",
+      "es": "Se suspendió el partido por la lluvia."
+     },
+     {
+      "ja": "問題はもう解決しました。",
+      "kana": "もんだいはもうかいけつしました。",
+      "zh": "问题已经解决了。",
+      "en": "The problem has already been solved.",
+      "es": "El problema ya está resuelto."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "发表、研究和满意",
+     "en": "Presenting, research and satisfaction",
+     "es": "Presentar, investigar y estar satisfecho"
+    },
+    "ladder": [],
+    "words": [
+     "発見する",
+     "発表する",
+     "研究する",
+     "調査する",
+     "検討する",
+     "提案する",
+     "報告する",
+     "許可する",
+     "禁止する",
+     "命令する",
+     "指示する",
+     "依頼する",
+     "要求する",
+     "主張する",
+     "議論する",
+     "会話する",
+     "表現する",
+     "意味する",
+     "感動する",
+     "満足する"
+    ],
+    "lines": [
+     {
+      "ja": "明日、会議で発表します。",
+      "kana": "あした、かいぎではっぴょうします。",
+      "zh": "明天在会上发表。",
+      "en": "I'm presenting at the meeting tomorrow.",
+      "es": "Mañana presento en la reunión."
+     },
+     {
+      "ja": "大学で日本の文化を研究しています。",
+      "kana": "だいがくでにほんのぶんかをけんきゅうしています。",
+      "zh": "在大学研究日本文化。",
+      "en": "I research Japanese culture at university.",
+      "es": "Investigo la cultura japonesa en la universidad."
+     },
+     {
+      "ja": "結果を上司に報告しました。",
+      "kana": "けっかをじょうしにほうこくしました。",
+      "zh": "把结果汇报给了上司。",
+      "en": "I reported the results to my boss.",
+      "es": "Informé a mi jefe de los resultados."
+     },
+     {
+      "ja": "この言葉はどういう意味ですか？",
+      "kana": "このことばはどういういみですか？",
+      "zh": "这个词是什么意思？",
+      "en": "What does this word mean?",
+      "es": "¿Qué significa esta palabra?"
+     },
+     {
+      "ja": "日本語で会話するのは楽しいです。",
+      "kana": "にほんごでかいわするのはたのしいです。",
+      "zh": "用日语对话很开心。",
+      "en": "Talking in Japanese is fun.",
+      "es": "Es divertido conversar en japonés."
+     },
+     {
+      "ja": "この結果に満足しています。",
+      "kana": "このけっかにまんぞくしています。",
+      "zh": "我对这个结果很满意。",
+      "en": "I'm satisfied with this result.",
+      "es": "Estoy satisfecho con este resultado."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "后悔、生活、享受和有用",
+     "en": "Regret, living, enjoying and being useful",
+     "es": "Arrepentirse, vivir, disfrutar y ser útil"
+    },
+    "ladder": [],
+    "words": [
+     "後悔する",
+     "反省する",
+     "迷惑する",
+     "苦労する",
+     "成長する",
+     "生活する",
+     "暮らす",
+     "過ごす",
+     "楽しむ",
+     "味わう",
+     "感心する",
+     "注目する",
+     "集中する",
+     "確かめる",
+     "認める",
+     "受け入れる",
+     "任せる",
+     "役に立つ",
+     "気を使う",
+     "やる"
+    ],
+    "lines": [
+     {
+      "ja": "もっと勉強すればよかったと後悔しています。",
+      "kana": "もっとべんきょうすればよかったとこうかいしています。",
+      "zh": "后悔要是多学一点就好了。",
+      "en": "I regret not studying more.",
+      "es": "Me arrepiento de no haber estudiado más."
+     },
+     {
+      "ja": "日本で一人で暮らしています。",
+      "kana": "にほんでひとりでくらしています。",
+      "zh": "我一个人在日本生活。",
+      "en": "I live on my own in Japan.",
+      "es": "Vivo solo en Japón."
+     },
+     {
+      "ja": "週末は家族と過ごします。",
+      "kana": "しゅうまつはかぞくとすごします。",
+      "zh": "周末和家人一起过。",
+      "en": "I spend weekends with my family.",
+      "es": "Los fines de semana los paso con mi familia."
+     },
+     {
+      "ja": "日本の旅行を楽しんでください。",
+      "kana": "にほんのりょこうをたのしんでください。",
+      "zh": "请好好享受日本之旅。",
+      "en": "Enjoy your trip to Japan.",
+      "es": "Disfruta del viaje por Japón."
+     },
+     {
+      "ja": "勉強に集中できません。",
+      "kana": "べんきょうにしゅうちゅうできません。",
+      "zh": "没法集中精力学习。",
+      "en": "I can't concentrate on studying.",
+      "es": "No consigo concentrarme en el estudio."
+     },
+     {
+      "ja": "この辞書はとても役に立ちます。",
+      "kana": "このじしょはとてもやくにたちます。",
+      "zh": "这本词典很有用。",
+      "en": "This dictionary is very useful.",
+      "es": "Este diccionario es muy útil."
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "adj",
+  "color": "amber",
+  "name": {
+   "zh": "⑳ 形容词和副词",
+   "en": "⑳ Adjectives and adverbs",
+   "es": "⑳ Adjetivos y adverbios"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "味道、温度和感觉",
+     "en": "Taste, temperature and impressions",
+     "es": "Sabor, temperatura e impresiones"
+    },
+    "ladder": [],
+    "words": [
+     "良い",
+     "悪い",
+     "低い",
+     "太い",
+     "細い",
+     "厚い",
+     "薄い",
+     "重い",
+     "軽い",
+     "速い",
+     "熱い",
+     "冷たい",
+     "暖かい",
+     "涼しい",
+     "明るい",
+     "暗い",
+     "うるさい",
+     "静か",
+     "賑やか",
+     "綺麗",
+     "汚い",
+     "美しい",
+     "可愛い",
+     "かっこいい",
+     "素敵",
+     "まずい",
+     "甘い",
+     "辛い",
+     "苦い",
+     "酸っぱい"
+    ],
+    "lines": [
+     {
+      "ja": "このかばんは軽くて便利です。",
+      "kana": "このかばんはかるくてべんりです。",
+      "zh": "这个包又轻又方便。",
+      "en": "This bag is light and handy.",
+      "es": "Este bolso es ligero y práctico."
+     },
+     {
+      "ja": "冷たい水をください。",
+      "kana": "つめたいみずをください。",
+      "zh": "请给我冷水。",
+      "en": "Cold water, please.",
+      "es": "Agua fría, por favor."
+     },
+     {
+      "ja": "今日は暖かくて、気持ちがいいです。",
+      "kana": "きょうはあたたかくて、きもちがいいです。",
+      "zh": "今天很暖和，很舒服。",
+      "en": "It's warm and pleasant today.",
+      "es": "Hoy hace un tiempo templado y agradable."
+     },
+     {
+      "ja": "この部屋は明るくて静かです。",
+      "kana": "このへやはあかるくてしずかです。",
+      "zh": "这个房间又亮又安静。",
+      "en": "This room is bright and quiet.",
+      "es": "Esta habitación es luminosa y tranquila."
+     },
+     {
+      "ja": "夜の東京はとても賑やかです。",
+      "kana": "よるのとうきょうはとてもにぎやかです。",
+      "zh": "晚上的东京很热闹。",
+      "en": "Tokyo is very lively at night.",
+      "es": "Tokio es muy animado de noche."
+     },
+     {
+      "ja": "このケーキは甘すぎます。",
+      "kana": "このケーキはあますぎます。",
+      "zh": "这个蛋糕太甜了。",
+      "en": "This cake is too sweet.",
+      "es": "Este pastel es demasiado dulce."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "简单、方便、危险和特别",
+     "en": "Easy, convenient, dangerous and special",
+     "es": "Fácil, práctico, peligroso y especial"
+    },
+    "ladder": [],
+    "words": [
+     "しょっぱい",
+     "濃い",
+     "硬い",
+     "柔らかい",
+     "丸い",
+     "四角い",
+     "深い",
+     "浅い",
+     "易しい",
+     "優しい",
+     "簡単",
+     "複雑",
+     "便利",
+     "不便",
+     "暇",
+     "大変",
+     "楽",
+     "大切",
+     "大事",
+     "重要",
+     "危ない",
+     "危険",
+     "安全",
+     "丈夫",
+     "大丈夫",
+     "正しい",
+     "変",
+     "おかしい",
+     "普通",
+     "特別"
+    ],
+    "lines": [
+     {
+      "ja": "このスープは少ししょっぱいです。",
+      "kana": "このスープはすこししょっぱいです。",
+      "zh": "这个汤有点咸。",
+      "en": "This soup is a little salty.",
+      "es": "Esta sopa está un poco salada."
+     },
+     {
+      "ja": "この問題は易しいです。",
+      "kana": "このもんだいはやさしいです。",
+      "zh": "这道题很简单。",
+      "en": "This question is easy.",
+      "es": "Esta pregunta es fácil."
+     },
+     {
+      "ja": "駅から近くて便利です。",
+      "kana": "えきからちかくてべんりです。",
+      "zh": "离车站近，很方便。",
+      "en": "It's close to the station and convenient.",
+      "es": "Está cerca de la estación y es práctico."
+     },
+     {
+      "ja": "仕事は大変ですが、楽しいです。",
+      "kana": "しごとはたいへんですが、たのしいです。",
+      "zh": "工作很辛苦，但很开心。",
+      "en": "Work is hard, but fun.",
+      "es": "El trabajo es duro, pero divertido."
+     },
+     {
+      "ja": "夜、一人で歩くのは危ないです。",
+      "kana": "よる、ひとりであるくのはあぶないです。",
+      "zh": "晚上一个人走路很危险。",
+      "en": "It's dangerous to walk alone at night.",
+      "es": "Es peligroso caminar solo de noche."
+     },
+     {
+      "ja": "今日は特別な日です。",
+      "kana": "きょうはとくべつなひです。",
+      "zh": "今天是特别的日子。",
+      "en": "Today is a special day.",
+      "es": "Hoy es un día especial."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "性格、擅长和少见",
+     "en": "Personality, skills and rare things",
+     "es": "Carácter, habilidades y cosas raras"
+    },
+    "ladder": [],
+    "words": [
+     "有名",
+     "人気",
+     "親切",
+     "丁寧",
+     "真面目",
+     "正直",
+     "上手",
+     "下手",
+     "得意",
+     "苦手",
+     "立派",
+     "偉い",
+     "賢い",
+     "厳しい",
+     "詳しい",
+     "珍しい",
+     "素晴らしい",
+     "ひどい",
+     "すごい",
+     "すばやい",
+     "眩しい",
+     "懐かしい",
+     "羨ましい",
+     "うまい",
+     "足りない",
+     "少しずつ",
+     "無理",
+     "駄目",
+     "色々",
+     "様々"
+    ],
+    "lines": [
+     {
+      "ja": "店員さんはとても親切でした。",
+      "kana": "てんいんさんはとてもしんせつでした。",
+      "zh": "店员很亲切。",
+      "en": "The shop assistant was very kind.",
+      "es": "El dependiente fue muy amable."
+     },
+     {
+      "ja": "日本語が上手ですね。",
+      "kana": "にほんごがじょうずですね。",
+      "zh": "你日语说得真好。",
+      "en": "Your Japanese is very good.",
+      "es": "Hablas muy bien japonés."
+     },
+     {
+      "ja": "私は料理が得意です。",
+      "kana": "わたしはりょうりがとくいです。",
+      "zh": "我擅长做菜。",
+      "en": "I'm good at cooking.",
+      "es": "Se me da bien cocinar."
+     },
+     {
+      "ja": "この地方の料理は珍しいです。",
+      "kana": "このちほうのりょうりはめずらしいです。",
+      "zh": "这个地方的菜很少见。",
+      "en": "The food of this region is unusual.",
+      "es": "La comida de esta región es poco común."
+     },
+     {
+      "ja": "昔の写真を見て、懐かしくなりました。",
+      "kana": "むかしのしゃしんをみて、なつかしくなりました。",
+      "zh": "看了以前的照片，很怀念。",
+      "en": "Looking at old photos made me nostalgic.",
+      "es": "Al ver fotos antiguas me entró nostalgia."
+     },
+     {
+      "ja": "無理しないでください。",
+      "kana": "むりしないでください。",
+      "zh": "请别勉强自己。",
+      "en": "Don't push yourself too hard.",
+      "es": "No te esfuerces demasiado."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "足够、最好、干净和麻烦",
+     "en": "Enough, the best, clean and troublesome",
+     "es": "Suficiente, lo mejor, limpio y molesto"
+    },
+    "ladder": [],
+    "words": [
+     "自由",
+     "十分",
+     "完全",
+     "確か",
+     "本当に",
+     "同様",
+     "逆",
+     "反対",
+     "最高",
+     "最低",
+     "最新",
+     "最大",
+     "新鮮",
+     "清潔",
+     "快適",
+     "豊か",
+     "貧しい",
+     "幸運",
+     "不思議",
+     "失礼",
+     "迷惑",
+     "面倒",
+     "邪魔",
+     "素直",
+     "熱心",
+     "穏やか",
+     "派手",
+     "地味",
+     "おしゃれ",
+     "盛ん"
+    ],
+    "lines": [
+     {
+      "ja": "時間は十分あります。",
+      "kana": "じかんはじゅうぶんあります。",
+      "zh": "时间很充足。",
+      "en": "There's plenty of time.",
+      "es": "Hay tiempo de sobra."
+     },
+     {
+      "ja": "今日の天気は最高です。",
+      "kana": "きょうのてんきはさいこうです。",
+      "zh": "今天天气好极了。",
+      "en": "The weather today is perfect.",
+      "es": "Hoy hace un tiempo estupendo."
+     },
+     {
+      "ja": "新鮮な魚が食べたいです。",
+      "kana": "しんせんなさかながたべたいです。",
+      "zh": "我想吃新鲜的鱼。",
+      "en": "I want to eat fresh fish.",
+      "es": "Quiero comer pescado fresco."
+     },
+     {
+      "ja": "このホテルは清潔で快適です。",
+      "kana": "このホテルはせいけつでかいてきです。",
+      "zh": "这家酒店干净舒适。",
+      "en": "This hotel is clean and comfortable.",
+      "es": "Este hotel es limpio y cómodo."
+     },
+     {
+      "ja": "迷惑をかけて、すみません。",
+      "kana": "めいわくをかけて、すみません。",
+      "zh": "给您添麻烦了，对不起。",
+      "en": "Sorry for the trouble.",
+      "es": "Perdón por las molestias."
+     },
+     {
+      "ja": "彼女はいつもおしゃれです。",
+      "kana": "かのじょはいつもおしゃれです。",
+      "zh": "她总是很时髦。",
+      "en": "She's always stylish.",
+      "es": "Ella siempre va muy elegante."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "急、具体、正好和程度",
+     "en": "Urgent, specific, just right and degree",
+     "es": "Urgente, concreto, justo y grado"
+    },
+    "ladder": [],
+    "words": [
+     "急",
+     "単純",
+     "具体的",
+     "基本的",
+     "一般的",
+     "積極的",
+     "国際的",
+     "伝統的",
+     "可能",
+     "不可能",
+     "適当",
+     "正確",
+     "明らか",
+     "主な",
+     "大型",
+     "小型",
+     "空っぽ",
+     "ぴったり",
+     "そっくり",
+     "ばらばら",
+     "まっすぐ",
+     "ゆっくり",
+     "すごく",
+     "非常に",
+     "かなり",
+     "結構",
+     "なかなか",
+     "あまり",
+     "全然",
+     "全く"
+    ],
+    "lines": [
+     {
+      "ja": "急な用事ができました。",
+      "kana": "きゅうなようじができました。",
+      "zh": "突然有急事了。",
+      "en": "Something urgent has come up.",
+      "es": "Me ha surgido algo urgente."
+     },
+     {
+      "ja": "もっと具体的に話してください。",
+      "kana": "もっとぐたいてきにはなしてください。",
+      "zh": "请说得更具体一点。",
+      "en": "Please be more specific.",
+      "es": "Sea más concreto, por favor."
+     },
+     {
+      "ja": "このサイズがぴったりです。",
+      "kana": "このサイズがぴったりです。",
+      "zh": "这个尺寸正合适。",
+      "en": "This size fits perfectly.",
+      "es": "Esta talla me queda perfecta."
+     },
+     {
+      "ja": "ゆっくり話してください。",
+      "kana": "ゆっくりはなしてください。",
+      "zh": "请说慢一点。",
+      "en": "Please speak slowly.",
+      "es": "Hable despacio, por favor."
+     },
+     {
+      "ja": "今日はかなり寒いです。",
+      "kana": "きょうはかなりさむいです。",
+      "zh": "今天相当冷。",
+      "en": "It's quite cold today.",
+      "es": "Hoy hace bastante frío."
+     },
+     {
+      "ja": "刺身は全然食べられません。",
+      "kana": "さしみはぜんぜんたべられません。",
+      "zh": "我完全不能吃生鱼片。",
+      "en": "I can't eat sashimi at all.",
+      "es": "No puedo comer sashimi para nada."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "大概、一定、首先和渐渐",
+     "en": "Probably, surely, first and gradually",
+     "es": "Probablemente, seguro, primero y poco a poco"
+    },
+    "ladder": [],
+    "words": [
+     "ほとんど",
+     "だいたい",
+     "たぶん",
+     "きっと",
+     "必ず",
+     "絶対",
+     "おそらく",
+     "もしかして",
+     "もしかしたら",
+     "やはり",
+     "やっぱり",
+     "実は",
+     "本当は",
+     "特に",
+     "主に",
+     "例えば",
+     "まず",
+     "次に",
+     "最後に",
+     "最初に",
+     "先に",
+     "後から",
+     "今すぐ",
+     "さっそく",
+     "急に",
+     "突然",
+     "だんだん",
+     "どんどん",
+     "ますます",
+     "少しも"
+    ],
+    "lines": [
+     {
+      "ja": "宿題はほとんど終わりました。",
+      "kana": "しゅくだいはほとんどおわりました。",
+      "zh": "作业差不多做完了。",
+      "en": "I've almost finished my homework.",
+      "es": "Casi he terminado los deberes."
+     },
+     {
+      "ja": "明日はたぶん雨です。",
+      "kana": "あしたはたぶんあめです。",
+      "zh": "明天大概下雨。",
+      "en": "It will probably rain tomorrow.",
+      "es": "Mañana probablemente lloverá."
+     },
+     {
+      "ja": "きっと大丈夫ですよ。",
+      "kana": "きっとだいじょうぶですよ。",
+      "zh": "一定没问题的。",
+      "en": "I'm sure it'll be fine.",
+      "es": "Seguro que todo irá bien."
+     },
+     {
+      "ja": "実は、来月結婚します。",
+      "kana": "じつは、らいげつけっこんします。",
+      "zh": "其实我下个月结婚。",
+      "en": "Actually, I'm getting married next month.",
+      "es": "La verdad es que me caso el mes que viene."
+     },
+     {
+      "ja": "まず手を洗ってください。",
+      "kana": "まずてをあらってください。",
+      "zh": "首先请洗手。",
+      "en": "First, please wash your hands.",
+      "es": "Primero, lávate las manos."
+     },
+     {
+      "ja": "日本語がだんだん分かってきました。",
+      "kana": "にほんごがだんだんわかってきました。",
+      "zh": "渐渐能听懂日语了。",
+      "en": "I'm gradually starting to understand Japanese.",
+      "es": "Poco a poco voy entendiendo el japonés."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "好好地、清楚、一定要和差不多",
+     "en": "Properly, clearly, by all means and about time",
+     "es": "Bien, claramente, sin falta y ya es hora"
+    },
+    "ladder": [],
+    "words": [
+     "ちっとも",
+     "もう少し",
+     "もう一つ",
+     "また",
+     "まだまだ",
+     "もっとも",
+     "さらに",
+     "ずいぶん",
+     "だいぶ",
+     "たっぷり",
+     "しっかり",
+     "ちゃんと",
+     "きちんと",
+     "はっきり",
+     "ぜひ",
+     "なるべく",
+     "できるだけ",
+     "一生懸命",
+     "わざわざ",
+     "せっかく",
+     "ついに",
+     "とうとう",
+     "結局",
+     "やがて",
+     "そろそろ",
+     "いよいよ",
+     "たった今",
+     "ちょうど",
+     "ほぼ",
+     "およそ"
+    ],
+    "lines": [
+     {
+      "ja": "もう少し安いのはありますか？",
+      "kana": "もうすこしやすいのはありますか？",
+      "zh": "有再便宜一点的吗？",
+      "en": "Do you have anything a bit cheaper?",
+      "es": "¿Tiene algo un poco más barato?"
+     },
+     {
+      "ja": "ちゃんと朝ご飯を食べてください。",
+      "kana": "ちゃんとあさごはんをたべてください。",
+      "zh": "请好好吃早饭。",
+      "en": "Make sure you eat breakfast properly.",
+      "es": "Desayuna bien, por favor."
+     },
+     {
+      "ja": "はっきり言ってください。",
+      "kana": "はっきりいってください。",
+      "zh": "请说清楚。",
+      "en": "Please say it clearly.",
+      "es": "Dígalo claramente, por favor."
+     },
+     {
+      "ja": "ぜひ遊びに来てください。",
+      "kana": "ぜひあそびにきてください。",
+      "zh": "一定要来玩啊。",
+      "en": "Please do come and visit.",
+      "es": "Ven a visitarnos sin falta."
+     },
+     {
+      "ja": "一生懸命勉強しています。",
+      "kana": "いっしょうけんめいべんきょうしています。",
+      "zh": "我在拼命学习。",
+      "en": "I'm studying as hard as I can.",
+      "es": "Estudio con todas mis fuerzas."
+     },
+     {
+      "ja": "そろそろ帰りましょう。",
+      "kana": "そろそろかえりましょう。",
+      "zh": "差不多该回去了。",
+      "en": "It's about time we went home.",
+      "es": "Ya es hora de irnos."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "一般、确实、简直和总之",
+     "en": "Usually, certainly, just like and anyway",
+     "es": "Normalmente, ciertamente, como y en cualquier caso"
+    },
+    "ladder": [],
+    "words": [
+     "少なくとも",
+     "せめて",
+     "互いに",
+     "別々に",
+     "一緒",
+     "自然に",
+     "自由に",
+     "簡単に",
+     "たいてい",
+     "ふだん",
+     "初めに",
+     "同時に",
+     "ついでに",
+     "代わりに",
+     "確かに",
+     "まるで",
+     "なんとなく",
+     "とにかく",
+     "つい",
+     "うっかり",
+     "ぐっすり",
+     "のんびり",
+     "にこにこ",
+     "どきどき",
+     "わくわく",
+     "ぺらぺら",
+     "そのまま",
+     "このまま",
+     "そのうち",
+     "それでも"
+    ],
+    "lines": [
+     {
+      "ja": "たいてい七時に家を出ます。",
+      "kana": "たいていしちじにいえをでます。",
+      "zh": "我一般七点出门。",
+      "en": "I usually leave home at seven.",
+      "es": "Normalmente salgo de casa a las siete."
+     },
+     {
+      "ja": "確かに、そのとおりです。",
+      "kana": "たしかに、そのとおりです。",
+      "zh": "确实如此。",
+      "en": "That's certainly true.",
+      "es": "Es cierto, tienes razón."
+     },
+     {
+      "ja": "まるで夢みたいです。",
+      "kana": "まるでゆめみたいです。",
+      "zh": "简直像做梦一样。",
+      "en": "It's just like a dream.",
+      "es": "Parece un sueño."
+     },
+     {
+      "ja": "とにかく行ってみましょう。",
+      "kana": "とにかくいってみましょう。",
+      "zh": "总之先去看看吧。",
+      "en": "Anyway, let's go and see.",
+      "es": "En cualquier caso, vamos a ver."
+     },
+     {
+      "ja": "昨日はぐっすり寝ました。",
+      "kana": "きのうはぐっすりねました。",
+      "zh": "昨晚睡得很香。",
+      "en": "I slept soundly last night.",
+      "es": "Anoche dormí profundamente."
+     },
+     {
+      "ja": "明日の旅行が楽しみで、わくわくしています。",
+      "kana": "あしたのりょこうがたのしみで、わくわくしています。",
+      "zh": "很期待明天的旅行，好兴奋。",
+      "en": "I'm excited about tomorrow's trip.",
+      "es": "Estoy emocionado con el viaje de mañana."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "连接和强调",
+     "en": "Linking and emphasis",
+     "es": "Conectar y enfatizar"
+    },
+    "ladder": [],
+    "words": [
+     "それなら",
+     "それに",
+     "その上",
+     "すると",
+     "ところが",
+     "ただ",
+     "ただし",
+     "なお",
+     "要するに",
+     "したがって",
+     "なぜなら",
+     "というのは",
+     "ですから",
+     "だって",
+     "あるいは",
+     "および",
+     "かつ",
+     "一方",
+     "逆に",
+     "たとえ",
+     "もしも",
+     "いくら何でも",
+     "どうしても",
+     "どんなに",
+     "いつまでも",
+     "どこでも",
+     "誰でも"
+    ],
+    "lines": [
+     {
+      "ja": "それなら、明日にしましょう。",
+      "kana": "それなら、あしたにしましょう。",
+      "zh": "那样的话，就定明天吧。",
+      "en": "In that case, let's make it tomorrow.",
+      "es": "Entonces, dejémoslo para mañana."
+     },
+     {
+      "ja": "安くて、それにおいしいです。",
+      "kana": "やすくて、それにおいしいです。",
+      "zh": "便宜，而且好吃。",
+      "en": "It's cheap, and delicious too.",
+      "es": "Es barato y además está rico."
+     },
+     {
+      "ja": "急いで行きました。ところが、店は閉まっていました。",
+      "kana": "いそいでいきました。ところが、みせはしまっていました。",
+      "zh": "我赶过去了，可是店已经关门了。",
+      "en": "I hurried there, but the shop was closed.",
+      "es": "Fui corriendo, pero la tienda estaba cerrada."
+     },
+     {
+      "ja": "どうしても日本に行きたいです。",
+      "kana": "どうしてもにほんにいきたいです。",
+      "zh": "无论如何都想去日本。",
+      "en": "I really want to go to Japan, no matter what.",
+      "es": "Quiero ir a Japón como sea."
+     },
+     {
+      "ja": "この本は誰でも読めます。",
+      "kana": "このほんはだれでもよめます。",
+      "zh": "这本书谁都能看懂。",
+      "en": "Anyone can read this book.",
+      "es": "Cualquiera puede leer este libro."
+     },
+     {
+      "ja": "いつまでも元気でいてください。",
+      "kana": "いつまでもげんきでいてください。",
+      "zh": "祝你永远健康。",
+      "en": "Please stay well always.",
+      "es": "Que sigas siempre con salud."
+     }
+    ]
+   }
+  ]
  }
 ];

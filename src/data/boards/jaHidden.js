@@ -270,6 +270,49 @@ export const JA_HIDDEN = {
       { mean: L('我有一个哥哥。', 'I have one older brother.', 'Tengo un hermano mayor.'), tiles: [R('兄', 'あに'), 'が', R('一人', 'ひとり'), 'います。'], extra: ['を', 'あります。'] },
       { mean: L('哥哥比我大三岁。', 'My brother is three years older than me.', 'Mi hermano es tres años mayor que yo.'), tiles: [R('兄', 'あに'), 'は', R('私', 'わたし'), 'より', R('三歳', 'さんさい'), `${R('上', 'うえ')}です。`], extra: ['から', `${R('三', 'みっ')}つ`] }
     ]
+  },
+  173: {
+    id: 'ja-h18',
+    type: 'dialog',
+    emoji: '📖',
+    title: L('隐藏题 ⑱：在图书馆借书', 'Hidden challenge ⑱: Borrowing books at the library', 'Reto oculto ⑱: Sacar libros de la biblioteca'),
+    intro: L('你第一次去图书馆借书。先听一遍，再选出你该说的话。', 'You go to the library to borrow books for the first time. Listen first, then choose what to say.', 'Vas por primera vez a la biblioteca a sacar libros. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`${R('何', 'なに')}かお${R('探', 'さが')}しですか？`, L('在找什么吗？', 'Are you looking for something?', '¿Busca algo?')),
+      ME(`${R('日本', 'にほん')}の${R('歴史', 'れきし')}の${R('本', 'ほん')}を${R('探', 'さが')}しています。`, L('我在找日本历史的书。', "I'm looking for books on Japanese history.", 'Busco libros de historia de Japón.'), [`${R('日本', 'にほん')}の${R('歴史', 'れきし')}の${R('本', 'ほん')}が${R('探', 'さが')}しています。`, `${R('日本', 'にほん')}の${R('歴史', 'れきし')}の${R('本', 'ほん')}を${R('探', 'さが')}すています。`]),
+      A(`それなら、${R('二階', 'にかい')}にありますよ。`, L('那样的话，在二楼。', "Then they're on the next floor up.", 'Entonces están en el piso de arriba.')),
+      ME(`${R('何冊', 'なんさつ')}${R('借', 'か')}りられますか？`, L('能借几本？', 'How many can I borrow?', '¿Cuántos puedo sacar?'), [`${R('何冊', 'なんさつ')}${R('借', 'か')}りるられますか？`, `${R('何冊', 'なんさつ')}${R('借', 'か')}りられましたか？`]),
+      A(`${R('五冊', 'ごさつ')}まで${R('借', 'か')}りられます。${R('二週間', 'にしゅうかん')}で${R('返', 'かえ')}してください。`, L('最多五本，请两周内归还。', 'Up to five. Please return them within two weeks.', 'Hasta cinco. Devuélvalos en dos semanas.')),
+      ME(`わかりました。カードを${R('作', 'つく')}りたいです。`, L('知道了。我想办一张卡。', "I see. I'd like to get a library card.", 'Entendido. Quiero hacerme el carné.'), [`わかりました。カードを${R('作', 'つく')}るたいです。`, `わかりました。カードが${R('作', 'つく')}りたいでした。`]),
+      A(`では、この${R('紙', 'かみ')}に${R('名前', 'なまえ')}と${R('住所', 'じゅうしょ')}を${R('書', 'か')}いてください。`, L('那请在这张纸上写名字和地址。', 'Then please write your name and address on this form.', 'Entonces escriba su nombre y dirección en esta hoja.')),
+      ME(`はい、${R('書', 'か')}きます。`, L('好的，我写。', "OK, I'll fill it in.", 'Vale, lo relleno.'), [`いいえ、${R('書', 'か')}きます。`, `はい、${R('書', 'か')}くます。`])
+    ]
+  },
+  183: {
+    id: 'ja-h19',
+    type: 'write',
+    emoji: '🌤️',
+    title: L('隐藏题 ⑲：我的周末', 'Hidden challenge ⑲: My weekend', 'Reto oculto ⑲: Mi fin de semana'),
+    intro: L('用动词的过去形说说你的周末。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的周末，让 AI 批改。', 'Talk about your weekend with past-tense verbs. First build 3 sentences; with an API key you can also write about your own weekend and get AI feedback.', 'Cuenta tu fin de semana con verbos en pasado. Primero forma 3 frases; con una clave de API también puedes escribir sobre el tuyo y recibir correcciones de la IA.'),
+    task: L('写 3–4 句话：周末做了什么、和谁一起、觉得怎么样。', 'Write 3–4 sentences: what you did at the weekend, who with, and how it was.', 'Escribe 3–4 frases: qué hiciste el fin de semana, con quién y qué tal fue.'),
+    items: [
+      { mean: L('周末我和朋友见了面。', 'At the weekend I met a friend.', 'El fin de semana quedé con un amigo.'), tiles: [R('週末', 'しゅうまつ'), 'は', R('友達', 'ともだち'), 'に', `${R('会', 'あ')}いました。`], extra: ['を', `${R('会', 'あ')}います。`] },
+      { mean: L('我们一起吃了饭。', 'We had a meal together.', 'Comimos juntos.'), tiles: [`${R('一緒', 'いっしょ')}に`, R('ご飯', 'ごはん'), 'を', `${R('食', 'た')}べました。`], extra: ['が', `${R('食', 'た')}べたです。`] },
+      { mean: L('非常开心。', 'It was a lot of fun.', 'Fue muy divertido.'), tiles: ['とても', `${R('楽', 'たの')}しかったです。`], extra: [`${R('楽', 'たの')}しいでした。`, 'を'] }
+    ]
+  },
+  193: {
+    id: 'ja-h20',
+    type: 'write',
+    emoji: '⭐',
+    title: L('隐藏题 ⑳：推荐一家店', 'Hidden challenge ⑳: A shop I recommend', 'Reto oculto ⑳: Una tienda que recomiendo'),
+    intro: L('最后一道隐藏题：用形容词和副词推荐一家你喜欢的店。先按意思拼出 3 个句子；设置了 API Key 的话，还可以写你自己的推荐，让 AI 批改。', 'The last hidden challenge: recommend a shop you like, using adjectives and adverbs. First build 3 sentences; with an API key you can also write your own recommendation and get AI feedback.', 'El último reto oculto: recomienda una tienda que te guste con adjetivos y adverbios. Primero forma 3 frases; con una clave de API también puedes escribir la tuya y recibir correcciones de la IA.'),
+    task: L('写 3–4 句话推荐一家店：在哪里、怎么样、为什么推荐。', 'Write 3–4 sentences recommending a shop: where it is, what it is like, and why you recommend it.', 'Escribe 3–4 frases recomendando una tienda: dónde está, cómo es y por qué la recomiendas.'),
+    items: [
+      { mean: L('这家店又便宜又好吃。', 'This place is cheap and the food is good.', 'Este sitio es barato y la comida está rica.'), tiles: ['この', R('店', 'みせ'), 'は', `${R('安', 'やす')}くて`, 'おいしいです。'], extra: [`${R('安', 'やす')}いで`, 'を'] },
+      { mean: L('店员非常亲切。', 'The staff are very kind.', 'Los empleados son muy amables.'), tiles: [R('店員', 'てんいん'), 'さんは', 'とても', `${R('親切', 'しんせつ')}です。`], extra: ['を', `${R('親切', 'しんせつ')}いです。`] },
+      { mean: L('一定要去一次。', 'You should definitely go once.', 'Tienes que ir alguna vez.'), tiles: ['ぜひ', R('一度', 'いちど'), `${R('行', 'い')}ってみてください。`], extra: [`${R('行', 'い')}くみてください。`, 'を'] }
+    ]
   }
 };
 
