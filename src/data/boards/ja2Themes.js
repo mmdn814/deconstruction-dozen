@@ -5480,5 +5480,686 @@ export const PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "society",
+  "color": "rose",
+  "name": {
+   "zh": "⑮ 社会与手续",
+   "en": "⑮ Society and paperwork",
+   "es": "⑮ Sociedad y trámites"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "政治、法律和犯罪",
+     "en": "Politics, law and crime",
+     "es": "Política, ley y delincuencia"
+    },
+    "ladder": [],
+    "words": [
+     "政治",
+     "政府",
+     "法律",
+     "規則",
+     "決まり",
+     "制度",
+     "権利",
+     "義務",
+     "選挙",
+     "首相",
+     "大統領",
+     "国民",
+     "市民",
+     "人口",
+     "平和",
+     "戦争",
+     "事件",
+     "犯罪",
+     "泥棒",
+     "詐欺",
+     "警察"
+    ],
+    "lines": [
+     {
+      "ja": "来月、選挙があります。",
+      "kana": "らいげつ、せんきょがあります。",
+      "zh": "下个月有选举。",
+      "en": "There's an election next month.",
+      "es": "El mes que viene hay elecciones."
+     },
+     {
+      "ja": "日本の人口は減っています。",
+      "kana": "にほんのじんこうはへっています。",
+      "zh": "日本的人口在减少。",
+      "en": "Japan's population is shrinking.",
+      "es": "La población de Japón está disminuyendo."
+     },
+     {
+      "ja": "規則を守ってください。",
+      "kana": "きそくをまもってください。",
+      "zh": "请遵守规则。",
+      "en": "Please follow the rules.",
+      "es": "Respete las normas, por favor."
+     },
+     {
+      "ja": "世界の平和が一番大切です。",
+      "kana": "せかいのへいわがいちばんたいせつです。",
+      "zh": "世界和平最重要。",
+      "en": "World peace is the most important thing.",
+      "es": "La paz mundial es lo más importante."
+     },
+     {
+      "ja": "駅で泥棒に財布を盗まれました。",
+      "kana": "えきでどろぼうにさいふをぬすまれました。",
+      "zh": "在车站钱包被小偷偷了。",
+      "en": "A thief stole my wallet at the station.",
+      "es": "Un ladrón me robó la cartera en la estación."
+     },
+     {
+      "ja": "電話の詐欺に気をつけてください。",
+      "kana": "でんわのさぎにきをつけてください。",
+      "zh": "请小心电话诈骗。",
+      "en": "Watch out for phone scams.",
+      "es": "Cuidado con las estafas telefónicas."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "新闻、意见和经济",
+     "en": "News, opinions and the economy",
+     "es": "Noticias, opiniones y economía"
+    },
+    "ladder": [],
+    "words": [
+     "裁判",
+     "逮捕",
+     "被害",
+     "記事",
+     "報道",
+     "放送",
+     "話題",
+     "噂",
+     "意見",
+     "考え",
+     "事実",
+     "真実",
+     "秘密",
+     "影響",
+     "変化",
+     "発展",
+     "増加",
+     "減少",
+     "物価",
+     "景気",
+     "円安"
+    ],
+    "lines": [
+     {
+      "ja": "この記事を読みましたか？",
+      "kana": "このきじをよみましたか？",
+      "zh": "你看了这篇报道吗？",
+      "en": "Did you read this article?",
+      "es": "¿Has leído este artículo?"
+     },
+     {
+      "ja": "あなたの意見を聞かせてください。",
+      "kana": "あなたのいけんをきかせてください。",
+      "zh": "请说说你的意见。",
+      "en": "Please tell me your opinion.",
+      "es": "Dime tu opinión, por favor."
+     },
+     {
+      "ja": "これは二人の秘密です。",
+      "kana": "これはふたりのひみつです。",
+      "zh": "这是我们俩的秘密。",
+      "en": "This is our secret.",
+      "es": "Esto es un secreto entre los dos."
+     },
+     {
+      "ja": "最近、物価が上がっています。",
+      "kana": "さいきん、ぶっかがあがっています。",
+      "zh": "最近物价在上涨。",
+      "en": "Prices have been going up recently.",
+      "es": "Últimamente están subiendo los precios."
+     },
+     {
+      "ja": "円安で旅行者が増えました。",
+      "kana": "えんやすでりょこうしゃがふえました。",
+      "zh": "因为日元贬值，游客增加了。",
+      "en": "The weak yen has brought more tourists.",
+      "es": "Con el yen débil han aumentado los turistas."
+     },
+     {
+      "ja": "インターネットは生活に大きな影響があります。",
+      "kana": "インターネットはせいかつにおおきなえいきょうがあります。",
+      "zh": "互联网对生活影响很大。",
+      "en": "The internet has a big influence on our lives.",
+      "es": "Internet tiene una gran influencia en la vida."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "保险、手续和申请",
+     "en": "Insurance, paperwork and applications",
+     "es": "Seguros, trámites y solicitudes"
+    },
+    "ladder": [],
+    "words": [
+     "円高",
+     "株",
+     "投資",
+     "年金",
+     "保険",
+     "福祉",
+     "少子化",
+     "高齢化",
+     "手続き",
+     "申請",
+     "申し込み",
+     "申込書",
+     "届け",
+     "記入",
+     "提出",
+     "証明書",
+     "身分証明書",
+     "在留カード",
+     "マイナンバー",
+     "住民票",
+     "転入届"
+    ],
+    "lines": [
+     {
+      "ja": "年金と保険のことがよくわかりません。",
+      "kana": "ねんきんとほけんのことがよくわかりません。",
+      "zh": "养老金和保险的事我不太懂。",
+      "en": "I don't really understand pensions and insurance.",
+      "es": "No entiendo bien lo de las pensiones y los seguros."
+     },
+     {
+      "ja": "区役所で手続きをしました。",
+      "kana": "くやくしょでてつづきをしました。",
+      "zh": "在区政府办了手续。",
+      "en": "I did the paperwork at the ward office.",
+      "es": "Hice los trámites en la oficina del distrito."
+     },
+     {
+      "ja": "この申込書に記入してください。",
+      "kana": "このもうしこみしょにきにゅうしてください。",
+      "zh": "请填写这张申请表。",
+      "en": "Please fill in this application form.",
+      "es": "Rellene este formulario de solicitud, por favor."
+     },
+     {
+      "ja": "書類は金曜日までに提出してください。",
+      "kana": "しょるいはきんようびまでにていしゅつしてください。",
+      "zh": "文件请在星期五前提交。",
+      "en": "Please submit the documents by Friday.",
+      "es": "Entregue los documentos antes del viernes."
+     },
+     {
+      "ja": "身分証明書を見せてください。",
+      "kana": "みぶんしょうめいしょをみせてください。",
+      "zh": "请出示身份证件。",
+      "en": "Please show your ID.",
+      "es": "Enséñeme su documento de identidad, por favor."
+     },
+     {
+      "ja": "引っ越したら、転入届を出します。",
+      "kana": "ひっこしたら、てんにゅうとどけをだします。",
+      "zh": "搬家后要交迁入申报。",
+      "en": "After moving, you submit a moving-in notice.",
+      "es": "Después de mudarte, presentas el aviso de empadronamiento."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "证件、期限和邮政",
+     "en": "Documents, expiry dates and mail",
+     "es": "Documentos, plazos y correo"
+    },
+    "ladder": [],
+    "words": [
+     "転出届",
+     "国民健康保険",
+     "在留資格",
+     "入国管理局",
+     "期限",
+     "有効",
+     "無効",
+     "再発行",
+     "発行",
+     "本人確認",
+     "個人情報",
+     "生年月日",
+     "氏名",
+     "連絡先",
+     "郵便番号",
+     "郵便",
+     "書留",
+     "速達",
+     "不在票",
+     "再配達",
+     "振り込み"
+    ],
+    "lines": [
+     {
+      "ja": "在留カードの期限を確認してください。",
+      "kana": "ざいりゅうカードのきげんをかくにんしてください。",
+      "zh": "请确认在留卡的期限。",
+      "en": "Please check the expiry date on your residence card.",
+      "es": "Compruebe la fecha de caducidad de su tarjeta de residencia."
+     },
+     {
+      "ja": "このチケットは今日まで有効です。",
+      "kana": "このチケットはきょうまでゆうこうです。",
+      "zh": "这张票今天之前有效。",
+      "en": "This ticket is valid until today.",
+      "es": "Esta entrada es válida hasta hoy."
+     },
+     {
+      "ja": "カードをなくしたので、再発行をお願いします。",
+      "kana": "カードをなくしたので、さいはっこうをおねがいします。",
+      "zh": "卡丢了，请帮我补办。",
+      "en": "I lost my card, so I'd like a new one issued.",
+      "es": "He perdido la tarjeta; quiero que me la vuelvan a emitir."
+     },
+     {
+      "ja": "ここに氏名と生年月日を書いてください。",
+      "kana": "ここにしめいとせいねんがっぴをかいてください。",
+      "zh": "请在这里写姓名和出生年月日。",
+      "en": "Please write your name and date of birth here.",
+      "es": "Escriba aquí su nombre y fecha de nacimiento."
+     },
+     {
+      "ja": "郵便番号がわかりません。",
+      "kana": "ゆうびんばんごうがわかりません。",
+      "zh": "我不知道邮编。",
+      "en": "I don't know the postcode.",
+      "es": "No sé el código postal."
+     },
+     {
+      "ja": "不在票があったので、再配達をお願いしました。",
+      "kana": "ふざいひょうがあったので、さいはいたつをおねがいしました。",
+      "zh": "有未投递通知单，所以申请了再次配送。",
+      "en": "There was a missed-delivery slip, so I asked for redelivery.",
+      "es": "Había un aviso de ausencia, así que pedí otra entrega."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "银行、禁止和习惯",
+     "en": "Banking, rules and customs",
+     "es": "El banco, prohibiciones y costumbres"
+    },
+    "ladder": [],
+    "words": [
+     "引き落とし",
+     "手数料",
+     "残高",
+     "預金",
+     "送金",
+     "納税",
+     "確定申告",
+     "罰金",
+     "違反",
+     "禁止",
+     "許可",
+     "注意",
+     "危険物",
+     "立入禁止",
+     "禁煙",
+     "マナー",
+     "習慣",
+     "伝統",
+     "宗教",
+     "ボランティア",
+     "団体"
+    ],
+    "lines": [
+     {
+      "ja": "家賃は引き落としです。",
+      "kana": "やちんはひきおとしです。",
+      "zh": "房租是自动扣款。",
+      "en": "The rent is paid by direct debit.",
+      "es": "El alquiler se paga por domiciliación."
+     },
+     {
+      "ja": "ATMの手数料はいくらですか？",
+      "kana": "ATMのてすうりょうはいくらですか？",
+      "zh": "取款机手续费多少钱？",
+      "en": "How much is the ATM fee?",
+      "es": "¿Cuánto es la comisión del cajero?"
+     },
+     {
+      "ja": "ここは駐車禁止です。",
+      "kana": "ここはちゅうしゃきんしです。",
+      "zh": "这里禁止停车。",
+      "en": "No parking here.",
+      "es": "Aquí está prohibido aparcar."
+     },
+     {
+      "ja": "電車の中では電話をしないのがマナーです。",
+      "kana": "でんしゃのなかではでんわをしないのがマナーです。",
+      "zh": "在电车里不打电话是礼仪。",
+      "en": "It's good manners not to talk on the phone on trains.",
+      "es": "En el tren es de buena educación no hablar por teléfono."
+     },
+     {
+      "ja": "日本の習慣に慣れてきました。",
+      "kana": "にほんのしゅうかんになれてきました。",
+      "zh": "渐渐习惯了日本的风俗。",
+      "en": "I'm getting used to Japanese customs.",
+      "es": "Me estoy acostumbrando a las costumbres japonesas."
+     },
+     {
+      "ja": "週末はボランティアをしています。",
+      "kana": "しゅうまつはボランティアをしています。",
+      "zh": "周末做志愿者。",
+      "en": "I volunteer on weekends.",
+      "es": "Los fines de semana hago voluntariado."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "团体和常用外来语（一）",
+     "en": "Organisations and common loanwords (1)",
+     "es": "Organizaciones y préstamos frecuentes (1)"
+    },
+    "ladder": [],
+    "words": [
+     "組織",
+     "会員",
+     "代表",
+     "世の中",
+     "時代",
+     "アイデア",
+     "アドバイス",
+     "アナウンス",
+     "アンケート",
+     "イメージ",
+     "インタビュー",
+     "エンジン",
+     "オープン",
+     "カバー",
+     "カロリー",
+     "キャンペーン",
+     "クラブ",
+     "グループ",
+     "ケース",
+     "コース",
+     "コミュニケーション"
+    ],
+    "lines": [
+     {
+      "ja": "彼はテニスクラブの会員です。",
+      "kana": "かれはテニスクラブのかいいんです。",
+      "zh": "他是网球俱乐部的会员。",
+      "en": "He's a member of a tennis club.",
+      "es": "Es socio de un club de tenis."
+     },
+     {
+      "ja": "いいアイデアですね！",
+      "kana": "いいアイデアですね！",
+      "zh": "好主意！",
+      "en": "That's a good idea!",
+      "es": "¡Buena idea!"
+     },
+     {
+      "ja": "先生にアドバイスをもらいました。",
+      "kana": "せんせいにアドバイスをもらいました。",
+      "zh": "得到了老师的建议。",
+      "en": "I got some advice from my teacher.",
+      "es": "Mi profesor me dio un consejo."
+     },
+     {
+      "ja": "簡単なアンケートにご協力ください。",
+      "kana": "かんたんなアンケートにごきょうりょくください。",
+      "zh": "请协助填写一份简单的问卷。",
+      "en": "Please help us with a short survey.",
+      "es": "Por favor, colabore con una breve encuesta."
+     },
+     {
+      "ja": "グループで話し合いましょう。",
+      "kana": "グループではなしあいましょう。",
+      "zh": "分组讨论吧。",
+      "en": "Let's discuss it in groups.",
+      "es": "Hablémoslo en grupos."
+     },
+     {
+      "ja": "コミュニケーションは大切です。",
+      "kana": "コミュニケーションはたいせつです。",
+      "zh": "沟通很重要。",
+      "en": "Communication is important.",
+      "es": "La comunicación es importante."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "常用外来语（二）",
+     "en": "Common loanwords (2)",
+     "es": "Préstamos frecuentes (2)"
+    },
+    "ladder": [],
+    "words": [
+     "コンクール",
+     "コントロール",
+     "サンプル",
+     "シーズン",
+     "シリーズ",
+     "シンプル",
+     "スタート",
+     "スタイル",
+     "スピード",
+     "スペース",
+     "スムーズ",
+     "セキュリティ",
+     "センター",
+     "ゼミ",
+     "タイプ",
+     "タイミング",
+     "タイトル",
+     "ダメージ",
+     "チャンス",
+     "チェック",
+     "テーマ"
+    ],
+    "lines": [
+     {
+      "ja": "これは大きなチャンスです。",
+      "kana": "これはおおきなチャンスです。",
+      "zh": "这是个大好机会。",
+      "en": "This is a great opportunity.",
+      "es": "Es una gran oportunidad."
+     },
+     {
+      "ja": "もう一度チェックしてください。",
+      "kana": "もういちどチェックしてください。",
+      "zh": "请再检查一遍。",
+      "en": "Please check it once more.",
+      "es": "Revíselo otra vez, por favor."
+     },
+     {
+      "ja": "今日のテーマは日本の食文化です。",
+      "kana": "きょうのテーマはにほんのしょくぶんかです。",
+      "zh": "今天的主题是日本的饮食文化。",
+      "en": "Today's theme is Japanese food culture.",
+      "es": "El tema de hoy es la cultura gastronómica japonesa."
+     },
+     {
+      "ja": "シンプルなデザインが好きです。",
+      "kana": "シンプルなデザインがすきです。",
+      "zh": "我喜欢简洁的设计。",
+      "en": "I like simple designs.",
+      "es": "Me gustan los diseños sencillos."
+     },
+     {
+      "ja": "仕事はスムーズに進んでいます。",
+      "kana": "しごとはスムーズにすすんでいます。",
+      "zh": "工作进展顺利。",
+      "en": "Work is going smoothly.",
+      "es": "El trabajo va sobre ruedas."
+     },
+     {
+      "ja": "スピードを出さないでください。",
+      "kana": "スピードをださないでください。",
+      "zh": "请不要开太快。",
+      "en": "Please don't speed.",
+      "es": "No corra demasiado, por favor."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "常用外来语（三）",
+     "en": "Common loanwords (3)",
+     "es": "Préstamos frecuentes (3)"
+    },
+    "ladder": [],
+    "words": [
+     "テクニック",
+     "トップ",
+     "トラブル",
+     "トレーニング",
+     "ドキュメント",
+     "ニーズ",
+     "ネットワーク",
+     "バランス",
+     "パターン",
+     "パワー",
+     "ヒント",
+     "ピーク",
+     "ファイト",
+     "プラス",
+     "マイナス",
+     "プラン",
+     "プロ",
+     "ベスト",
+     "ペース",
+     "ボリューム",
+     "ポスター"
+    ],
+    "lines": [
+     {
+      "ja": "トラブルがあったら、すぐ連絡してください。",
+      "kana": "トラブルがあったら、すぐれんらくしてください。",
+      "zh": "有麻烦请马上联系。",
+      "en": "If there's any trouble, contact me right away.",
+      "es": "Si hay algún problema, avíseme enseguida."
+     },
+     {
+      "ja": "毎日トレーニングをしています。",
+      "kana": "まいにちトレーニングをしています。",
+      "zh": "每天都在训练。",
+      "en": "I train every day.",
+      "es": "Entreno todos los días."
+     },
+     {
+      "ja": "仕事と生活のバランスが大切です。",
+      "kana": "しごととせいかつのバランスがたいせつです。",
+      "zh": "工作和生活的平衡很重要。",
+      "en": "Work-life balance is important.",
+      "es": "Es importante el equilibrio entre trabajo y vida."
+     },
+     {
+      "ja": "ヒントをください。",
+      "kana": "ヒントをください。",
+      "zh": "请给点提示。",
+      "en": "Give me a hint, please.",
+      "es": "Dame una pista, por favor."
+     },
+     {
+      "ja": "自分のペースで勉強しましょう。",
+      "kana": "じぶんのペースでべんきょうしましょう。",
+      "zh": "按自己的节奏学习吧。",
+      "en": "Let's study at our own pace.",
+      "es": "Estudiemos a nuestro ritmo."
+     },
+     {
+      "ja": "テレビのボリュームを下げてください。",
+      "kana": "テレビのボリュームをさげてください。",
+      "zh": "请把电视音量调小。",
+      "en": "Please turn down the TV volume.",
+      "es": "Baja el volumen de la tele, por favor."
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "常用外来语（四）",
+     "en": "Common loanwords (4)",
+     "es": "Préstamos frecuentes (4)"
+    },
+    "ladder": [],
+    "words": [
+     "マーク",
+     "マニュアル",
+     "メモ",
+     "メリット",
+     "デメリット",
+     "メンバー",
+     "モデル",
+     "ユーモア",
+     "ラッシュ",
+     "ランチ",
+     "リサイクル",
+     "リスク",
+     "リスト",
+     "リズム",
+     "レンタル",
+     "ロック"
+    ],
+    "lines": [
+     {
+      "ja": "大事なことはメモしてください。",
+      "kana": "だいじなことはメモしてください。",
+      "zh": "重要的事请记下来。",
+      "en": "Please make a note of important things.",
+      "es": "Apunte las cosas importantes."
+     },
+     {
+      "ja": "この方法のメリットとデメリットは何ですか？",
+      "kana": "このほうほうのメリットとデメリットはなんですか？",
+      "zh": "这个方法的优缺点是什么？",
+      "en": "What are the pros and cons of this method?",
+      "es": "¿Cuáles son las ventajas y desventajas de este método?"
+     },
+     {
+      "ja": "チームのメンバーは五人です。",
+      "kana": "チームのメンバーはごにんです。",
+      "zh": "团队成员有五个人。",
+      "en": "There are five members on the team.",
+      "es": "El equipo tiene cinco miembros."
+     },
+     {
+      "ja": "朝のラッシュは大変です。",
+      "kana": "あさのラッシュはたいへんです。",
+      "zh": "早高峰很辛苦。",
+      "en": "The morning rush hour is tough.",
+      "es": "La hora punta de la mañana es dura."
+     },
+     {
+      "ja": "ペットボトルはリサイクルします。",
+      "kana": "ペットボトルはリサイクルします。",
+      "zh": "塑料瓶要回收。",
+      "en": "We recycle plastic bottles.",
+      "es": "Las botellas de plástico se reciclan."
+     },
+     {
+      "ja": "買い物リストを作りました。",
+      "kana": "かいものリストをつくりました。",
+      "zh": "做了购物清单。",
+      "en": "I made a shopping list.",
+      "es": "Hice una lista de la compra."
+     }
+    ]
+   }
+  ]
  }
 ];

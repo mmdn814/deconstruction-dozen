@@ -223,6 +223,23 @@ export const JA_HIDDEN = {
       A('こちらです。ごゆっくりどうぞ。', L('在这里。请好好休息。', 'Here it is. Enjoy your stay.', 'Aquí tiene. Que disfrute de su estancia.')),
       ME('ありがとうございます。', L('谢谢。', 'Thank you.', 'Gracias.'), ['いただきます。', `お${R('待', 'ま')}たせしました。`])
     ]
+  },
+  143: {
+    id: 'ja-h15',
+    type: 'dialog',
+    emoji: '🏢',
+    title: L('隐藏题 ⑮：在区政府办手续', 'Hidden challenge ⑮: Paperwork at the ward office', 'Reto oculto ⑮: Trámites en la oficina del distrito'),
+    intro: L('你刚搬家，去区政府交迁入申报。先听一遍，再选出你该说的话。', "You've just moved and go to the ward office to file a moving-in notice. Listen first, then choose what to say.", 'Te acabas de mudar y vas a la oficina del distrito a empadronarte. Escucha primero y luego elige qué decir.'),
+    lines: [
+      A(`${R('次', 'つぎ')}の${R('方', 'かた')}、どうぞ。`, L('下一位，请。', 'Next, please.', 'El siguiente, por favor.')),
+      ME(`${R('引', 'ひ')}っ${R('越', 'こ')}したので、${R('転入届', 'てんにゅうとどけ')}を${R('出', 'だ')}したいです。`, L('我搬家了，想交迁入申报。', "I've moved, so I'd like to file a moving-in notice.", 'Me he mudado y quiero empadronarme.'), [`${R('引', 'ひ')}っ${R('越', 'こ')}したので、${R('転入届', 'てんにゅうとどけ')}を${R('出', 'だ')}すたいです。`, `${R('引', 'ひ')}っ${R('越', 'こ')}したので、${R('転入届', 'てんにゅうとどけ')}が${R('出', 'だ')}したいでした。`]),
+      A(`${R('在留', 'ざいりゅう')}カードはありますか？`, L('有在留卡吗？', 'Do you have your residence card?', '¿Tiene la tarjeta de residencia?')),
+      ME('はい、これです。', L('有，这个。', 'Yes, here it is.', 'Sí, aquí está.'), ['いいえ、これです。', 'はい、これでした。']),
+      A(`では、この${R('申込書', 'もうしこみしょ')}に${R('記入', 'きにゅう')}してください。`, L('那么请填写这张申请表。', 'Then please fill in this form.', 'Entonces rellene este formulario, por favor.')),
+      ME(`すみません、ここは${R('何', 'なに')}を${R('書', 'か')}きますか？`, L('不好意思，这里写什么？', 'Excuse me, what do I write here?', 'Perdone, ¿qué escribo aquí?'), [`すみません、ここは${R('何', 'なに')}が${R('書', 'か')}きますか？`, `すみません、ここを${R('何', 'なに')}は${R('書', 'か')}きますか？`]),
+      A(`${R('新', 'あたら')}しい${R('住所', 'じゅうしょ')}と${R('電話番号', 'でんわばんごう')}を${R('書', 'か')}いてください。`, L('请写新住址和电话号码。', 'Please write your new address and phone number.', 'Escriba su nueva dirección y su número de teléfono.')),
+      ME('わかりました。ありがとうございます。', L('明白了，谢谢。', 'I see. Thank you.', 'Entendido. Gracias.'), ['いただきます。', 'わかりました。ごちそうさまでした。'])
+    ]
   }
 };
 
