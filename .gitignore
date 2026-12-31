@@ -31,3 +31,4 @@ scripts/.tatoeba-cache/
 scripts/audio-check-report.csv
 scripts/.ava-done.json
 scripts/.spell-texts.json
+scripts/.de-real-audio/

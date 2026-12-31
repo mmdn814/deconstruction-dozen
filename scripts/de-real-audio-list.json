@@ -1,0 +1,507 @@
+{
+ "Bahn": {
+  "file": "De-Bahn.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/De-Bahn.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Mann": {
+  "file": "De-Mann.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/De-Mann.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "See": {
+  "file": "De-See.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/De-See.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Bett": {
+  "file": "De-Bett.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-Bett.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Liebe": {
+  "file": "De-Liebe.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/De-Liebe.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Kind": {
+  "file": "De-Kind.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/De-Kind.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Brot": {
+  "file": "De-Brot.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/De-Brot.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Sonne": {
+  "file": "De-Sonne.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-Sonne.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Schuh": {
+  "file": "De-Schuh.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/De-Schuh.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Danke": {
+  "file": "De-Danke.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/De-Danke.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Käse": {
+  "file": "De-Käse.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/De-K%C3%A4se.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "schön": {
+  "file": "De-schön.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/De-sch%C3%B6n.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "können": {
+  "file": "De-können.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/De-k%C3%B6nnen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "über": {
+  "file": "De-über.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/De-%C3%BCber.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "fünf": {
+  "file": "De-fünf.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/De-f%C3%BCnf.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "nein": {
+  "file": "De-nein.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/De-nein.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "wie": {
+  "file": "De-wie.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/De-wie.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "neu": {
+  "file": "De-neu.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-neu.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Haus": {
+  "file": "De-Haus.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/De-Haus.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Straße": {
+  "file": "De-Straße.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/De-Stra%C3%9Fe.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "ich": {
+  "file": "De-ich.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/De-ich.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Bach": {
+  "file": "De-Bach.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/De-Bach.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Schule": {
+  "file": "De-Schule.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/De-Schule.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Sport": {
+  "file": "De-Sport.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/De-Sport.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Zeit": {
+  "file": "De-Zeit.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/De-Zeit.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Wasser": {
+  "file": "De-Wasser.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/De-Wasser.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Vater": {
+  "file": "De-Vater.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-Vater.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "ja": {
+  "file": "De-ja.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/De-ja.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Tag": {
+  "file": "De-Tag.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/De-Tag.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "rot": {
+  "file": "De-rot.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/De-rot.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "gehen": {
+  "file": "De-gehen.ogg",
+  "license": "CC-BY-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/De-gehen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Name": {
+  "file": "De-Name.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-Name.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Stadt": {
+  "file": "De-Stadt.ogg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/De-Stadt.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Tee": {
+  "file": "De-Tee.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/De-Tee.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Geld": {
+  "file": "De-Geld.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/De-Geld.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Bier": {
+  "file": "De-Bier.ogg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/De-Bier.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "bitte": {
+  "file": "De-bitte.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-bitte.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "groß": {
+  "file": "De-groß.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-gro%C3%9F.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "kommen": {
+  "file": "De-kommen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/De-kommen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "gut": {
+  "file": "De-gut.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/De-gut.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Lehrer": {
+  "file": "De-Lehrer.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/De-Lehrer.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Mädchen": {
+  "file": "De-Mädchen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-M%C3%A4dchen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "hören": {
+  "file": "De-hören.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8e/De-h%C3%B6ren.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "zwölf": {
+  "file": "De-zwölf.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/De-zw%C3%B6lf.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Tür": {
+  "file": "De-Tür.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/De-T%C3%BCr.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Glück": {
+  "file": "De-Glück.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/De-Gl%C3%BCck.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Wein": {
+  "file": "De-Wein.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/De-Wein.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "vier": {
+  "file": "De-vier.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/De-vier.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Freund": {
+  "file": "De-Freund.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/De-Freund.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Frau": {
+  "file": "De-Frau.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/De-Frau.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "heißen": {
+  "file": "De-heißen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-hei%C3%9Fen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Milch": {
+  "file": "De-Milch.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/De-Milch.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Buch": {
+  "file": "De-Buch.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/De-Buch.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Tisch": {
+  "file": "De-Tisch.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-Tisch.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Stunde": {
+  "file": "De-Stunde.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/De-Stunde.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "zehn": {
+  "file": "De-zehn.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/De-zehn.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Wort": {
+  "file": "De-Wort.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/De-Wort.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "viel": {
+  "file": "De-viel.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/De-viel.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Jahr": {
+  "file": "De-Jahr.ogg",
+  "license": "CC0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/De-Jahr.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "sagen": {
+  "file": "De-sagen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/De-sagen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Hund": {
+  "file": "De-Hund.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/De-Hund.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "hier": {
+  "file": "De-hier.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-hier.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "zwanzig": {
+  "file": "De-zwanzig.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/De-zwanzig.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Zeitung": {
+  "file": "De-Zeitung.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/De-Zeitung.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Wohnung": {
+  "file": "De-Wohnung.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/De-Wohnung.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Meinung": {
+  "file": "De-Meinung.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/De-Meinung.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Rechnung": {
+  "file": "De-Rechnung.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/De-Rechnung.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Übung": {
+  "file": "De-Übung.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/De-%C3%9Cbung.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "mein": {
+  "file": "De-mein.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/De-mein.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Bein": {
+  "file": "De-Bein.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/De-Bein.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Biene": {
+  "file": "De-Biene.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/De-Biene.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Brief": {
+  "file": "De-Brief.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/De-Brief.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "nicht": {
+  "file": "De-nicht.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/De-nicht.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Nacht": {
+  "file": "De-Nacht.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/De-Nacht.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "auch": {
+  "file": "De-auch.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/De-auch.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Küche": {
+  "file": "De-Küche.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/De-K%C3%BCche.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "sprechen": {
+  "file": "De-sprechen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/De-sprechen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "spielen": {
+  "file": "De-spielen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/De-spielen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "verstehen": {
+  "file": "De-verstehen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/De-verstehen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Brötchen": {
+  "file": "De-Brötchen.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/De-Br%C3%B6tchen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Häuschen": {
+  "file": "De-Häuschen.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/De-H%C3%A4uschen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Kätzchen": {
+  "file": "De-Kätzchen.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/De-K%C3%A4tzchen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "bisschen": {
+  "file": "De-bisschen.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/De-bisschen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Mutter": {
+  "file": "De-Mutter.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/De-Mutter.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "aber": {
+  "file": "De-aber.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/De-aber.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "machen": {
+  "file": "De-machen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/De-machen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "kaufen": {
+  "file": "De-kaufen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/De-kaufen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "essen": {
+  "file": "De-essen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/De-essen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "trinken": {
+  "file": "De-trinken.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/De-trinken.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "schlafen": {
+  "file": "De-schlafen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/14/De-schlafen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Universität": {
+  "file": "De-Universität.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/De-Universit%C3%A4t.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Qualität": {
+  "file": "De-Qualität.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/De-Qualit%C3%A4t.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Realität": {
+  "file": "De-Realität.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/De-Realit%C3%A4t.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Nationalität": {
+  "file": "De-Nationalität.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/De-Nationalit%C3%A4t.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Aktivität": {
+  "file": "De-Aktivität.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/De-Aktivit%C3%A4t.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Staat": {
+  "file": "De-Staat.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/De-Staat.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Mütter": {
+  "file": "De-Mütter.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-M%C3%BCtter.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Kirche": {
+  "file": "De-Kirche.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/De-Kirche.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Kuchen": {
+  "file": "De-Kuchen.ogg",
+  "license": "CC-BY-SA-3.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/De-Kuchen.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "Wien": {
+  "file": "De-Wien.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/De-Wien.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ },
+ "schon": {
+  "file": "De-schon.ogg",
+  "license": "CC-BY-SA-4.0",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/De-schon.ogg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original"
+ }
+}
