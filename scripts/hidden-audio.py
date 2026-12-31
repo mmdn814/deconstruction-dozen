@@ -13,6 +13,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 VOICES = {'a': 'ja-JP-KeitaNeural', 'me': 'ja-JP-NanamiNeural'}
 # 英语：对方 Andrew（男声），我和主题格句子 Ava（和英语其他录音同一个声音）
 VOICES_EN = {'a': 'en-US-AndrewMultilingualNeural', 'me': 'en-US-AvaMultilingualNeural'}
+# 西语（中文母语版）：西班牙口音，「我」和西语单词、例句同一个声音
+VOICES_ES = {'a': 'es-ES-AlvaroNeural', 'me': 'es-ES-ElviraNeural'}
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 CA = os.environ.get('SSL_CERT_FILE') or ('/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
 if CA:
@@ -38,7 +40,7 @@ async def main():
         tmp = out + '.raw.mp3'
         for attempt in range(5):
             try:
-                voice = (VOICES_EN if r.get('lang') == 'en' else VOICES)[r['who']]
+                voice = {'en': VOICES_EN, 'es': VOICES_ES}.get(r.get('lang'), VOICES)[r['who']]
                 await edge_tts.Communicate(r['say'], voice, proxy=PROXY).save(tmp)
                 if os.path.getsize(tmp) > 500:
                     break

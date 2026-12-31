@@ -4,6 +4,8 @@ import { rubyReading } from '../src/data/boards/skeletons.js';
 import { PART2_CHAPTERS } from '../src/data/boards/ja2Themes.js';
 import { EN_HIDDEN } from '../src/data/boards/enZhHidden.js';
 import { EN_PART2_CHAPTERS } from '../src/data/boards/enZhThemes.js';
+import { ES_HIDDEN } from '../src/data/boards/esZhHidden.js';
+import { ES_PART2_CHAPTERS } from '../src/data/boards/esZhThemes.js';
 import { skeletonSlug } from '../src/lib/skeletonAudio.js';
 
 const rows = [];
@@ -17,4 +19,9 @@ Object.values(EN_HIDDEN)
   .filter((c) => c.type === 'dialog')
   .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/en/${c.id}_${i}.mp3`, who: l.who, say: l.ja, lang: 'en' })));
 EN_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/en/${skeletonSlug(l.en)}.mp3`, who: 'me', say: l.en, lang: 'en' }))));
+// 西语（中文母语版）：隐藏题对话和主题格句子
+Object.values(ES_HIDDEN)
+  .filter((c) => c.type === 'dialog')
+  .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/es/${c.id}_${i}.mp3`, who: l.who, say: l.ja, lang: 'es' })));
+ES_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/es/${skeletonSlug(l.es)}.mp3`, who: 'me', say: l.es, lang: 'es' }))));
 console.log(JSON.stringify(rows, null, 1));
