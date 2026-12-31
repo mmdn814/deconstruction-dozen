@@ -211,7 +211,9 @@ export const objectivesFor = (board, index, native, t) => {
   const fk = fresh.map(toKata).join(' ');
   if (sq.type === 'skeleton') {
     const def = SKELETONS[sq.skel];
-    const p = { p: def.pattern };
+    // 回答问句用的「是 / 不是」按学的语言换（以前写死了日语的 はい / いいえ）
+    const YESNO = { ja: 'はい / いいえ', en: 'Yes / No', es: 'Sí / No', pt: 'Sim / Não', de: 'Ja / Nein' };
+    const p = { p: def.pattern, yn: YESNO[board.lang] || YESNO.ja };
     return (sq.part === 'A' ? ['parts', 'build', 'pron', ...(def.answers ? ['answer'] : [])] : ['forms', 'expand', 'build']).map((id) => ({
       id,
       text: t(`board.obj.skel.${id}${id === 'build' && sq.part === 'B' ? 'B' : ''}`, p)

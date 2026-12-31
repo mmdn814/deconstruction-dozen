@@ -699,7 +699,7 @@ export default {
   "board.obj.skel.build": "换词造句：看意思拼出句子，看句子说出意思",
   "board.obj.skel.buildB": "用不同的时态换词造句",
   "board.obj.skel.pron": "换人称：把句子里的人或东西换掉，其他不动",
-  "board.obj.skel.answer": "回答问句：はい / いいえ，并且换对人称",
+  "board.obj.skel.answer": "回答问句：{yn}，并且换对人称",
   "board.obj.skel.forms": "分清肯定、否定、过去和疑问的句尾",
   "board.obj.skel.expand": "扩句：把新的词放到正确的位置",
   "board.obj.skelAll": "混合考骨架 1、7、2：拆解、造句、代词、时态和扩句",

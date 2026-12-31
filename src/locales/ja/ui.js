@@ -700,7 +700,7 @@ export default {
   "board.obj.skel.build": "単語を入れ替えて文を作る：意味から文へ、文から意味へ",
   "board.obj.skel.buildB": "いろいろな形で文を作る",
   "board.obj.skel.pron": "文の中の人やものを入れ替え、ほかはそのまま",
-  "board.obj.skel.answer": "はい／いいえで答え、人称を正しく入れ替える",
+  "board.obj.skel.answer": "{yn}で答え、人称を正しく入れ替える",
   "board.obj.skel.forms": "肯定・否定・過去・疑問の文末を見分ける",
   "board.obj.skel.expand": "文を広げる：新しい語を正しい位置に入れる",
   "board.obj.skelAll": "骨格 1・7・2 のミックス：分解・作文・代名詞・形・拡張",

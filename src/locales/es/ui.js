@@ -700,7 +700,7 @@ export default {
   "board.obj.skel.build": "Construir frases: del significado a la frase y al revés",
   "board.obj.skel.buildB": "Construir frases en distintas formas",
   "board.obj.skel.pron": "Cambiar la persona o la cosa de la frase sin tocar lo demás",
-  "board.obj.skel.answer": "Responder con はい / いいえ cambiando bien la persona",
+  "board.obj.skel.answer": "Responder con {yn} cambiando bien la persona",
   "board.obj.skel.forms": "Distinguir los finales afirmativo, negativo, pasado y pregunta",
   "board.obj.skel.expand": "Ampliar: poner la palabra nueva en su sitio",
   "board.obj.skelAll": "Mezcla de los esqueletos 1, 7 y 2: partes, construcción, pronombres, formas y ampliación",

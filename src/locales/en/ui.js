@@ -700,7 +700,7 @@ export default {
   "board.obj.skel.build": "Build sentences: from meaning to sentence and back",
   "board.obj.skel.buildB": "Build sentences in different forms",
   "board.obj.skel.pron": "Swap the person or thing in the sentence and keep the rest",
-  "board.obj.skel.answer": "Answer questions with はい / いいえ, swapping the person correctly",
+  "board.obj.skel.answer": "Answer questions with {yn}, swapping the person correctly",
   "board.obj.skel.forms": "Tell the positive, negative, past and question endings apart",
   "board.obj.skel.expand": "Expand: put the new word in the right place",
   "board.obj.skelAll": "A mix of skeletons 1, 7 and 2: parts, building, pronouns, forms and expansion",
