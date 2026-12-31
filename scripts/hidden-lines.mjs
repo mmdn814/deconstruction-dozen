@@ -7,6 +7,7 @@ import { EN_PART2_CHAPTERS } from '../src/data/boards/enZhThemes.js';
 import { ES_HIDDEN } from '../src/data/boards/esZhHidden.js';
 import { ES_PART2_CHAPTERS } from '../src/data/boards/esZhThemes.js';
 import { conjTable } from '../src/lib/esConjugate.js';
+import { conjTable as ptConjTable } from '../src/lib/ptConjugate.js';
 import { PT_HIDDEN } from '../src/data/boards/ptZhHidden.js';
 import { PT_PART2_CHAPTERS } from '../src/data/boards/ptZhThemes.js';
 import { skeletonSlug } from '../src/lib/skeletonAudio.js';
@@ -34,4 +35,5 @@ Object.values(PT_HIDDEN)
   .filter((c) => c.type === 'dialog')
   .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/pt/${c.id}_${i}.mp3`, who: l.who, say: l.ja, lang: 'pt' })));
 PT_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/pt/${skeletonSlug(l.pt)}.mp3`, who: 'me', say: l.pt, lang: 'pt' }))));
+PT_PART2_CHAPTERS.forEach((ch) => ch.squares.filter((sq) => sq.conj).forEach((sq) => ptConjTable(sq.words)?.rows.forEach((r) => rows.push({ path: `lines/pt/${skeletonSlug(r.say)}.mp3`, who: 'me', say: r.say, lang: 'pt' }))));
 console.log(JSON.stringify(rows, null, 1));

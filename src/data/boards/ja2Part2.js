@@ -3,7 +3,7 @@ import { LADDER_LESSONS, getLadderAudio } from '../ladder/index.js';
 import { alignRuby } from '../../lib/furigana.js';
 import { skeletonSlug } from '../../lib/skeletonAudio.js';
 import { PART2_CHAPTERS } from './ja2Themes.js';
-import { canConjugate, conjTable } from '../../lib/esConjugate.js';
+import { CONJUGATORS } from '../../lib/conjugators.js';
 
 const L = (zh, en, es) => ({ zh, en, es });
 /** 主题格句子的录音地址（scripts/hidden-audio.py 录） */
@@ -12,22 +12,20 @@ export const lineAudio = (text, lang = 'ja') => `/audio/lines/${lang}/${skeleton
 const lineText = (l, lang) => (lang === 'ja' ? alignRuby(l.ja, l.kana) : l[lang]);
 
 // 西语动词格的变位讲解：词尾规则 + 本格一个动词的六个人称（现在时 → 过去时）
-const conjCard = (spec) => {
-  const tb = conjTable(spec.words);
+const conjCard = (spec, lang) => {
+  const C = CONJUGATORS[lang];
+  const tb = C.conjTable(spec.words);
   return {
     obj: 'conj',
     title: { zh: `动词变位：${tb.verb}` },
-    body: {
-      zh:
-        '西语动词要按主语换词尾。规则动词：-ar 现在时是 -o / -as / -a / -amos / -áis / -an，过去时是 -é / -aste / -ó / -amos / -asteis / -aron；-er 和 -ir 现在时是 -o / -es / -e / -emos（-imos）/ -éis（-ís）/ -en，过去时是 -í / -iste / -ió / -imos / -isteis / -ieron。很多常用动词不规则（tener → tengo、hacer → hice），有的会变词根（pensar → pienso、pedir → pido）。带 se 的动词把 me / te / se / nos / os / se 放在前面。下面是本格这个动词的变位，箭头左边是现在时，右边是过去时，点一下听录音；考试会考本格动词的变位。'
-    },
-    sentences: tb.rows.map((r) => ({ ja: r.text, g: { zh: r.zh }, audio: lineAudio(r.say, 'es') }))
+    body: { zh: C.CONJ_INTRO },
+    sentences: tb.rows.map((r) => ({ ja: r.text, g: { zh: r.zh }, audio: lineAudio(r.say, lang) }))
   };
 };
 
 const themeSquare = (spec, lang = 'ja') => {
   const lessons = spec.ladder.map((id) => LADDER_LESSONS.find((l) => l.id === id));
-  const conj = lang === 'es' && spec.conj && spec.words.some(canConjugate);
+  const conj = !!CONJUGATORS[lang] && spec.conj && spec.words.some(CONJUGATORS[lang].canConjugate);
   return {
     type: 'sentences',
     title: spec.title,
@@ -38,7 +36,7 @@ const themeSquare = (spec, lang = 'ja') => {
     objectives: [
       { id: 'words', text: L(`听懂、读懂这一格的 ${spec.words.length} 个新词`, `Hear and read the ${spec.words.length} new words of this square`, `Oír y leer las ${spec.words.length} palabras nuevas de esta casilla`) },
       { id: 'lines', text: L('听懂、看懂 6 个用到这些词的生活句子', 'Understand 6 everyday sentences that use these words', 'Entender 6 frases cotidianas con estas palabras') },
-      ...(conj ? [{ id: 'conj', text: { zh: '会给本格的动词变位：现在时和过去时，六个人称' } }] : []),
+      ...(conj ? [{ id: 'conj', text: { zh: `会给本格的动词变位：现在时和过去时，${CONJUGATORS[lang].PERSONS.length === 4 ? '四种' : '六个'}人称` } }] : []),
       ...lessons.map((l) => ({ id: l.id, text: L(`听懂、看懂「${l.title.zh}」的 10 句常用句子`, `Understand the 10 everyday sentences of "${l.title.en}"`, `Entender las 10 frases cotidianas de «${l.title.es || l.title.en}»`) }))
     ],
     cards: [
@@ -53,7 +51,7 @@ const themeSquare = (spec, lang = 'ja') => {
         body: L('句型都是第一部分学过的，只是换上了新词。点一下句子听录音。', 'The patterns are all from Part 1, with the new words swapped in. Tap a sentence to hear it.', 'Las estructuras son todas de la parte 1, con las palabras nuevas. Toca una frase para oírla.'),
         sentences: spec.lines.map((l) => ({ ja: lineText(l, lang), g: lang === 'ja' ? L(l.zh, l.en, l.es) : { zh: l.zh }, audio: lineAudio(l[lang], lang) }))
       },
-      ...(conj ? [conjCard(spec)] : []),
+      ...(conj ? [conjCard(spec, lang)] : []),
       ...lessons.map((l) => ({
         obj: l.id,
         title: L(`常用句子：${l.title.zh}`, `Everyday sentences: ${l.title.en}`, `Frases cotidianas: ${l.title.es || l.title.en}`),

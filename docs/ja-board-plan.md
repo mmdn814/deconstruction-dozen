@@ -307,4 +307,5 @@
 - 结构和英语、西语中文版一样：第一部分 42 格，第二部分 ⑤–⑱ 共 14 关（43–182 格）。葡语词表和英语、西语词表一一对应，每格主题沿用西语版；句子是巴西葡语（você、a gente、celular、ônibus、雷亚尔），配中文意思。
 - 录音：主题格句子和隐藏题里的「我」用 `pt-BR-FranciscaNeural`（和葡语单词、例句同一个声音），隐藏题的对方用 `pt-BR-AntonioNeural`。
 - **葡语词表 3011 个词全部上了棋盘**；第二部分 756 个葡语句子，没有重复。整个棋盘 182 格、18 个大关、18 道隐藏题（和西语版同样的主题，场景放在巴西）。
+- **动词变位**：和西语版一样，⑯⑰ 两章的 18 个动词格有变位讲解卡（每行有录音）和变位题。按巴西习惯只教四种人称：eu、você / ele / ela、nós、vocês / eles / elas（você、vocês 和第三人称同形，不教 tu、vós）；现在时和过去时（pretérito perfeito）。变位由 `src/lib/ptConjugate.js` 生成，测试 `node scripts/pt-conjugate-test.mjs`。西语、葡语共用 `src/lib/conjugators.js`。
 - 原来葡语 30 格（`pt-1`）的进度，第一次打开新棋盘时自动搬过来。

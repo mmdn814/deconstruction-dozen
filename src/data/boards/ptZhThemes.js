@@ -5625,7 +5625,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Sente-se, por favor.",
       "zh": "请坐。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5681,7 +5682,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Feche a porta, por favor.",
       "zh": "请关上门。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5736,7 +5738,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Não lembro o nome dele.",
       "zh": "我不记得他的名字了。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5792,7 +5795,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Quero pedir desculpas pelo atraso.",
       "zh": "我想为迟到道歉。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5848,7 +5852,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Não esqueça de dar de comer ao gato.",
       "zh": "别忘了喂猫。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5904,7 +5909,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Descasque as batatas.",
       "zh": "把土豆削皮。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5959,7 +5965,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Já vou embora. Tchau!",
       "zh": "我要走了，拜拜！"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6015,7 +6022,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Cuidado para não escorregar.",
       "zh": "小心别滑倒。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6071,7 +6079,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "A reunião acabou tarde.",
       "zh": "会议结束得很晚。"
      }
-    ]
+    ],
+    "conj": true
    }
   ]
  },
@@ -6136,7 +6145,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Derramei café na camisa.",
       "zh": "我把咖啡洒在衬衫上了。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6192,7 +6202,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "O preço inclui o café da manhã?",
       "zh": "价格包括早餐吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6247,7 +6258,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Não tem onde estacionar aqui.",
       "zh": "这里没地方停车。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6303,7 +6315,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Adivinha o que aconteceu hoje!",
       "zh": "猜猜今天发生了什么！"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6359,7 +6372,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Eu confio nos meus amigos.",
       "zh": "我信任我的朋友。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6415,7 +6429,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Como se traduz essa palavra?",
       "zh": "这个词怎么翻译？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6470,7 +6485,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Ela organizou uma festa para o aniversário dele.",
       "zh": "她为他的生日组织了一个聚会。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6526,7 +6542,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Você aproveitou a festa?",
       "zh": "你在聚会上玩得开心吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6582,7 +6599,8 @@ export const PT_PART2_CHAPTERS = [
       "pt": "Vamos celebrar o seu aniversário!",
       "zh": "我们来庆祝你的生日吧！"
      }
-    ]
+    ],
+    "conj": true
    }
   ]
  },

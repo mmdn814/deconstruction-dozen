@@ -188,3 +188,6 @@ export const conjTable = (words) => {
     })
   };
 };
+
+export const CONJ_INTRO =
+  '西语动词要按主语换词尾。规则动词：-ar 现在时是 -o / -as / -a / -amos / -áis / -an，过去时是 -é / -aste / -ó / -amos / -asteis / -aron；-er 和 -ir 现在时是 -o / -es / -e / -emos（-imos）/ -éis（-ís）/ -en，过去时是 -í / -iste / -ió / -imos / -isteis / -ieron。很多常用动词不规则（tener → tengo、hacer → hice），有的会变词根（pensar → pienso、pedir → pido）。带 se 的动词把 me / te / se / nos / os / se 放在前面。下面是本格这个动词的变位，箭头左边是现在时，右边是过去时，点一下听录音；考试会考本格动词的变位。';
