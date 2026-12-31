@@ -472,7 +472,7 @@ const conjQs = ({ conjugate, PERSONS, TENSES }, verbs, n, rng) =>
 const ladderRuby = (s) => alignRuby(s.ja, s.kana);
 // 主题格自己的句子（sq.lines：{ ja, kana, zh, en, es, audio }），目标 id 是 'lines'
 const lineItems = (sq, native) =>
-  (sq.lines || []).map((s, i) => ({ key: `${sq.id || 'line'}_${i}`, obj: 'lines', text: s.en ?? s.es ?? s.pt ?? alignRuby(s.ja, s.kana), plain: s.en ?? s.es ?? s.pt ?? s.ja, mean: s[native] || s.zh, audio: s.audio || null }));
+  (sq.lines || []).map((s, i) => ({ key: `${sq.id || 'line'}_${i}`, obj: 'lines', text: s.en ?? s.es ?? s.pt ?? s.de ?? alignRuby(s.ja, s.kana), plain: s.en ?? s.es ?? s.pt ?? s.de ?? s.ja, mean: s[native] || s.zh, audio: s.audio || null }));
 export const ladderItems = (sq, native, lang = 'ja') => [...lineItems(sq, native), ...ladderOnly(sq, native, lang)];
 const ladderOnly = (sq, native, lang = 'ja') =>
   (sq.ladder || []).flatMap((id) => {

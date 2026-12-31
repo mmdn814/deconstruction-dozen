@@ -309,3 +309,12 @@
 - **葡语词表 3011 个词全部上了棋盘**；第二部分 756 个葡语句子，没有重复。整个棋盘 182 格、18 个大关、18 道隐藏题（和西语版同样的主题，场景放在巴西）。
 - **动词变位**：和西语版一样，⑯⑰ 两章的 18 个动词格有变位讲解卡（每行有录音）和变位题。按巴西习惯只教四种人称：eu、você / ele / ela、nós、vocês / eles / elas（você、vocês 和第三人称同形，不教 tu、vós）；现在时和过去时（pretérito perfeito）。变位由 `src/lib/ptConjugate.js` 生成，测试 `node scripts/pt-conjugate-test.mjs`。西语、葡语共用 `src/lib/conjugators.js`。
 - 原来葡语 30 格（`pt-1`）的进度，第一次打开新棋盘时自动搬过来。
+
+## 德语飞行棋（中文母语版）
+
+- 只给中文母语用户；其他母语用户学德语时继续用原来的 30 格（`de-1`）。文件：`src/data/boards/deZhBoard.js`、`deZhThemes.js`、`deZhSentenceWords.js`、`deZhHidden.js`。
+- 结构和英语、西语、葡语中文版一样：第一部分 42 格，第二部分 ⑤–⑱ 共 14 关（43–182 格）。德语词表和英语词表一一对应，每格主题沿用西语版；句子是德国德语（Euro、Handy、Brötchen、WG、Anmeldung），配中文意思。
+- 录音：主题格句子和隐藏题里的「我」用 `de-DE-SeraphinaMultilingualNeural`（和德语例句同一个声音），隐藏题的对方用 `de-DE-FlorianMultilingualNeural`。
+- **德语词表 3011 个词全部上了棋盘**；第二部分 756 个德语句子，没有重复。整个棋盘 182 格、18 个大关、18 道隐藏题（场景放在德国）。
+- 还没有变位练习（德语的变位和名词格变化要另做一套）。
+- 原来德语 30 格（`de-1`）的进度，第一次打开新棋盘时自动搬过来。
