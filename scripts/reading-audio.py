@@ -10,7 +10,7 @@
 import asyncio, hashlib, json, os, ssl, subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-VOICES = {'en': 'en-US-AvaMultilingualNeural', 'ja': 'ja-JP-NanamiNeural', 'es': 'es-MX-DaliaNeural', 'pt': 'pt-BR-FranciscaNeural', 'de': 'de-DE-SeraphinaMultilingualNeural'}
+VOICES = {'en': 'en-US-AvaMultilingualNeural', 'ja': 'ja-JP-NanamiNeural', 'es': 'es-ES-ElviraNeural', 'pt': 'pt-BR-FranciscaNeural', 'de': 'de-DE-SeraphinaMultilingualNeural'}
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 CA = os.environ.get('SSL_CERT_FILE') or ('/root/.ccr/ca-bundle.crt' if os.path.exists('/root/.ccr/ca-bundle.crt') else None)
 if CA:

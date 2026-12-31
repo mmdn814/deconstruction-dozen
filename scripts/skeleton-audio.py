@@ -13,6 +13,7 @@
 - 西语：先用 VoiceDesign 设计了一个拉美口音的老师声音（references/es_teacher_reference.wav），
   再用 Base 模型照着这段声音念，保证每句是同一个人。
 - 只写 public/audio/skeletons/。需要 ffmpeg。
+- 注意：西语骨架句现在改用 scripts/es-voice.py 以西班牙口音（es-ES-ElviraNeural）生成，不要再用本脚本重录西语。
 """
 import argparse
 import gc

@@ -10,7 +10,7 @@ import edge_tts
 VOICES = {
     'en': 'en-US-AvaMultilingualNeural',
     'ja': 'ja-JP-NanamiNeural',
-    'es': 'es-MX-DaliaNeural'
+    'es': 'es-ES-ElviraNeural'
 }
 
 # 代理从环境变量读取（例如 export HTTPS_PROXY=http://127.0.0.1:7890），不设置则直连

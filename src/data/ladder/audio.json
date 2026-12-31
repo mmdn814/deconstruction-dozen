@@ -97,7 +97,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -144,7 +144,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -222,7 +222,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -244,7 +244,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -294,7 +294,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -316,7 +316,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -366,7 +366,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -419,7 +419,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -444,7 +444,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -494,7 +494,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -569,7 +569,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -591,7 +591,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -644,7 +644,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -666,7 +666,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -688,7 +688,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -713,7 +713,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -735,7 +735,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -757,7 +757,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -779,7 +779,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -829,7 +829,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -879,7 +879,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -901,7 +901,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -923,7 +923,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -948,7 +948,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -970,7 +970,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -995,7 +995,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1020,7 +1020,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1045,7 +1045,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1095,7 +1095,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1120,7 +1120,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1142,7 +1142,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1167,7 +1167,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1217,7 +1217,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1267,7 +1267,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1289,7 +1289,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1367,7 +1367,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1448,7 +1448,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1473,7 +1473,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1551,7 +1551,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1573,7 +1573,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1598,7 +1598,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1620,7 +1620,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1645,7 +1645,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1695,7 +1695,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1717,7 +1717,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1742,7 +1742,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1767,7 +1767,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1789,7 +1789,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1811,7 +1811,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1836,7 +1836,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1858,7 +1858,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1880,7 +1880,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1902,7 +1902,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1924,7 +1924,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1946,7 +1946,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -1968,7 +1968,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2021,7 +2021,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2043,7 +2043,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2093,7 +2093,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2115,7 +2115,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2168,7 +2168,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2190,7 +2190,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2271,7 +2271,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2293,7 +2293,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2318,7 +2318,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2343,7 +2343,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2368,7 +2368,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2421,7 +2421,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2443,7 +2443,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2465,7 +2465,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2487,7 +2487,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2534,7 +2534,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2587,7 +2587,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "attribution": "",
@@ -2668,7 +2668,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2721,7 +2721,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2746,7 +2746,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2771,7 +2771,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2793,7 +2793,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2843,7 +2843,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2865,7 +2865,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2915,7 +2915,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2940,7 +2940,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2962,7 +2962,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -2984,7 +2984,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3006,7 +3006,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3028,7 +3028,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3050,7 +3050,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3072,7 +3072,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3153,7 +3153,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3175,7 +3175,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3197,7 +3197,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3219,7 +3219,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3244,7 +3244,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3266,7 +3266,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3288,7 +3288,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3310,7 +3310,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3332,7 +3332,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3354,7 +3354,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3376,7 +3376,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3454,7 +3454,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3504,7 +3504,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3526,7 +3526,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3576,7 +3576,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3629,7 +3629,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3654,7 +3654,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3710,7 +3710,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3732,7 +3732,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3754,7 +3754,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3779,7 +3779,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "attribution": "",
@@ -3807,7 +3807,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3832,7 +3832,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3913,7 +3913,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -3991,7 +3991,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4013,7 +4013,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4063,7 +4063,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4085,7 +4085,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4166,7 +4166,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4216,7 +4216,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4241,7 +4241,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4316,7 +4316,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4341,7 +4341,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4363,7 +4363,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4413,7 +4413,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4438,7 +4438,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4463,7 +4463,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4516,7 +4516,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4569,7 +4569,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4650,7 +4650,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4812,7 +4812,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4834,7 +4834,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4915,7 +4915,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4968,7 +4968,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -4993,7 +4993,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5018,7 +5018,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5071,7 +5071,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5121,7 +5121,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5146,7 +5146,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5255,7 +5255,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5280,7 +5280,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5302,7 +5302,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5386,7 +5386,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5411,7 +5411,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5433,7 +5433,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5483,7 +5483,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5505,7 +5505,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5527,7 +5527,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5552,7 +5552,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5574,7 +5574,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5596,7 +5596,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5618,7 +5618,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5640,7 +5640,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5665,7 +5665,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5687,7 +5687,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5824,7 +5824,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5849,7 +5849,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5874,7 +5874,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5927,7 +5927,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5949,7 +5949,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5974,7 +5974,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -5996,7 +5996,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6018,7 +6018,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6071,7 +6071,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6093,7 +6093,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6118,7 +6118,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6140,7 +6140,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6193,7 +6193,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6218,7 +6218,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6240,7 +6240,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6290,7 +6290,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6315,7 +6315,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6337,6 +6337,10 @@
    "license": "CC BY-NC-ND 3.0",
    "src": "tatoeba",
    "user": "CK"
+  },
+  "es": {
+   "src": "tts",
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6361,7 +6365,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "attribution": "",
@@ -6389,7 +6393,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6411,7 +6415,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6436,7 +6440,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6486,7 +6490,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6511,7 +6515,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6533,7 +6537,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6555,7 +6559,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6580,7 +6584,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6605,7 +6609,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6655,7 +6659,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6705,7 +6709,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6730,7 +6734,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6752,7 +6756,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6774,7 +6778,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6799,7 +6803,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6849,7 +6853,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -6902,7 +6906,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7036,7 +7040,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7058,7 +7062,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7080,7 +7084,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7102,7 +7106,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7124,7 +7128,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7146,7 +7150,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7171,7 +7175,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7193,7 +7197,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7215,7 +7219,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7237,7 +7241,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7259,7 +7263,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7309,7 +7313,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7331,7 +7335,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7353,7 +7357,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7378,7 +7382,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7487,7 +7491,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7565,7 +7569,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7587,7 +7591,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7612,7 +7616,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7693,7 +7697,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7746,7 +7750,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7852,7 +7856,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7874,7 +7878,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7899,7 +7903,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7924,7 +7928,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7974,7 +7978,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -7996,7 +8000,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8018,7 +8022,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8040,7 +8044,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8062,7 +8066,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8115,7 +8119,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8196,7 +8200,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8249,7 +8253,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8302,7 +8306,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8411,7 +8415,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8545,7 +8549,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8570,7 +8574,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8592,7 +8596,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8617,7 +8621,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8723,7 +8727,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8801,7 +8805,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8851,7 +8855,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8904,7 +8908,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8926,7 +8930,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8948,7 +8952,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -8970,7 +8974,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9051,7 +9055,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9182,7 +9186,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9207,7 +9211,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9232,7 +9236,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9254,7 +9258,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9276,7 +9280,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9298,7 +9302,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9323,7 +9327,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9348,7 +9352,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9370,7 +9374,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9395,7 +9399,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9417,7 +9421,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9442,7 +9446,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9548,7 +9552,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9570,7 +9574,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9592,7 +9596,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9614,7 +9618,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9639,7 +9643,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9745,7 +9749,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9795,7 +9799,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9820,7 +9824,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9842,7 +9846,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9867,7 +9871,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9889,7 +9893,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9911,7 +9915,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",
@@ -9936,7 +9940,7 @@
   },
   "es": {
    "src": "tts",
-   "voice": "es-MX-DaliaNeural"
+   "voice": "es-ES-ElviraNeural"
   },
   "ja": {
    "src": "tts",

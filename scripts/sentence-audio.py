@@ -46,7 +46,7 @@ REPORT = os.path.join(ROOT, 'scripts/audio-check-report.csv')
 
 LANGS = {'en': 'eng', 'ja': 'jpn', 'es': 'spa'}
 FIELD = {'en': 0, 'ja': 2, 'es': 4}
-VOICES = {'en': 'en-US-AvaMultilingualNeural', 'ja': 'ja-JP-NanamiNeural', 'es': 'es-MX-DaliaNeural'}
+VOICES = {'en': 'en-US-AvaMultilingualNeural', 'ja': 'ja-JP-NanamiNeural', 'es': 'es-ES-ElviraNeural'}
 PROXY = os.environ.get('HTTPS_PROXY') or os.environ.get('HTTP_PROXY') or None
 
 SENTENCES_URL = 'https://downloads.tatoeba.org/exports/per_language/{code}/{code}_sentences.tsv.bz2'
