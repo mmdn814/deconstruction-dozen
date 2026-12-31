@@ -3006,5 +3006,4179 @@ export const ES_PART2_CHAPTERS = [
     ]
    }
   ]
+ },
+ {
+  "key": "study",
+  "color": "amber",
+  "name": {
+   "zh": "⑪ 学习与网络"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "学校、上课和考试"
+    },
+    "ladder": [],
+    "words": [
+     "el estudio (aprendizaje)",
+     "la educación",
+     "la guardería",
+     "la escuela primaria",
+     "el instituto",
+     "la facultad",
+     "la academia de idiomas",
+     "el aula",
+     "la clase",
+     "la lección",
+     "el curso",
+     "los deberes",
+     "el examen",
+     "la prueba",
+     "la nota",
+     "la puntuación",
+     "aprobar",
+     "suspender",
+     "la pregunta",
+     "la respuesta",
+     "el ejercicio (de clase)",
+     "el repaso"
+    ],
+    "lines": [
+     {
+      "es": "Mi hermano pequeño va a la escuela primaria.",
+      "zh": "我弟弟在上小学。"
+     },
+     {
+      "es": "Por las tardes hago un curso de inglés en una academia de idiomas.",
+      "zh": "我下午在语言学校上英语课程。"
+     },
+     {
+      "es": "Hoy tengo muchos deberes.",
+      "zh": "我今天作业很多。"
+     },
+     {
+      "es": "El examen es el lunes que viene.",
+      "zh": "考试在下周一。"
+     },
+     {
+      "es": "Saqué muy buena nota en la prueba.",
+      "zh": "我小测验得了高分。"
+     },
+     {
+      "es": "¿Puedo hacer una pregunta?",
+      "zh": "我可以问个问题吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学位、学费和教材"
+    },
+    "ladder": [],
+    "words": [
+     "la investigación",
+     "la tesis",
+     "el ensayo",
+     "la graduación",
+     "el título",
+     "el diploma",
+     "la beca",
+     "la matrícula",
+     "el estudiante de intercambio",
+     "el alumno",
+     "el catedrático",
+     "el director de escuela",
+     "el semestre",
+     "el año escolar",
+     "el horario de clases",
+     "la asistencia",
+     "la ausencia",
+     "el libro de texto",
+     "el diccionario",
+     "la novela",
+     "el cómic",
+     "la página"
+    ],
+    "lines": [
+     {
+      "es": "Ella está escribiendo la tesis.",
+      "zh": "她在写毕业论文。"
+     },
+     {
+      "es": "Mi graduación es en junio.",
+      "zh": "我六月毕业。"
+     },
+     {
+      "es": "Le dieron una beca para estudiar en el extranjero.",
+      "zh": "他获得了出国留学的奖学金。"
+     },
+     {
+      "es": "El catedrático habla muy rápido.",
+      "zh": "教授说话很快。"
+     },
+     {
+      "es": "Búscalo en el diccionario.",
+      "zh": "在词典里查一下。"
+     },
+     {
+      "es": "Estoy leyendo una novela en español.",
+      "zh": "我在读一本西语小说。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "语言和文字"
+    },
+    "ladder": [],
+    "words": [
+     "el capítulo",
+     "la frase",
+     "el párrafo",
+     "el texto",
+     "la gramática",
+     "el vocabulario",
+     "la letra",
+     "el alfabeto",
+     "el idioma",
+     "el significado",
+     "la pronunciación",
+     "el acento",
+     "la ortografía",
+     "la conversación",
+     "la redacción",
+     "la traducción",
+     "el intérprete",
+     "el dialecto",
+     "el español",
+     "la lengua extranjera",
+     "la lengua materna",
+     "la asignatura"
+    ],
+    "lines": [
+     {
+      "es": "Abrid el libro por la página veinte.",
+      "zh": "大家把书翻到第二十页。"
+     },
+     {
+      "es": "La gramática española no es tan difícil.",
+      "zh": "西语语法没那么难。"
+     },
+     {
+      "es": "Aprendo diez palabras de vocabulario nuevas cada día.",
+      "zh": "我每天学十个新词汇。"
+     },
+     {
+      "es": "¿Cuál es el significado de esta palabra?",
+      "zh": "这个词是什么意思？"
+     },
+     {
+      "es": "Tu pronunciación es muy buena.",
+      "zh": "你的发音很好。"
+     },
+     {
+      "es": "Estoy aprendiendo español como lengua extranjera.",
+      "zh": "我在把西班牙语当外语学。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学科和知识"
+    },
+    "ladder": [],
+    "words": [
+     "las matemáticas",
+     "la ciencia",
+     "la física",
+     "la química",
+     "la biología",
+     "la historia",
+     "la geografía",
+     "la literatura",
+     "el arte",
+     "la educación física",
+     "la cultura",
+     "el conocimiento",
+     "la información",
+     "la explicación",
+     "el ejemplo",
+     "el contenido",
+     "el método",
+     "la razón",
+     "el propósito",
+     "la teoría",
+     "el nivel",
+     "el principiante"
+    ],
+    "lines": [
+     {
+      "es": "Las matemáticas eran mi asignatura favorita en el colegio.",
+      "zh": "数学是我上学时最喜欢的科目。"
+     },
+     {
+      "es": "Me interesan la historia y la geografía.",
+      "zh": "我对历史和地理感兴趣。"
+     },
+     {
+      "es": "¿Me puedes poner un ejemplo?",
+      "zh": "你能给我举个例子吗？"
+     },
+     {
+      "es": "Gracias por la explicación tan clara.",
+      "zh": "谢谢你清楚的解释。"
+     },
+     {
+      "es": "Dime la razón, por favor.",
+      "zh": "请告诉我原因。"
+     },
+     {
+      "es": "¿Qué nivel tienes?",
+      "zh": "你是什么水平？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学习方法和手机"
+    },
+    "ladder": [],
+    "words": [
+     "intermedio",
+     "avanzado",
+     "la pizarra",
+     "la tiza",
+     "la regla",
+     "la mochila escolar",
+     "el recreo",
+     "el club",
+     "hacer un examen",
+     "tomar apuntes",
+     "memorizar",
+     "repasar",
+     "graduarse",
+     "matricularse",
+     "faltar a clase",
+     "levantar la mano",
+     "consultar",
+     "subrayar",
+     "resumir",
+     "el móvil",
+     "el teléfono inteligente"
+    ],
+    "lines": [
+     {
+      "es": "Este libro es para principiantes.",
+      "zh": "这本书是给初学者的。"
+     },
+     {
+      "es": "En clase tomo apuntes.",
+      "zh": "我上课记笔记。"
+     },
+     {
+      "es": "Tengo que memorizar estas palabras.",
+      "zh": "我需要记住这些单词。"
+     },
+     {
+      "es": "Levantad la mano si tenéis alguna pregunta.",
+      "zh": "有问题请举手。"
+     },
+     {
+      "es": "No faltes a clase.",
+      "zh": "别逃课。"
+     },
+     {
+      "es": "¿Me dejas el móvil un momento?",
+      "zh": "我可以借用一下你的手机吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "电脑和网络"
+    },
+    "ladder": [],
+    "words": [
+     "el ordenador",
+     "el portátil",
+     "la tableta",
+     "la pantalla",
+     "el teclado",
+     "el ratón",
+     "la impresora",
+     "la cámara",
+     "los auriculares",
+     "el altavoz",
+     "el micrófono",
+     "el cable",
+     "la corriente",
+     "el internet",
+     "la red",
+     "el wifi",
+     "la señal",
+     "el sitio web",
+     "la página web",
+     "la aplicación (app)",
+     "el software",
+     "el programa"
+    ],
+    "lines": [
+     {
+      "es": "Mi portátil va muy lento.",
+      "zh": "我的笔记本电脑很慢。"
+     },
+     {
+      "es": "La pantalla es demasiado pequeña.",
+      "zh": "屏幕太小了。"
+     },
+     {
+      "es": "La impresora no tiene papel.",
+      "zh": "打印机没纸了。"
+     },
+     {
+      "es": "¿Aquí hay wifi?",
+      "zh": "这里有无线网吗？"
+     },
+     {
+      "es": "No hay internet.",
+      "zh": "网断了。"
+     },
+     {
+      "es": "Descarga la aplicación de la página web.",
+      "zh": "从网站下载这个应用。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "账号、密码和消息"
+    },
+    "ladder": [],
+    "words": [
+     "el sistema",
+     "la cuenta de usuario",
+     "el nombre de usuario",
+     "la contraseña",
+     "el código PIN",
+     "los ajustes",
+     "la búsqueda",
+     "el enlace",
+     "la descarga",
+     "la actualización",
+     "la copia de seguridad",
+     "el almacenamiento",
+     "la memoria",
+     "la carpeta",
+     "el mensaje de texto",
+     "la notificación",
+     "el número de teléfono",
+     "la dirección de correo",
+     "el contacto",
+     "el vídeo",
+     "la imagen",
+     "el audio"
+    ],
+    "lines": [
+     {
+      "es": "He olvidado la contraseña.",
+      "zh": "我忘了密码。"
+     },
+     {
+      "es": "Cambia los ajustes aquí.",
+      "zh": "在这里更改设置。"
+     },
+     {
+      "es": "Mándame el enlace.",
+      "zh": "把链接发给我。"
+     },
+     {
+      "es": "Haz una copia de seguridad de tus archivos.",
+      "zh": "给你的文件做个备份。"
+     },
+     {
+      "es": "Mi madre me ha mandado un mensaje de texto.",
+      "zh": "我收到了妈妈的短信。"
+     },
+     {
+      "es": "¿Me das tu dirección de correo?",
+      "zh": "可以告诉我你的邮箱地址吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "社交媒体和机器"
+    },
+    "ladder": [],
+    "words": [
+     "la grabación",
+     "las redes sociales",
+     "la publicación",
+     "el comentario",
+     "el seguidor",
+     "el blog",
+     "en línea",
+     "sin conexión",
+     "el código QR",
+     "el error",
+     "el fallo",
+     "la función",
+     "la máquina",
+     "el robot",
+     "la inteligencia artificial",
+     "digital",
+     "inalámbrico",
+     "la tarjeta SIM",
+     "el plan de datos",
+     "telefonear",
+     "colgar (el teléfono)",
+     "enviar un mensaje"
+    ],
+    "lines": [
+     {
+      "es": "He subido las fotos a las redes sociales.",
+      "zh": "我把照片发到了社交媒体上。"
+     },
+     {
+      "es": "Ella tiene miles de seguidores.",
+      "zh": "她有好几千个粉丝。"
+     },
+     {
+      "es": "Esta semana las clases son en línea.",
+      "zh": "这周的课是线上的。"
+     },
+     {
+      "es": "Escanea el código QR para pagar.",
+      "zh": "扫二维码付款。"
+     },
+     {
+      "es": "La inteligencia artificial está cambiando nuestra vida.",
+      "zh": "人工智能正在改变我们的生活。"
+     },
+     {
+      "es": "Necesito una tarjeta SIM con un plan de datos.",
+      "zh": "我需要一张带流量套餐的 SIM 卡。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "手机和电脑操作"
+    },
+    "ladder": [],
+    "words": [
+     "cargar (batería)",
+     "encender (aparato)",
+     "reiniciar",
+     "iniciar sesión",
+     "cerrar sesión",
+     "registrarse",
+     "buscar en internet",
+     "hacer clic",
+     "teclear",
+     "guardar (archivo)",
+     "borrar",
+     "descargar",
+     "subir (archivo)",
+     "instalar",
+     "actualizar",
+     "conectar",
+     "desconectar",
+     "escanear",
+     "grabar",
+     "sacar una foto",
+     "compartir un enlace",
+     "no funciona"
+    ],
+    "lines": [
+     {
+      "es": "Luego te envío un mensaje.",
+      "zh": "我待会儿给你发消息。"
+     },
+     {
+      "es": "Tengo que cargar el móvil.",
+      "zh": "我的手机需要充电。"
+     },
+     {
+      "es": "Reinicia el ordenador e inténtalo otra vez.",
+      "zh": "重启电脑再试一次。"
+     },
+     {
+      "es": "Haz clic aquí para registrarte.",
+      "zh": "点这里注册。"
+     },
+     {
+      "es": "No te olvides de guardar el archivo.",
+      "zh": "别忘了保存文件。"
+     },
+     {
+      "es": "La impresora no funciona.",
+      "zh": "打印机用不了。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "fun",
+  "color": "sky",
+  "name": {
+   "zh": "⑫ 兴趣与旅行"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "旅行、住宿和活动"
+    },
+    "ladder": [],
+    "words": [
+     "la afición",
+     "el tiempo libre",
+     "el viaje",
+     "el turismo",
+     "el trayecto",
+     "la excursión",
+     "el guía",
+     "la guía de viaje",
+     "el alojamiento",
+     "el registro de entrada",
+     "la salida del hotel",
+     "la habitación individual",
+     "la habitación doble",
+     "desayuno incluido",
+     "la habitación libre",
+     "la entrada (precio)",
+     "la tienda de recuerdos",
+     "los fuegos artificiales",
+     "el evento",
+     "el concierto",
+     "el espectáculo",
+     "la serie",
+     "los dibujos animados"
+    ],
+    "lines": [
+     {
+      "es": "¿Qué haces en tu tiempo libre?",
+      "zh": "你空闲时间做什么？"
+     },
+     {
+      "es": "Reservamos el alojamiento por internet.",
+      "zh": "我们在网上订了住宿。"
+     },
+     {
+      "es": "¿A qué hora es la salida del hotel?",
+      "zh": "几点退房？"
+     },
+     {
+      "es": "¿El desayuno está incluido?",
+      "zh": "含早餐吗？"
+     },
+     {
+      "es": "Este fin de semana hay un concierto en la plaza.",
+      "zh": "这个周末广场上有演唱会。"
+     },
+     {
+      "es": "Vimos los fuegos artificiales junto al río.",
+      "zh": "我们在河边看了烟花。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "节目、音乐和运动"
+    },
+    "ladder": [],
+    "words": [
+     "el programa de televisión",
+     "las noticias",
+     "el juego",
+     "el videojuego",
+     "la canción",
+     "el karaoke",
+     "el baile",
+     "el piano",
+     "la guitarra",
+     "el instrumento",
+     "la lectura",
+     "la pintura",
+     "la fotografía",
+     "la exposición",
+     "el partido",
+     "el jugador",
+     "el baloncesto",
+     "el béisbol",
+     "el voleibol",
+     "la natación",
+     "correr (deporte)",
+     "el ciclismo"
+    ],
+    "lines": [
+     {
+      "es": "Estoy viendo una serie nueva.",
+      "zh": "我在看一部新电视剧。"
+     },
+     {
+      "es": "¿Vamos al karaoke esta noche?",
+      "zh": "今晚去唱卡拉 OK 吧？"
+     },
+     {
+      "es": "Ella toca el piano y la guitarra.",
+      "zh": "她弹钢琴和吉他。"
+     },
+     {
+      "es": "Fui a una exposición de fotografía.",
+      "zh": "我去看了一个摄影展。"
+     },
+     {
+      "es": "¿Viste el partido anoche?",
+      "zh": "你昨晚看比赛了吗？"
+     },
+     {
+      "es": "Juega al baloncesto todos los fines de semana.",
+      "zh": "他每个周末打篮球。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "户外活动和回忆"
+    },
+    "ladder": [],
+    "words": [
+     "el yoga",
+     "el esquí",
+     "el senderismo",
+     "la acampada",
+     "la pesca",
+     "la escalada",
+     "el paseo",
+     "el pícnic",
+     "la cita romántica",
+     "el descanso",
+     "la siesta",
+     "la diversión",
+     "el recuerdo (memoria)",
+     "el campeón",
+     "el aficionado",
+     "la regla del juego",
+     "el árbitro",
+     "el entrenador",
+     "el músico",
+     "el pintor",
+     "el personaje",
+     "el cuento",
+     "el chiste"
+    ],
+    "lines": [
+     {
+      "es": "Salgo a correr todas las mañanas.",
+      "zh": "我每天早上跑步。"
+     },
+     {
+      "es": "Fuimos de acampada a la montaña.",
+      "zh": "我们去山里露营了。"
+     },
+     {
+      "es": "¿Hacemos un pícnic en el parque?",
+      "zh": "我们去公园野餐吧？"
+     },
+     {
+      "es": "Después de comer me eché una siesta.",
+      "zh": "午饭后我睡了个午觉。"
+     },
+     {
+      "es": "Ese viaje es mi mejor recuerdo.",
+      "zh": "那次旅行是我最美好的回忆。"
+     },
+     {
+      "es": "¿Cuál es tu personaje favorito del cuento?",
+      "zh": "故事里你最喜欢哪个角色？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "休闲和天气"
+    },
+    "ladder": [
+     "l24"
+    ],
+    "words": [
+     "el ajedrez",
+     "las cartas (baraja)",
+     "la lotería",
+     "dar un paseo",
+     "ir de viaje",
+     "tomar vacaciones",
+     "reservar una habitación",
+     "hacer turismo",
+     "divertirse",
+     "relajarse",
+     "hacer deporte",
+     "tocar un instrumento",
+     "ver la televisión",
+     "ir al cine",
+     "salir con amigos",
+     "coleccionar sellos",
+     "el tiempo (clima)",
+     "el pronóstico del tiempo",
+     "el sol",
+     "la lluvia",
+     "el viento",
+     "la nube",
+     "la tormenta"
+    ],
+    "lines": [
+     {
+      "es": "Siempre cuenta chistes muy graciosos.",
+      "zh": "他总是讲很好笑的笑话。"
+     },
+     {
+      "es": "¿Damos un paseo?",
+      "zh": "我们去散散步吧？"
+     },
+     {
+      "es": "En agosto vamos a tomar vacaciones.",
+      "zh": "我们八月要去度假。"
+     },
+     {
+      "es": "¡Que te diviertas!",
+      "zh": "玩得开心！"
+     },
+     {
+      "es": "¿Qué dice el pronóstico del tiempo?",
+      "zh": "天气预报怎么说？"
+     },
+     {
+      "es": "Hoy hace mucho viento.",
+      "zh": "今天风很大。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "天气和天空"
+    },
+    "ladder": [],
+    "words": [
+     "el trueno",
+     "el relámpago",
+     "la niebla",
+     "el arcoíris",
+     "el huracán",
+     "la inundación",
+     "la sequía",
+     "el clima",
+     "la humedad",
+     "soleado",
+     "nublado",
+     "lluvioso",
+     "ventoso",
+     "húmedo",
+     "la luna",
+     "la estrella",
+     "el planeta",
+     "la tierra",
+     "el universo",
+     "el aire",
+     "el fuego",
+     "el humo"
+    ],
+    "lines": [
+     {
+      "es": "Anoche hubo truenos y relámpagos.",
+      "zh": "昨晚又打雷又闪电。"
+     },
+     {
+      "es": "¡Mira, un arcoíris!",
+      "zh": "看，彩虹！"
+     },
+     {
+      "es": "Hace sol, pero hace viento.",
+      "zh": "天晴但有风。"
+     },
+     {
+      "es": "Aquí el verano es caluroso y húmedo.",
+      "zh": "这里的夏天又热又潮湿。"
+     },
+     {
+      "es": "Esta noche la luna está preciosa.",
+      "zh": "今晚月亮很美。"
+     },
+     {
+      "es": "Necesitamos aire limpio.",
+      "zh": "我们需要干净的空气。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "大自然和植物"
+    },
+    "ladder": [],
+    "words": [
+     "el suelo (tierra)",
+     "la piedra",
+     "la roca",
+     "la arena",
+     "la ola",
+     "la naturaleza",
+     "el medio ambiente",
+     "la contaminación",
+     "la planta (vegetal)",
+     "el árbol",
+     "la hierba",
+     "la hoja",
+     "la rama",
+     "la raíz",
+     "la semilla",
+     "la rosa",
+     "el pino",
+     "el bambú",
+     "el caballo",
+     "la vaca",
+     "el cerdo (animal)",
+     "la oveja",
+     "la cabra"
+    ],
+    "lines": [
+     {
+      "es": "Hoy las olas son muy grandes.",
+      "zh": "今天浪很大。"
+     },
+     {
+      "es": "La contaminación del aire es un gran problema.",
+      "zh": "空气污染是个大问题。"
+     },
+     {
+      "es": "Riego las plantas todos los días.",
+      "zh": "我每天给植物浇水。"
+     },
+     {
+      "es": "En otoño las hojas se ponen rojas.",
+      "zh": "秋天叶子变红。"
+     },
+     {
+      "es": "Hay un pájaro cantando en el árbol.",
+      "zh": "有一只鸟在树上唱歌。"
+     },
+     {
+      "es": "¿Alguna vez has montado a caballo?",
+      "zh": "你骑过马吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "动物"
+    },
+    "ladder": [],
+    "words": [
+     "la gallina",
+     "el pato",
+     "el conejo",
+     "el ratón (animal)",
+     "el mono",
+     "el oso",
+     "el lobo",
+     "el zorro",
+     "el ciervo",
+     "el elefante",
+     "el león",
+     "el tigre",
+     "el oso panda",
+     "la serpiente",
+     "la rana",
+     "la tortuga",
+     "la ballena",
+     "el delfín",
+     "el tiburón",
+     "el insecto",
+     "el mosquito",
+     "la mosca",
+     "la abeja"
+    ],
+    "lines": [
+     {
+      "es": "Mi hijo quiere un conejo.",
+      "zh": "我儿子想要一只兔子。"
+     },
+     {
+      "es": "Los osos panda viven en China.",
+      "zh": "熊猫生活在中国。"
+     },
+     {
+      "es": "¡Cuidado! ¡Hay una serpiente!",
+      "zh": "小心，有蛇！"
+     },
+     {
+      "es": "Desde el barco vimos delfines.",
+      "zh": "我们在船上看到了海豚。"
+     },
+     {
+      "es": "Me ha picado un mosquito.",
+      "zh": "我被蚊子咬了。"
+     },
+     {
+      "es": "¡Mira qué tortuga tan grande!",
+      "zh": "看那只好大的乌龟！"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "宠物、自然现象和材料"
+    },
+    "ladder": [],
+    "words": [
+     "la mariposa",
+     "la hormiga",
+     "la araña",
+     "la cucaracha",
+     "la mascota",
+     "el ala",
+     "la cola (de animal)",
+     "florecer",
+     "marchitarse",
+     "ladrar",
+     "el desastre",
+     "la energía (recurso)",
+     "el metal",
+     "el hierro",
+     "el oro",
+     "la plata",
+     "el vidrio",
+     "el plástico",
+     "la madera",
+     "la salida del sol",
+     "la puesta de sol",
+     "la sombra"
+    ],
+    "lines": [
+     {
+      "es": "¡Hay una araña en el baño!",
+      "zh": "浴室里有只蜘蛛！"
+     },
+     {
+      "es": "¿Tienes mascota?",
+      "zh": "你养宠物吗？"
+     },
+     {
+      "es": "¡Mira esa mariposa tan bonita!",
+      "zh": "看那只漂亮的蝴蝶！"
+     },
+     {
+      "es": "Esta mesa es de madera.",
+      "zh": "这张桌子是木头做的。"
+     },
+     {
+      "es": "Vimos la puesta de sol en la playa.",
+      "zh": "我们在海滩上看了日落。"
+     },
+     {
+      "es": "Sentémonos a la sombra.",
+      "zh": "我们坐在阴凉处吧。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "更多大自然"
+    },
+    "ladder": [],
+    "words": [
+     "el calor",
+     "el hielo natural",
+     "la escarcha",
+     "el granizo",
+     "la brisa",
+     "la marea",
+     "el volcán",
+     "la selva",
+     "el pantano",
+     "el arroyo",
+     "el estanque",
+     "el acantilado",
+     "el pico",
+     "el barro",
+     "la pluma",
+     "el pelaje",
+     "el cuerno",
+     "el nido",
+     "la jaula",
+     "el árbol frutal",
+     "el arbusto",
+     "la espina",
+     "la cosecha"
+    ],
+    "lines": [
+     {
+      "es": "No soporto este calor.",
+      "zh": "我受不了这么热。"
+     },
+     {
+      "es": "Esta mañana había escarcha en el coche.",
+      "zh": "今天早上车上结了霜。"
+     },
+     {
+      "es": "Subimos hasta arriba del volcán.",
+      "zh": "我们爬到了火山顶上。"
+     },
+     {
+      "es": "En el estanque hay peces.",
+      "zh": "池塘里有鱼。"
+     },
+     {
+      "es": "Tienes los zapatos llenos de barro.",
+      "zh": "你的鞋上全是泥。"
+     },
+     {
+      "es": "Los pájaros han hecho un nido en el tejado.",
+      "zh": "鸟在屋顶上筑了巢。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "society",
+  "color": "rose",
+  "name": {
+   "zh": "⑬ 社会与手续"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "政治和人口"
+    },
+    "ladder": [],
+    "words": [
+     "la política",
+     "el gobierno",
+     "la ley",
+     "la norma",
+     "el derecho",
+     "las elecciones",
+     "el presidente",
+     "el primer ministro",
+     "el alcalde",
+     "el rey",
+     "la reina",
+     "la población",
+     "la paz"
+    ],
+    "lines": [
+     {
+      "es": "El mes que viene hay elecciones.",
+      "zh": "下个月有选举。"
+     },
+     {
+      "es": "El gobierno va a subir los impuestos.",
+      "zh": "政府要加税了。"
+     },
+     {
+      "es": "Todo el mundo tiene que cumplir la ley.",
+      "zh": "每个人都必须遵守法律。"
+     },
+     {
+      "es": "¿Quién es el presidente de tu país?",
+      "zh": "你们国家的总统是谁？"
+     },
+     {
+      "es": "La población de la ciudad está creciendo.",
+      "zh": "这座城市的人口在增长。"
+     },
+     {
+      "es": "Todos queremos la paz.",
+      "zh": "我们都想要和平。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "犯罪和新闻"
+    },
+    "ladder": [],
+    "words": [
+     "la guerra",
+     "el ejército",
+     "el delito",
+     "el ladrón",
+     "el robo",
+     "la estafa",
+     "la policía",
+     "el tribunal",
+     "el juez",
+     "la cárcel",
+     "la víctima",
+     "el testigo",
+     "el artículo de prensa"
+    ],
+    "lines": [
+     {
+      "es": "Mi abuelo luchó en la guerra.",
+      "zh": "我祖父打过仗。"
+     },
+     {
+      "es": "Un ladrón me robó la bicicleta.",
+      "zh": "小偷偷了我的自行车。"
+     },
+     {
+      "es": "¡Llama a la policía!",
+      "zh": "报警！"
+     },
+     {
+      "es": "Él fue testigo del accidente.",
+      "zh": "他是这起事故的目击者。"
+     },
+     {
+      "es": "Cuidado con las estafas por teléfono.",
+      "zh": "小心电话诈骗。"
+     },
+     {
+      "es": "Leí un artículo de prensa muy interesante sobre la salud.",
+      "zh": "我读了一篇关于健康的有趣报道。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "媒体、真假和经济"
+    },
+    "ladder": [],
+    "words": [
+     "los medios de comunicación",
+     "la emisión",
+     "el tema",
+     "el rumor",
+     "el hecho",
+     "la verdad",
+     "la mentira",
+     "el secreto",
+     "la influencia",
+     "el cambio social",
+     "la crisis",
+     "el coste de la vida",
+     "la inflación"
+    ],
+    "lines": [
+     {
+      "es": "No te creas todos los rumores.",
+      "zh": "别什么谣言都信。"
+     },
+     {
+      "es": "¿Eso es un hecho?",
+      "zh": "那是事实吗？"
+     },
+     {
+      "es": "Nunca digas una mentira.",
+      "zh": "永远不要说谎。"
+     },
+     {
+      "es": "¿Sabes guardar un secreto?",
+      "zh": "你能保守秘密吗？"
+     },
+     {
+      "es": "Las redes sociales tienen mucha influencia en los jóvenes.",
+      "zh": "社交媒体对年轻人影响很大。"
+     },
+     {
+      "es": "Los precios no paran de subir por la inflación.",
+      "zh": "因为通货膨胀，物价一直在涨。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "投资、保险和证件"
+    },
+    "ladder": [],
+    "words": [
+     "las acciones",
+     "la inversión",
+     "la pensión",
+     "el seguro",
+     "el bienestar social",
+     "la pobreza",
+     "la riqueza",
+     "el trámite",
+     "el formulario",
+     "el formulario de solicitud",
+     "el certificado",
+     "el documento de identidad",
+     "el permiso de residencia"
+    ],
+    "lines": [
+     {
+      "es": "¿Es una buena inversión?",
+      "zh": "这是一笔好的投资吗？"
+     },
+     {
+      "es": "¿Tienes seguro de viaje?",
+      "zh": "你有旅行保险吗？"
+     },
+     {
+      "es": "Rellene este formulario de solicitud, por favor.",
+      "zh": "请填写这张申请表。"
+     },
+     {
+      "es": "Necesito un certificado de nacimiento.",
+      "zh": "我需要出生证明。"
+     },
+     {
+      "es": "Enseñe su documento de identidad, por favor.",
+      "zh": "请出示身份证件。"
+     },
+     {
+      "es": "Mi permiso de residencia caduca el mes que viene.",
+      "zh": "我的居留许可下个月到期。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "手续和邮政"
+    },
+    "ladder": [],
+    "words": [
+     "el permiso de trabajo",
+     "el registro",
+     "la fecha de caducidad",
+     "válido",
+     "caducado",
+     "los datos personales",
+     "la fecha de nacimiento",
+     "el nombre completo",
+     "el código postal",
+     "el correo",
+     "el correo certificado",
+     "la transferencia bancaria",
+     "la comisión"
+    ],
+    "lines": [
+     {
+      "es": "¿Cuál es la fecha de caducidad?",
+      "zh": "有效期到什么时候？"
+     },
+     {
+      "es": "Este billete ya no es válido.",
+      "zh": "这张票已经失效了。"
+     },
+     {
+      "es": "Escriba su nombre completo y su fecha de nacimiento.",
+      "zh": "写上您的全名和出生日期。"
+     },
+     {
+      "es": "¿Cuál es tu código postal?",
+      "zh": "你的邮编是多少？"
+     },
+     {
+      "es": "Mandé los documentos por correo certificado.",
+      "zh": "我用挂号信寄了文件。"
+     },
+     {
+      "es": "Pagué por transferencia bancaria.",
+      "zh": "我用银行转账付的。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "规定、礼仪和习俗"
+    },
+    "ladder": [],
+    "words": [
+     "el saldo",
+     "la declaración de la renta",
+     "la infracción",
+     "la prohibición",
+     "el permiso oficial",
+     "la advertencia",
+     "prohibido el paso",
+     "prohibido fumar",
+     "los modales",
+     "la costumbre",
+     "el hábito",
+     "la tradición",
+     "la religión"
+    ],
+    "lines": [
+     {
+      "es": "Mira el saldo antes de pagar.",
+      "zh": "付款前查一下余额。"
+     },
+     {
+      "es": "Tengo que hacer la declaración de la renta.",
+      "zh": "我需要申报个人所得税。"
+     },
+     {
+      "es": "Aquí está prohibido hacer fotos sin permiso.",
+      "zh": "这里未经许可禁止拍照。"
+     },
+     {
+      "es": "Prohibido fumar en el edificio.",
+      "zh": "楼内禁止吸烟。"
+     },
+     {
+      "es": "Cada país tiene sus costumbres.",
+      "zh": "每个国家都有自己的习俗。"
+     },
+     {
+      "es": "Levantarse temprano es un buen hábito.",
+      "zh": "早起是个好习惯。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "组织、自由和安全"
+    },
+    "ladder": [],
+    "words": [
+     "el dios",
+     "el voluntario",
+     "la organización",
+     "la asociación",
+     "el representante",
+     "la mayoría de la gente",
+     "la minoría",
+     "la libertad",
+     "la igualdad",
+     "la justicia",
+     "la seguridad",
+     "la violencia",
+     "la protesta"
+    ],
+    "lines": [
+     {
+      "es": "Soy voluntaria en un refugio de animales.",
+      "zh": "我在动物收容所做志愿者。"
+     },
+     {
+      "es": "Trabaja en una organización internacional.",
+      "zh": "他在一个国际组织工作。"
+     },
+     {
+      "es": "La mayoría de la gente votó a favor del plan.",
+      "zh": "大多数人投票支持这个计划。"
+     },
+     {
+      "es": "La libertad de expresión es importante.",
+      "zh": "言论自由很重要。"
+     },
+     {
+      "es": "Queremos igualdad para todos.",
+      "zh": "我们希望人人平等。"
+     },
+     {
+      "es": "La seguridad es lo primero.",
+      "zh": "安全第一。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "抗议、移民和投票"
+    },
+    "ladder": [],
+    "words": [
+     "la manifestación",
+     "el inmigrante",
+     "el refugiado",
+     "la época",
+     "rellenar (un formulario)",
+     "presentar (documentos)",
+     "renovar",
+     "inscribirse",
+     "denunciar un robo",
+     "pagar impuestos",
+     "el voto",
+     "el partido político",
+     "la democracia"
+    ],
+    "lines": [
+     {
+      "es": "Hubo una manifestación delante del ayuntamiento.",
+      "zh": "市政厅前有一场游行。"
+     },
+     {
+      "es": "En esta ciudad viven muchos inmigrantes.",
+      "zh": "这座城市住着很多移民。"
+     },
+     {
+      "es": "Rellene este formulario, por favor.",
+      "zh": "请填写这张表。"
+     },
+     {
+      "es": "Tengo que renovar el pasaporte.",
+      "zh": "我需要更新护照。"
+     },
+     {
+      "es": "Fui a la comisaría a denunciar un robo.",
+      "zh": "我去警察局报了盗窃案。"
+     },
+     {
+      "es": "Todos los ciudadanos tienen derecho al voto.",
+      "zh": "每个公民都有投票权。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "国家、紧急情况和慈善"
+    },
+    "ladder": [],
+    "words": [
+     "el parlamento",
+     "el ministro",
+     "el embajador",
+     "la nación",
+     "la bandera",
+     "el himno",
+     "el control fronterizo",
+     "el número de emergencias",
+     "los objetos extraviados",
+     "la organización benéfica",
+     "la donación",
+     "la persona sin hogar",
+     "la huelga general"
+    ],
+    "lines": [
+     {
+      "es": "Hoy el ministro ha dado un discurso.",
+      "zh": "部长今天发表了讲话。"
+     },
+     {
+      "es": "Cada nación tiene su propia bandera.",
+      "zh": "每个国家都有自己的国旗。"
+     },
+     {
+      "es": "¿Cuál es el número de emergencias aquí?",
+      "zh": "这里的紧急电话是多少？"
+     },
+     {
+      "es": "Hice una donación a una organización benéfica.",
+      "zh": "我给慈善机构捐了款。"
+     },
+     {
+      "es": "En invierno ayudamos a las personas sin hogar.",
+      "zh": "冬天我们帮助无家可归的人。"
+     },
+     {
+      "es": "Mañana hay huelga general.",
+      "zh": "明天有大罢工。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "people",
+  "color": "amber",
+  "name": {
+   "zh": "⑭ 人物和时间"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "家人"
+    },
+    "ladder": [],
+    "words": [
+     "la mamá",
+     "los hijos",
+     "la hermana menor",
+     "los abuelos",
+     "el nieto",
+     "la nieta",
+     "el tío",
+     "la tía",
+     "el primo",
+     "el sobrino",
+     "la sobrina",
+     "el marido",
+     "la esposa",
+     "la pareja",
+     "el novio",
+     "la novia",
+     "el prometido",
+     "el pariente",
+     "el suegro",
+     "la suegra",
+     "el gemelo",
+     "el bebé",
+     "el adolescente",
+     "el adulto",
+     "el anciano",
+     "el señor",
+     "la señora"
+    ],
+    "lines": [
+     {
+      "es": "Mi mamá es enfermera.",
+      "zh": "我妈妈是护士。"
+     },
+     {
+      "es": "Visito a mis abuelos todos los domingos.",
+      "zh": "我每个星期天去看祖父母。"
+     },
+     {
+      "es": "Mis tíos viven en Canadá.",
+      "zh": "我叔叔婶婶住在加拿大。"
+     },
+     {
+      "es": "Mi prima se va a casar.",
+      "zh": "我表姐要结婚了。"
+     },
+     {
+      "es": "Tienen dos hijos, un niño y una niña.",
+      "zh": "他们有两个孩子，一男一女。"
+     },
+     {
+      "es": "Ella tiene una hermana gemela.",
+      "zh": "她有一个双胞胎姐妹。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "各种人和职业"
+    },
+    "ladder": [],
+    "words": [
+     "la señorita",
+     "el ser humano",
+     "el mejor amigo",
+     "el vecino",
+     "el compañero de clase",
+     "el compañero de piso",
+     "el compañero",
+     "el desconocido",
+     "el invitado",
+     "el anfitrión",
+     "el cliente",
+     "el extranjero",
+     "el turista",
+     "el ciudadano",
+     "el policía",
+     "el bombero",
+     "el conductor",
+     "el camarero",
+     "el cocinero",
+     "el dependiente",
+     "el agricultor",
+     "el ingeniero",
+     "el abogado",
+     "el artista",
+     "el cantante",
+     "el actor",
+     "el escritor"
+    ],
+    "lines": [
+     {
+      "es": "Es mi mejor amiga.",
+      "zh": "她是我最好的朋友。"
+     },
+     {
+      "es": "Mi compañero de piso es coreano.",
+      "zh": "我的室友是韩国人。"
+     },
+     {
+      "es": "No hables con desconocidos.",
+      "zh": "别和陌生人说话。"
+     },
+     {
+      "es": "Esta noche tenemos invitados.",
+      "zh": "今晚我们家有客人。"
+     },
+     {
+      "es": "Mi hermano es ingeniero.",
+      "zh": "我哥哥是工程师。"
+     },
+     {
+      "es": "El camarero nos trajo un plato equivocado.",
+      "zh": "服务员上错菜了。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "个人信息和关系"
+    },
+    "ladder": [],
+    "words": [
+     "el periodista",
+     "el científico",
+     "el soldado",
+     "el trabajador",
+     "el jefe",
+     "el dueño",
+     "el casero",
+     "el apellido",
+     "el apodo",
+     "el género",
+     "la nacionalidad",
+     "la dirección",
+     "el lugar de nacimiento",
+     "soltero",
+     "casado",
+     "divorciado",
+     "la boda",
+     "el matrimonio",
+     "la relación",
+     "la amistad",
+     "la generación",
+     "el antepasado",
+     "el huérfano",
+     "la viuda",
+     "el grupo",
+     "la multitud",
+     "el miembro"
+    ],
+    "lines": [
+     {
+      "es": "Mi sueño es ser escritora.",
+      "zh": "我的梦想是成为作家。"
+     },
+     {
+      "es": "¿Cuál es tu apellido?",
+      "zh": "你姓什么？"
+     },
+     {
+      "es": "Escriba aquí su dirección, por favor.",
+      "zh": "请在这里写上您的地址。"
+     },
+     {
+      "es": "¿Estás soltero o casado?",
+      "zh": "你是单身还是已婚？"
+     },
+     {
+      "es": "Nos invitaron a su boda.",
+      "zh": "他们邀请我们参加婚礼。"
+     },
+     {
+      "es": "La amistad es muy importante para mí.",
+      "zh": "友谊对我来说非常重要。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "一天、一周、一年"
+    },
+    "ladder": [],
+    "words": [
+     "la sociedad",
+     "la comunidad",
+     "don",
+     "a solas",
+     "el uno al otro",
+     "pasado mañana",
+     "anteayer",
+     "el mediodía",
+     "la tarde",
+     "el atardecer",
+     "la medianoche",
+     "el amanecer",
+     "la semana",
+     "el mes",
+     "el fin de semana",
+     "el día laborable",
+     "esta semana",
+     "la próxima semana",
+     "la semana pasada",
+     "este mes",
+     "el próximo mes",
+     "el mes pasado",
+     "este año",
+     "el próximo año",
+     "el año pasado",
+     "lunes",
+     "martes"
+    ],
+    "lines": [
+     {
+      "es": "Somos buenos amigos y nos ayudamos el uno al otro.",
+      "zh": "我们是好朋友，互相帮助。"
+     },
+     {
+      "es": "Nos vemos pasado mañana.",
+      "zh": "后天见。"
+     },
+     {
+      "es": "Quedamos a mediodía.",
+      "zh": "我们中午见吧。"
+     },
+     {
+      "es": "¿Qué haces este fin de semana?",
+      "zh": "你这个周末做什么？"
+     },
+     {
+      "es": "La próxima semana estoy muy ocupado.",
+      "zh": "我下周很忙。"
+     },
+     {
+      "es": "Nos mudamos aquí el año pasado.",
+      "zh": "我们去年搬到这里的。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "星期、月份和季节"
+    },
+    "ladder": [],
+    "words": [
+     "miércoles",
+     "jueves",
+     "viernes",
+     "sábado",
+     "enero",
+     "febrero",
+     "marzo",
+     "abril",
+     "mayo",
+     "junio",
+     "julio",
+     "agosto",
+     "septiembre",
+     "octubre",
+     "noviembre",
+     "diciembre",
+     "la primavera",
+     "el verano",
+     "el otoño",
+     "el invierno",
+     "la estación del año",
+     "el minuto",
+     "el segundo (tiempo)",
+     "el momento",
+     "el tiempo",
+     "en punto",
+     "y media",
+     "y cuarto"
+    ],
+    "lines": [
+     {
+      "es": "La tienda cierra los lunes.",
+      "zh": "那家店星期一不营业。"
+     },
+     {
+      "es": "Mi cumpleaños es en diciembre.",
+      "zh": "我的生日在十二月。"
+     },
+     {
+      "es": "La primavera es mi estación del año favorita.",
+      "zh": "春天是我最喜欢的季节。"
+     },
+     {
+      "es": "Se tarda diez minutos.",
+      "zh": "要十分钟。"
+     },
+     {
+      "es": "Un momento, ya voy.",
+      "zh": "等一下，我马上来。"
+     },
+     {
+      "es": "La reunión es a las tres en punto.",
+      "zh": "会议在三点整。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "日期、假期和过去未来"
+    },
+    "ladder": [],
+    "words": [
+     "el reloj",
+     "el calendario",
+     "la fecha",
+     "el día festivo",
+     "las vacaciones",
+     "el aniversario",
+     "la Navidad",
+     "el Año Nuevo",
+     "el horario",
+     "la cita",
+     "la fecha límite",
+     "el pasado",
+     "el presente",
+     "el futuro",
+     "el siglo",
+     "la edad",
+     "el período",
+     "el principio",
+     "el final",
+     "tarde",
+     "pronto",
+     "más tarde",
+     "antes",
+     "recientemente",
+     "hace mucho",
+     "hace un momento",
+     "ahora mismo"
+    ],
+    "lines": [
+     {
+      "es": "Son las siete y media.",
+      "zh": "现在七点半。"
+     },
+     {
+      "es": "¿Qué fecha es hoy?",
+      "zh": "今天几号？"
+     },
+     {
+      "es": "El mes que viene nos vamos de vacaciones.",
+      "zh": "我们下个月去度假。"
+     },
+     {
+      "es": "Tengo una cita a las cuatro.",
+      "zh": "我四点有个约。"
+     },
+     {
+      "es": "Nadie sabe el futuro.",
+      "zh": "谁也不知道未来。"
+     },
+     {
+      "es": "No lo he visto recientemente.",
+      "zh": "我最近没见过他。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "频率和时间副词"
+    },
+    "ladder": [],
+    "words": [
+     "siempre",
+     "normalmente",
+     "a menudo",
+     "a veces",
+     "rara vez",
+     "a diario",
+     "cada semana",
+     "cada mes",
+     "cada año",
+     "para siempre",
+     "hace",
+     "por mucho tiempo",
+     "todo el día",
+     "a tiempo",
+     "con prisa",
+     "al mismo tiempo",
+     "mientras tanto",
+     "por fin",
+     "de repente",
+     "inmediatamente",
+     "poco a poco",
+     "empezar",
+     "terminar",
+     "durar",
+     "esperar",
+     "llegar tarde",
+     "darse prisa"
+    ],
+    "lines": [
+     {
+      "es": "Siempre me levanto a las siete.",
+      "zh": "我总是七点起床。"
+     },
+     {
+      "es": "A veces voy al gimnasio después del trabajo.",
+      "zh": "我有时下班后去健身房。"
+     },
+     {
+      "es": "El tren llegó a tiempo.",
+      "zh": "火车准时到了。"
+     },
+     {
+      "es": "Por fin dejó de llover.",
+      "zh": "雨终于停了。"
+     },
+     {
+      "es": "De repente se fue la luz.",
+      "zh": "突然，灯灭了。"
+     },
+     {
+      "es": "Espera aquí, por favor.",
+      "zh": "请在这里等。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "寒暄（一）"
+    },
+    "ladder": [],
+    "words": [
+     "pasar (tiempo)",
+     "aplazar",
+     "buenas",
+     "buenas tardes",
+     "chao",
+     "hasta mañana",
+     "hasta pronto",
+     "muchas gracias",
+     "disculpe",
+     "no hay problema",
+     "sí",
+     "no",
+     "vale",
+     "claro",
+     "quizás",
+     "así es",
+     "ya veo",
+     "de verdad",
+     "entiendo",
+     "no entiendo",
+     "y tú",
+     "bienvenido",
+     "adelante",
+     "felicidades",
+     "feliz cumpleaños",
+     "buena suerte",
+     "salud"
+    ],
+    "lines": [
+     {
+      "es": "Perdona por llegar tarde.",
+      "zh": "对不起，我来晚了。"
+     },
+     {
+      "es": "¡Hasta mañana!",
+      "zh": "明天见！"
+     },
+     {
+      "es": "Muchas gracias por tu ayuda.",
+      "zh": "非常感谢你的帮助。"
+     },
+     {
+      "es": "De nada.",
+      "zh": "不客气。"
+     },
+     {
+      "es": "¡Felicidades por el trabajo nuevo!",
+      "zh": "恭喜你找到新工作！"
+     },
+     {
+      "es": "¡Feliz cumpleaños!",
+      "zh": "生日快乐！"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "寒暄（二）"
+    },
+    "ladder": [],
+    "words": [
+     "buen provecho",
+     "cuídate",
+     "ten cuidado",
+     "que te mejores",
+     "socorro",
+     "un momento",
+     "otra vez",
+     "más despacio por favor",
+     "puede ayudarme",
+     "cuánto cuesta",
+     "qué hora es",
+     "quisiera",
+     "necesito",
+     "está bien",
+     "no importa",
+     "vamos",
+     "ven aquí",
+     "mira",
+     "oye",
+     "vaya",
+     "genial",
+     "qué lástima",
+     "cuánto tiempo",
+     "que descanses",
+     "que tengas un buen día",
+     "yo también",
+     "yo tampoco"
+    ],
+    "lines": [
+     {
+      "es": "Cuídate y que te mejores.",
+      "zh": "保重，早日康复。"
+     },
+     {
+      "es": "¿Puede hablar más despacio, por favor?",
+      "zh": "您能说慢一点吗？"
+     },
+     {
+      "es": "Perdone, ¿qué hora es?",
+      "zh": "不好意思，现在几点？"
+     },
+     {
+      "es": "No importa.",
+      "zh": "没关系。"
+     },
+     {
+      "es": "¡Cuánto tiempo!",
+      "zh": "好久不见！"
+     },
+     {
+      "es": "¡Que tengas un buen día!",
+      "zh": "祝你今天愉快！"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "basic",
+  "color": "violet",
+  "name": {
+   "zh": "⑮ 数字和常用小词"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "数字（一）"
+    },
+    "ladder": [],
+    "words": [
+     "cero",
+     "once",
+     "doce",
+     "trece",
+     "catorce",
+     "quince",
+     "dieciséis",
+     "diecisiete",
+     "dieciocho",
+     "diecinueve",
+     "veinte",
+     "veintiuno",
+     "treinta",
+     "cuarenta",
+     "cincuenta",
+     "sesenta",
+     "setenta",
+     "ochenta",
+     "noventa",
+     "cien",
+     "doscientos",
+     "quinientos",
+     "mil",
+     "diez mil",
+     "el millón"
+    ],
+    "lines": [
+     {
+      "es": "Mi abuela tiene noventa años.",
+      "zh": "我奶奶九十岁了。"
+     },
+     {
+      "es": "En mi clase hay treinta estudiantes.",
+      "zh": "我们班有三十个学生。"
+     },
+     {
+      "es": "Cuesta quince euros.",
+      "zh": "这个十五欧元。"
+     },
+     {
+      "es": "Es el autobús número veintiuno.",
+      "zh": "是二十一路公交车。"
+     },
+     {
+      "es": "Al concierto vinieron unas quinientas personas.",
+      "zh": "大约五百人来听了演唱会。"
+     },
+     {
+      "es": "Cuenta de uno a veinte.",
+      "zh": "从一数到二十。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "序数、数量和单位"
+    },
+    "ladder": [],
+    "words": [
+     "mil millones",
+     "primero",
+     "segundo",
+     "tercero",
+     "cuarto",
+     "quinto",
+     "sexto",
+     "séptimo",
+     "octavo",
+     "noveno",
+     "décimo",
+     "último",
+     "siguiente",
+     "el número",
+     "la cantidad",
+     "el total",
+     "la mitad",
+     "el cuarto",
+     "el doble",
+     "el par",
+     "la docena",
+     "por ciento",
+     "el trozo",
+     "la rebanada"
+    ],
+    "lines": [
+     {
+      "es": "Es la primera vez que vengo a Madrid.",
+      "zh": "这是我第一次来马德里。"
+     },
+     {
+      "es": "La oficina está en la tercera planta.",
+      "zh": "办公室在三楼。"
+     },
+     {
+      "es": "¿Me pone una docena de huevos?",
+      "zh": "可以给我一打鸡蛋吗？"
+     },
+     {
+      "es": "Me he comprado un par de zapatos nuevos.",
+      "zh": "我买了一双新鞋。"
+     },
+     {
+      "es": "Los precios han subido un diez por ciento.",
+      "zh": "价格涨了百分之十。"
+     },
+     {
+      "es": "La mitad de la clase no vino.",
+      "zh": "班里一半的人没来。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "量词和测量"
+    },
+    "ladder": [],
+    "words": [
+     "la taza",
+     "el vaso",
+     "la botella",
+     "la lata",
+     "la caja",
+     "la bolsa",
+     "el paquete",
+     "el kilo",
+     "el gramo",
+     "el litro",
+     "el metro",
+     "el kilómetro",
+     "el centímetro",
+     "la milla",
+     "el tamaño",
+     "el peso",
+     "la longitud",
+     "la altura",
+     "la anchura",
+     "la distancia",
+     "la velocidad",
+     "la temperatura",
+     "el grado",
+     "muchos",
+     "mucho"
+    ],
+    "lines": [
+     {
+      "es": "¿Me das un trozo de tarta?",
+      "zh": "可以给我一块蛋糕吗？"
+     },
+     {
+      "es": "Bebo dos botellas de agua al día.",
+      "zh": "我一天喝两瓶水。"
+     },
+     {
+      "es": "Necesito un kilo de arroz.",
+      "zh": "我需要一公斤大米。"
+     },
+     {
+      "es": "La estación está a dos kilómetros.",
+      "zh": "车站在两公里外。"
+     },
+     {
+      "es": "¿Qué temperatura hace hoy?",
+      "zh": "今天气温多少？"
+     },
+     {
+      "es": "¿Cuántas personas vienen?",
+      "zh": "有多少人要来？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "多少和计算"
+    },
+    "ladder": [],
+    "words": [
+     "pocos",
+     "poco",
+     "un poco",
+     "un montón",
+     "más",
+     "menos",
+     "la mayoría",
+     "lo mínimo",
+     "suficiente",
+     "varios",
+     "entero",
+     "ninguno",
+     "único",
+     "más (suma)",
+     "menos (resta)",
+     "por (veces)",
+     "dividido por",
+     "igual a",
+     "contar",
+     "sumar",
+     "calcular",
+     "medir",
+     "pesar",
+     "una vez"
+    ],
+    "lines": [
+     {
+      "es": "¿Cuánto dinero tienes?",
+      "zh": "你有多少钱？"
+     },
+     {
+      "es": "Tengo unos pocos amigos en Shanghái.",
+      "zh": "我在上海有几个朋友。"
+     },
+     {
+      "es": "No hay tiempo suficiente.",
+      "zh": "时间不够。"
+     },
+     {
+      "es": "No me gusta ninguno de los dos.",
+      "zh": "两个我都不喜欢。"
+     },
+     {
+      "es": "Dos más tres es igual a cinco.",
+      "zh": "二加三等于五。"
+     },
+     {
+      "es": "¿Puedes medir la ventana?",
+      "zh": "你能量一下窗户吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "钱和人称代词"
+    },
+    "ladder": [],
+    "words": [
+     "dos veces",
+     "el precio",
+     "el dólar",
+     "el euro",
+     "el céntimo",
+     "el peso (moneda)",
+     "la moneda",
+     "el billete",
+     "el cambio",
+     "ello",
+     "suyo",
+     "mío",
+     "tuyo",
+     "mí mismo",
+     "alguien",
+     "nadie",
+     "algo",
+     "nada",
+     "todo",
+     "cualquier cosa",
+     "esto",
+     "eso",
+     "aquí",
+     "allí",
+     "allá"
+    ],
+    "lines": [
+     {
+      "es": "Voy al gimnasio dos veces por semana.",
+      "zh": "我每周去两次健身房。"
+     },
+     {
+      "es": "No tengo monedas.",
+      "zh": "我没有硬币。"
+     },
+     {
+      "es": "¿Esta bolsa es tuya o mía?",
+      "zh": "这个包是你的还是我的？"
+     },
+     {
+      "es": "Esta tarta la he hecho yo mismo.",
+      "zh": "这个蛋糕是我自己做的。"
+     },
+     {
+      "es": "Nadie sabe la respuesta.",
+      "zh": "没人知道答案。"
+     },
+     {
+      "es": "¿Puedo hacer algo?",
+      "zh": "有什么我能做的吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "这里那里和疑问词"
+    },
+    "ladder": [],
+    "words": [
+     "en algún lugar",
+     "en todas partes",
+     "en ninguna parte",
+     "qué",
+     "quién",
+     "dónde",
+     "cuándo",
+     "cómo",
+     "cuál",
+     "cuánto",
+     "cuántos",
+     "el",
+     "un",
+     "algunos",
+     "alguno",
+     "cada",
+     "cada uno",
+     "ambos",
+     "todo el",
+     "otro",
+     "otro más",
+     "mismo",
+     "tal",
+     "y"
+    ],
+    "lines": [
+     {
+      "es": "Pon la caja allí.",
+      "zh": "把箱子放在那边。"
+     },
+     {
+      "es": "He buscado las llaves en todas partes.",
+      "zh": "我到处找我的钥匙。"
+     },
+     {
+      "es": "¿Qué autobús va al aeropuerto?",
+      "zh": "哪路公交车去机场？"
+     },
+     {
+      "es": "Cada estudiante tiene un libro.",
+      "zh": "每个学生都有一本书。"
+     },
+     {
+      "es": "¿Me pone otro té, por favor?",
+      "zh": "可以再给我一杯茶吗？"
+     },
+     {
+      "es": "¿Té o café?",
+      "zh": "茶还是咖啡？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "连接词和介词（一）"
+    },
+    "ladder": [],
+    "words": [
+     "o",
+     "así que",
+     "si",
+     "cuando",
+     "mientras",
+     "aunque",
+     "que",
+     "como",
+     "que (conj.)",
+     "entonces",
+     "además",
+     "tampoco",
+     "no (adv.)",
+     "nunca",
+     "solo",
+     "justo",
+     "incluso",
+     "todavía",
+     "ya",
+     "aún",
+     "de nuevo",
+     "en",
+     "sobre",
+     "a",
+     "hacia"
+    ],
+    "lines": [
+     {
+      "es": "Estoy cansado, pero estoy contento.",
+      "zh": "我很累，但很开心。"
+     },
+     {
+      "es": "Si llueve, nos quedamos en casa.",
+      "zh": "如果下雨，我们就待在家里。"
+     },
+     {
+      "es": "Aunque hacía frío, salimos.",
+      "zh": "虽然很冷，我们还是出去了。"
+     },
+     {
+      "es": "Nunca he estado en Japón.",
+      "zh": "我从没去过日本。"
+     },
+     {
+      "es": "Todavía no he terminado.",
+      "zh": "我还没做完。"
+     },
+     {
+      "es": "La reunión es el lunes a las diez.",
+      "zh": "会议在星期一十点。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "介词（二）"
+    },
+    "ladder": [],
+    "words": [
+     "desde",
+     "de",
+     "con",
+     "sin",
+     "para",
+     "por",
+     "acerca de",
+     "entre",
+     "en medio de",
+     "antes de",
+     "durante",
+     "hasta",
+     "desde que",
+     "contra",
+     "a través de",
+     "al otro lado de",
+     "dentro de",
+     "fuera de",
+     "arriba",
+     "abajo",
+     "encima de",
+     "lejos de",
+     "delante de",
+     "dentro"
+    ],
+    "lines": [
+     {
+      "es": "Soy de Pekín.",
+      "zh": "我来自北京。"
+     },
+     {
+      "es": "Tomo el café sin azúcar.",
+      "zh": "我喝咖啡不加糖。"
+     },
+     {
+      "es": "La tienda está entre el banco y la cafetería.",
+      "zh": "那家店在银行和咖啡馆之间。"
+     },
+     {
+      "es": "Lávate las manos antes de comer.",
+      "zh": "吃饭前洗手。"
+     },
+     {
+      "es": "Esperé hasta medianoche.",
+      "zh": "我一直等到半夜。"
+     },
+     {
+      "es": "El gato está encima de la mesa.",
+      "zh": "猫在桌子上面。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "方位和常用小词"
+    },
+    "ladder": [],
+    "words": [
+     "fuera",
+     "alrededor de",
+     "a lo largo de",
+     "en dirección a",
+     "según",
+     "en lugar de",
+     "a causa de",
+     "ser",
+     "estar",
+     "hacer",
+     "necesitar",
+     "hay",
+     "la cosa",
+     "la manera",
+     "el lugar",
+     "la parte",
+     "el tipo",
+     "el lado",
+     "la cima",
+     "el fondo",
+     "el medio",
+     "el frente",
+     "la parte de atrás",
+     "la izquierda",
+     "la derecha"
+    ],
+    "lines": [
+     {
+      "es": "Comamos dentro. Fuera hace frío.",
+      "zh": "我们在里面吃吧，外面冷。"
+     },
+     {
+      "es": "Paseamos a lo largo del río.",
+      "zh": "我们沿着河边散步。"
+     },
+     {
+      "es": "El partido se canceló a causa de la lluvia.",
+      "zh": "比赛因为下雨取消了。"
+     },
+     {
+      "es": "Escribe tu nombre en la parte de arriba de la página.",
+      "zh": "把你的名字写在这页的上面。"
+     },
+     {
+      "es": "Me senté en el medio.",
+      "zh": "我坐在中间。"
+     },
+     {
+      "es": "El baño está a la izquierda.",
+      "zh": "洗手间在左边。"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "verbs1",
+  "color": "emerald",
+  "name": {
+   "zh": "⑯ 动词（一）"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "看、听、说和日常动作"
+    },
+    "ladder": [],
+    "words": [
+     "mirar",
+     "observar",
+     "oír",
+     "escuchar",
+     "decir",
+     "contar (decir)",
+     "preguntar",
+     "responder",
+     "vender",
+     "usar",
+     "fabricar",
+     "despertarse",
+     "levantarse",
+     "sentarse",
+     "estar de pie",
+     "caminar",
+     "correr",
+     "saltar",
+     "estudiar",
+     "vivir",
+     "lavar",
+     "limpiar"
+    ],
+    "lines": [
+     {
+      "es": "¡Mira ese edificio tan alto!",
+      "zh": "看那栋高楼！"
+     },
+     {
+      "es": "Estoy escuchando música.",
+      "zh": "我在听音乐。"
+     },
+     {
+      "es": "¿Te puedo preguntar una cosa?",
+      "zh": "我可以问你点事吗？"
+     },
+     {
+      "es": "Venden pan fresco todas las mañanas.",
+      "zh": "他们每天早上卖新鲜面包。"
+     },
+     {
+      "es": "Me levanto a las seis y media.",
+      "zh": "我六点半起床。"
+     },
+     {
+      "es": "Siéntate, por favor.",
+      "zh": "请坐。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "拿、借还和开关"
+    },
+    "ladder": [],
+    "words": [
+     "cocinar",
+     "llevar puesto",
+     "ponerse",
+     "quitarse",
+     "vestirse",
+     "ducharse",
+     "cepillar",
+     "peinar",
+     "afeitarse",
+     "sostener",
+     "tomar",
+     "poner",
+     "recibir",
+     "conseguir",
+     "traer",
+     "cargar",
+     "enviar",
+     "prestar",
+     "pedir prestado",
+     "devolver",
+     "guardar",
+     "cerrar"
+    ],
+    "lines": [
+     {
+      "es": "¿Quién cocina hoy?",
+      "zh": "今天谁做饭？"
+     },
+     {
+      "es": "Quítate los zapatos, por favor.",
+      "zh": "请把鞋脱掉。"
+     },
+     {
+      "es": "Trae el pasaporte mañana.",
+      "zh": "明天带上你的护照。"
+     },
+     {
+      "es": "¿Me prestas tu bolígrafo?",
+      "zh": "可以借我你的圆珠笔吗？"
+     },
+     {
+      "es": "Devuelve el libro la semana que viene, por favor.",
+      "zh": "请下周还书。"
+     },
+     {
+      "es": "Cierra la puerta, por favor.",
+      "zh": "请关上门。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "学、教、找和选"
+    },
+    "ladder": [],
+    "words": [
+     "encender",
+     "apagar",
+     "empujar",
+     "tirar de",
+     "presionar",
+     "cortar",
+     "romper",
+     "arreglar",
+     "construir",
+     "dibujar",
+     "pintar",
+     "cantar",
+     "bailar",
+     "aguardar",
+     "encontrarse con",
+     "llamar",
+     "invitar",
+     "enseñar",
+     "aprender",
+     "practicar",
+     "recordar",
+     "olvidar"
+    ],
+    "lines": [
+     {
+      "es": "Apaga la luz al salir.",
+      "zh": "出去时关灯。"
+     },
+     {
+      "es": "Empuja la puerta, no tires de ella.",
+      "zh": "推门，别拉。"
+     },
+     {
+      "es": "¿Me puedes arreglar la bicicleta?",
+      "zh": "你能帮我修自行车吗？"
+     },
+     {
+      "es": "A mi hija le encanta dibujar.",
+      "zh": "我女儿很喜欢画画。"
+     },
+     {
+      "es": "Ella enseña inglés en un instituto.",
+      "zh": "她在一所中学教英语。"
+     },
+     {
+      "es": "No recuerdo su nombre.",
+      "zh": "我不记得他的名字了。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "准备、解释和打招呼"
+    },
+    "ladder": [],
+    "words": [
+     "buscar",
+     "encontrar",
+     "mostrar",
+     "intentar",
+     "elegir",
+     "decidir",
+     "comenzar",
+     "parar",
+     "continuar",
+     "pedir",
+     "reservar",
+     "preparar",
+     "comprobar",
+     "explicar",
+     "presentar",
+     "saludar",
+     "agradecer",
+     "disculparse",
+     "morder",
+     "tocar",
+     "abrazar",
+     "besar"
+    ],
+    "lines": [
+     {
+      "es": "Estoy buscando mis gafas.",
+      "zh": "我在找我的眼镜。"
+     },
+     {
+      "es": "No puedo decidir cuál comprar.",
+      "zh": "我决定不了买哪个。"
+     },
+     {
+      "es": "¿Pedimos algo de comer?",
+      "zh": "我们点些吃的吧？"
+     },
+     {
+      "es": "Estoy preparando la cena.",
+      "zh": "我在准备晚饭。"
+     },
+     {
+      "es": "¿Me lo puedes explicar otra vez?",
+      "zh": "你能再解释一遍吗？"
+     },
+     {
+      "es": "Quiero disculparme por llegar tarde.",
+      "zh": "我想为迟到道歉。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "做饭和照顾"
+    },
+    "ladder": [],
+    "words": [
+     "tirar",
+     "atrapar",
+     "recoger",
+     "envolver",
+     "atar",
+     "colgar",
+     "doblar",
+     "llenar",
+     "vaciar",
+     "verter",
+     "mezclar",
+     "hervir",
+     "freír",
+     "hornear",
+     "calentar",
+     "enfriar",
+     "probar",
+     "oler",
+     "dar de comer",
+     "regar",
+     "plantar",
+     "cultivar"
+    ],
+    "lines": [
+     {
+      "es": "Recoge tus juguetes, por favor.",
+      "zh": "请把你的玩具收好。"
+     },
+     {
+      "es": "¿Puedes doblar las toallas?",
+      "zh": "你能把毛巾叠一下吗？"
+     },
+     {
+      "es": "Echa la leche en un cuenco.",
+      "zh": "把牛奶倒进碗里。"
+     },
+     {
+      "es": "Primero hierve el agua.",
+      "zh": "先把水烧开。"
+     },
+     {
+      "es": "Prueba la sopa. ¿Está salada?",
+      "zh": "尝尝汤，咸吗？"
+     },
+     {
+      "es": "No te olvides de dar de comer al gato.",
+      "zh": "别忘了喂猫。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "身体动作和家务"
+    },
+    "ladder": [],
+    "words": [
+     "criar",
+     "cuidar",
+     "ordenar",
+     "planchar",
+     "coser",
+     "cerrar con llave",
+     "llamar a la puerta",
+     "sonar",
+     "gritar",
+     "susurrar",
+     "acostarse",
+     "ponerse de pie",
+     "tomar asiento",
+     "irse a la cama",
+     "desayunar",
+     "almorzar",
+     "ir de compras",
+     "darse una ducha",
+     "cepillarse los dientes",
+     "lavarse las manos",
+     "poner la mesa",
+     "pelar"
+    ],
+    "lines": [
+     {
+      "es": "¿Quién va a cuidar de tu perro?",
+      "zh": "谁来照顾你的狗？"
+     },
+     {
+      "es": "Cierra con llave al salir.",
+      "zh": "离开时把门锁上。"
+     },
+     {
+      "es": "No grites. El bebé está durmiendo.",
+      "zh": "别喊，宝宝在睡觉。"
+     },
+     {
+      "es": "Acuéstate y descansa.",
+      "zh": "躺下休息一下。"
+     },
+     {
+      "es": "Pon la mesa, por favor.",
+      "zh": "请摆好餐具。"
+     },
+     {
+      "es": "Pela las patatas.",
+      "zh": "把土豆削皮。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "手势和移动"
+    },
+    "ladder": [],
+    "words": [
+     "picar",
+     "remover",
+     "servir",
+     "tragar",
+     "masticar",
+     "lamer",
+     "bostezar",
+     "roncar",
+     "soñar con",
+     "mirar fijamente",
+     "señalar",
+     "saludar con la mano",
+     "asentir",
+     "aplaudir",
+     "dar una patada",
+     "golpear",
+     "apretar",
+     "rascar",
+     "frotar",
+     "regresar",
+     "llegar",
+     "irse"
+    ],
+    "lines": [
+     {
+      "es": "Pica la cebolla muy fina.",
+      "zh": "把洋葱切得很碎。"
+     },
+     {
+      "es": "Mastica bien la comida.",
+      "zh": "好好嚼碎食物。"
+     },
+     {
+      "es": "Mi marido ronca mucho.",
+      "zh": "我丈夫打鼾很厉害。"
+     },
+     {
+      "es": "Ella se despidió saludando con la mano.",
+      "zh": "她挥手道别。"
+     },
+     {
+      "es": "Al final todos aplaudieron.",
+      "zh": "最后大家都鼓掌了。"
+     },
+     {
+      "es": "¿A qué hora llega el tren?",
+      "zh": "火车几点到？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "出行和移动"
+    },
+    "ladder": [],
+    "words": [
+     "salir",
+     "entrar",
+     "subir",
+     "bajar",
+     "pasar",
+     "cruzar",
+     "girar",
+     "seguir",
+     "mover",
+     "mudarse",
+     "quedarse",
+     "permanecer",
+     "viajar",
+     "conducir",
+     "montar",
+     "volar",
+     "navegar",
+     "subirse a",
+     "bajarse de",
+     "hacer transbordo",
+     "escalar",
+     "caer"
+    ],
+    "lines": [
+     {
+      "es": "¿A qué hora sale el tren?",
+      "zh": "火车几点出发？"
+     },
+     {
+      "es": "Gira a la izquierda en la segunda calle.",
+      "zh": "在第二条街左转。"
+     },
+     {
+      "es": "Sígueme, por favor.",
+      "zh": "请跟我来。"
+     },
+     {
+      "es": "Nos quedamos en un hotel cerca de la playa.",
+      "zh": "我们住在海边附近的一家酒店。"
+     },
+     {
+      "es": "Bájate en la próxima parada.",
+      "zh": "在下一站下车。"
+     },
+     {
+      "es": "Tienes que hacer transbordo en Sol.",
+      "zh": "你得在太阳门站换乘。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "变化和发生"
+    },
+    "ladder": [],
+    "words": [
+     "dejar caer",
+     "resbalar",
+     "escapar",
+     "perseguir",
+     "apresurarse",
+     "perderse",
+     "acercarse",
+     "alejarse",
+     "reunir",
+     "separar",
+     "cambiar",
+     "convertirse en",
+     "aumentar",
+     "disminuir",
+     "crecer",
+     "encoger",
+     "aparecer",
+     "desaparecer",
+     "nacer",
+     "morir",
+     "ocurrir",
+     "existir"
+    ],
+    "lines": [
+     {
+      "es": "Ten cuidado de no resbalar.",
+      "zh": "小心别滑倒。"
+     },
+     {
+      "es": "Nos perdimos en el casco antiguo.",
+      "zh": "我们在老城区迷路了。"
+     },
+     {
+      "es": "Mis planes han cambiado.",
+      "zh": "我的计划变了。"
+     },
+     {
+      "es": "Ella quiere convertirse en médica.",
+      "zh": "她想成为医生。"
+     },
+     {
+      "es": "Este año los precios han aumentado.",
+      "zh": "今年价格上涨了。"
+     },
+     {
+      "es": "¿Qué ha ocurrido?",
+      "zh": "发生了什么事？"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "verbs2",
+  "color": "rose",
+  "name": {
+   "zh": "⑰ 动词（二）"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "东西的变化"
+    },
+    "ladder": [],
+    "words": [
+     "perdurar",
+     "acabar",
+     "perder",
+     "ganar",
+     "perder (el tren)",
+     "alcanzar",
+     "levantar",
+     "descender",
+     "subir (precios)",
+     "agitar",
+     "dar vueltas",
+     "rodar",
+     "fluir",
+     "flotar",
+     "hundirse",
+     "quemar",
+     "derretir",
+     "congelar",
+     "secar",
+     "mojarse",
+     "ensuciarse",
+     "derramar"
+    ],
+    "lines": [
+     {
+      "es": "Hemos ganado el partido.",
+      "zh": "我们赢了比赛。"
+     },
+     {
+      "es": "He perdido el último tren.",
+      "zh": "我错过了末班车。"
+     },
+     {
+      "es": "Agita la botella antes de abrirla.",
+      "zh": "打开前摇一摇瓶子。"
+     },
+     {
+      "es": "El hielo se está derritiendo.",
+      "zh": "冰在融化。"
+     },
+     {
+      "es": "Se me ha mojado la ropa con la lluvia.",
+      "zh": "我的衣服被雨淋湿了。"
+     },
+     {
+      "es": "He derramado café en la camisa.",
+      "zh": "我把咖啡洒在衬衫上了。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "天气、修理和属于"
+    },
+    "ladder": [],
+    "words": [
+     "rasgar",
+     "doblarse",
+     "estirar",
+     "extender",
+     "cubrir",
+     "esconder",
+     "brillar",
+     "llover",
+     "nevar",
+     "soplar",
+     "mejorar",
+     "empeorar",
+     "reparar",
+     "destruir",
+     "dañar",
+     "fallar",
+     "tener éxito",
+     "caber",
+     "combinar",
+     "diferenciarse",
+     "parecerse a",
+     "pertenecer"
+    ],
+    "lines": [
+     {
+      "es": "Cubre la olla con una tapa.",
+      "zh": "用盖子盖住锅。"
+     },
+     {
+      "es": "Mañana va a llover.",
+      "zh": "明天会下雨。"
+     },
+     {
+      "es": "Mi español está mejorando poco a poco.",
+      "zh": "我的西语在慢慢进步。"
+     },
+     {
+      "es": "El tiempo está empeorando.",
+      "zh": "天气越来越糟了。"
+     },
+     {
+      "es": "Esta maleta no cabe en el maletero.",
+      "zh": "这个箱子放不进后备箱。"
+     },
+     {
+      "es": "¿A quién pertenece este paraguas?",
+      "zh": "这把伞是谁的？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "花时间、取决于和分享"
+    },
+    "ladder": [],
+    "words": [
+     "contener",
+     "incluir",
+     "faltar",
+     "bastar",
+     "sobrar",
+     "costar",
+     "tardar",
+     "depender",
+     "parecer",
+     "sonar a",
+     "transformarse",
+     "desarrollar",
+     "avanzar",
+     "retroceder",
+     "detenerse",
+     "aparcar",
+     "entregar",
+     "coleccionar",
+     "cargar (el coche)",
+     "descargar (el coche)",
+     "unir",
+     "pegar"
+    ],
+    "lines": [
+     {
+      "es": "¿El precio incluye el desayuno?",
+      "zh": "价格包括早餐吗？"
+     },
+     {
+      "es": "¿Cuánto cuesta arreglarlo?",
+      "zh": "修一下要多少钱？"
+     },
+     {
+      "es": "Se tarda una hora en llegar.",
+      "zh": "去那里要一个小时。"
+     },
+     {
+      "es": "Depende del tiempo.",
+      "zh": "这要看天气。"
+     },
+     {
+      "es": "Pareces cansado hoy.",
+      "zh": "你今天看起来很累。"
+     },
+     {
+      "es": "Entregan las pizzas a domicilio hasta medianoche.",
+      "zh": "他们送披萨上门，一直送到半夜。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "花钱、相信和想象"
+    },
+    "ladder": [],
+    "words": [
+     "quitar",
+     "reemplazar",
+     "intercambiar",
+     "compartir",
+     "dividir",
+     "ahorrar",
+     "malgastar",
+     "gastar",
+     "ganar dinero",
+     "adeudar",
+     "alquilar",
+     "poseer",
+     "pensar",
+     "creer",
+     "saber",
+     "conocer",
+     "comprender",
+     "darse cuenta",
+     "notar",
+     "imaginar",
+     "adivinar",
+     "dudar"
+    ],
+    "lines": [
+     {
+      "es": "Vamos a compartir los gastos.",
+      "zh": "我们分摊费用吧。"
+     },
+     {
+      "es": "No malgastes el agua.",
+      "zh": "别浪费水。"
+     },
+     {
+      "es": "Gasto demasiado dinero en ropa.",
+      "zh": "我在衣服上花太多钱了。"
+     },
+     {
+      "es": "Te creo.",
+      "zh": "我相信你。"
+     },
+     {
+      "es": "Acabo de darme cuenta de que me he olvidado las llaves.",
+      "zh": "我刚意识到我忘带钥匙了。"
+     },
+     {
+      "es": "¡Adivina qué ha pasado hoy!",
+      "zh": "猜猜今天发生了什么！"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "喜欢、同意和信任"
+    },
+    "ladder": [],
+    "words": [
+     "suponer",
+     "esperar que",
+     "tener esperanza",
+     "desear",
+     "soñar",
+     "planear",
+     "tener la intención",
+     "preferir",
+     "comparar",
+     "juzgar",
+     "estar de acuerdo",
+     "no estar de acuerdo",
+     "aceptar",
+     "rechazar",
+     "permitir",
+     "prohibir",
+     "prometer",
+     "jurar",
+     "mentir",
+     "engañar",
+     "confiar",
+     "respetar"
+    ],
+    "lines": [
+     {
+      "es": "Espero que vuelvas pronto.",
+      "zh": "希望你早点回来。"
+     },
+     {
+      "es": "Prefiero el té al café.",
+      "zh": "比起咖啡我更喜欢茶。"
+     },
+     {
+      "es": "Estoy de acuerdo contigo.",
+      "zh": "我同意你的看法。"
+     },
+     {
+      "es": "Rechazó mi ayuda.",
+      "zh": "他拒绝了我的帮助。"
+     },
+     {
+      "es": "Te prometo que te llamaré.",
+      "zh": "我保证会给你打电话。"
+     },
+     {
+      "es": "Confío en mis amigos.",
+      "zh": "我信任我的朋友。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "说话、讨论和建议"
+    },
+    "ladder": [],
+    "words": [
+     "admirar",
+     "perdonar",
+     "culpar",
+     "elogiar",
+     "regañar",
+     "quejarse",
+     "discutir",
+     "pelear",
+     "conversar",
+     "charlar",
+     "debatir",
+     "sugerir",
+     "recomendar",
+     "aconsejar",
+     "advertir",
+     "hacer recordar",
+     "informar",
+     "anunciar",
+     "reportar",
+     "describir",
+     "mencionar",
+     "repetir"
+    ],
+    "lines": [
+     {
+      "es": "Perdóname, por favor.",
+      "zh": "请原谅我。"
+     },
+     {
+      "es": "Siempre se queja de su trabajo.",
+      "zh": "他总是抱怨他的工作。"
+     },
+     {
+      "es": "Lo discutimos mañana.",
+      "zh": "我们明天再讨论吧。"
+     },
+     {
+      "es": "Te recomiendo este restaurante.",
+      "zh": "我向你推荐这家餐厅。"
+     },
+     {
+      "es": "Recuérdame que tengo que comprar leche.",
+      "zh": "提醒我要买牛奶。"
+     },
+     {
+      "es": "¿Puede repetirlo, por favor?",
+      "zh": "您能再说一遍吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "沟通、支持和参加"
+    },
+    "ladder": [],
+    "words": [
+     "traducir",
+     "pronunciar",
+     "deletrear",
+     "significar",
+     "expresar",
+     "comunicar",
+     "contactar",
+     "contestar",
+     "solicitar",
+     "exigir",
+     "ofrecer",
+     "proponer",
+     "convencer",
+     "animar",
+     "apoyar",
+     "cooperar",
+     "competir",
+     "asistir",
+     "participar",
+     "organizar",
+     "gestionar",
+     "dirigir"
+    ],
+    "lines": [
+     {
+      "es": "¿Cómo se deletrea tu nombre?",
+      "zh": "你的名字怎么拼？"
+     },
+     {
+      "es": "¿Qué significa esta palabra?",
+      "zh": "这个词是什么意思？"
+     },
+     {
+      "es": "Contesta lo antes posible, por favor.",
+      "zh": "请尽快回复。"
+     },
+     {
+      "es": "Mis padres siempre me apoyan.",
+      "zh": "我父母总是支持我。"
+     },
+     {
+      "es": "Mañana asistiré a la reunión.",
+      "zh": "我明天会参加会议。"
+     },
+     {
+      "es": "Ella organizó una fiesta para su cumpleaños.",
+      "zh": "她为他的生日组织了一个聚会。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "创造、努力和享受"
+    },
+    "ladder": [],
+    "words": [
+     "obedecer",
+     "resolver",
+     "descubrir",
+     "inventar",
+     "crear",
+     "diseñar",
+     "investigar",
+     "analizar",
+     "poner a prueba",
+     "probar (demostrar)",
+     "confirmar",
+     "corregir",
+     "equivocarse",
+     "lograr",
+     "rendirse",
+     "esforzarse",
+     "desafiar",
+     "conseguir (un objetivo)",
+     "experimentar",
+     "disfrutar",
+     "sufrir",
+     "soportar"
+    ],
+    "lines": [
+     {
+      "es": "Resolvimos el problema juntos.",
+      "zh": "我们一起解决了这个问题。"
+     },
+     {
+      "es": "¿Quién inventó el teléfono?",
+      "zh": "电话是谁发明的？"
+     },
+     {
+      "es": "No te preocupes por equivocarte.",
+      "zh": "别担心犯错。"
+     },
+     {
+      "es": "¡No te rindas!",
+      "zh": "别放弃！"
+     },
+     {
+      "es": "Si te esfuerzas, lo vas a lograr.",
+      "zh": "只要努力你就会成功。"
+     },
+     {
+      "es": "¿Disfrutaste de la fiesta?",
+      "zh": "你在聚会上玩得开心吗？"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "想念、关心和庆祝"
+    },
+    "ladder": [],
+    "words": [
+     "arrepentirse",
+     "echar de menos",
+     "importar",
+     "molestar",
+     "incomodar",
+     "sorprender",
+     "asustar",
+     "divertir",
+     "acostumbrarse",
+     "prestar atención",
+     "concentrarse",
+     "ignorar",
+     "fingir",
+     "comportarse",
+     "tratar",
+     "proteger",
+     "defender",
+     "atacar",
+     "castigar",
+     "votar",
+     "rezar",
+     "celebrar"
+    ],
+    "lines": [
+     {
+      "es": "Me arrepiento de no haber estudiado más.",
+      "zh": "我后悔没更努力学习。"
+     },
+     {
+      "es": "Echo de menos a mi familia.",
+      "zh": "我想念我的家人。"
+     },
+     {
+      "es": "¿Te molesta si abro la ventana?",
+      "zh": "你介意我开窗吗？"
+     },
+     {
+      "es": "Me estoy acostumbrando a la comida de aquí.",
+      "zh": "我渐渐习惯了这里的饭菜。"
+     },
+     {
+      "es": "Prestad atención, por favor.",
+      "zh": "请大家注意听。"
+     },
+     {
+      "es": "¡Vamos a celebrar tu cumpleaños!",
+      "zh": "我们来庆祝你的生日吧！"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "key": "adj",
+  "color": "amber",
+  "name": {
+   "zh": "⑱ 形容词和副词"
+  },
+  "squares": [
+   {
+    "title": {
+     "zh": "高低、快慢和味道"
+    },
+    "ladder": [],
+    "words": [
+     "elevado",
+     "ancho",
+     "estrecho",
+     "grueso",
+     "fino",
+     "ligero",
+     "usado",
+     "lento",
+     "cercano",
+     "lejano",
+     "caliente",
+     "templado",
+     "fresco",
+     "brillante",
+     "oscuro",
+     "ruidoso",
+     "silencioso",
+     "sucio",
+     "bonito",
+     "lindo",
+     "rico",
+     "dulce",
+     "picante",
+     "amargo",
+     "agrio",
+     "salado",
+     "duro",
+     "blando",
+     "redondo",
+     "cuadrado"
+    ],
+    "lines": [
+     {
+      "es": "Esta calle es muy estrecha.",
+      "zh": "这条街很窄。"
+     },
+     {
+      "es": "Vas demasiado lento.",
+      "zh": "你走得太慢了。"
+     },
+     {
+      "es": "Hay mucho ruido. Esta calle es muy ruidosa.",
+      "zh": "太吵了，这条街很吵闹。"
+     },
+     {
+      "es": "¡Qué perro tan bonito!",
+      "zh": "好可爱的狗！"
+     },
+     {
+      "es": "Este limón está muy agrio.",
+      "zh": "这个柠檬很酸。"
+     },
+     {
+      "es": "Este colchón es demasiado duro.",
+      "zh": "这个床垫太硬了。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "难易、重要和危险"
+    },
+    "ladder": [],
+    "words": [
+     "plano",
+     "profundo",
+     "poco profundo",
+     "vacío",
+     "seco",
+     "mojado",
+     "afilado",
+     "liso",
+     "áspero",
+     "difícil",
+     "fácil",
+     "sencillo",
+     "complicado",
+     "conveniente",
+     "libre",
+     "importante",
+     "necesario",
+     "posible",
+     "imposible",
+     "peligroso",
+     "seguro",
+     "correcto",
+     "equivocado",
+     "verdadero",
+     "falso",
+     "extraño",
+     "normal",
+     "especial",
+     "famoso",
+     "popular",
+     "amable"
+    ],
+    "lines": [
+     {
+      "es": "El vaso está vacío.",
+      "zh": "杯子空了。"
+     },
+     {
+      "es": "Esta pregunta es fácil.",
+      "zh": "这道题很简单。"
+     },
+     {
+      "es": "Es importante dormir bien.",
+      "zh": "睡好很重要。"
+     },
+     {
+      "es": "Es peligroso nadar aquí.",
+      "zh": "在这里游泳很危险。"
+     },
+     {
+      "es": "Esa respuesta es falsa.",
+      "zh": "那个答案是错的。"
+     },
+     {
+      "es": "Sé amable con los clientes.",
+      "zh": "对顾客要友善。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "性格和评价"
+    },
+    "ladder": [],
+    "words": [
+     "educado",
+     "grosero",
+     "serio",
+     "honesto",
+     "gracioso",
+     "interesante",
+     "inteligente",
+     "tonto",
+     "perezoso",
+     "trabajador (adj.)",
+     "valiente",
+     "tímido",
+     "estricto",
+     "suave",
+     "paciente",
+     "cuidadoso",
+     "rico (dinero)",
+     "pobre",
+     "gratis",
+     "maravilloso",
+     "terrible",
+     "excelente",
+     "perfecto",
+     "corriente",
+     "moderno",
+     "tradicional",
+     "antiguo",
+     "fresco (comida)",
+     "podrido",
+     "crudo"
+    ],
+    "lines": [
+     {
+      "es": "Él es muy honesto.",
+      "zh": "他很诚实。"
+     },
+     {
+      "es": "Este libro es muy interesante.",
+      "zh": "这本书真有意思。"
+     },
+     {
+      "es": "No seas tímido. ¡Pasa!",
+      "zh": "别害羞，进来吧！"
+     },
+     {
+      "es": "Mi profesora es estricta pero paciente.",
+      "zh": "我的老师很严格，但很有耐心。"
+     },
+     {
+      "es": "La comida estaba excelente.",
+      "zh": "饭菜非常棒。"
+     },
+     {
+      "es": "La entrada es gratis.",
+      "zh": "入场免费。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "真假、相同不同和状态"
+    },
+    "ladder": [],
+    "words": [
+     "maduro",
+     "vivo",
+     "muerto",
+     "real",
+     "falso (imitación)",
+     "público",
+     "privado",
+     "principal",
+     "diferente",
+     "parecido",
+     "igual",
+     "opuesto",
+     "diversos",
+     "común",
+     "raro",
+     "general",
+     "específico",
+     "claro (adj.)",
+     "evidente",
+     "cierto",
+     "listo",
+     "disponible",
+     "útil",
+     "inútil",
+     "afortunado",
+     "justo (adj.)",
+     "apretado",
+     "suelto",
+     "abarrotado",
+     "ordenado"
+    ],
+    "lines": [
+     {
+      "es": "¿Estos plátanos están maduros?",
+      "zh": "这些香蕉熟了吗？"
+     },
+     {
+      "es": "Esto es piel de verdad, no es falsa.",
+      "zh": "这是真皮，不是假的。"
+     },
+     {
+      "es": "Tenemos opiniones diferentes.",
+      "zh": "我们意见不同。"
+     },
+     {
+      "es": "¿Está disponible este asiento?",
+      "zh": "这个座位有人吗？"
+     },
+     {
+      "es": "¡Qué afortunado eres!",
+      "zh": "你真幸运！"
+     },
+     {
+      "es": "El tren iba abarrotado.",
+      "zh": "火车非常挤。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "大小、好奇和性格"
+    },
+    "ladder": [],
+    "words": [
+     "desordenado",
+     "a la moda",
+     "nacional",
+     "internacional",
+     "local",
+     "extranjero (adj.)",
+     "enorme",
+     "diminuto",
+     "gigante",
+     "de tamaño medio",
+     "doble",
+     "extra grande",
+     "completo (entero)",
+     "roto",
+     "perdido",
+     "desaparecido",
+     "oculto",
+     "visible",
+     "callado",
+     "dormido",
+     "embarazada",
+     "desnudo",
+     "ciego",
+     "sordo",
+     "curioso",
+     "generoso",
+     "egoísta",
+     "terco",
+     "alegre",
+     "gruñón",
+     "sensible"
+    ],
+    "lines": [
+     {
+      "es": "Mi habitación siempre está desordenada.",
+      "zh": "我的房间总是很乱。"
+     },
+     {
+      "es": "Prueba la comida local.",
+      "zh": "尝尝当地的食物。"
+     },
+     {
+      "es": "Viven en una casa enorme.",
+      "zh": "他们住在一栋很大的房子里。"
+     },
+     {
+      "es": "La pantalla de mi móvil está rota.",
+      "zh": "我的手机屏幕坏了。"
+     },
+     {
+      "es": "Los niños son curiosos por naturaleza.",
+      "zh": "孩子天生好奇。"
+     },
+     {
+      "es": "Ella siempre está alegre.",
+      "zh": "她总是很开朗。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "负责、紧急和程度"
+    },
+    "ladder": [],
+    "words": [
+     "responsable",
+     "independiente",
+     "creativo",
+     "talentoso",
+     "profesional",
+     "oficial",
+     "legal",
+     "ilegal",
+     "culpable",
+     "inocente",
+     "apremiante",
+     "temporal",
+     "permanente",
+     "reciente",
+     "anterior",
+     "posterior",
+     "definitivo",
+     "bastante",
+     "realmente",
+     "tanto",
+     "casi",
+     "por poco",
+     "aproximadamente",
+     "exactamente",
+     "al menos",
+     "como máximo",
+     "especialmente",
+     "principalmente",
+     "generalmente",
+     "probablemente"
+    ],
+    "lines": [
+     {
+      "es": "Él es responsable del proyecto.",
+      "zh": "他负责这个项目。"
+     },
+     {
+      "es": "Es solo un trabajo temporal.",
+      "zh": "这只是一份临时工作。"
+     },
+     {
+      "es": "Ya casi estoy listo.",
+      "zh": "我快准备好了。"
+     },
+     {
+      "es": "Como fruta todos los días, especialmente manzanas.",
+      "zh": "我每天吃水果，尤其是苹果。"
+     },
+     {
+      "es": "Probablemente llueva más tarde.",
+      "zh": "待会儿大概会下雨。"
+     },
+     {
+      "es": "Llegamos exactamente a las ocho.",
+      "zh": "我们正好八点到。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "肯定、顺序和方式"
+    },
+    "ladder": [],
+    "words": [
+     "tal vez",
+     "ciertamente",
+     "sin duda",
+     "absolutamente",
+     "en realidad",
+     "de hecho",
+     "por ejemplo",
+     "en primer lugar",
+     "en segundo lugar",
+     "al fin",
+     "al final",
+     "al principio",
+     "rápidamente",
+     "lentamente",
+     "con cuidado",
+     "fácilmente",
+     "mal",
+     "mejor",
+     "peor",
+     "lo mejor",
+     "lo peor",
+     "conjuntamente",
+     "por separado",
+     "solo (adv.)",
+     "directamente",
+     "recto",
+     "claramente",
+     "simplemente",
+     "naturalmente",
+     "libremente"
+    ],
+    "lines": [
+     {
+      "es": "Sin duda iré a tu fiesta.",
+      "zh": "我一定会去参加你的聚会。"
+     },
+     {
+      "es": "En realidad, vivo cerca de aquí.",
+      "zh": "其实我就住在这附近。"
+     },
+     {
+      "es": "En primer lugar, gracias por venir.",
+      "zh": "首先，谢谢你们的到来。"
+     },
+     {
+      "es": "Al final, cogimos un taxi.",
+      "zh": "最后，我们坐了出租车。"
+     },
+     {
+      "es": "Conduce con cuidado.",
+      "zh": "开车小心。"
+     },
+     {
+      "es": "Habla claramente, por favor.",
+      "zh": "请说清楚。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "否定、偶然和连接"
+    },
+    "ladder": [],
+    "words": [
+     "completamente",
+     "en parte",
+     "apenas",
+     "en absoluto",
+     "todavía no",
+     "ya no",
+     "nunca más",
+     "como siempre",
+     "a propósito",
+     "por casualidad",
+     "por cierto",
+     "de todos modos",
+     "sin embargo",
+     "por lo tanto",
+     "además de eso",
+     "aparte",
+     "si no",
+     "en cambio",
+     "por otro lado",
+     "es decir",
+     "en resumen",
+     "aunque sea",
+     "en cuanto",
+     "siempre que",
+     "por si acaso",
+     "para que",
+     "a menos que",
+     "si (duda)",
+     "cuando sea",
+     "donde sea",
+     "lo que sea"
+    ],
+    "lines": [
+     {
+      "es": "Apenas te oigo.",
+      "zh": "我几乎听不见你说话。"
+     },
+     {
+      "es": "Ya no vive aquí.",
+      "zh": "他已经不住这里了。"
+     },
+     {
+      "es": "Perdona, no lo hice a propósito.",
+      "zh": "对不起，我不是故意的。"
+     },
+     {
+      "es": "Por cierto, ¿has llamado a tu madre?",
+      "zh": "顺便问一下，你给你妈妈打电话了吗？"
+     },
+     {
+      "es": "Sin embargo, sigue siendo una buena idea.",
+      "zh": "不过，这还是个好主意。"
+     },
+     {
+      "es": "Llámame en cuanto llegues.",
+      "zh": "你一到就给我打电话。"
+     }
+    ]
+   },
+   {
+    "title": {
+     "zh": "态度、幸运和地点"
+    },
+    "ladder": [],
+    "words": [
+     "quien sea",
+     "de alguna manera",
+     "algún día",
+     "una vez más",
+     "paso a paso",
+     "más o menos",
+     "regular",
+     "por suerte",
+     "por desgracia",
+     "sinceramente",
+     "en serio",
+     "personalmente",
+     "por lo general",
+     "originalmente",
+     "básicamente",
+     "obviamente",
+     "al parecer",
+     "efectivamente",
+     "en el extranjero",
+     "en el piso de arriba",
+     "en el piso de abajo",
+     "adelante (adv.)",
+     "hacia atrás",
+     "hacia adelante",
+     "a un lado",
+     "en el centro",
+     "a pie",
+     "de memoria",
+     "en voz alta",
+     "en voz baja"
+    ],
+    "lines": [
+     {
+      "es": "Mi español mejora paso a paso.",
+      "zh": "我的西语在一步步进步。"
+     },
+     {
+      "es": "Por suerte, nadie se hizo daño.",
+      "zh": "幸好没人受伤。"
+     },
+     {
+      "es": "Por desgracia, la tienda estaba cerrada.",
+      "zh": "不巧，那家店关门了。"
+     },
+     {
+      "es": "Sinceramente, no me gustó la película.",
+      "zh": "说实话，我不喜欢那部电影。"
+     },
+     {
+      "es": "Quiero estudiar en el extranjero.",
+      "zh": "我想出国留学。"
+     },
+     {
+      "es": "Voy al trabajo a pie.",
+      "zh": "我走路上班。"
+     }
+    ]
+   }
+  ]
  }
 ];
