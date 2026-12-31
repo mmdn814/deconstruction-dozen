@@ -12,6 +12,8 @@ import { PT_HIDDEN } from '../src/data/boards/ptZhHidden.js';
 import { PT_PART2_CHAPTERS } from '../src/data/boards/ptZhThemes.js';
 import { DE_HIDDEN } from '../src/data/boards/deZhHidden.js';
 import { DE_PART2_CHAPTERS } from '../src/data/boards/deZhThemes.js';
+import { conjTable as deConjTable } from '../src/lib/deConjugate.js';
+import { caseTable } from '../src/lib/deCase.js';
 import { skeletonSlug } from '../src/lib/skeletonAudio.js';
 
 const rows = [];
@@ -43,4 +45,9 @@ Object.values(DE_HIDDEN)
   .filter((c) => c.type === 'dialog')
   .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/de/${c.id}_${i}.mp3`, who: l.who, say: l.ja, lang: 'de' })));
 DE_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/de/${skeletonSlug(l.de)}.mp3`, who: 'me', say: l.de, lang: 'de' }))));
+// 德语动词格的变位表、名词格的格变化表
+DE_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => {
+  if (sq.conj) deConjTable(sq.words)?.rows.forEach((r) => rows.push({ path: `lines/de/${skeletonSlug(r.say)}.mp3`, who: 'me', say: r.say, lang: 'de' }));
+  if (sq.caseNouns?.length >= 4) caseTable(sq.caseNouns)?.rows.forEach((r) => rows.push({ path: `lines/de/${skeletonSlug(r.say)}.mp3`, who: 'me', say: r.say, lang: 'de' }));
+}));
 console.log(JSON.stringify(rows, null, 1));

@@ -1,5 +1,6 @@
 // 飞行棋棋盘：进度、出题、判分。题目全部自动判分，不需要 AI。
 import { CONJUGATORS } from './conjugators.js';
+import { CASES, decline, distractors, parseNoun } from './deCase.js';
 import { KANA_AUDIO_MAP, getWordAudioUrl, resolveAudioUrl } from './core.js';
 import { parseWordFile, WORD_THEMES } from '../data/wordThemes.js';
 import { kanaToRomaji } from './readingAid.js';
@@ -441,6 +442,7 @@ const tenseQs = (sq, native, obj, n, rng, lang = 'en') => {
 // ---------- 一般课（第 1 格、寒暄、单词、代词、自我介绍）：按目标出题 ----------
 const lessonObjQs = (board, index, obj, n, native, rng) => {
   const sq = board.squares[index];
+  if (obj === 'case') return caseQs(board.squares[index].caseNouns || [], lessonWords(board, index, native), n, rng);
   if (obj === 'conj') return conjQs(CONJUGATORS[board.lang], lessonWords(board, index, native).filter((w) => CONJUGATORS[board.lang].canConjugate(w.word)), n, rng);
   if (sq.type === 'sentences' && ((sq.ladder || []).includes(obj) || obj === 'lines')) return ladderObjQs(board, index, obj, n, native, rng);
   const group = lessonWords(board, index, native).filter((w) => w.obj === obj);
@@ -450,6 +452,24 @@ const lessonObjQs = (board, index, obj, n, native, rng) => {
     .map((q) => conceptQ(q, native, rng, board.lang));
 };
 const isLesson = (sq) => !!sq.objectives && sq.type !== 'skeleton';
+
+// ---------- 德语名词格变化题：给名词和格，选出带冠词的正确形式（第三、四格多出一些） ----------
+const CASE_ORDER = [2, 1, 3, 2, 1, 0];
+const caseQs = (nouns, words, n, rng) =>
+  shuffle(nouns, rng)
+    .slice(0, n)
+    .map((w, k) => {
+      let c = CASE_ORDER[(k + Math.floor(rng() * CASE_ORDER.length)) % CASE_ORDER.length];
+      let definite = k % 3 !== 2;
+      // 第一格带定冠词就是题目里的词本身，太简单：改成不定冠词；阴性名词第四格也一样，改考第三格
+      if (c === 0) definite = false;
+      if (definite && c === 1 && parseNoun(w)?.g === 'f') c = 2;
+      const right = decline(w, c, definite);
+      const opts = shuffle([right, ...shuffle(distractors(w, c, definite), rng).slice(0, 3)], rng);
+      const noun = String(w).replace(/\s*\(.*?\)/g, '');
+      const gloss = words.find((x) => x.word === w)?.gloss || '';
+      return { kind: 'case', obj: 'case', show: noun, prompt: `「${noun}」${gloss ? `（${gloss}）` : ''}用${CASES[c].name}（${CASES[c].hint}），${definite ? '带定冠词' : '带不定冠词'}怎么说？`, options: opts, answer: opts.indexOf(right) };
+    });
 
 // ---------- 西语动词变位题：给原形和人称，选出现在时 / 过去时的正确形式 ----------
 const conjQs = ({ conjugate, PERSONS, TENSES }, verbs, n, rng) =>

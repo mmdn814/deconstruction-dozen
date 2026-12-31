@@ -1,5 +1,5 @@
 // 德语飞行棋（中文母语版）第二部分：主题扩词。每个大关 9 个主题格 + 1 个单词检查站，主题和西语、葡语中文版一样（德语词表和英语词表一一对应）。
-// 每格：德语词表按主题顺序分的一段（去掉前面教过的）+ 6 个生活句子（德国德语 + 中文意思）+ 相关的阶梯课。
+// 每格：德语词表按主题顺序分的一段（去掉前面教过的）+ 6 个生活句子（德国德语 + 中文意思）+ 相关的阶梯课；动词格有变位（conj），名词格有可以练格变化的名词（caseNouns）。
 export const DE_PART2_CHAPTERS = [
  {
   "key": "eat",
@@ -65,6 +65,31 @@ export const DE_PART2_CHAPTERS = [
       "de": "Schneide die Zwiebel, die Karotte und die Kartoffel.",
       "zh": "把洋葱、胡萝卜和土豆切好。"
      }
+    ],
+    "caseNouns": [
+     "das Getränk",
+     "die Mahlzeit",
+     "das Frühstück",
+     "das Mittagessen",
+     "der Snack",
+     "die Pasta",
+     "das Rindfleisch",
+     "das Schweinefleisch",
+     "das Hähnchen",
+     "das Lammfleisch",
+     "die Garnele",
+     "die Krabbe",
+     "der Schinken",
+     "die Wurst",
+     "der Speck",
+     "das Gemüse",
+     "das Obst",
+     "die Kartoffel",
+     "die Tomate",
+     "die Zwiebel",
+     "der Knoblauch",
+     "die Karotte",
+     "die Gurke"
     ]
    },
    {
@@ -124,6 +149,33 @@ export const DE_PART2_CHAPTERS = [
       "de": "Im Sommer gibt es frische Erdbeeren vom Markt.",
       "zh": "夏天市场上有新鲜草莓。"
      }
+    ],
+    "caseNouns": [
+     "der Salat (Kopfsalat)",
+     "der Kohl",
+     "der Spinat",
+     "die Paprika",
+     "die Chili",
+     "der Mais",
+     "die Bohne",
+     "die Erbse",
+     "der Pilz",
+     "der Kürbis",
+     "die Aubergine",
+     "die Traube",
+     "die Erdbeere",
+     "die Zitrone",
+     "der Pfirsich",
+     "die Birne",
+     "die Wassermelone",
+     "die Melone",
+     "die Ananas",
+     "die Mango",
+     "die Kirsche",
+     "die Avocado",
+     "die Kokosnuss",
+     "die Nuss",
+     "der Käse"
     ]
    },
    {
@@ -184,6 +236,34 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sollen wir heute Abend eine Pizza bestellen?",
       "zh": "今晚点个披萨吧？"
      }
+    ],
+    "caseNouns": [
+     "die Butter",
+     "der Joghurt",
+     "die Sahne",
+     "der Saft",
+     "die Limonade (Brause)",
+     "das Bier",
+     "der Alkohol",
+     "das Eis (gefroren)",
+     "der Zucker",
+     "das Salz",
+     "der Pfeffer",
+     "das Öl",
+     "der Essig",
+     "die Soße",
+     "die Sojasoße",
+     "der Honig",
+     "die Marmelade",
+     "das Mehl",
+     "das Gewürz",
+     "die Suppe",
+     "der Salat",
+     "das Sandwich",
+     "der Hamburger",
+     "die Pizza",
+     "das Steak",
+     "das Brathähnchen"
     ]
    },
    {
@@ -243,6 +323,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Zum Frühstück esse ich meistens Müsli.",
       "zh": "我早饭一般吃麦片。"
      }
+    ],
+    "caseNouns": [
+     "das Omelett",
+     "der Eintopf",
+     "die Maultasche",
+     "der Keks",
+     "die Schokolade",
+     "das Eis",
+     "das Bonbon",
+     "der Nachtisch",
+     "die Torte",
+     "der Geschmack",
+     "der Geruch",
+     "der Appetit",
+     "die Zutat",
+     "das Rezept",
+     "die Portion",
+     "das Müsli",
+     "der Toast",
+     "der Thunfisch"
     ]
    },
    {
@@ -302,6 +402,31 @@ export const DE_PART2_CHAPTERS = [
       "de": "Im Kino essen wir immer Popcorn.",
       "zh": "我们在电影院总是吃爆米花。"
      }
+    ],
+    "caseNouns": [
+     "der Lachs",
+     "der Tintenfisch",
+     "der Krake",
+     "der Truthahn",
+     "das Entenfleisch",
+     "die Frikadelle",
+     "der Tofu",
+     "die Olive",
+     "das Olivenöl",
+     "der Senf",
+     "der Ketchup",
+     "die Mayonnaise",
+     "der Zimt",
+     "der Ingwer",
+     "die Petersilie",
+     "die Mandel",
+     "die Erdnuss",
+     "die Rosine",
+     "der Pudding",
+     "der Donut",
+     "der Pfannkuchen",
+     "das Popcorn",
+     "der Milchshake"
     ]
    },
    {
@@ -363,6 +488,30 @@ export const DE_PART2_CHAPTERS = [
       "de": "Die Rechnung, bitte.",
       "zh": "请结账。"
      }
+    ],
+    "caseNouns": [
+     "die Zitronenlimonade",
+     "das Mineralwasser",
+     "der Eiswürfel",
+     "das Restaurant",
+     "das Café",
+     "die Bar",
+     "die Bäckerei",
+     "der Imbissstand",
+     "die Kantine",
+     "die Speisekarte",
+     "das Gericht",
+     "die Vorspeise",
+     "das Hauptgericht",
+     "das Tagesgericht",
+     "das Menü",
+     "die Spezialität",
+     "die Bestellung",
+     "der Platz",
+     "die Reservierung",
+     "die Kellnerin",
+     "der Küchenchef",
+     "die Rechnung"
     ]
    },
    {
@@ -423,6 +572,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ein Leitungswasser, bitte.",
       "zh": "请给我一杯自来水。"
      }
+    ],
+    "caseNouns": [
+     "das Trinkgeld",
+     "die Quittung",
+     "das Bargeld",
+     "die Karte",
+     "die Lieferung",
+     "die Gabel",
+     "das Messer",
+     "der Löffel",
+     "die Schüssel",
+     "die Serviette",
+     "der Strohhalm",
+     "das Tablett",
+     "der Zahnstocher",
+     "das Heißgetränk",
+     "das Kaltgetränk",
+     "der Milchkaffee",
+     "das Leitungswasser",
+     "das Sprudelwasser"
     ]
    },
    {
@@ -482,6 +651,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wie sind die Öffnungszeiten?",
       "zh": "营业时间是几点到几点？"
      }
+    ],
+    "caseNouns": [
+     "der Rotwein",
+     "der Weißwein",
+     "der Cocktail",
+     "der Whisky",
+     "die Nachfüllung",
+     "die Allergie",
+     "die Empfehlung",
+     "der Raucherbereich",
+     "die Terrasse",
+     "die Theke"
     ]
    },
    {
@@ -541,6 +722,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Entschuldigung, wo ist der Geldautomat?",
       "zh": "不好意思，取款机在哪里？"
      }
+    ],
+    "caseNouns": [
+     "die Warteliste",
+     "der Trinkspruch",
+     "der Kater",
+     "der Supermarkt",
+     "der Kiosk",
+     "die Kasse",
+     "die Plastiktüte",
+     "die Mikrowelle",
+     "das Fertiggericht",
+     "die Konserve",
+     "der Kaugummi",
+     "die Zigarette",
+     "das Feuerzeug",
+     "die Zeitung",
+     "die Zeitschrift",
+     "die Briefmarke",
+     "der Geldautomat",
+     "die Toilette"
     ]
    }
   ]
@@ -602,6 +803,25 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich habe ein Getränk am Automaten gekauft.",
       "zh": "我在自动售货机买了饮料。"
      }
+    ],
+    "caseNouns": [
+     "das Einkaufen",
+     "der Laden",
+     "das Kaufhaus",
+     "das Einkaufszentrum",
+     "der Markt",
+     "die Apotheke",
+     "die Buchhandlung",
+     "der Blumenladen",
+     "die Metzgerei",
+     "das Fischgeschäft",
+     "der Gemüseladen",
+     "das Bekleidungsgeschäft",
+     "das Schuhgeschäft",
+     "das Juweliergeschäft",
+     "der Baumarkt",
+     "der Automat",
+     "die Gebühr"
     ]
    },
    {
@@ -658,6 +878,25 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wie ist der Wechselkurs heute?",
       "zh": "今天的汇率是多少？"
      }
+    ],
+    "caseNouns": [
+     "die Steuer",
+     "der Rabatt",
+     "der Ausverkauf",
+     "das Angebot",
+     "der Gutschein",
+     "das Schnäppchen",
+     "das Portemonnaie",
+     "die Kreditkarte",
+     "die Zahlung",
+     "die Rate",
+     "die Rückerstattung",
+     "der Umtausch",
+     "der Wechselkurs",
+     "das Konto",
+     "das Gehalt",
+     "das Einkommen",
+     "die Ausgabe"
     ]
    },
    {
@@ -710,6 +949,22 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich muss sparen, deshalb habe ich ein Budget gemacht.",
       "zh": "我得存钱，所以做了预算。"
      }
+    ],
+    "caseNouns": [
+     "der Kredit",
+     "das Budget",
+     "das Produkt",
+     "der Artikel",
+     "die Marke",
+     "die Qualität",
+     "die Stückzahl",
+     "der Vorrat",
+     "die Neuheit",
+     "die Probe",
+     "das Modell",
+     "die Form",
+     "das Material",
+     "die Umkleidekabine"
     ]
    },
    {
@@ -763,6 +1018,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sind die Versandkosten inklusive?",
       "zh": "含运费吗？"
      }
+    ],
+    "caseNouns": [
+     "die Garantie",
+     "das Geschenk",
+     "das Andenken",
+     "die Verpackung",
+     "der Korb",
+     "der Einkaufswagen",
+     "die Rolltreppe",
+     "der Aufzug",
+     "der Eingang",
+     "der Ausgang",
+     "der Kassierer",
+     "der Verkäufer (Anbieter)",
+     "der Käufer",
+     "die Warteschlange",
+     "der Versand",
+     "die Versandkosten",
+     "die Sendung",
+     "das Päckchen"
     ]
    },
    {
@@ -815,6 +1090,16 @@ export const DE_PART2_CHAPTERS = [
       "de": "Es ist eine gute Idee, im Internet Preise zu vergleichen.",
       "zh": "在网上比价是个好主意。"
      }
+    ],
+    "caseNouns": [
+     "das Gepäck",
+     "der Luxus",
+     "der Kundenservice",
+     "die Beschwerde",
+     "das Etikett",
+     "der Strichcode",
+     "der Beleg",
+     "der Gewinn"
     ]
    },
    {
@@ -870,6 +1155,19 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich finde meinen Schlafanzug nicht.",
       "zh": "我找不到睡衣了。"
      }
+    ],
+    "caseNouns": [
+     "die Uniform",
+     "der Anzug",
+     "das Hemd",
+     "die Bluse",
+     "der Pullover",
+     "der Kapuzenpullover",
+     "die Jacke",
+     "der Mantel",
+     "der Regenmantel",
+     "die Weste",
+     "die Unterwäsche"
     ]
    },
    {
@@ -922,6 +1220,16 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sie hat einen Ohrring verloren.",
       "zh": "她丢了一只耳环。"
      }
+    ],
+    "caseNouns": [
+     "der Rock",
+     "der Badeanzug",
+     "die Mütze",
+     "der Schal",
+     "die Krawatte",
+     "der Gürtel",
+     "der Ring",
+     "die Halskette"
     ]
    },
    {
@@ -975,6 +1283,21 @@ export const DE_PART2_CHAPTERS = [
       "de": "Haben Sie das in Größe S?",
       "zh": "这个有 S 码吗？"
      }
+    ],
+    "caseNouns": [
+     "das Armband",
+     "der Schmuck",
+     "der Ärmel",
+     "der Kragen",
+     "der Reißverschluss",
+     "der Stoff",
+     "die Baumwolle",
+     "die Seide",
+     "die Wolle",
+     "das Leder",
+     "das Muster",
+     "der Stil",
+     "die Mode"
     ]
    },
    {
@@ -1096,6 +1419,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich hätte gern einen Fensterplatz.",
       "zh": "我想要靠窗的座位。"
      }
+    ],
+    "caseNouns": [
+     "der Reisebus",
+     "die Straßenbahn",
+     "das Taxi",
+     "das Fahrrad",
+     "das Motorrad",
+     "der Lkw",
+     "das Flugzeug",
+     "das Schiff",
+     "die Fähre",
+     "der Hafen (Schiffe)",
+     "die Bushaltestelle",
+     "der Bahnsteig",
+     "das Gleis",
+     "die Fahrkarte",
+     "der Fahrkartenschalter",
+     "der Fahrkartenautomat",
+     "die Monatskarte",
+     "der Fahrpreis",
+     "der Fensterplatz"
     ]
    },
    {
@@ -1155,6 +1499,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Bitte zeigen Sie Ihre Bordkarte am Gate.",
       "zh": "请在登机口出示登机牌。"
      }
+    ],
+    "caseNouns": [
+     "der Gangplatz",
+     "der Zugfahrplan",
+     "die Abfahrt",
+     "die Ankunft",
+     "die Verspätung",
+     "der Ausfall",
+     "das Umsteigen",
+     "die Linie",
+     "die Route",
+     "die Richtung",
+     "das Ziel",
+     "das Terminal",
+     "die Hauptverkehrszeit",
+     "der Fahrgast",
+     "der Kontrolleur",
+     "der Pilot",
+     "der Flug",
+     "das Boarding",
+     "die Bordkarte",
+     "das Gate"
     ]
    },
    {
@@ -1213,6 +1579,31 @@ export const DE_PART2_CHAPTERS = [
       "de": "Gibt es hier in der Nähe eine Tankstelle?",
       "zh": "这附近有加油站吗？"
      }
+    ],
+    "caseNouns": [
+     "das Visum",
+     "die Passkontrolle",
+     "die Gepäckausgabe",
+     "das Handgepäck",
+     "der Koffer",
+     "der Rucksack",
+     "das Schließfach",
+     "das Fundbüro",
+     "die Landstraße",
+     "die Straße",
+     "die Allee",
+     "die Autobahn",
+     "die Kreuzung",
+     "die Ampel",
+     "der Zebrastreifen",
+     "die Ecke",
+     "die Brücke",
+     "der Tunnel",
+     "der Gehweg",
+     "der Parkplatz",
+     "die Tankstelle",
+     "die Landkarte",
+     "der Norden"
     ]
    },
    {
@@ -1272,6 +1663,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich habe einen Strafzettel bekommen.",
       "zh": "我收到了一张罚单。"
      }
+    ],
+    "caseNouns": [
+     "der Süden",
+     "der Osten",
+     "der Westen",
+     "die Abkürzung",
+     "der Verkehr",
+     "der Stau",
+     "der Unfall",
+     "der Führerschein",
+     "der Sicherheitsgurt",
+     "der Mietwagen",
+     "das Benzin",
+     "das Rad",
+     "der Motor",
+     "die Bremse",
+     "der Helm",
+     "der Fußgänger",
+     "die Geschwindigkeitsbegrenzung",
+     "der Strafzettel"
     ]
    },
    {
@@ -1332,6 +1743,20 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich möchte um die ganze Welt reisen.",
       "zh": "我想环游世界。"
      }
+    ],
+    "caseNouns": [
+     "die Kleinstadt",
+     "das Dorf",
+     "die Hauptstadt",
+     "das Land",
+     "die Region",
+     "der Bundesstaat",
+     "die Provinz",
+     "das Viertel",
+     "die Innenstadt",
+     "der Stadtrand",
+     "die Welt",
+     "der Kontinent"
     ]
    },
    {
@@ -1389,6 +1814,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Gestern Abend haben wir im Kino einen Film gesehen.",
       "zh": "我们昨晚在电影院看了电影。"
      }
+    ],
+    "caseNouns": [
+     "das Gebäude",
+     "das Zuhause",
+     "das Apartment",
+     "das Büro",
+     "die Firma",
+     "die Fabrik",
+     "die Universität",
+     "das Krankenhaus",
+     "die Arztpraxis",
+     "die Post",
+     "die Polizeiwache",
+     "die Feuerwache",
+     "das Rathaus",
+     "die Botschaft",
+     "die Bibliothek",
+     "das Museum",
+     "die Galerie",
+     "das Theater",
+     "das Kino",
+     "der Platz (Stadt)"
     ]
    },
    {
@@ -1447,6 +1894,32 @@ export const DE_PART2_CHAPTERS = [
       "de": "In der Nähe meiner Stadt gibt es einen schönen See.",
       "zh": "我家乡附近有一个美丽的湖。"
      }
+    ],
+    "caseNouns": [
+     "der Zoo",
+     "das Aquarium",
+     "der Freizeitpark",
+     "das Stadion",
+     "das Fitnessstudio",
+     "das Schwimmbad",
+     "der Tempel",
+     "die Burg",
+     "der Palast",
+     "der Turm",
+     "das Denkmal",
+     "das Hotel",
+     "die Jugendherberge",
+     "der Friseur",
+     "die Wäscherei",
+     "der Bauernhof",
+     "der Garten",
+     "der Strand",
+     "das Meer",
+     "der Ozean",
+     "der Berg",
+     "der Hügel",
+     "der See",
+     "die Insel"
     ]
    },
    {
@@ -1504,6 +1977,29 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ist noch Raum für meinen Koffer?",
       "zh": "还有地方放我的行李箱吗？"
      }
+    ],
+    "caseNouns": [
+     "der Wald",
+     "die Wüste",
+     "das Tal",
+     "die Küste",
+     "die Wiese",
+     "die Höhle",
+     "der Wasserfall",
+     "die Rezeption",
+     "die Lobby",
+     "der Flur",
+     "das Stockwerk",
+     "der Keller",
+     "der Notausgang",
+     "das Wahrzeichen",
+     "die Sehenswürdigkeit",
+     "die Aussicht",
+     "die Landschaft",
+     "die Grenze",
+     "die Zone",
+     "der Raum",
+     "der Standort"
     ]
    },
    {
@@ -1562,6 +2058,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wir haben in Italien alte Ruinen besichtigt.",
       "zh": "我们在意大利参观了一些古代遗迹。"
      }
+    ],
+    "caseNouns": [
+     "die Heimatstadt",
+     "der Zeitungskiosk",
+     "der Spielplatz",
+     "der Friedhof",
+     "der Marktplatz",
+     "der Hafen",
+     "der Leuchtturm",
+     "der Brunnen",
+     "die Statue",
+     "die Altstadt"
     ]
    }
   ]
@@ -1624,6 +2132,24 @@ export const DE_PART2_CHAPTERS = [
       "de": "Jemand hat geklingelt. Das war die Klingel.",
       "zh": "有人按了门铃。"
      }
+    ],
+    "caseNouns": [
+     "das Einzimmerapartment",
+     "die Miete",
+     "der Mieter",
+     "der Vertrag",
+     "die Kaution",
+     "der Makler",
+     "der Umzug",
+     "der Balkon",
+     "die Garage",
+     "der Hof",
+     "der Dachboden",
+     "der Boden",
+     "die Decke (Zimmer)",
+     "das Schloss",
+     "die Klingel",
+     "der Briefkasten"
     ]
    },
    {
@@ -1680,6 +2206,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Stell die Milch in den Kühlschrank.",
       "zh": "把牛奶放进冰箱。"
      }
+    ],
+    "caseNouns": [
+     "der Schreibtisch",
+     "der Sessel",
+     "die Matratze",
+     "das Kissen",
+     "die Decke",
+     "das Bettlaken",
+     "der Kleiderschrank",
+     "die Schublade",
+     "das Regal",
+     "das Bücherregal",
+     "der Spiegel",
+     "der Vorhang",
+     "der Teppich",
+     "die Vase",
+     "der Lichtschalter",
+     "die Steckdose",
+     "die Batterie",
+     "das Haushaltsgerät",
+     "der Kühlschrank",
+     "der Gefrierschrank"
     ]
    },
    {
@@ -1733,6 +2281,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wer bringt heute den Müll raus?",
       "zh": "今天谁去倒垃圾？"
      }
+    ],
+    "caseNouns": [
+     "der Backofen",
+     "der Herd",
+     "die Waschmaschine",
+     "der Trockner",
+     "die Spülmaschine",
+     "der Staubsauger",
+     "die Klimaanlage",
+     "die Heizung",
+     "der Ventilator",
+     "der Föhn",
+     "das Bügeleisen",
+     "die Spüle",
+     "der Wasserhahn",
+     "die Badewanne",
+     "das Klo",
+     "das Gas",
+     "der Strom",
+     "die Wasserrechnung",
+     "der Müll"
     ]
    },
    {
@@ -1789,6 +2358,24 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich wohne in einer WG mit drei Studenten.",
       "zh": "我和三个大学生合租。"
      }
+    ],
+    "caseNouns": [
+     "der Mülleimer",
+     "das Recycling",
+     "die Hausarbeit",
+     "das Putzen",
+     "die Schmutzwäsche",
+     "der Staub",
+     "der Lärm",
+     "das Leck",
+     "die Störung",
+     "der Stromausfall",
+     "der Brand",
+     "das Erdbeben",
+     "der Klempner",
+     "der Elektriker",
+     "der Pförtner",
+     "der Hausverwalter"
     ]
    },
    {
@@ -1843,6 +2430,16 @@ export const DE_PART2_CHAPTERS = [
       "de": "Kannst du mir ein Handtuch leihen?",
       "zh": "可以借我一条毛巾吗？"
      }
+    ],
+    "caseNouns": [
+     "die Seife",
+     "das Shampoo",
+     "die Spülung",
+     "das Duschgel",
+     "die Zahnbürste",
+     "die Zahnpasta",
+     "das Handtuch",
+     "das Taschentuch"
     ]
    },
    {
@@ -1896,6 +2493,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wir brauchen neues Waschmittel.",
       "zh": "我们需要买新的洗衣液。"
      }
+    ],
+    "caseNouns": [
+     "das Toilettenpapier",
+     "das Feuchttuch",
+     "das Stofftaschentuch",
+     "die Maske",
+     "der Rasierer",
+     "der Kamm",
+     "die Haarbürste",
+     "der Nagelknipser",
+     "das Wattestäbchen",
+     "die Kosmetik",
+     "das Make-up",
+     "der Lippenstift",
+     "die Gesichtscreme",
+     "die Sonnencreme",
+     "die Lotion",
+     "das Parfüm",
+     "das Deo",
+     "das Waschmittel",
+     "das Bleichmittel"
     ]
    },
    {
@@ -1949,6 +2567,24 @@ export const DE_PART2_CHAPTERS = [
       "de": "Mach etwas Öl in der Pfanne heiß.",
       "zh": "在平底锅里热点油。"
      }
+    ],
+    "caseNouns": [
+     "der Schwamm",
+     "der Lappen",
+     "der Besen",
+     "der Eimer",
+     "der Kleiderbügel",
+     "die Wäscheklammer",
+     "die Armbanduhr",
+     "die Trinkflasche",
+     "die Brotdose",
+     "der Topf",
+     "die Pfanne",
+     "der Wasserkocher",
+     "das Schneidebrett",
+     "der Dosenöffner",
+     "der Korkenzieher",
+     "die Alufolie"
     ]
    },
    {
@@ -2003,6 +2639,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "Schreib deinen Namen mit Bleistift.",
       "zh": "用铅笔写上你的名字。"
      }
+    ],
+    "caseNouns": [
+     "die Frischhaltefolie",
+     "das Streichholz",
+     "die Kerze",
+     "die Glühbirne",
+     "das Ladegerät",
+     "die Steckdosenleiste",
+     "das Klebeband",
+     "der Kleber",
+     "das Seil",
+     "das Gummiband",
+     "die Nadel",
+     "der Faden",
+     "der Knopf",
+     "der Bleistift",
+     "der Radiergummi",
+     "das Heft",
+     "das Papier",
+     "der Umschlag",
+     "die Postkarte"
     ]
    },
    {
@@ -2056,6 +2713,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich habe den Wecker auf sechs Uhr gestellt.",
       "zh": "我把闹钟定在六点。"
      }
+    ],
+    "caseNouns": [
+     "die Visitenkarte",
+     "das Werkzeug",
+     "der Hammer",
+     "der Schraubenzieher",
+     "der Nagel",
+     "die Leiter",
+     "das Spielzeug",
+     "die Puppe",
+     "das Foto",
+     "das Album",
+     "der Aschenbecher",
+     "die Windel",
+     "die Binde",
+     "das Insektenschutzmittel",
+     "der Verbandskasten",
+     "die Taschenlampe",
+     "der Wecker",
+     "der Gegenstand"
     ]
    }
   ]
@@ -2121,6 +2798,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Meinem Magen geht es schon besser.",
       "zh": "我的胃现在好多了。"
      }
+    ],
+    "caseNouns": [
+     "der Körper",
+     "der Kopf",
+     "das Gesicht",
+     "das Auge",
+     "das Ohr",
+     "die Nase",
+     "der Mund",
+     "die Lippe",
+     "der Zahn",
+     "die Zunge",
+     "der Hals",
+     "die Kehle",
+     "die Schulter",
+     "die Brust",
+     "der Rücken",
+     "der Magen",
+     "der Bauch",
+     "die Taille",
+     "der Arm",
+     "der Ellbogen"
     ]
    },
    {
@@ -2175,6 +2874,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich kann meine Gefühle nicht verstecken.",
       "zh": "我藏不住自己的感受。"
      }
+    ],
+    "caseNouns": [
+     "die Hand",
+     "der Finger",
+     "der Fingernagel",
+     "das Bein",
+     "das Knie",
+     "der Fuß",
+     "der Zeh",
+     "die Haut",
+     "der Knochen",
+     "das Blut",
+     "das Herz",
+     "das Gehirn",
+     "die Lunge",
+     "der Muskel",
+     "die Stimme",
+     "der Atem",
+     "der Schweiß",
+     "die Träne",
+     "der Bart",
+     "das Gefühl"
     ]
    },
    {
@@ -2229,6 +2950,15 @@ export const DE_PART2_CHAPTERS = [
       "de": "Er war überrascht, mich zu sehen.",
       "zh": "他看到我很惊讶。"
      }
+    ],
+    "caseNouns": [
+     "die Emotion",
+     "die Laune",
+     "der Geist",
+     "die Seele",
+     "die Gesundheit",
+     "die Kraft",
+     "die Energie"
     ]
    },
    {
@@ -2283,6 +3013,15 @@ export const DE_PART2_CHAPTERS = [
       "de": "Mein Traum ist es, im Ausland zu leben.",
       "zh": "我的梦想是在国外生活。"
      }
+    ],
+    "caseNouns": [
+     "die Liebe",
+     "der Hass",
+     "die Freude",
+     "die Traurigkeit",
+     "die Wut",
+     "die Hoffnung",
+     "der Traum"
     ]
    },
    {
@@ -2338,6 +3077,13 @@ export const DE_PART2_CHAPTERS = [
       "de": "Die Persönlichkeit ist wichtiger als das Aussehen.",
       "zh": "性格比外表更重要。"
      }
+    ],
+    "caseNouns": [
+     "der Schmerz",
+     "der Stress",
+     "das Lächeln",
+     "die Persönlichkeit",
+     "das Aussehen"
     ]
    },
    {
@@ -2392,6 +3138,23 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich habe eine Wunde an der Hand.",
       "zh": "我手上有个伤口。"
      }
+    ],
+    "caseNouns": [
+     "die Krankheit",
+     "die Erkältung",
+     "die Grippe",
+     "das Fieber",
+     "der Husten",
+     "das Niesen",
+     "der Durchfall",
+     "die Übelkeit",
+     "der Schwindel",
+     "die Verletzung",
+     "die Wunde",
+     "die Verbrennung",
+     "der Knochenbruch",
+     "das Virus",
+     "die Infektion"
     ]
    },
    {
@@ -2446,6 +3209,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Dafür brauchen Sie ein Rezept.",
       "zh": "这个需要处方。"
      }
+    ],
+    "caseNouns": [
+     "das Symptom",
+     "der Gesundheitszustand",
+     "der Blutdruck",
+     "das Fieberthermometer",
+     "der Gesundheitscheck",
+     "die Untersuchung",
+     "das Röntgenbild",
+     "die Spritze",
+     "die Operation",
+     "die Behandlung",
+     "die Vorbeugung",
+     "die Impfung",
+     "das Medikament",
+     "die Tablette",
+     "das Schmerzmittel",
+     "das Antibiotikum",
+     "die Salbe",
+     "der Verband",
+     "das Pflaster",
+     "das Rezept (Arzt)"
     ]
    },
    {
@@ -2500,6 +3285,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich kann nicht schlafen. Ich glaube, ich habe Schlaflosigkeit.",
       "zh": "我睡不着，我想我失眠了。"
      }
+    ],
+    "caseNouns": [
+     "die Nebenwirkung",
+     "die Dosis",
+     "die Krankenversicherung",
+     "der Notfall",
+     "die Notaufnahme",
+     "der Krankenwagen",
+     "der Patient",
+     "der Zahnarzt",
+     "der Chirurg",
+     "der Apotheker",
+     "das Wartezimmer",
+     "der Arzttermin",
+     "die Schwangerschaft",
+     "die Behinderung",
+     "das Leben",
+     "der Tod",
+     "der Krebs",
+     "die Depression",
+     "die Schlaflosigkeit"
     ]
    },
    {
@@ -2554,6 +3360,13 @@ export const DE_PART2_CHAPTERS = [
       "de": "Herr Doktor, es tut hier weh.",
       "zh": "医生，这里疼。"
      }
+    ],
+    "caseNouns": [
+     "die Erschöpfung",
+     "die Ernährung",
+     "das Vitamin",
+     "die Bewegung",
+     "der Schlaf"
     ]
    }
   ]
@@ -2613,6 +3426,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "Er hat mit vierzig den Beruf gewechselt.",
       "zh": "他四十岁时换了职业。"
      }
+    ],
+    "caseNouns": [
+     "die Stelle",
+     "die Karriere",
+     "der Beruf",
+     "der Arbeitsplatz",
+     "die Filiale",
+     "die Abteilung",
+     "das Marketing",
+     "die Buchhaltung",
+     "der Arbeitgeber",
+     "der Kollege"
     ]
    },
    {
@@ -2661,6 +3486,21 @@ export const DE_PART2_CHAPTERS = [
       "de": "Unser Team hat das Projekt pünktlich abgeschlossen.",
       "zh": "我们团队按时完成了项目。"
      }
+    ],
+    "caseNouns": [
+     "der Manager",
+     "der Direktor",
+     "der Sekretär",
+     "der Assistent",
+     "der Praktikant",
+     "das Team",
+     "der Geschäftskunde",
+     "der Lieferant",
+     "der Teilzeitjob",
+     "die Besprechung",
+     "die Konferenz",
+     "die Präsentation",
+     "das Projekt"
     ]
    },
    {
@@ -2709,6 +3549,22 @@ export const DE_PART2_CHAPTERS = [
       "de": "Diese Woche haben wir gute Fortschritte gemacht.",
       "zh": "我们这周进展不错。"
      }
+    ],
+    "caseNouns": [
+     "die Aufgabe",
+     "das Dokument",
+     "der Bericht",
+     "der Vorschlag",
+     "der Plan",
+     "die Strategie",
+     "die Zielsetzung",
+     "das Ergebnis",
+     "die Ursache",
+     "die Lösung",
+     "die Entscheidung",
+     "die Meinung",
+     "die Idee",
+     "der Fortschritt"
     ]
    },
    {
@@ -2757,6 +3613,20 @@ export const DE_PART2_CHAPTERS = [
       "de": "Am Montag habe ich ein Vorstellungsgespräch.",
       "zh": "我星期一有个面试。"
      }
+    ],
+    "caseNouns": [
+     "die Situation",
+     "der Terminkalender",
+     "die Schicht",
+     "die Dienstreise",
+     "der Urlaub",
+     "der Arbeitsweg",
+     "das Homeoffice",
+     "das Vorstellungsgespräch",
+     "der Lebenslauf",
+     "die Bewerbung",
+     "die Einstellung",
+     "die Schulung"
     ]
    },
    {
@@ -2805,6 +3675,22 @@ export const DE_PART2_CHAPTERS = [
       "de": "Mein Vater ist letztes Jahr in den Ruhestand gegangen.",
       "zh": "我父亲去年退休了。"
      }
+    ],
+    "caseNouns": [
+     "die Erfahrung",
+     "die Fähigkeit",
+     "die Kompetenz",
+     "die Verantwortung",
+     "die Rolle",
+     "die Position",
+     "die Beförderung",
+     "die Gehaltserhöhung",
+     "der Bonus",
+     "die Vergütung",
+     "der Ruhestand",
+     "die Arbeitslosigkeit",
+     "die Kündigung",
+     "die Entlassung"
     ]
    },
    {
@@ -2853,6 +3739,19 @@ export const DE_PART2_CHAPTERS = [
       "de": "Der Tourismus ist hier eine wichtige Industrie.",
       "zh": "旅游业在这里是一个重要的产业。"
      }
+    ],
+    "caseNouns": [
+     "der Streik",
+     "die Gewerkschaft",
+     "die Unterschrift",
+     "die Kopie",
+     "die Akte",
+     "der Anhang",
+     "der Anruf",
+     "die Nachricht",
+     "das Geschäft",
+     "die Industrie",
+     "die Wirtschaft"
     ]
    },
    {
@@ -2901,6 +3800,22 @@ export const DE_PART2_CHAPTERS = [
       "de": "Es ist ein Risiko, aber lass es uns versuchen.",
       "zh": "有风险，但我们试试吧。"
      }
+    ],
+    "caseNouns": [
+     "der Handel",
+     "der Export",
+     "der Import",
+     "die Produktion",
+     "die Entwicklung",
+     "die Technologie",
+     "der Wettbewerb",
+     "der Erfolg",
+     "der Misserfolg",
+     "der Vorteil",
+     "der Nachteil",
+     "die Chance",
+     "das Risiko",
+     "die Mühe"
     ]
    },
    {
@@ -2997,6 +3912,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "Danke für dein Feedback.",
       "zh": "谢谢你的反馈。"
      }
+    ],
+    "caseNouns": [
+     "der Liefertermin",
+     "das Projektbudget",
+     "der Kostenvoranschlag",
+     "die Vereinbarung",
+     "der Geschäftspartner",
+     "der Aktionär",
+     "die Kundenzufriedenheit",
+     "die Arbeitsbelastung",
+     "die Leistung",
+     "das Feedback"
     ]
    }
   ]
@@ -3062,6 +3989,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Darf ich eine Frage stellen?",
       "zh": "我可以问个问题吗？"
      }
+    ],
+    "caseNouns": [
+     "das Lernen",
+     "die Bildung",
+     "der Kindergarten",
+     "die Grundschule",
+     "die Hochschule",
+     "die Sprachschule",
+     "das Klassenzimmer",
+     "der Unterricht",
+     "die Lektion",
+     "der Kurs",
+     "die Prüfung",
+     "der Test",
+     "die Note",
+     "die Punktzahl",
+     "die Frage",
+     "die Antwort",
+     "die Übungsaufgabe",
+     "die Wiederholung"
     ]
    },
    {
@@ -3118,6 +4065,29 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich lese einen Roman auf Deutsch.",
       "zh": "我在读一本德语小说。"
      }
+    ],
+    "caseNouns": [
+     "die Forschung",
+     "die Doktorarbeit",
+     "der Aufsatz",
+     "der Abschluss",
+     "das Diplom",
+     "das Stipendium",
+     "die Studiengebühr",
+     "der Austauschschüler",
+     "der Schüler",
+     "der Professor",
+     "der Schulleiter",
+     "das Semester",
+     "das Schuljahr",
+     "der Stundenplan",
+     "die Anwesenheit",
+     "das Fehlen",
+     "das Lehrbuch",
+     "das Wörterbuch",
+     "der Roman",
+     "der Comic",
+     "die Seite"
     ]
    },
    {
@@ -3174,6 +4144,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Er spricht Deutsch mit bayerischem Akzent.",
       "zh": "他说德语带着巴伐利亚口音。"
      }
+    ],
+    "caseNouns": [
+     "das Kapitel",
+     "der Satz",
+     "der Absatz",
+     "der Text",
+     "die Grammatik",
+     "der Wortschatz",
+     "der Buchstabe",
+     "das Alphabet",
+     "die Sprache",
+     "die Bedeutung",
+     "die Aussprache",
+     "der Akzent",
+     "die Rechtschreibung",
+     "das Gespräch",
+     "der Schulaufsatz",
+     "die Übersetzung",
+     "der Dolmetscher",
+     "der Dialekt",
+     "die Fremdsprache",
+     "die Muttersprache"
     ]
    },
    {
@@ -3230,6 +4222,29 @@ export const DE_PART2_CHAPTERS = [
       "de": "Auf welchem Niveau bist du?",
       "zh": "你是什么水平？"
      }
+    ],
+    "caseNouns": [
+     "das Fach",
+     "die Mathematik",
+     "die Naturwissenschaft",
+     "die Physik",
+     "die Chemie",
+     "die Biologie",
+     "die Erdkunde",
+     "die Literatur",
+     "die Kunst",
+     "der Sportunterricht",
+     "die Kultur",
+     "das Wissen",
+     "die Information",
+     "die Erklärung",
+     "das Beispiel",
+     "der Inhalt",
+     "die Methode",
+     "der Grund",
+     "der Zweck",
+     "die Theorie",
+     "das Niveau"
     ]
    },
    {
@@ -3285,6 +4300,15 @@ export const DE_PART2_CHAPTERS = [
       "de": "Darf ich kurz dein Telefon benutzen?",
       "zh": "我可以借用一下你的电话吗？"
      }
+    ],
+    "caseNouns": [
+     "der Anfänger",
+     "die Tafel",
+     "die Kreide",
+     "das Lineal",
+     "der Schulranzen",
+     "die Pause",
+     "das Telefon"
     ]
    },
    {
@@ -3341,6 +4365,28 @@ export const DE_PART2_CHAPTERS = [
       "de": "Lade die App von der Website herunter.",
       "zh": "从网站下载这个应用。"
      }
+    ],
+    "caseNouns": [
+     "das Smartphone",
+     "der Computer",
+     "der Laptop",
+     "das Tablet",
+     "der Bildschirm",
+     "die Tastatur",
+     "die Maus (Computer)",
+     "der Drucker",
+     "die Kamera",
+     "der Lautsprecher",
+     "das Mikrofon",
+     "das Kabel",
+     "die Stromversorgung",
+     "das Internet",
+     "das Netzwerk",
+     "das Signal",
+     "die Website",
+     "die Webseite",
+     "die App",
+     "die Software"
     ]
    },
    {
@@ -3397,6 +4443,26 @@ export const DE_PART2_CHAPTERS = [
       "de": "Kannst du mir deine E-Mail-Adresse geben?",
       "zh": "可以告诉我你的邮箱地址吗？"
      }
+    ],
+    "caseNouns": [
+     "das Programm",
+     "das System",
+     "das Benutzerkonto",
+     "der Benutzername",
+     "das Passwort",
+     "die Suche",
+     "der Link",
+     "der Download",
+     "das Update",
+     "das Backup",
+     "der Speicherplatz",
+     "der Arbeitsspeicher",
+     "der Ordner",
+     "die Benachrichtigung",
+     "die Telefonnummer",
+     "der Kontakt",
+     "das Video",
+     "das Audio"
     ]
    },
    {
@@ -3453,6 +4519,19 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich brauche eine SIM-Karte mit Datentarif.",
       "zh": "我需要一张带流量套餐的 SIM 卡。"
      }
+    ],
+    "caseNouns": [
+     "die Aufnahme",
+     "der Beitrag",
+     "der Kommentar",
+     "der Follower",
+     "der Blog",
+     "der Fehler",
+     "der Bug",
+     "die Funktion",
+     "die Maschine",
+     "der Roboter",
+     "der Datentarif"
     ]
    },
    {
@@ -3575,6 +4654,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "An Silvester haben wir das Feuerwerk am Fluss gesehen.",
       "zh": "跨年夜我们在河边看了烟花。"
      }
+    ],
+    "caseNouns": [
+     "das Hobby",
+     "die Freizeit",
+     "die Reise",
+     "der Tourismus",
+     "die Fahrt",
+     "der Ausflug",
+     "der Fremdenführer",
+     "der Reiseführer",
+     "die Unterkunft",
+     "das Einchecken",
+     "das Auschecken",
+     "das Einzelzimmer",
+     "das Doppelzimmer",
+     "die Eintrittskarte",
+     "der Souvenirladen",
+     "das Fest",
+     "die Veranstaltung",
+     "das Konzert",
+     "die Aufführung"
     ]
    },
    {
@@ -3631,6 +4731,29 @@ export const DE_PART2_CHAPTERS = [
       "de": "Er spielt jedes Wochenende Basketball.",
       "zh": "他每个周末打篮球。"
      }
+    ],
+    "caseNouns": [
+     "der Zeichentrickfilm",
+     "die Fernsehsendung",
+     "das Spiel",
+     "das Videospiel",
+     "das Lied",
+     "das Karaoke",
+     "der Tanz",
+     "das Klavier",
+     "die Gitarre",
+     "das Instrument",
+     "die Malerei",
+     "die Fotografie",
+     "die Ausstellung",
+     "das Spiel (Wettkampf)",
+     "der Spieler",
+     "der Basketball",
+     "der Baseball",
+     "der Volleyball",
+     "das Laufen",
+     "das Radfahren",
+     "das Yoga"
     ]
    },
    {
@@ -3688,6 +4811,31 @@ export const DE_PART2_CHAPTERS = [
       "de": "Er erzählt immer lustige Witze.",
       "zh": "他总是讲好笑的笑话。"
      }
+    ],
+    "caseNouns": [
+     "das Skifahren",
+     "das Wandern",
+     "das Camping",
+     "das Angeln",
+     "das Klettern",
+     "der Spaziergang",
+     "das Picknick",
+     "die Feier",
+     "das Date",
+     "die Erholung",
+     "das Nickerchen",
+     "der Spaß",
+     "die Erinnerung",
+     "der Meister",
+     "der Fan",
+     "die Spielregel",
+     "der Schiedsrichter",
+     "der Trainer",
+     "der Musiker",
+     "der Maler",
+     "die Figur",
+     "die Geschichte",
+     "der Witz"
     ]
    },
    {
@@ -3747,6 +4895,17 @@ export const DE_PART2_CHAPTERS = [
       "de": "Gestern Abend gab es einen Sturm mit Donner.",
       "zh": "昨晚有暴风雨，还打雷。"
      }
+    ],
+    "caseNouns": [
+     "das Schach",
+     "das Lotto",
+     "der Wetterbericht",
+     "die Sonne",
+     "der Regen",
+     "der Wind",
+     "die Wolke",
+     "der Sturm",
+     "der Donner"
     ]
    },
    {
@@ -3803,6 +4962,25 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wir müssen das Klima schützen.",
       "zh": "我们要保护气候。"
      }
+    ],
+    "caseNouns": [
+     "der Blitz",
+     "der Nebel",
+     "der Regenbogen",
+     "der Hurrikan",
+     "die Überschwemmung",
+     "die Dürre",
+     "das Klima",
+     "die Luftfeuchtigkeit",
+     "der Mond",
+     "der Stern",
+     "der Planet",
+     "die Erde",
+     "das Universum",
+     "die Luft",
+     "das Feuer",
+     "der Rauch",
+     "der Erdboden"
     ]
    },
    {
@@ -3860,6 +5038,31 @@ export const DE_PART2_CHAPTERS = [
       "de": "Bist du schon mal auf einem Pferd geritten?",
       "zh": "你骑过马吗？"
      }
+    ],
+    "caseNouns": [
+     "der Stein",
+     "der Fels",
+     "der Sand",
+     "die Welle",
+     "die Natur",
+     "die Umwelt",
+     "die Verschmutzung",
+     "die Pflanze",
+     "der Baum",
+     "das Blatt",
+     "der Zweig",
+     "die Wurzel",
+     "der Samen",
+     "die Rose",
+     "die Kiefer",
+     "der Bambus",
+     "der Vogel",
+     "das Pferd",
+     "die Kuh",
+     "das Schwein",
+     "das Schaf",
+     "die Ziege",
+     "das Huhn"
     ]
    },
    {
@@ -3917,6 +5120,31 @@ export const DE_PART2_CHAPTERS = [
       "de": "Schau mal, was für ein schöner Schmetterling!",
       "zh": "看那只漂亮的蝴蝶！"
      }
+    ],
+    "caseNouns": [
+     "die Ente",
+     "das Kaninchen",
+     "die Maus",
+     "der Affe",
+     "der Bär",
+     "der Wolf",
+     "der Fuchs",
+     "der Hirsch",
+     "der Elefant",
+     "der Löwe",
+     "der Tiger",
+     "der Panda",
+     "die Schlange",
+     "der Frosch",
+     "die Schildkröte",
+     "der Wal",
+     "der Delfin",
+     "der Hai",
+     "das Insekt",
+     "die Mücke",
+     "die Fliege",
+     "die Biene",
+     "der Schmetterling"
     ]
    },
    {
@@ -3973,6 +5201,27 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich halte die Hitze nicht aus.",
       "zh": "我受不了这么热。"
      }
+    ],
+    "caseNouns": [
+     "die Ameise",
+     "die Spinne",
+     "die Kakerlake",
+     "das Haustier",
+     "der Flügel",
+     "der Schwanz",
+     "die Katastrophe",
+     "die Energie (Ressource)",
+     "das Metall",
+     "das Eisen",
+     "das Gold",
+     "das Silber",
+     "das Glas (Material)",
+     "das Plastik",
+     "das Holz",
+     "der Sonnenaufgang",
+     "der Sonnenuntergang",
+     "der Schatten",
+     "die Hitze"
     ]
    },
    {
@@ -4030,6 +5279,30 @@ export const DE_PART2_CHAPTERS = [
       "de": "Im Herbst ist Erntezeit.",
       "zh": "秋天是收获的季节。"
      }
+    ],
+    "caseNouns": [
+     "die Kälte",
+     "das Eis (Natur)",
+     "der Frost",
+     "der Hagel",
+     "die Brise",
+     "der Vulkan",
+     "der Dschungel",
+     "der Sumpf",
+     "der Bach",
+     "der Teich",
+     "die Klippe",
+     "der Gipfel",
+     "der Schlamm",
+     "die Feder",
+     "das Fell",
+     "das Horn",
+     "das Nest",
+     "der Käfig",
+     "der Obstbaum",
+     "der Strauch",
+     "der Dorn",
+     "die Ernte"
     ]
    }
   ]
@@ -4086,6 +5359,20 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wählen ist ein Recht und eine Pflicht.",
       "zh": "投票是权利也是义务。"
      }
+    ],
+    "caseNouns": [
+     "die Politik",
+     "die Regierung",
+     "das Gesetz",
+     "die Vorschrift",
+     "das Recht",
+     "die Pflicht",
+     "der Präsident",
+     "der Premierminister",
+     "der Bürgermeister",
+     "der König",
+     "die Königin",
+     "die Bevölkerung"
     ]
    },
    {
@@ -4133,6 +5420,20 @@ export const DE_PART2_CHAPTERS = [
       "de": "Mein Großvater hat im Krieg gekämpft.",
       "zh": "我祖父打过仗。"
      }
+    ],
+    "caseNouns": [
+     "der Frieden",
+     "der Krieg",
+     "die Armee",
+     "das Verbrechen",
+     "der Dieb",
+     "der Raub",
+     "der Betrug",
+     "das Gericht (Justiz)",
+     "der Richter",
+     "das Gefängnis",
+     "das Opfer",
+     "der Zeuge"
     ]
    },
    {
@@ -4180,6 +5481,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "In München sind die Lebenshaltungskosten hoch.",
       "zh": "慕尼黑的生活成本很高。"
      }
+    ],
+    "caseNouns": [
+     "die Reportage",
+     "die Sendung (Rundfunk)",
+     "das Thema",
+     "das Gerücht",
+     "die Tatsache",
+     "die Wahrheit",
+     "die Lüge",
+     "das Geheimnis",
+     "der Einfluss",
+     "die Krise"
     ]
    },
    {
@@ -4227,6 +5540,20 @@ export const DE_PART2_CHAPTERS = [
       "de": "Bitte zeigen Sie Ihren Personalausweis.",
       "zh": "请出示身份证。"
      }
+    ],
+    "caseNouns": [
+     "die Inflation",
+     "die Investition",
+     "die Rente",
+     "die Versicherung",
+     "die Sozialhilfe",
+     "die Armut",
+     "der Reichtum",
+     "das Verfahren",
+     "das Formular",
+     "der Antrag",
+     "die Bescheinigung",
+     "der Personalausweis"
     ]
    },
    {
@@ -4275,6 +5602,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich habe per Überweisung bezahlt.",
       "zh": "我用银行转账付的。"
      }
+    ],
+    "caseNouns": [
+     "die Aufenthaltserlaubnis",
+     "die Arbeitserlaubnis",
+     "die Anmeldung",
+     "das Ablaufdatum",
+     "das Geburtsdatum",
+     "die Postleitzahl",
+     "die Briefpost",
+     "das Einschreiben",
+     "die Überweisung",
+     "die Provision"
     ]
    },
    {
@@ -4322,6 +5661,18 @@ export const DE_PART2_CHAPTERS = [
       "de": "Der Weihnachtsmarkt ist eine schöne Tradition.",
       "zh": "圣诞市集是一个美好的传统。"
      }
+    ],
+    "caseNouns": [
+     "der Kontostand",
+     "die Steuererklärung",
+     "der Verstoß",
+     "das Verbot",
+     "die Genehmigung",
+     "die Warnung",
+     "der Brauch",
+     "die Gewohnheit",
+     "die Tradition",
+     "die Religion"
     ]
    },
    {
@@ -4369,6 +5720,20 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sicherheit geht vor.",
       "zh": "安全第一。"
      }
+    ],
+    "caseNouns": [
+     "der Gott",
+     "die Organisation",
+     "der Verein",
+     "der Vertreter",
+     "die Mehrheit",
+     "die Minderheit",
+     "die Freiheit",
+     "die Gleichheit",
+     "die Gerechtigkeit",
+     "die Sicherheit",
+     "die Gewalt",
+     "der Protest"
     ]
    },
    {
@@ -4416,6 +5781,15 @@ export const DE_PART2_CHAPTERS = [
       "de": "Jeder Bürger hat eine Stimme bei der Wahl.",
       "zh": "每个公民在选举中都有一票。"
      }
+    ],
+    "caseNouns": [
+     "die Demonstration",
+     "der Einwanderer",
+     "der Flüchtling",
+     "die Epoche",
+     "die Stimme (Wahl)",
+     "die Partei",
+     "die Demokratie"
     ]
    },
    {
@@ -4463,6 +5837,19 @@ export const DE_PART2_CHAPTERS = [
       "de": "Morgen ist Generalstreik.",
       "zh": "明天有大罢工。"
      }
+    ],
+    "caseNouns": [
+     "das Parlament",
+     "der Minister",
+     "der Botschafter",
+     "die Nation",
+     "die Flagge",
+     "die Nationalhymne",
+     "die Grenzkontrolle",
+     "die Notrufnummer",
+     "die Wohltätigkeitsorganisation",
+     "die Spende",
+     "der Generalstreik"
     ]
    }
   ]
@@ -4533,6 +5920,25 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sie hat eine Zwillingsschwester.",
       "zh": "她有一个双胞胎姐妹。"
      }
+    ],
+    "caseNouns": [
+     "der Papa",
+     "die Mama",
+     "der Enkel",
+     "die Enkelin",
+     "der Onkel",
+     "die Tante",
+     "der Cousin",
+     "der Neffe",
+     "die Nichte",
+     "der Ehemann",
+     "die Ehefrau",
+     "das Paar (Ehepaar)",
+     "die Freundin (Partnerin)",
+     "der Schwiegervater",
+     "die Schwiegermutter",
+     "der Zwilling",
+     "das Baby"
     ]
    },
    {
@@ -4595,6 +6001,34 @@ export const DE_PART2_CHAPTERS = [
       "de": "Der Kellner hat das falsche Gericht gebracht.",
       "zh": "服务员上错菜了。"
      }
+    ],
+    "caseNouns": [
+     "der Herr",
+     "die Dame",
+     "das Fräulein",
+     "die Person",
+     "der Mensch",
+     "der Nachbar",
+     "der Mitschüler",
+     "der Mitbewohner",
+     "der Partner",
+     "der Gast",
+     "der Gastgeber",
+     "der Kunde",
+     "der Ausländer",
+     "der Tourist",
+     "der Bürger",
+     "der Polizist",
+     "der Feuerwehrmann",
+     "der Fahrer",
+     "der Kellner",
+     "der Koch",
+     "der Verkäufer",
+     "der Bauer",
+     "der Ingenieur",
+     "der Anwalt",
+     "der Künstler",
+     "der Sänger"
     ]
    },
    {
@@ -4656,6 +6090,32 @@ export const DE_PART2_CHAPTERS = [
       "de": "Freundschaft ist mir sehr wichtig.",
       "zh": "友谊对我来说非常重要。"
      }
+    ],
+    "caseNouns": [
+     "der Schauspieler",
+     "der Schriftsteller",
+     "der Journalist",
+     "der Wissenschaftler",
+     "der Soldat",
+     "der Arbeiter",
+     "der Chef",
+     "der Besitzer",
+     "der Vermieter",
+     "der Vorname",
+     "der Nachname",
+     "der Spitzname",
+     "das Geschlecht",
+     "die Staatsangehörigkeit",
+     "die Adresse",
+     "der Geburtsort",
+     "die Hochzeit",
+     "die Ehe",
+     "die Beziehung",
+     "die Freundschaft",
+     "die Generation",
+     "der Vorfahr",
+     "das Waisenkind",
+     "die Witwe"
     ]
    },
    {
@@ -4717,6 +6177,21 @@ export const DE_PART2_CHAPTERS = [
       "de": "Letzte Woche war ich krank.",
       "zh": "我上周病了。"
      }
+    ],
+    "caseNouns": [
+     "die Gruppe",
+     "die Menschenmenge",
+     "das Mitglied",
+     "die Gesellschaft",
+     "die Gemeinde",
+     "der Nachmittag",
+     "die Mitternacht",
+     "die Morgendämmerung",
+     "die Woche",
+     "der Monat",
+     "das Jahr",
+     "das Wochenende",
+     "der Werktag"
     ]
    },
    {
@@ -4779,6 +6254,17 @@ export const DE_PART2_CHAPTERS = [
       "de": "Einen Augenblick, ich komme gleich.",
       "zh": "等一下，我马上来。"
      }
+    ],
+    "caseNouns": [
+     "der Frühling",
+     "der Sommer",
+     "der Herbst",
+     "der Winter",
+     "die Jahreszeit",
+     "die Stunde",
+     "die Minute",
+     "die Sekunde",
+     "der Augenblick"
     ]
    },
    {
@@ -4840,6 +6326,24 @@ export const DE_PART2_CHAPTERS = [
       "de": "Niemand kennt die Zukunft.",
       "zh": "谁也不知道未来。"
      }
+    ],
+    "caseNouns": [
+     "die Uhr",
+     "der Kalender",
+     "das Datum",
+     "der Feiertag",
+     "der Jahrestag",
+     "der Fahrplan",
+     "der Termin",
+     "die Frist",
+     "die Vergangenheit",
+     "die Gegenwart",
+     "die Zukunft",
+     "das Jahrhundert",
+     "das Alter",
+     "der Zeitraum",
+     "der Anfang",
+     "das Ende"
     ]
    },
    {
@@ -5628,7 +7132,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Setzen Sie sich bitte.",
       "zh": "请坐。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5684,7 +7189,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Mach bitte das Fenster auf. Kannst du es öffnen?",
       "zh": "请把窗户打开。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5740,7 +7246,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich kann mich nicht an seinen Namen erinnern.",
       "zh": "我记不起他的名字了。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5796,7 +7303,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich möchte mich für die Verspätung entschuldigen.",
       "zh": "我想为迟到道歉。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5851,7 +7359,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Vergiss nicht, die Katze zu füttern.",
       "zh": "别忘了喂猫。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5907,7 +7416,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich frühstücke immer um sieben.",
       "zh": "我总是七点吃早饭。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5963,7 +7473,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Wann kommst du zurück?",
       "zh": "你什么时候回来？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6019,7 +7530,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sie müssen am Hauptbahnhof umsteigen.",
       "zh": "您得在中央车站换乘。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6075,7 +7587,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Die Kinder wachsen so schnell.",
       "zh": "孩子们长得真快。"
      }
-    ]
+    ],
+    "conj": true
    }
   ]
  },
@@ -6140,7 +7653,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich habe Kaffee auf mein Hemd verschüttet.",
       "zh": "我把咖啡洒在衬衫上了。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6196,7 +7710,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Enthält das Gericht Nüsse?",
       "zh": "这道菜含坚果吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6252,7 +7767,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Hier darf man nicht parken.",
       "zh": "这里不许停车。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6308,7 +7824,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Rate mal, was heute passiert ist!",
       "zh": "猜猜今天发生了什么！"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6363,7 +7880,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Ich vertraue meinen Freunden.",
       "zh": "我信任我的朋友。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6419,7 +7937,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Können Sie das bitte wiederholen?",
       "zh": "您能再说一遍吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6475,7 +7994,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Sie hat eine Party zu seinem Geburtstag organisiert.",
       "zh": "她为他的生日组织了一个聚会。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6531,7 +8051,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Hast du die Party genossen?",
       "zh": "你在聚会上玩得开心吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6587,7 +8108,8 @@ export const DE_PART2_CHAPTERS = [
       "de": "Lass uns deinen Geburtstag feiern!",
       "zh": "我们来庆祝你的生日吧！"
      }
-    ]
+    ],
+    "conj": true
    }
   ]
  },
