@@ -3,7 +3,7 @@ import { LADDER_LESSONS, getLadderAudio } from '../ladder/index.js';
 import { alignRuby } from '../../lib/furigana.js';
 import { skeletonSlug } from '../../lib/skeletonAudio.js';
 import { PART2_CHAPTERS } from './ja2Themes.js';
-import { conjugate, canConjugate, PERSONS } from '../../lib/esConjugate.js';
+import { canConjugate, conjTable } from '../../lib/esConjugate.js';
 
 const L = (zh, en, es) => ({ zh, en, es });
 /** 主题格句子的录音地址（scripts/hidden-audio.py 录） */
@@ -12,19 +12,16 @@ export const lineAudio = (text, lang = 'ja') => `/audio/lines/${lang}/${skeleton
 const lineText = (l, lang) => (lang === 'ja' ? alignRuby(l.ja, l.kana) : l[lang]);
 
 // 西语动词格的变位讲解：词尾规则 + 本格一个动词的六个人称（现在时 → 过去时）
-// 例子动词：优先选本格里一个不规则的（现在时 yo 不是「原形去词尾 + o」），更能看出变化；没有就用第一个
-const regularYo = (w) => String(w).replace(/\s*\(.*?\)/g, '').split(' ')[0].replace(/se$/, '').replace(/(ar|er|ir|ír)$/, 'o');
 const conjCard = (spec) => {
-  const verbs = spec.words.filter(canConjugate);
-  const v = verbs.find((w) => !conjugate(w, 'pres', 0).replace(/^(no |me )/g, '').startsWith(regularYo(w))) || verbs[0];
+  const tb = conjTable(spec.words);
   return {
     obj: 'conj',
-    title: { zh: `动词变位：${v.replace(/\s*\(.*?\)/g, '')}` },
+    title: { zh: `动词变位：${tb.verb}` },
     body: {
       zh:
-        '西语动词要按主语换词尾。规则动词：-ar 现在时是 -o / -as / -a / -amos / -áis / -an，过去时是 -é / -aste / -ó / -amos / -asteis / -aron；-er 和 -ir 现在时是 -o / -es / -e / -emos（-imos）/ -éis（-ís）/ -en，过去时是 -í / -iste / -ió / -imos / -isteis / -ieron。很多常用动词不规则（tener → tengo、hacer → hice），有的会变词根（pensar → pienso、pedir → pido）。带 se 的动词把 me / te / se / nos / os / se 放在前面。下面是本格这个动词的变位，箭头左边是现在时，右边是过去时；考试会考本格动词的变位。'
+        '西语动词要按主语换词尾。规则动词：-ar 现在时是 -o / -as / -a / -amos / -áis / -an，过去时是 -é / -aste / -ó / -amos / -asteis / -aron；-er 和 -ir 现在时是 -o / -es / -e / -emos（-imos）/ -éis（-ís）/ -en，过去时是 -í / -iste / -ió / -imos / -isteis / -ieron。很多常用动词不规则（tener → tengo、hacer → hice），有的会变词根（pensar → pienso、pedir → pido）。带 se 的动词把 me / te / se / nos / os / se 放在前面。下面是本格这个动词的变位，箭头左边是现在时，右边是过去时，点一下听录音；考试会考本格动词的变位。'
     },
-    sentences: PERSONS.map((p, i) => ({ ja: `${p}：${conjugate(v, 'pres', i)} → ${conjugate(v, 'pret', i)}`, g: { zh: ['我', '你', '他 / 她 / 您', '我们', '你们', '他们 / 她们 / 您们'][i] } }))
+    sentences: tb.rows.map((r) => ({ ja: r.text, g: { zh: r.zh }, audio: lineAudio(r.say, 'es') }))
   };
 };
 

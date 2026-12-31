@@ -168,3 +168,23 @@ export const conjugate = (word, tense, p) => {
 };
 
 export const canConjugate = (word) => !!parseVerb(word);
+
+// ---------- 讲解卡上的变位表：本格挑一个动词，六个人称（现在时 → 过去时），每行一条录音 ----------
+// 例子动词：优先选一个不规则的（现在时 yo 不是「原形去词尾 + o」），更能看出变化；没有就用第一个
+const regularYo = (w) => strip(w).split(' ')[0].replace(/se$/, '').replace(/(ar|er|ir|ír)$/, 'o');
+const SAY_PRONOUN = ['yo', 'tú', 'él', 'nosotros', 'vosotros', 'ellos'];
+const ZH_PERSON = ['我', '你', '他 / 她 / 您', '我们', '你们', '他们 / 她们 / 您们'];
+export const conjTable = (words) => {
+  const verbs = words.filter(canConjugate);
+  if (!verbs.length) return null;
+  const v = verbs.find((w) => !conjugate(w, 'pres', 0).replace(/^(no |me )/g, '').startsWith(regularYo(w))) || verbs[0];
+  return {
+    verb: strip(v),
+    rows: PERSONS.map((p, i) => {
+      const pres = conjugate(v, 'pres', i);
+      const pret = conjugate(v, 'pret', i);
+      // 录音：先读现在时，再读过去时（带主语），例如「yo salgo. yo salí.」
+      return { text: `${p}：${pres} → ${pret}`, say: `${SAY_PRONOUN[i]} ${pres}. ${SAY_PRONOUN[i]} ${pret}.`, zh: ZH_PERSON[i] };
+    })
+  };
+};
