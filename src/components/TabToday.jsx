@@ -11,6 +11,7 @@ import { JA_BOARD_1 } from '../data/boards/ja1.js';
 import { EN_BOARD_1 } from '../data/boards/en1.js';
 import { EN_ZH_BOARD } from '../data/boards/enZhBoard.js';
 import { ES_ZH_BOARD } from '../data/boards/esZhBoard.js';
+import { PT_ZH_BOARD } from '../data/boards/ptZhBoard.js';
 import { ES_BOARD_1 } from '../data/boards/es1.js';
 import { PT_BOARD_1 } from '../data/boards/pt1.js';
 import { DE_BOARD_1 } from '../data/boards/de1.js';
@@ -177,8 +178,9 @@ export const TabToday = ({ targetLang: lang, onNavigate, onShadow }) => {
   const travel = TRAVEL[lang] || TRAVEL.en;
   const langName = t(`lang.${lang}`);
   // 英语：中文母语用扩充后的新棋盘，其他母语用原来的 30 格
-  // 中文母语用户学英语、西语时用扩展后的棋盘（只写了中文），其他母语用原来的 30 格
-  const board = native === 'zh' && lang === 'en' ? EN_ZH_BOARD : native === 'zh' && lang === 'es' ? ES_ZH_BOARD : BOARDS[lang];
+  // 中文母语用户学英语、西语、葡语时用扩展后的棋盘（只写了中文），其他母语用原来的 30 格
+  const ZH_BOARDS = { en: EN_ZH_BOARD, es: ES_ZH_BOARD, pt: PT_ZH_BOARD };
+  const board = (native === 'zh' && ZH_BOARDS[lang]) || BOARDS[lang];
 
   const showToast = (msg) => {
     setToast(msg);

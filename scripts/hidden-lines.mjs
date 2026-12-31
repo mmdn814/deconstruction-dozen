@@ -7,6 +7,8 @@ import { EN_PART2_CHAPTERS } from '../src/data/boards/enZhThemes.js';
 import { ES_HIDDEN } from '../src/data/boards/esZhHidden.js';
 import { ES_PART2_CHAPTERS } from '../src/data/boards/esZhThemes.js';
 import { conjTable } from '../src/lib/esConjugate.js';
+import { PT_HIDDEN } from '../src/data/boards/ptZhHidden.js';
+import { PT_PART2_CHAPTERS } from '../src/data/boards/ptZhThemes.js';
 import { skeletonSlug } from '../src/lib/skeletonAudio.js';
 
 const rows = [];
@@ -27,4 +29,9 @@ Object.values(ES_HIDDEN)
 ES_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/es/${skeletonSlug(l.es)}.mp3`, who: 'me', say: l.es, lang: 'es' }))));
 // 西语动词格讲解卡上的变位表（每行：现在时 + 过去时）
 ES_PART2_CHAPTERS.forEach((ch) => ch.squares.filter((sq) => sq.conj).forEach((sq) => conjTable(sq.words)?.rows.forEach((r) => rows.push({ path: `lines/es/${skeletonSlug(r.say)}.mp3`, who: 'me', say: r.say, lang: 'es' }))));
+// 葡语（中文母语版）：隐藏题对话和主题格句子
+Object.values(PT_HIDDEN)
+  .filter((c) => c.type === 'dialog')
+  .forEach((c) => c.lines.forEach((l, i) => rows.push({ path: `hidden/pt/${c.id}_${i}.mp3`, who: l.who, say: l.ja, lang: 'pt' })));
+PT_PART2_CHAPTERS.forEach((ch) => ch.squares.forEach((sq) => sq.lines.forEach((l) => rows.push({ path: `lines/pt/${skeletonSlug(l.pt)}.mp3`, who: 'me', say: l.pt, lang: 'pt' }))));
 console.log(JSON.stringify(rows, null, 1));

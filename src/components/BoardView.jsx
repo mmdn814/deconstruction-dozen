@@ -1255,10 +1255,10 @@ const HiddenWrite = ({ ch, native, onDone, onExit }) => {
     setBusy(true);
     const nativeName = getNative(native)?.aiName || 'Chinese';
     const raw = await callAI(
-      ch.lang === 'en' || ch.lang === 'es'
-        ? `Task for the learner: ${localized(ch.task, 'zh')}\nThe learner is a beginner learning ${ch.lang === 'es' ? 'Spanish (as spoken in Spain)' : 'English'}.\nLearner's ${ch.lang === 'es' ? 'Spanish' : 'English'} text:\n${draft}\n\nCheck it. Point out grammar and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`
+      ch.lang === 'en' || ch.lang === 'es' || ch.lang === 'pt'
+        ? `Task for the learner: ${localized(ch.task, 'zh')}\nThe learner is a beginner learning ${{ es: 'Spanish (as spoken in Spain)', pt: 'Brazilian Portuguese' }[ch.lang] || 'English'}.\nLearner's ${{ es: 'Spanish', pt: 'Portuguese' }[ch.lang] || 'English'} text:\n${draft}\n\nCheck it. Point out grammar and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`
         : `Task for the learner: ${localized(ch.task, 'en')}\nThe learner is a beginner who has learned only simple polite Japanese (です / ます forms).\nLearner's Japanese text:\n${draft}\n\nCheck it. Point out grammar, particle and word-choice mistakes briefly in ${nativeName}, and give a corrected, natural version that stays at beginner level.`,
-      `You are a kind ${{ en: 'English', es: 'Spanish' }[ch.lang] || 'Japanese'} teacher. Reply in JSON only.`,
+      `You are a kind ${{ en: 'English', es: 'Spanish', pt: 'Brazilian Portuguese' }[ch.lang] || 'Japanese'} teacher. Reply in JSON only.`,
       { type: 'OBJECT', properties: { feedback: { type: 'STRING' }, better: { type: 'STRING' } } }
     );
     setReview(parseAiJson(raw) || { feedback: t('hidden.aiError') });
