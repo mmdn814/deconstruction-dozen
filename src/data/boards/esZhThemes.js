@@ -304,7 +304,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "餐厅、菜单和点菜"
+     "zh": "饮品、餐厅和菜单"
     },
     "ladder": [
      "l34"
@@ -483,7 +483,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "付账、超市和便利店"
+     "zh": "营业时间、超市和便利店"
     },
     "ladder": [],
     "words": [
@@ -659,7 +659,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "商品、质量和试穿"
+     "zh": "借贷、商品和试穿"
     },
     "ladder": [],
     "words": [
@@ -764,7 +764,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "包裹、客服和便宜货"
+     "zh": "包裹、客服和砍价"
     },
     "ladder": [],
     "words": [
@@ -1275,7 +1275,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "城市、乡下和世界"
+     "zh": "打车、城市和世界"
     },
     "ladder": [
      "l02"
@@ -1335,7 +1335,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "公共建筑"
+     "zh": "国家和公共建筑"
     },
     "ladder": [],
     "words": [
@@ -1450,7 +1450,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "楼里的地方和景色"
+     "zh": "大自然和楼里的地方"
     },
     "ladder": [],
     "words": [
@@ -1739,7 +1739,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "垃圾、家务和出问题"
+     "zh": "水电、家务和出问题"
     },
     "ladder": [
      "l18",
@@ -1796,7 +1796,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "做家务和洗漱用品"
+     "zh": "合租、做家务和洗漱用品"
     },
     "ladder": [],
     "words": [
@@ -1851,7 +1851,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "纸巾、口罩和化妆品"
+     "zh": "牙膏、纸巾和化妆品"
     },
     "ladder": [],
     "words": [
@@ -2013,7 +2013,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "工具、玩具和其他东西"
+     "zh": "名片、工具和其他东西"
     },
     "ladder": [],
     "words": [
@@ -2294,7 +2294,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "表情、动作和外表"
+     "zh": "感受、动作和外表"
     },
     "ladder": [],
     "words": [
@@ -2815,7 +2815,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "邮件、电话和行业"
+     "zh": "罢工、文件和行业"
     },
     "ladder": [],
     "words": [
@@ -3240,7 +3240,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "学习方法和手机"
+     "zh": "上课用品、学习方法和手机"
     },
     "ladder": [],
     "words": [
@@ -3698,7 +3698,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "休闲和天气"
+     "zh": "休闲活动和天气"
     },
     "ladder": [
      "l24"
@@ -4331,7 +4331,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "组织、自由和安全"
+     "zh": "宗教、组织和安全"
     },
     "ladder": [],
     "words": [
@@ -4378,7 +4378,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "抗议、移民和投票"
+     "zh": "游行、移民和办手续"
     },
     "ladder": [],
     "words": [
@@ -4664,7 +4664,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "一天、一周、一年"
+     "zh": "群体、一天、一周、一年"
     },
     "ladder": [],
     "words": [
@@ -4848,7 +4848,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "频率和时间副词"
+     "zh": "频率、时间和等待"
     },
     "ladder": [],
     "words": [
@@ -5157,7 +5157,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "量词和测量"
+     "zh": "容器、单位和测量"
     },
     "ladder": [],
     "words": [
@@ -5274,7 +5274,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "钱和人称代词"
+     "zh": "钱和代词"
     },
     "ladder": [],
     "words": [
@@ -5333,7 +5333,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "这里那里和疑问词"
+     "zh": "地方和疑问词"
     },
     "ladder": [],
     "words": [
@@ -5632,7 +5632,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "拿、借还和开关"
+     "zh": "做饭、穿衣和借还"
     },
     "ladder": [],
     "words": [
@@ -5688,7 +5688,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "学、教、找和选"
+     "zh": "开关、修理、教和学"
     },
     "ladder": [],
     "words": [
@@ -5744,7 +5744,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "准备、解释和打招呼"
+     "zh": "找、选、解释和打招呼"
     },
     "ladder": [],
     "words": [
@@ -5800,7 +5800,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "做饭和照顾"
+     "zh": "扔接、做饭和种植"
     },
     "ladder": [],
     "words": [
@@ -5856,7 +5856,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "身体动作和家务"
+     "zh": "照顾、家务和日常动作"
     },
     "ladder": [],
     "words": [
@@ -5912,7 +5912,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "手势和移动"
+     "zh": "厨房动作、手势和来去"
     },
     "ladder": [],
     "words": [
@@ -5968,7 +5968,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "出行和移动"
+     "zh": "出入、上下和出行"
     },
     "ladder": [],
     "words": [
@@ -6024,7 +6024,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "变化和发生"
+     "zh": "动作、变化和生死"
     },
     "ladder": [],
     "words": [
@@ -6089,7 +6089,7 @@ export const ES_PART2_CHAPTERS = [
   "squares": [
    {
     "title": {
-     "zh": "东西的变化"
+     "zh": "结束、输赢和东西的变化"
     },
     "ladder": [],
     "words": [
@@ -6145,7 +6145,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "天气、修理和属于"
+     "zh": "伸展、天气、修理和属于"
     },
     "ladder": [],
     "words": [
@@ -6201,7 +6201,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "花时间、取决于和分享"
+     "zh": "包含、花时间和装卸"
     },
     "ladder": [],
     "words": [
@@ -6257,7 +6257,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "花钱、相信和想象"
+     "zh": "替换、花钱和认知"
     },
     "ladder": [],
     "words": [
@@ -6313,7 +6313,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "喜欢、同意和信任"
+     "zh": "希望、同意和信任"
     },
     "ladder": [],
     "words": [
@@ -6369,7 +6369,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "说话、讨论和建议"
+     "zh": "评价、抱怨和建议"
     },
     "ladder": [],
     "words": [
@@ -6425,7 +6425,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "沟通、支持和参加"
+     "zh": "翻译、沟通和参加"
     },
     "ladder": [],
     "words": [
@@ -6481,7 +6481,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "创造、努力和享受"
+     "zh": "解决、创造和努力"
     },
     "ladder": [],
     "words": [
@@ -6537,7 +6537,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "想念、关心和庆祝"
+     "zh": "想念、情绪和庆祝"
     },
     "ladder": [],
     "words": [
@@ -6602,7 +6602,7 @@ export const ES_PART2_CHAPTERS = [
   "squares": [
    {
     "title": {
-     "zh": "高低、快慢和味道"
+     "zh": "宽窄、冷热和味道"
     },
     "ladder": [],
     "words": [
@@ -6859,7 +6859,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "大小、好奇和性格"
+     "zh": "乱、大小和性格"
     },
     "ladder": [],
     "words": [
@@ -6988,7 +6988,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "肯定、顺序和方式"
+     "zh": "可能、顺序和方式"
     },
     "ladder": [],
     "words": [
@@ -7117,7 +7117,7 @@ export const ES_PART2_CHAPTERS = [
    },
    {
     "title": {
-     "zh": "态度、幸运和地点"
+     "zh": "幸运、态度和地点"
     },
     "ladder": [],
     "words": [
