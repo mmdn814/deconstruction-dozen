@@ -331,6 +331,8 @@ export const TabZeroToOne = ({
                 {activePhoneticCat.items.map((c, idx) => {
                   const primaryChar = c.char.split('/')[0].replace(/（.*?）|\(.*?\)/g, '').trim();
                   const singleSoundText = c.sound || primaryChar;
+                  // 德语的单音用一个示范词来读（语音合成没法单独读出长短元音、ch 这些音），按钮上写出这个词
+                  const soundIsWord = !!c.sound && c.sound.length > 2 && c.sound.toLowerCase() !== primaryChar.toLowerCase();
                   const phonemeAudioUrl = targetLang === 'en' ? null : `/audio/phonemes/${targetLang}/${activePhoneticCat.id}_${idx}.mp3`;
                   const cardId = `phoneme-${activePhoneticCat.id}-${idx}`;
                   const isCurrentActive = player.isPlaying && player.currentItem?.id === cardId;
@@ -362,7 +364,7 @@ export const TabZeroToOne = ({
                             title={t('zero.pureTitle', { c: c.char })}
                           >
                             <Volume2 className="w-2.5 h-2.5" />
-                            <span>{t('zero.pure')}</span>
+                            <span>{soundIsWord ? c.sound : t('zero.pure')}</span>
                           </button>
                           {isCurrentActive && (
                             <span className="px-1.5 py-0.2 rounded bg-blue-600 text-white text-[9.5px] font-extrabold animate-pulse">

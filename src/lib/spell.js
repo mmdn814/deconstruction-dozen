@@ -206,12 +206,18 @@ export const syllabifyPtWord = (word) => syllabify(word, PT);
 // ---------- 德语：按书写拆音节，重音一般在第一个音节 ----------
 // 元音组（aa ee oo ie ei ai eu äu au）算一个音节核；sch ch ck ph pf tz qu 这些辅音组合不拆开
 const DE_VOWEL_GROUPS = ['eau', 'aa', 'ee', 'oo', 'ie', 'ei', 'ai', 'ey', 'ay', 'eu', 'äu', 'au', 'oi'];
-const DE_CONS_GROUPS = ['tsch', 'sch', 'ch', 'ck', 'ph', 'pf', 'th', 'tz', 'qu', 'ng'];
+// tz、ng、pf 在两个元音之间要分开（schmut·zig、Zun·ge、Ap·fel），所以不算一个整体；ck、ch、sch 照规则跟后一个音节（le·cker）
+const DE_CONS_GROUPS = ['tsch', 'sch', 'ch', 'ck', 'ph', 'th', 'qu'];
 const DE_ONSETS = ['schl', 'schm', 'schn', 'schr', 'schw', 'spr', 'str', 'pl', 'pr', 'bl', 'br', 'tr', 'dr', 'kl', 'kr', 'gl', 'gr', 'fl', 'fr', 'sp', 'st', 'zw', 'chr'];
 const DE_VOWELS = 'aeiouäöüy';
 const DE_UNSTRESSED = /^(be(?!tt|st)|ge(?!stern|ld|lb|rn|nau|gen)|ver|zer|ent|emp|miss|er(?!d|nst|st|nte|nt))(?=[^aeiouäöü])/i;
 export const syllabifyDeWord = (word) => {
   const lw = word.toLowerCase();
+  // un- 后面接元音时在前缀后断开（un·ab·hän·gig，不是 u·nab）
+  if (/^un[aeiouäöü]/.test(lw) && lw.length > 5 && !/^uni/.test(lw)) {
+    const rest = syllabifyDeWord(word.slice(2));
+    return { syllables: [word.slice(0, 2), ...rest.syllables], stress: 0 };
+  }
   const units = [];
   for (let i = 0; i < lw.length; ) {
     // -tion / -sion 里的 io 读成一个音节（Infor·ma·tion）
@@ -237,6 +243,10 @@ export const syllabifyDeWord = (word) => {
     const cs = groups[i].c;
     let keep = cs.length <= 1 ? 0 : cs.length - 1; // 留给前一个音节的辅音个数
     for (let k = Math.min(cs.length, 3); k >= 2; k -= 1) {
+      // ng 是一个音（[ŋ]），后面的 g 不能和下一个辅音组成音节开头：hung·rig、Eng·lisch、ur·sprüng·lich
+      if (cs[cs.length - k - 1]?.toLowerCase() === 'n' && cs[cs.length - k].toLowerCase() === 'g') continue;
+      // tz 同理：Schmutz·wä·sche、Netz·werk（不是 schmut·zwä·sche）
+      if (cs[cs.length - k - 1]?.toLowerCase() === 't' && cs[cs.length - k].toLowerCase() === 'z') continue;
       if (DE_ONSETS.includes(cs.slice(-k).join('').toLowerCase())) {
         keep = cs.length - k;
         break;

@@ -133,6 +133,7 @@ const SoundsBlock = ({ lang, activeId = null }) => {
                 }`}
               >
                 {key}
+                {it.sound && it.sound.length > 2 && it.sound.toLowerCase() !== key.toLowerCase() && <span className="block text-[9px] font-bold text-slate-400 mt-0.5">🔊 {it.sound}</span>}
               </button>
               <button type="button" onClick={() => say(it.sample, 0.85, lang)} className="min-w-0 text-left leading-tight active:opacity-60">
                 <span className="block text-[10px] text-slate-400 truncate">{it.sub}</span>
