@@ -1,4 +1,5 @@
 // 飞行棋棋盘：进度、出题、判分。题目全部自动判分，不需要 AI。
+import { conjugate, canConjugate, PERSONS, TENSES } from './esConjugate.js';
 import { KANA_AUDIO_MAP, getWordAudioUrl, resolveAudioUrl } from './core.js';
 import { parseWordFile, WORD_THEMES } from '../data/wordThemes.js';
 import { kanaToRomaji } from './readingAid.js';
@@ -440,6 +441,7 @@ const tenseQs = (sq, native, obj, n, rng, lang = 'en') => {
 // ---------- 一般课（第 1 格、寒暄、单词、代词、自我介绍）：按目标出题 ----------
 const lessonObjQs = (board, index, obj, n, native, rng) => {
   const sq = board.squares[index];
+  if (obj === 'conj') return conjQs(lessonWords(board, index, native).filter((w) => canConjugate(w.word)), n, rng);
   if (sq.type === 'sentences' && ((sq.ladder || []).includes(obj) || obj === 'lines')) return ladderObjQs(board, index, obj, n, native, rng);
   const group = lessonWords(board, index, native).filter((w) => w.obj === obj);
   if (group.length) return shuffle(group, rng).slice(0, n).map((w, i) => vocabQ(w, group, rng, i));
@@ -448,6 +450,22 @@ const lessonObjQs = (board, index, obj, n, native, rng) => {
     .map((q) => conceptQ(q, native, rng, board.lang));
 };
 const isLesson = (sq) => !!sq.objectives && sq.type !== 'skeleton';
+
+// ---------- 西语动词变位题：给原形和人称，选出现在时 / 过去时的正确形式 ----------
+const conjQs = (verbs, n, rng) =>
+  shuffle(verbs, rng)
+    .slice(0, n)
+    .map((w, k) => {
+      const tense = k % 2 === 0 ? 'pres' : 'pret';
+      const p = Math.floor(rng() * 6);
+      const right = conjugate(w.word, tense, p);
+      const other = tense === 'pres' ? 'pret' : 'pres';
+      // 干扰项：同一时态的其他人称 + 同一人称的另一个时态
+      const pool = [...new Set([conjugate(w.word, other, p), ...shuffle([0, 1, 2, 3, 4, 5].filter((i) => i !== p), rng).map((i) => conjugate(w.word, tense, i))])].filter((x) => x && x !== right);
+      const opts = shuffle([right, ...pool.slice(0, 3)], rng);
+      const verb = String(w.word).replace(/\s*\(.*?\)/g, '');
+      return { kind: 'conj', obj: 'conj', show: verb, prompt: `「${verb}」（${w.gloss}）用「${PERSONS[p]}」，${TENSES[tense]}怎么说？`, options: opts, answer: opts.indexOf(right) };
+    });
 
 // ---------- 常用句子格：用句子阶梯（400 句）里的几课出题 ----------
 // 题目文字：日语加整句的假名读音（〔漢字|かな〕），母语意思从阶梯数据里取

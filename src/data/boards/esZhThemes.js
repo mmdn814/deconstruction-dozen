@@ -5628,7 +5628,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Siéntate, por favor.",
       "zh": "请坐。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5684,7 +5685,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Cierra la puerta, por favor.",
       "zh": "请关上门。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5740,7 +5742,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "No recuerdo su nombre.",
       "zh": "我不记得他的名字了。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5796,7 +5799,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Quiero disculparme por llegar tarde.",
       "zh": "我想为迟到道歉。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5852,7 +5856,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "No te olvides de dar de comer al gato.",
       "zh": "别忘了喂猫。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5908,7 +5913,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Pela las patatas.",
       "zh": "把土豆削皮。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -5964,7 +5970,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¿A qué hora llega el tren?",
       "zh": "火车几点到？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6020,7 +6027,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Tienes que hacer transbordo en Sol.",
       "zh": "你得在太阳门站换乘。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6076,7 +6084,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¿Qué ha ocurrido?",
       "zh": "发生了什么事？"
      }
-    ]
+    ],
+    "conj": true
    }
   ]
  },
@@ -6141,7 +6150,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "He derramado café en la camisa.",
       "zh": "我把咖啡洒在衬衫上了。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6197,7 +6207,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¿A quién pertenece este paraguas?",
       "zh": "这把伞是谁的？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6253,7 +6264,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Entregan las pizzas a domicilio hasta medianoche.",
       "zh": "他们送披萨上门，一直送到半夜。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6309,7 +6321,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¡Adivina qué ha pasado hoy!",
       "zh": "猜猜今天发生了什么！"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6365,7 +6378,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Confío en mis amigos.",
       "zh": "我信任我的朋友。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6421,7 +6435,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¿Puede repetirlo, por favor?",
       "zh": "您能再说一遍吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6477,7 +6492,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "Ella organizó una fiesta para su cumpleaños.",
       "zh": "她为他的生日组织了一个聚会。"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6533,7 +6549,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¿Disfrutaste de la fiesta?",
       "zh": "你在聚会上玩得开心吗？"
      }
-    ]
+    ],
+    "conj": true
    },
    {
     "title": {
@@ -6589,7 +6606,8 @@ export const ES_PART2_CHAPTERS = [
       "es": "¡Vamos a celebrar tu cumpleaños!",
       "zh": "我们来庆祝你的生日吧！"
      }
-    ]
+    ],
+    "conj": true
    }
   ]
  },
