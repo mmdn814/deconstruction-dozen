@@ -242,7 +242,7 @@ export default {
   'about.open.link': '在 GitHub 上查看源码',
   'about.audio.title': '声音从哪里来',
   'about.audio.body':
-    '标着「🎙️ 真人」的句子是 Tatoeba 社区母语者的录音，每条都注明了录音者和授权；其余句子是合成语音。单词发音和英语音标单音是预先生成的 Azure AI Speech 合成语音（免费层 F0）。没有配套录音的单词不会播放。完整的授权说明见仓库里的 LICENSE-CONTENT.md。',
+    '标着「🎙️ 真人」的句子是 Tatoeba 社区母语者的录音，每条都注明了录音者和授权；其余句子是合成语音。德语发音页（单音、例词、音组、最小对立词）用的是维基共享资源上维基词典的真人录音（CC BY-SA 等），录音者也列在署名清单里。单词发音和英语音标单音是预先生成的 Azure AI Speech 合成语音（免费层 F0）。没有配套录音的单词不会播放。完整的授权说明见仓库里的 LICENSE-CONTENT.md。',
   'about.audio.link': '真人录音署名清单',
   'about.privacy.title': '隐私',
   'about.privacy.body':

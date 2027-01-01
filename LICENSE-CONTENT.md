@@ -24,6 +24,10 @@ Exception: the kana stroke paths in `src/data/kanaStrokes.js` come from [KanjiVG
 
 Files in `public/audio/ladder/` and `public/audio/drills/` that are marked as real recordings come from [Tatoeba](https://tatoeba.org) contributors and keep their original licenses (mostly CC BY or CC BY-NC). Each recording's speaker, license and source link are listed in `public/audio/CREDITS-real-voices.txt` and shown in the app. **Recordings with an NC license may not be used commercially**; regenerate with `--no-nc` for commercial use.
 
+德语发音模块（发音页的单音按钮、例词、音组和最小对立词，共 101 个词）用的是[维基共享资源](https://commons.wikimedia.org)上维基词典的真人录音（`De-<词>.ogg`），授权是 CC BY-SA 3.0 / 4.0、CC BY 3.0 或 CC0，由十几位德语志愿者录制。文件在 `public/audio/phonemes/de/` 和 `public/audio/words/de/`，转成了 mp3、统一了音量、裁掉了首尾静音（改编后按 CC BY-SA 同样授权）。每条的录音者、授权和原始链接也列在 `public/audio/CREDITS-real-voices.txt`（`pronunciation` 开头的行），脚本是 `scripts/de-real-audio.py`。
+
+The German pronunciation module (sound buttons, sample words, sound groups and minimal pairs; 101 words) uses real Wiktionary recordings from [Wikimedia Commons](https://commons.wikimedia.org) (`De-<word>.ogg`), licensed CC BY-SA 3.0 / 4.0, CC BY 3.0 or CC0, recorded by about a dozen German volunteers. They are in `public/audio/phonemes/de/` and `public/audio/words/de/`, converted to mp3, loudness-normalized and trimmed (adaptations are shared under the same CC BY-SA terms). Each recording's speaker, license and source link is listed in `public/audio/CREDITS-real-voices.txt` (lines starting with `pronunciation`); the script is `scripts/de-real-audio.py`.
+
 ## 3. 合成语音 · Synthesized speech — 不在本仓库授权范围内 · not licensed by this repository
 
 `public/audio/` 下其余的 `.mp3`（`core/`、`map/`、`phonemes/`、`stages/`、`zerotoone/`，以及 `ladder/`、`drills/` 中标记为「合成」的文件）是用微软神经网络语音（edge-tts）生成的。本项目不对这些音频授予任何权利，计划改用 Azure 语音服务正式重新生成。

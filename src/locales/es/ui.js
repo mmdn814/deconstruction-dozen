@@ -242,7 +242,7 @@ export default {
   'about.open.link': 'Ver el código en GitHub',
   'about.audio.title': 'De dónde viene el audio',
   'about.audio.body':
-    'Las frases marcadas «🎙️ Voz real» son grabaciones de hablantes nativos de la comunidad Tatoeba, cada una con su autor y su licencia; el resto usa voces sintéticas. La pronunciación de las palabras y los aislamientos del AFI inglés son voces sintéticas generadas de antemano con Azure AI Speech (nivel gratuito F0). Una palabra sin grabación incluida no se reproduce. Los detalles de las licencias están en LICENSE-CONTENT.md, en el repositorio.',
+    'Las frases marcadas «🎙️ Voz real» son grabaciones de hablantes nativos de la comunidad Tatoeba, cada una con su autor y su licencia; el resto usa voces sintéticas. La página de pronunciación del alemán (sonidos, palabras de ejemplo, grupos de sonidos y pares mínimos) usa grabaciones reales de Wikcionario en Wikimedia Commons (CC BY-SA y otras), acreditadas también en la lista. La pronunciación de las palabras y los aislamientos del AFI inglés son voces sintéticas generadas de antemano con Azure AI Speech (nivel gratuito F0). Una palabra sin grabación incluida no se reproduce. Los detalles de las licencias están en LICENSE-CONTENT.md, en el repositorio.',
   'about.audio.link': 'Créditos de las grabaciones reales',
   'about.privacy.title': 'Privacidad',
   'about.privacy.body':

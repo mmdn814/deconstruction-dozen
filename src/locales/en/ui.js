@@ -242,7 +242,7 @@ export default {
   'about.open.link': 'View the source on GitHub',
   'about.audio.title': 'Where the audio comes from',
   'about.audio.body':
-    'Sentences marked “🎙️ Human” are recordings by native speakers from the Tatoeba community, each credited with its speaker and license; other sentences use synthetic voices. Word pronunciations and the English IPA isolations are pre-generated synthetic voices from Azure AI Speech (Free F0). A word with no bundled recording does not play. Full licensing details are in LICENSE-CONTENT.md in the repository.',
+    'Sentences marked “🎙️ Human” are recordings by native speakers from the Tatoeba community, each credited with its speaker and license; other sentences use synthetic voices. The German pronunciation page (sounds, sample words, sound groups, minimal pairs) uses real Wiktionary recordings from Wikimedia Commons (CC BY-SA and others), also credited in the list. Word pronunciations and the English IPA isolations are pre-generated synthetic voices from Azure AI Speech (Free F0). A word with no bundled recording does not play. Full licensing details are in LICENSE-CONTENT.md in the repository.',
   'about.audio.link': 'Credits for human recordings',
   'about.privacy.title': 'Privacy',
   'about.privacy.body':

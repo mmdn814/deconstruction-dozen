@@ -245,8 +245,11 @@ def write_credits(items, manifests):
             link = e.get('attribution') or f"https://tatoeba.org/sentences/show/{e['id']}"
             lines.append(f"{it['set']}\t{it['key']}\t{it['lang']}\t{e['user']}\t{e['license']}\t{link}")
     os.makedirs(AUDIO_ROOT, exist_ok=True)
-    with open(os.path.join(AUDIO_ROOT, 'CREDITS-real-voices.txt'), 'w', encoding='utf-8') as f:
-        f.write('\n'.join(lines) + '\n')
+    path = os.path.join(AUDIO_ROOT, 'CREDITS-real-voices.txt')
+    # 德语发音模块的维基词典录音（scripts/de-real-audio.py 写的 pronunciation 行）原样保留
+    keep = [l for l in open(path, encoding='utf-8').read().split('\n') if l.startswith('pronunciation\t')] if os.path.exists(path) else []
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(lines + keep) + '\n')
 
 
 async def main():
