@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""德语发音模块换成真人录音：维基共享资源上维基词典的标准录音 De-<词>.ogg（CC BY-SA，逐条署名）。
+"""发音模块换成真人录音（维基共享资源，CC BY-SA 等，逐条署名）。
+德语用维基词典的标准录音 De-<词>.ogg；英语用 Lingua Libre 美国母语者的录音 LL-Q1860 (eng)-<录音人>-<词>.wav。
 
-    python3 scripts/de-real-audio.py            # 下载、转换，替换发音模块用到的录音，写署名
-    python3 scripts/de-real-audio.py --dir DIR  # 已经下载好的 .ogg 放在 DIR 里（文件名不变），只做转换
+    python3 scripts/real-audio.py [--lang en]            # 下载、转换，替换发音模块用到的录音，写署名
+    python3 scripts/real-audio.py [--lang en] --dir DIR  # 已经下载好的文件放在 DIR 里（文件名不变），只做转换
+    （维基媒体常常限制云端机器下载：用 tools/<语言>-real-audio-download.html 在浏览器里下载成一个 zip）
 
 - 清单在 scripts/de-real-audio-list.json（词 → 文件名、授权、下载地址），发音模块的单音示范词、例词、音组和最小对立词，共 101 个。
 - 单音按钮：public/audio/phonemes/de/<类>_<序号>.mp3 换成示范词的真人录音；
@@ -38,14 +40,15 @@ def clean_key(w):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--dir')
+    ap.add_argument('--lang', default='de')
     args = ap.parse_args()
-    lst = json.load(open(os.path.join(ROOT, 'scripts/de-real-audio-list.json'), encoding='utf-8'))
+    lst = json.load(open(os.path.join(ROOT, f'scripts/{args.lang}-real-audio-list.json'), encoding='utf-8'))
     pron = json.loads(subprocess.run(['node', '-e', """
-const z = require('./src/data/zeroToOne.js').zeroToOneDataByLang.de;
+const z = require('./src/data/zeroToOne.js').zeroToOneDataByLang[process.argv[1]];
 const phon = []; z.phoneticCategories.forEach((c) => c.items.forEach((it, i) => phon.push({ id: c.id, i, sound: it.sound })));
-console.log(JSON.stringify({ phon }));"""], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
-    index = json.load(open(os.path.join(ROOT, 'src/data/wordAudioIndex.json'), encoding='utf-8'))['de']
-    work = args.dir or os.path.join(ROOT, 'scripts/.de-real-audio')
+console.log(JSON.stringify({ phon }));""", args.lang], cwd=ROOT, capture_output=True, text=True, check=True).stdout)
+    index = json.load(open(os.path.join(ROOT, 'src/data/wordAudioIndex.json'), encoding='utf-8'))[args.lang]
+    work = args.dir or os.path.join(ROOT, f'scripts/.{args.lang}-real-audio')
     os.makedirs(work, exist_ok=True)
     credits, done = [], 0
     for w, v in lst.items():
@@ -63,17 +66,18 @@ console.log(JSON.stringify({ phon }));"""], cwd=ROOT, capture_output=True, text=
             if code != '200' or os.path.getsize(ogg) < 5000:
                 print('下载失败', w, code, flush=True)
                 continue
-        targets = [os.path.join(ROOT, 'public/audio/phonemes/de', f"{p['id']}_{p['i']}.mp3") for p in pron['phon'] if p['sound'] == w]
+        # 英语的单音按钮用 audio/ipa 里的音标录音，不换
+        targets = [os.path.join(ROOT, f'public/audio/phonemes/{args.lang}', f"{p['id']}_{p['i']}.mp3") for p in pron['phon'] if p['sound'] == w] if args.lang != 'en' else []
         if clean_key(w) in index:
-            targets.append(os.path.join(ROOT, 'public/audio/words/de', index[clean_key(w)]))
+            targets.append(os.path.join(ROOT, f'public/audio/words/{args.lang}', index[clean_key(w)]))
         for t in targets:
             subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-i', ogg, '-af', FLT, '-ar', '44100', '-ac', '1', '-b:a', '48k', t], check=True)
-        credits.append(f"pronunciation\t{w}\tde\t{author}\t{v['license']}\thttps://commons.wikimedia.org/wiki/File:{urllib.parse.quote(v['file'])}")
+        credits.append(f"pronunciation\t{w}\t{args.lang}\t{author}\t{v['license']}\thttps://commons.wikimedia.org/wiki/File:{urllib.parse.quote(v['file'])}")
         done += 1
         print('✓', w, author, v['license'], len(targets), '个文件', flush=True)
-    json.dump(lst, open(os.path.join(ROOT, 'scripts/de-real-audio-list.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    json.dump(lst, open(os.path.join(ROOT, f'scripts/{args.lang}-real-audio-list.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     path = os.path.join(ROOT, 'public/audio/CREDITS-real-voices.txt')
-    old = [l for l in open(path, encoding='utf-8').read().split('\n') if not l.startswith('pronunciation\t')]
+    old = [l for l in open(path, encoding='utf-8').read().split('\n') if not (l.startswith('pronunciation\t') and l.split('\t')[2:3] == [args.lang])]
     open(path, 'w', encoding='utf-8').write('\n'.join([*old, *credits]).rstrip('\n') + '\n')
     print(f'完成 {done} / {len(lst)}')
 
