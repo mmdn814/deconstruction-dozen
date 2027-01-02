@@ -26,7 +26,11 @@ Files in `public/audio/ladder/` and `public/audio/drills/` that are marked as re
 
 德语发音模块（发音页的单音按钮、例词、音组和最小对立词，共 101 个词）用的是[维基共享资源](https://commons.wikimedia.org)上维基词典的真人录音（`De-<词>.ogg`），授权是 CC BY-SA 3.0 / 4.0、CC BY 3.0 或 CC0，由十几位德语志愿者录制。文件在 `public/audio/phonemes/de/` 和 `public/audio/words/de/`，转成了 mp3、统一了音量、裁掉了首尾静音（改编后按 CC BY-SA 同样授权）。每条的录音者、授权和原始链接也列在 `public/audio/CREDITS-real-voices.txt`（`pronunciation` 开头的行），脚本是 `scripts/real-audio.py`。
 
+英语发音页的例词、音组和最小对立词（86 个词）用的是 [Lingua Libre](https://lingualibre.org) 美国母语者的真人录音（文件在维基共享资源，`LL-Q1860 (eng)-<录音人>-<词>.wav`，CC BY-SA 4.0），其中 85 个由同一位录音人 Grendelkhan 录制。文件替换了 `public/audio/words/en/` 里对应的单词录音，同样转成 mp3、统一音量、裁掉首尾静音，逐条署名也在 `CREDITS-real-voices.txt`。音标单音 `public/audio/ipa/` 仍是合成语音。
+
 The German pronunciation module (sound buttons, sample words, sound groups and minimal pairs; 101 words) uses real Wiktionary recordings from [Wikimedia Commons](https://commons.wikimedia.org) (`De-<word>.ogg`), licensed CC BY-SA 3.0 / 4.0, CC BY 3.0 or CC0, recorded by about a dozen German volunteers. They are in `public/audio/phonemes/de/` and `public/audio/words/de/`, converted to mp3, loudness-normalized and trimmed (adaptations are shared under the same CC BY-SA terms). Each recording's speaker, license and source link is listed in `public/audio/CREDITS-real-voices.txt` (lines starting with `pronunciation`); the script is `scripts/real-audio.py`.
+
+The sample words, sound groups and minimal pairs on the English pronunciation page (86 words) use real recordings by native US speakers from [Lingua Libre](https://lingualibre.org) (files on Wikimedia Commons, `LL-Q1860 (eng)-<speaker>-<word>.wav`, CC BY-SA 4.0); 85 of them are by one speaker, Grendelkhan. They replace the matching word recordings in `public/audio/words/en/`, converted, loudness-normalized and trimmed the same way, and are credited one by one in `CREDITS-real-voices.txt`. The IPA isolations in `public/audio/ipa/` are still synthesized.
 
 ## 3. 合成语音 · Synthesized speech — 不在本仓库授权范围内 · not licensed by this repository
 
