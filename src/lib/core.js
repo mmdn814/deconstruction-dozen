@@ -316,7 +316,8 @@ export const getWordAudioUrl = (word, langCode = 'en', reading = '') => {
   }
 
   if (!['en', 'ja', 'es', 'pt', 'de'].includes(shortLang)) return null;
-  const file = wordAudioIndex[shortLang]?.[clean];
+  // 「rojo / roja」这种阴阳性写法没有单独的录音时，用斜杠前的那个词
+  const file = wordAudioIndex[shortLang]?.[clean] || (clean.includes('/') ? wordAudioIndex[shortLang]?.[clean.split('/')[0].trim()] : null);
   if (!file) return null;
   return resolveAudioUrl(`audio/words/${shortLang}/${file}`);
 };
